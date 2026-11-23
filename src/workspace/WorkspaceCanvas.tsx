@@ -8,14 +8,19 @@ import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
 import { placeCart } from '../domain/placement';
 import { freeValence } from '../domain/validation';
-import { fmt, Formula } from '../graph/format';
+import { Formula } from '../graph/format';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 import { t } from '../i18n/ru';
 import { AtomCardContent } from './AtomCard';
 import { BondLayer } from './BondLayer';
 import { elementColor } from './elementColors';
 import { FormulaBuilder } from './FormulaBuilder';
+import { MoleculeMenu } from './MoleculeMenu';
 import { ReactionZone } from './ReactionZone';
+
+/** v0.23: безразмерный стол — холст с запасом, прокрутка наружу. */
+const CANVAS_WIDTH = 4000;
+const CANVAS_HEIGHT = 3000;
 
 /**
  * Рабочий стол 2D (SPEC.md 4.2): рендер узлов и жесты.
@@ -39,6 +44,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   const [bondDrag, setBondDrag] = useState<{ fromId: string; x: number; y: number } | null>(null);
   const [atomCardId, setAtomCardId] = useState<string | null>(null);
   const [bondMenuId, setBondMenuId] = useState<string | null>(null);
+  const [menuMoleculeId, setMenuMoleculeId] = useState<string | null>(null);
   const bondDragRef = useRef(bondDrag);
   bondDragRef.current = bondDrag;
 
@@ -144,24 +150,62 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           innerRef(el);
         }}
         data-testid="workspace"
-        className="relative min-h-0 flex-1 overflow-hidden bg-white dark:bg-slate-900"
+        className="relative min-h-0 flex-1 overflow-auto bg-white dark:bg-slate-900"
         onClick={(e) => {
           const target = e.target as HTMLElement;
           if (
             !target.closest('[data-atom-id]') &&
             !target.closest('[data-atom-card]') &&
             !target.closest('[data-bond-id]') &&
-            !target.closest('[data-bond-menu]')
+            !target.closest('[data-bond-menu]') &&
+            !target.closest('[data-molecule-menu]')
           ) {
             setAtomCardId(null);
             setBondMenuId(null);
+            setMenuMoleculeId(null);
           }
         }}
       >
+        {/* v0.23: стол безразмерен вправо и вниз — большой холст со скроллом */}
+        <div className="relative" style={{ width: CANVAS_WIDTH, height: CANVAS_HEIGHT }}>
         {Object.keys(state.atoms).length === 0 && (
-          <p className="absolute inset-0 flex items-center justify-center text-slate-400 dark:text-slate-500">
+          <p className="sticky top-1/2 flex h-0 items-center justify-center text-slate-400 dark:text-slate-500">
             {t('workspace.empty')}
           </p>
+        )}
+
+        {/* FR-13 (v0.23): призраки израсходованных реагентов — затенённый след */}
+        {Object.entries(state.ghosts).map(([zoneId, ghost]) => (
+          <svg key={zoneId} className="pointer-events-none absolute inset-0" style={{ width: CANVAS_WIDTH, height: CANVAS_HEIGHT }}>
+            {Object.values(ghost.bonds).map((bond) => {
+              const a = ghost.atoms[bond.atomIds[0]];
+              const b = ghost.atoms[bond.atomIds[1]];
+              if (!a || !b) return null;
+              return (
+                <line
+                  key={bond.id}
+                  x1={a.position.x}
+                  y1={a.position.y}
+                  x2={b.position.x}
+                  y2={b.position.y}
+                  className="stroke-slate-300 dark:stroke-slate-600"
+                  strokeWidth={2}
+                />
+              );
+            })}
+          </svg>
+        ))}
+        {Object.values(state.ghosts).flatMap((ghost) =>
+          Object.values(ghost.atoms).map((atom) => (
+            <div
+              key={atom.id}
+              data-ghost-atom={atom.id}
+              className="pointer-events-none absolute flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-dashed border-slate-300 text-base font-bold text-slate-400 select-none dark:border-slate-600 dark:text-slate-500"
+              style={{ left: atom.position.x, top: atom.position.y }}
+            >
+              {atom.element}
+            </div>
+          )),
         )}
 
         <BondLayer
@@ -250,7 +294,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           );
         })}
 
-        {/* FR-34: компактные подписи молекул (формула + молярная масса) */}
+        {/* FR-34 (v0.23): подпись молекулы — формула (меню свойств), «Подробнее», «+» */}
         {molecules
           .filter((m) => m.bondIds.length > 0)
           .map((molecule) => {
@@ -265,12 +309,18 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 className="absolute flex -translate-x-1/2 items-center gap-1.5 rounded-md bg-white/90 px-2 py-0.5 text-xs text-slate-800 ring-1 ring-slate-300 dark:bg-slate-800/90 dark:text-slate-200 dark:ring-0"
                 style={{ left: cx, top: bottom }}
               >
-                <span className="font-semibold">
+                <button
+                  type="button"
+                  aria-label={t('molecule.menu.title')}
+                  title={t('molecule.menu.title')}
+                  className="rounded px-1 font-semibold hover:bg-sky-100 hover:text-sky-800 dark:hover:bg-slate-700 dark:hover:text-sky-300"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setMenuMoleculeId((current) => (current === molecule.id ? null : molecule.id));
+                  }}
+                >
                   <Formula formula={molecule.formula} />
-                </span>
-                <span className="text-slate-500 dark:text-slate-400">
-                  {fmt(molecule.molarMass, 3)} {t('properties.molarMass.unit')}
-                </span>
+                </button>
                 <button
                   type="button"
                   className="rounded bg-slate-200 px-1.5 py-0.5 text-[10px] hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600"
@@ -373,6 +423,28 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           </div>
         )}
 
+        {/* FR-34 (v0.23): меню свойств молекулы по клику на формулу */}
+        {menuMoleculeId &&
+          (() => {
+            const molecule = molecules.find((m) => m.id === menuMoleculeId);
+            if (!molecule) return null;
+            const xs = molecule.atomIds.map((id) => state.atoms[id].position.x);
+            const ys = molecule.atomIds.map((id) => state.atoms[id].position.y);
+            return (
+              <div
+                data-molecule-menu
+                className="absolute z-10"
+                style={{ left: Math.min(...xs) - 20, top: Math.max(...ys) + 60 }}
+              >
+                <MoleculeMenu
+                  store={store}
+                  molecule={molecule}
+                  onClose={() => setMenuMoleculeId(null)}
+                />
+              </div>
+            );
+          })()}
+
         {state.lastRejection && (
           <div
             role="alert"
@@ -391,6 +463,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
 
         {/* FR-13…17: зона реакции */}
         <ReactionZone store={store} state={state} molecules={molecules} />
+        </div>
       </div>
     </section>
   );

@@ -197,10 +197,34 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
             store.runReaction(
               reactants.map((m) => m.id),
               { origin: { x: result.x + 20, y: result.y + 20 }, width: result.width - 40 },
+              zone.id,
             )
           }
         >
           {t('reaction.run')}
+        </button>
+        {/* FR-13 (v0.23): откат запуска — продукты обратно в реагенты */}
+        <button
+          type="button"
+          aria-label={t('zone.revert')}
+          title={t('zone.revert')}
+          disabled={!store.canRevertZone(zone.id)}
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-amber-100 hover:text-amber-700 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-400 dark:hover:bg-amber-900/40 dark:hover:text-amber-300"
+          onPointerDown={(e) => e.stopPropagation()}
+          onClick={() => store.revertReaction(zone.id)}
+        >
+          ↩
+        </button>
+        {/* FR-13 (v0.23): копия зоны целиком */}
+        <button
+          type="button"
+          aria-label={t('zone.clone')}
+          title={t('zone.clone')}
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-sky-100 hover:text-sky-700 dark:text-slate-400 dark:hover:bg-sky-900/40 dark:hover:text-sky-300"
+          onPointerDown={(e) => e.stopPropagation()}
+          onClick={() => store.cloneZone(zone.id)}
+        >
+          ⧉
         </button>
         <button
           type="button"

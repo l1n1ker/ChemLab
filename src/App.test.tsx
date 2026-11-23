@@ -207,7 +207,13 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
     expect(atomNodes(container)).toHaveLength(9); // 3 + 3 + 3 атома
     const labels = container.querySelectorAll('[data-molecule-label]');
     expect(labels).toHaveLength(3);
-    expect(labels[0].textContent).toContain('18,015');
+    expect(labels[0].textContent).toContain('H2O');
+
+    // FR-34 (v0.23): молярная масса — в меню свойств по клику на формулу.
+    await user.click(within(labels[0] as HTMLElement).getByRole('button', { name: 'Свойства вещества' }));
+    const menu = screen.getByRole('menu', { name: 'Свойства вещества' });
+    expect(menu.textContent).toContain('Вода');
+    expect(menu.textContent).toContain('18,015');
   });
 
   it('фильтр «кислота»: ярки только кислоты; поиск OH2 находит воду', async () => {
@@ -229,14 +235,20 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
 });
 
 describe('FR-4/FR-5: связи на столе', () => {
-  it('US-1 через корзину: O + 2H → подпись «H₂O · 18,015», вода распознана', async () => {
+  it('US-1 через корзину: O + 2H → подпись «H₂O», вода распознана (масса — в меню свойств)', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
     await buildWater(container, user);
 
     const label = container.querySelector('[data-molecule-label]')!;
     expect(label.textContent).toContain('H2O');
-    expect(label.textContent).toContain('18,015');
+
+    // FR-34 (v0.23): свойства — по клику на формулу.
+    await user.click(within(label as HTMLElement).getByRole('button', { name: 'Свойства вещества' }));
+    const menu = screen.getByRole('menu', { name: 'Свойства вещества' });
+    expect(menu.textContent).toContain('Вода');
+    expect(menu.textContent).toContain('18,015');
+    expect(menu.textContent).toContain('88,8'); // массовая доля O
   });
 
   it('FR-5: вторая связь к H отклоняется — «Водород одновалентен»', async () => {
@@ -807,5 +819,113 @@ describe('FR-25/FR-27 / US-7: конструктор по формуле', () =>
     await buildByFormula(user, 'XeF4');
     expect(screen.getByRole('alert').textContent).toContain('не выдумываем');
     expect(atomNodes(container)).toHaveLength(0);
+  });
+});
+
+describe('FR-13/FR-39 (v0.23): призраки, возврат, копия зоны, разложение', () => {
+  function dragBy(node: HTMLElement, dx: number, dy: number) {
+    fireEvent.pointerDown(node, { clientX: 0, clientY: 0 });
+    fireEvent.pointerMove(window, { clientX: dx, clientY: dy });
+    fireEvent.pointerUp(window, { clientX: dx, clientY: dy });
+  }
+
+  function dragToPoint(node: HTMLElement, x: number, y: number) {
+    dragBy(node, x - parseFloat(node.style.left), y - parseFloat(node.style.top));
+  }
+
+  function zoneRect(index = 0) {
+    const el = screen.getAllByTestId('reaction-zone')[index];
+    return {
+      x: parseFloat(el.style.left),
+      y: parseFloat(el.style.top),
+      width: parseFloat(el.style.width),
+      height: parseFloat(el.style.height),
+    };
+  }
+
+  async function placeSubstances(user: ReturnType<typeof userEvent.setup>, ids: string[]) {
+    await openShop(user);
+    await user.click(screen.getByRole('tab', { name: 'Вещества' }));
+    for (const id of ids) {
+      await user.click(card(id));
+    }
+    await user.click(screen.getByRole('button', { name: 'Готово' }));
+  }
+
+  it('после запуска реагенты — затенённые призраки; «Вернуть реагенты» откатывает реакцию', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    await placeSubstances(user, ['h2', 'h2', 'o2']);
+
+    const zone = zoneRect();
+    const input = { x: zone.x + zone.width / 4, y: zone.y + 80 };
+    dragToPoint(atomNodes(container)[0], input.x, input.y);
+    dragToPoint(atomNodes(container)[2], input.x + 40, input.y);
+    dragToPoint(atomNodes(container)[4], input.x + 80, input.y);
+
+    await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
+
+    // Продукты — 6 активных атомов; реагенты — 6 призраков.
+    expect(atomNodes(container)).toHaveLength(6);
+    expect(container.querySelectorAll('[data-ghost-atom]')).toHaveLength(6);
+
+    // Возврат: продукты исчезают, реагенты активны.
+    await user.click(screen.getByRole('button', { name: 'Вернуть реагенты' }));
+    expect(container.querySelectorAll('[data-ghost-atom]')).toHaveLength(0);
+    expect(atomNodes(container)).toHaveLength(6);
+    const labels = container.querySelectorAll('[data-molecule-label]');
+    const texts = [...labels].map((l) => l.textContent).sort();
+    expect(texts.filter((t) => t?.includes('H2'))).toHaveLength(2);
+    expect(texts.filter((t) => t?.includes('O2'))).toHaveLength(1);
+  });
+
+  it('копия зоны дублирует её с названием и содержимым', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    await placeSubstances(user, ['h2o']);
+
+    const zone = zoneRect();
+    dragToPoint(atomNodes(container)[0], zone.x + 60, zone.y + 80);
+    await user.type(screen.getByRole('textbox', { name: 'Название зоны' }), 'Опыт 1');
+
+    await user.click(screen.getByRole('button', { name: 'Копировать зону' }));
+
+    const zones = screen.getAllByTestId('reaction-zone');
+    expect(zones).toHaveLength(2);
+    expect(within(zones[1]).getByRole('textbox', { name: 'Название зоны' })).toHaveValue('Опыт 1');
+    // Молекула воды продублирована (6 атомов, 2 подписи).
+    expect(atomNodes(container)).toHaveLength(6);
+    expect(container.querySelectorAll('[data-molecule-label]')).toHaveLength(2);
+  });
+
+  it('FR-39: «Разложить на реагенты» из меню свойств — 2 H₂O → 2 H₂ + O₂', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await placeSubstances(user, ['h2o', 'h2o']);
+
+    const label = container.querySelector('[data-molecule-label]') as HTMLElement;
+    await user.click(within(label).getByRole('button', { name: 'Свойства вещества' }));
+    await user.click(screen.getByRole('menuitem', { name: 'Разложить на реагенты' }));
+
+    const labels = [...container.querySelectorAll('[data-molecule-label]')].map((l) => l.textContent);
+    expect(labels.filter((t) => t?.includes('H2'))).toHaveLength(2);
+    expect(labels.filter((t) => t?.includes('O2'))).toHaveLength(1);
+    expect(atomNodes(container)).toHaveLength(6);
+  });
+
+  it('FR-39: одна молекула воды — честная подсказка «нужно 2, есть 1»', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await placeSubstances(user, ['h2o']);
+
+    const label = container.querySelector('[data-molecule-label]') as HTMLElement;
+    await user.click(within(label).getByRole('button', { name: 'Свойства вещества' }));
+    await user.click(screen.getByRole('menuitem', { name: 'Разложить на реагенты' }));
+
+    expect(screen.getByRole('alert').textContent).toContain('нужно 2, есть 1');
+    // Стол не изменился.
+    expect(atomNodes(container)).toHaveLength(3);
   });
 });
