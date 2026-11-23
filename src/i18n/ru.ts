@@ -121,6 +121,11 @@ export const ru = {
   'result.close': 'Закрыть',
 
   'reaction.zone': 'Зона реакции',
+  'zone.add': 'Добавить зону реакции',
+  'zone.title': 'Название зоны',
+  'zone.delete': 'Удалить зону',
+  'zone.input': 'Реагенты',
+  'zone.output': 'Продукты',
   'reaction.run': 'Запустить реакцию',
   'reaction.report': 'Отчёт о реакции',
   'reaction.consumed': 'Израсходовано',

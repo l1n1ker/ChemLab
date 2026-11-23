@@ -124,6 +124,18 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
         </button>
         {/* FR-25: конструктор по формуле */}
         <FormulaBuilder onBuild={handleBuild} />
+        {/* FR-13 (v0.22): добавить зону-явление */}
+        <button
+          type="button"
+          aria-label={t('zone.add')}
+          title={t('zone.add')}
+          className="flex items-center justify-center rounded-md border border-dashed border-emerald-600 px-2.5 py-1.5 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-500 dark:hover:bg-slate-800"
+          onClick={() => store.addZone()}
+        >
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+            <path d="M6 2h4M7 2v4.2L3.2 12a2 2 0 0 0 1.8 2.8h6a2 2 0 0 0 1.8-2.8L9 6.2V2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
       </div>
 
       <div

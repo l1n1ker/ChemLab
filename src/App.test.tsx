@@ -451,11 +451,29 @@ describe('v0.12: быстрое клонирование без магазина
   });
 });
 
-describe('FR-13…17 / US-3: зона реакции', () => {
-  function dragBy(atomNode: HTMLElement, dx: number, dy: number) {
-    fireEvent.pointerDown(atomNode, { clientX: 0, clientY: 0 });
+describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
+  function dragBy(node: HTMLElement, dx: number, dy: number) {
+    fireEvent.pointerDown(node, { clientX: 0, clientY: 0 });
     fireEvent.pointerMove(window, { clientX: dx, clientY: dy });
     fireEvent.pointerUp(window, { clientX: dx, clientY: dy });
+  }
+
+  function dragToPoint(node: HTMLElement, x: number, y: number) {
+    dragBy(node, x - parseFloat(node.style.left), y - parseFloat(node.style.top));
+  }
+
+  function zoneRect(index = 0) {
+    const el = screen.getAllByTestId('reaction-zone')[index];
+    return {
+      x: parseFloat(el.style.left),
+      y: parseFloat(el.style.top),
+      width: parseFloat(el.style.width),
+      height: parseFloat(el.style.height),
+    };
+  }
+
+  function inputPoint(zone: ReturnType<typeof zoneRect>, shift = 0) {
+    return { x: zone.x + zone.width / 4 + shift, y: zone.y + 32 + (zone.height - 32) / 2 };
   }
 
   async function placeSubstances(user: ReturnType<typeof userEvent.setup>, ids: string[]) {
@@ -467,26 +485,39 @@ describe('FR-13…17 / US-3: зона реакции', () => {
     await user.click(screen.getByRole('button', { name: 'Готово' }));
   }
 
-  it('кнопка запуска неактивна, пока зона пуста', async () => {
+  it('по умолчанию зоны нет; кнопка-иконка добавляет её', async () => {
     const user = userEvent.setup();
     render(<App />);
-    await placeSubstances(user, ['h2']);
-    expect(screen.getByRole('button', { name: 'Запустить реакцию' })).toBeDisabled();
+    expect(screen.queryByTestId('reaction-zone')).toBeNull();
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    expect(screen.getByTestId('reaction-zone')).toBeInTheDocument();
   });
 
-  it('US-3: 2 H₂ + 1 O₂ в зоне → 2 H₂O на столе, отчёт с массами и избытком', async () => {
+  it('кнопка запуска неактивна, пока область входа пуста', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    await placeSubstances(user, ['h2']);
+    expect(screen.getByRole('button', { name: 'Запустить реакцию' })).toBeDisabled();
+
+    // Затаскиваем H₂ в область входа — кнопка активируется.
+    const point = inputPoint(zoneRect());
+    dragToPoint(atomNodes(container)[0], point.x, point.y);
+    expect(screen.getByRole('button', { name: 'Запустить реакцию' })).toBeEnabled();
+  });
+
+  it('US-3: 2 H₂ + 1 O₂ во входе зоны → 2 H₂O в области результата, отчёт с массами и избытком', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
     await placeSubstances(user, ['h2', 'h2', 'o2']);
 
     // Порядок атомов = порядок добавления: [h2, h2, o2] по 2 атома.
-    // Тащим первый атом каждой молекулы — молекула движется целиком.
-    let nodes = atomNodes(container);
-    dragBy(nodes[0], 0, 420);
-    nodes = atomNodes(container);
-    dragBy(nodes[2], 0, 420);
-    nodes = atomNodes(container);
-    dragBy(nodes[4], -100, 420);
+    const zone = zoneRect();
+    for (const [i, atomIndex] of [0, 2, 4].entries()) {
+      const point = inputPoint(zone, i * 30);
+      dragToPoint(atomNodes(container)[atomIndex], point.x, point.y);
+    }
 
     await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
 
@@ -499,14 +530,21 @@ describe('FR-13…17 / US-3: зона реакции', () => {
     const labels = container.querySelectorAll('[data-molecule-label]');
     expect(labels).toHaveLength(2);
     for (const label of labels) expect(label.textContent).toContain('H2O');
+
+    // Продукты размещены в области результата (правая половина зоны).
+    const midline = zone.x + zone.width / 2;
+    for (const node of atomNodes(container)) {
+      expect(parseFloat(node.style.left)).toBeGreaterThan(midline - 80);
+    }
   });
 
-  it('FR-16: только H₂ в зоне → подсказка «не хватает: Кислород»', async () => {
+  it('FR-16: только H₂ во входе → подсказка «не хватает: Кислород»', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
     await placeSubstances(user, ['h2']);
-    const hydrogen = atomByElement(container, 'H');
-    dragBy(hydrogen, 0, 420);
+    const point = inputPoint(zoneRect());
+    dragToPoint(atomNodes(container)[0], point.x, point.y);
 
     await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
 
@@ -518,15 +556,29 @@ describe('FR-13…17 / US-3: зона реакции', () => {
   });
 });
 
-describe('FR-13 (v0.15/v0.16): зона перетаскивается и растягивается, молекулы свободны', () => {
+describe('FR-13 (v0.22): название, перенос с содержимым, удаление, свобода молекул', () => {
   function dragBy(node: HTMLElement, dx: number, dy: number) {
     fireEvent.pointerDown(node, { clientX: 0, clientY: 0 });
     fireEvent.pointerMove(window, { clientX: dx, clientY: dy });
     fireEvent.pointerUp(window, { clientX: dx, clientY: dy });
   }
 
+  function dragToPoint(node: HTMLElement, x: number, y: number) {
+    dragBy(node, x - parseFloat(node.style.left), y - parseFloat(node.style.top));
+  }
+
+  function zoneRect(index = 0) {
+    const el = screen.getAllByTestId('reaction-zone')[index];
+    return {
+      x: parseFloat(el.style.left),
+      y: parseFloat(el.style.top),
+      width: parseFloat(el.style.width),
+      height: parseFloat(el.style.height),
+    };
+  }
+
   async function placeSubstances(user: ReturnType<typeof userEvent.setup>, ids: string[]) {
-    await user.click(screen.getByRole('button', { name: 'Магазин' }));
+    await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
     for (const id of ids) {
       await user.click(card(id));
@@ -534,45 +586,99 @@ describe('FR-13 (v0.15/v0.16): зона перетаскивается и рас
     await user.click(screen.getByRole('button', { name: 'Готово' }));
   }
 
-  it('заголовок перетаскивает зону', () => {
+  async function addZone(user: ReturnType<typeof userEvent.setup>) {
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+  }
+
+  it('название зоны редактируется в заголовке', async () => {
+    const user = userEvent.setup();
     render(<App />);
-    const header = screen.getByTestId('reaction-zone-header');
-    dragBy(header, 50, 30);
-    const zone = screen.getByTestId('reaction-zone');
-    expect(zone.style.left).toBe('66px');
-    expect(zone.style.top).toBe('460px');
+    await addZone(user);
+    const title = screen.getByRole('textbox', { name: 'Название зоны' });
+    await user.type(title, 'Получение воды');
+    expect(title).toHaveValue('Получение воды');
   });
 
-  it('угол растягивает зону; размер не меньше минимального', () => {
+  it('перенос зоны переносит всё содержимое', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await addZone(user);
+    await placeSubstances(user, ['h2o']);
+
+    // Вода — внутри зоны.
+    const zone = zoneRect();
+    dragToPoint(atomNodes(container)[0], zone.x + 60, zone.y + 80);
+    const beforeLeft = parseFloat(atomNodes(container)[0].style.left);
+    const beforeTop = parseFloat(atomNodes(container)[0].style.top);
+
+    dragBy(screen.getByTestId('reaction-zone-header'), 50, 30);
+
+    expect(zoneRect().x).toBe(zone.x + 50);
+    expect(zoneRect().y).toBe(zone.y + 30);
+    const after = atomNodes(container)[0].style;
+    expect(parseFloat(after.left)).toBeCloseTo(beforeLeft + 50, 0);
+    expect(parseFloat(after.top)).toBeCloseTo(beforeTop + 30, 0);
+  });
+
+  it('угол растягивает зону; размер не меньше минимального 320×200', async () => {
+    const user = userEvent.setup();
     render(<App />);
+    await addZone(user);
     const handle = screen.getByTestId('reaction-zone-resize');
     dragBy(handle, 60, 40);
-    let zone = screen.getByTestId('reaction-zone');
-    expect(zone.style.width).toBe('460px');
-    expect(zone.style.height).toBe('290px');
+    expect(zoneRect().width).toBe(540);
+    expect(zoneRect().height).toBe(300);
 
     dragBy(handle, -500, -500);
-    zone = screen.getByTestId('reaction-zone');
-    expect(zone.style.width).toBe('200px');
-    expect(zone.style.height).toBe('140px');
+    expect(zoneRect().width).toBe(320);
+    expect(zoneRect().height).toBe(200);
+  });
+
+  it('удаление зоны оставляет молекулы на столе', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await addZone(user);
+    await placeSubstances(user, ['h2o']);
+
+    await user.click(screen.getByRole('button', { name: 'Удалить зону' }));
+    expect(screen.queryByTestId('reaction-zone')).toBeNull();
+    expect(atomNodes(container)).toHaveLength(3);
+  });
+
+  it('зон несколько: кнопки запуска независимы по содержимому входа', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await addZone(user);
+    await addZone(user);
+    await placeSubstances(user, ['h2']);
+
+    // H₂ — во вход второй зоны; целимся так, чтобы центроид молекулы
+    // (атомы разнесены на 75 px) попал во вход зоны 2, но не зоны 1.
+    const zone2 = zoneRect(1);
+    dragToPoint(atomNodes(container)[0], zone2.x + zone2.width * 0.55, zone2.y + 80);
+
+    const buttons = screen.getAllByRole('button', { name: 'Запустить реакцию' });
+    expect(buttons[0]).toBeDisabled();
+    expect(buttons[1]).toBeEnabled();
   });
 
   it('молекулу можно вытащить из зоны — тогда она не участвует в реакции', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
+    await addZone(user);
     await placeSubstances(user, ['h2o', 'h2']);
 
-    // Затаскиваем обе молекулы в зону.
-    dragBy(atomNodes(container)[0], 0, 420);
-    dragBy(atomNodes(container)[3], 0, 420);
+    const zone = zoneRect();
+    const input = { x: zone.x + zone.width / 4, y: zone.y + 80 };
+    dragToPoint(atomNodes(container)[0], input.x, input.y); // вода
+    dragToPoint(atomNodes(container)[3], input.x + 40, input.y); // водород
 
-    // Вытаскиваем воду обратно: молекула движется свободно (v0.16, отмена заморозки).
-    const waterAtom = atomNodes(container)[0];
-    const beforeTop = waterAtom.style.top;
-    dragBy(waterAtom, 0, -420);
+    // Вытаскиваем воду обратно (v0.16: без заморозки).
+    const beforeTop = atomNodes(container)[0].style.top;
+    dragBy(atomNodes(container)[0], 0, -400);
     expect(atomNodes(container)[0].style.top).not.toBe(beforeTop);
 
-    // Запуск: в зоне только H₂ — реакция не найдена, вода осталась на столе.
+    // Запуск: во входе только H₂ — реакция не найдена, вода осталась на столе.
     await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
     expect(screen.getByRole('alert').textContent).toContain('Реакция не найдена');
     expect(atomNodes(container)).toHaveLength(5);
@@ -581,13 +687,14 @@ describe('FR-13 (v0.15/v0.16): зона перетаскивается и рас
   it('связь молекулы внутри зоны удаляется через меню как обычно', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
+    await addZone(user);
     await placeSubstances(user, ['h2o']);
-    dragBy(atomNodes(container)[0], 0, 420);
+    const zone = zoneRect();
+    dragToPoint(atomNodes(container)[0], zone.x + zone.width / 4, zone.y + 80);
 
     await user.click(screen.getAllByLabelText('Связь (клик — меню)')[0]);
     await user.click(screen.getByRole('menuitem', { name: 'Удалить связь' }));
 
-    // Одна связь разорвана, подпись пересчиталась в HO.
     expect(screen.getAllByLabelText('Связь (клик — меню)')).toHaveLength(1);
     const labels = container.querySelectorAll('[data-molecule-label]');
     expect(labels[0].textContent).toContain('HO');

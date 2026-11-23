@@ -2,7 +2,14 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { LabState, LabStore } from '../domain/labStore';
+import {
+  moleculeIdsInRect,
+  zoneInputRect,
+  zoneResultRect,
+  type LabState,
+  type LabStore,
+  type ReactionZone as ReactionZoneModel,
+} from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import type { ReactionReportEntry, RunResult } from '../domain/reactionEngine';
 import { getSubstance } from '../domain/data/substances';
@@ -10,23 +17,17 @@ import { fmt, Formula } from '../graph/format';
 import { t } from '../i18n/ru';
 
 /**
- * FR-13…17: зона реакции на столе + отчёт.
- * v0.15: зону можно перетаскивать за заголовок и растягивать за угол.
- * v0.16: принадлежность зоне — по центроиду в момент запуска, без ограничений на молекулы.
+ * FR-13…17: зоны-явления на столе (v0.22).
+ * Зон несколько; у каждой — пользовательское название, область входа
+ * (реагенты) и область результата (продукты). Перенос зоны переносит
+ * всё содержимое; отдельные молекулы внутри свободны (v0.16).
+ * Зона кликабельна только за заголовок и ручку растяжения (v0.17).
  */
 
 interface ReactionZoneProps {
   store: LabStore;
   state: LabState;
   molecules: MoleculeView[];
-}
-
-function centroidInZone(molecule: MoleculeView, state: LabState): boolean {
-  const zone = state.zone;
-  const points = molecule.atomIds.map((id) => state.atoms[id].position);
-  const cx = points.reduce((s, p) => s + p.x, 0) / points.length;
-  const cy = points.reduce((s, p) => s + p.y, 0) / points.length;
-  return cx >= zone.x && cx <= zone.x + zone.width && cy >= zone.y && cy <= zone.y + zone.height;
 }
 
 function EntryLine({ entry, highlight }: { entry: ReactionReportEntry; highlight?: boolean }) {
@@ -128,16 +129,18 @@ function Outcome({ outcome, onClose }: { outcome: RunResult; onClose: () => void
   );
 }
 
-export function ReactionZone({ store, state, molecules }: ReactionZoneProps) {
-  const zone = state.zone;
-  const reactants = molecules.filter((m) => centroidInZone(m, state));
+function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone: ReactionZoneModel }) {
+  const input = zoneInputRect(zone);
+  const result = zoneResultRect(zone);
+  const reactantIds = new Set(moleculeIdsInRect(state, input));
+  const reactants = molecules.filter((m) => reactantIds.has(m.id));
 
-  // v0.15: перетаскивание зоны за заголовок.
+  // Перетаскивание зоны за заголовок (вместе с содержимым, v0.22).
   function onHeaderPointerDown(e: React.PointerEvent) {
     e.stopPropagation();
     const drag = { lastX: e.clientX, lastY: e.clientY };
     const onMove = (ev: PointerEvent) => {
-      store.moveZoneBy({ x: ev.clientX - drag.lastX, y: ev.clientY - drag.lastY });
+      store.moveZoneBy(zone.id, { x: ev.clientX - drag.lastX, y: ev.clientY - drag.lastY });
       drag.lastX = ev.clientX;
       drag.lastY = ev.clientY;
     };
@@ -149,12 +152,12 @@ export function ReactionZone({ store, state, molecules }: ReactionZoneProps) {
     window.addEventListener('pointerup', onUp);
   }
 
-  // v0.15: растягивание за правый нижний угол.
+  // Растягивание за правый нижний угол.
   function onResizePointerDown(e: React.PointerEvent) {
     e.stopPropagation();
     const start = { x: e.clientX, y: e.clientY, width: zone.width, height: zone.height };
     const onMove = (ev: PointerEvent) => {
-      store.resizeZone(start.width + ev.clientX - start.x, start.height + ev.clientY - start.y);
+      store.resizeZone(zone.id, start.width + ev.clientX - start.x, start.height + ev.clientY - start.y);
     };
     const onUp = () => {
       window.removeEventListener('pointermove', onMove);
@@ -165,44 +168,80 @@ export function ReactionZone({ store, state, molecules }: ReactionZoneProps) {
   }
 
   return (
-    <>
+    <div
+      data-testid="reaction-zone"
+      className="pointer-events-none absolute rounded-xl border-2 border-dashed border-emerald-600/60 dark:border-emerald-700/60"
+      style={{ left: zone.x, top: zone.y, width: zone.width, height: zone.height }}
+    >
       <div
-        data-testid="reaction-zone"
-        className="pointer-events-none absolute rounded-xl border-2 border-dashed border-emerald-600/60 dark:border-emerald-700/60"
-        style={{ left: zone.x, top: zone.y, width: zone.width, height: zone.height }}
+        data-testid="reaction-zone-header"
+        className="pointer-events-auto flex cursor-move items-center gap-2 px-2 py-1"
+        style={{ touchAction: 'none' }}
+        onPointerDown={onHeaderPointerDown}
       >
-        <div
-          data-testid="reaction-zone-header"
-          className="pointer-events-auto flex cursor-move items-center justify-between px-3 py-1.5"
-          style={{ touchAction: 'none' }}
-          onPointerDown={onHeaderPointerDown}
-        >
-          <span className="text-xs font-semibold text-emerald-600 select-none dark:text-emerald-500">
-            {t('reaction.zone')}
-          </span>
-          <button
-            type="button"
-            disabled={reactants.length === 0}
-            className="rounded-md bg-emerald-600 px-3 py-1 text-xs font-semibold text-white hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-40"
-            onPointerDown={(e) => e.stopPropagation()}
-            onClick={() =>
-              store.runReaction(
-                reactants.map((m) => m.id),
-                { origin: { x: zone.x + 40, y: zone.y + 60 }, width: zone.width - 60 },
-              )
-            }
-          >
-            {t('reaction.run')}
-          </button>
-        </div>
-        <span
-          data-testid="reaction-zone-resize"
-          className="pointer-events-auto absolute bottom-0 right-0 h-4 w-4 cursor-nwse-resize rounded-tl-md bg-emerald-700/60"
-          style={{ touchAction: 'none' }}
-          onPointerDown={onResizePointerDown}
+        <input
+          type="text"
+          value={zone.title}
+          placeholder={t('reaction.zone')}
+          aria-label={t('zone.title')}
+          className="min-w-0 flex-1 rounded bg-transparent px-1 text-xs font-semibold text-emerald-700 placeholder:text-emerald-600/70 focus:bg-white focus:text-slate-900 focus:outline-none dark:text-emerald-500 dark:focus:bg-slate-800 dark:focus:text-slate-100"
+          onChange={(e) => store.renameZone(zone.id, e.target.value)}
+          onPointerDown={(e) => e.stopPropagation()}
         />
+        <button
+          type="button"
+          disabled={reactants.length === 0}
+          className="shrink-0 rounded-md bg-emerald-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-40"
+          onPointerDown={(e) => e.stopPropagation()}
+          onClick={() =>
+            store.runReaction(
+              reactants.map((m) => m.id),
+              { origin: { x: result.x + 20, y: result.y + 20 }, width: result.width - 40 },
+            )
+          }
+        >
+          {t('reaction.run')}
+        </button>
+        <button
+          type="button"
+          aria-label={t('zone.delete')}
+          title={t('zone.delete')}
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-red-100 hover:text-red-700 dark:text-slate-400 dark:hover:bg-red-900/40 dark:hover:text-red-300"
+          onPointerDown={(e) => e.stopPropagation()}
+          onClick={() => store.removeZone(zone.id)}
+        >
+          ✕
+        </button>
       </div>
 
+      {/* Подписи областей: вход слева, результат справа */}
+      <span className="absolute left-2 text-[10px] font-semibold uppercase tracking-wide text-emerald-700/70 dark:text-emerald-500/70" style={{ top: 36 }}>
+        {t('zone.input')}
+      </span>
+      <span className="absolute text-[10px] font-semibold uppercase tracking-wide text-emerald-700/70 dark:text-emerald-500/70" style={{ left: zone.width / 2 + 8, top: 36 }}>
+        {t('zone.output')}
+      </span>
+      <div
+        className="absolute top-8 bottom-1 border-l border-dashed border-emerald-600/40 dark:border-emerald-700/40"
+        style={{ left: zone.width / 2 }}
+      />
+
+      <span
+        data-testid="reaction-zone-resize"
+        className="pointer-events-auto absolute bottom-0 right-0 h-4 w-4 cursor-nwse-resize rounded-tl-md bg-emerald-700/60"
+        style={{ touchAction: 'none' }}
+        onPointerDown={onResizePointerDown}
+      />
+    </div>
+  );
+}
+
+export function ReactionZone({ store, state, molecules }: ReactionZoneProps) {
+  return (
+    <>
+      {state.zones.map((zone) => (
+        <ZoneCard key={zone.id} zone={zone} store={store} state={state} molecules={molecules} />
+      ))}
       {state.reactionOutcome && (
         <Outcome outcome={state.reactionOutcome} onClose={() => store.clearReactionOutcome()} />
       )}
