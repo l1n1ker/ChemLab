@@ -26,13 +26,13 @@ export interface LabState {
   lastRejection: BondRejection | null;
   /** Исход последнего запуска реакции (FR-13…16). */
   reactionOutcome: RunResult | null;
-  /** Зона реакции (FR-13, v0.15). */
-  zone: ReactionZoneRect;
+  /** Зоны-явления (FR-13, v0.22): по умолчанию на столе зон нет. */
+  zones: ReactionZone[];
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
 
-/** Зона реакции (FR-13, v0.15): геометрия хранится в состоянии стола. */
+/** Прямоугольник на столе (зона реакции или её часть). */
 export interface ReactionZoneRect {
   x: number;
   y: number;
@@ -40,10 +40,53 @@ export interface ReactionZoneRect {
   height: number;
 }
 
-export const DEFAULT_ZONE: ReactionZoneRect = { x: 16, y: 430, width: 400, height: 250 };
+/** Зона-явление (FR-13, v0.22): карточка с названием, входом и результатом. */
+export interface ReactionZone extends ReactionZoneRect {
+  id: string;
+  /** Пользовательское название; пустая строка — показывается дефолт. */
+  title: string;
+}
 
-const ZONE_MIN_WIDTH = 200;
-const ZONE_MIN_HEIGHT = 140;
+export const ZONE_DEFAULT_WIDTH = 480;
+export const ZONE_DEFAULT_HEIGHT = 260;
+export const ZONE_MIN_WIDTH = 320;
+export const ZONE_MIN_HEIGHT = 200;
+
+/** Высота заголовка зоны; под ним — области входа (слева) и результата (справа). */
+export const ZONE_HEADER_HEIGHT = 32;
+
+/** Область входа зоны (левая половина под заголовком). */
+export function zoneInputRect(zone: ReactionZoneRect): ReactionZoneRect {
+  return {
+    x: zone.x,
+    y: zone.y + ZONE_HEADER_HEIGHT,
+    width: zone.width / 2,
+    height: zone.height - ZONE_HEADER_HEIGHT,
+  };
+}
+
+/** Область результата зоны (правая половина под заголовком). */
+export function zoneResultRect(zone: ReactionZoneRect): ReactionZoneRect {
+  return {
+    x: zone.x + zone.width / 2,
+    y: zone.y + ZONE_HEADER_HEIGHT,
+    width: zone.width / 2,
+    height: zone.height - ZONE_HEADER_HEIGHT,
+  };
+}
+
+function centroidInRect(points: Vec2[], rect: ReactionZoneRect): boolean {
+  const cx = points.reduce((s, p) => s + p.x, 0) / points.length;
+  const cy = points.reduce((s, p) => s + p.y, 0) / points.length;
+  return cx >= rect.x && cx <= rect.x + rect.width && cy >= rect.y && cy <= rect.y + rect.height;
+}
+
+/** Id молекул (компонент), чей центроид внутри прямоугольника. */
+export function moleculeIdsInRect(state: LabState, rect: ReactionZoneRect): string[] {
+  return connectedComponents(state.atoms, state.bonds)
+    .filter((c) => centroidInRect(c.atomIds.map((id) => state.atoms[id].position), rect))
+    .map((c) => c.id);
+}
 
 type Listener = () => void;
 
@@ -58,7 +101,7 @@ export class LabStore {
     selectedMoleculeId: null,
     lastRejection: null,
     reactionOutcome: null,
-    zone: { ...DEFAULT_ZONE },
+    zones: [],
   };
   private listeners = new Set<Listener>();
 
@@ -95,20 +138,70 @@ export class LabStore {
     this.setState({ ...this.state, atoms: atomsRecord, bonds: bondsRecord, lastRejection: null });
   }
 
-  /** FR-13 (v0.15): перемещение зоны реакции. */
-  moveZoneBy(delta: Vec2): void {
-    const zone = { ...this.state.zone, x: this.state.zone.x + delta.x, y: this.state.zone.y + delta.y };
-    this.setState({ ...this.state, zone });
+  /** FR-13 (v0.22): добавить зону-явление; новые зоны каскадом вниз. */
+  addZone(): string {
+    const index = this.state.zones.length;
+    const zone: ReactionZone = {
+      id: newId(),
+      title: '',
+      x: 40 + index * 40,
+      y: 380 + index * 40,
+      width: ZONE_DEFAULT_WIDTH,
+      height: ZONE_DEFAULT_HEIGHT,
+    };
+    this.setState({ ...this.state, zones: [...this.state.zones, zone] });
+    return zone.id;
   }
 
-  /** FR-13 (v0.15): изменение размера зоны реакции. */
-  resizeZone(width: number, height: number): void {
-    const zone = {
-      ...this.state.zone,
-      width: Math.max(ZONE_MIN_WIDTH, width),
-      height: Math.max(ZONE_MIN_HEIGHT, height),
-    };
-    this.setState({ ...this.state, zone });
+  /** FR-13 (v0.22): удалить зону; содержимое остаётся на столе. */
+  removeZone(zoneId: string): void {
+    this.setState({ ...this.state, zones: this.state.zones.filter((z) => z.id !== zoneId) });
+  }
+
+  /** FR-13 (v0.22): пользовательское название зоны. */
+  renameZone(zoneId: string, title: string): void {
+    const zones = this.state.zones.map((z) => (z.id === zoneId ? { ...z, title } : z));
+    this.setState({ ...this.state, zones });
+  }
+
+  /** FR-13 (v0.22): перемещение зоны вместе со всем содержимым. */
+  moveZoneBy(zoneId: string, delta: Vec2): void {
+    const zone = this.state.zones.find((z) => z.id === zoneId);
+    if (!zone) return;
+    const inside = new Set(
+      moleculeIdsInRect(this.state, zone).flatMap((id) => {
+        const component = connectedComponents(this.state.atoms, this.state.bonds).find(
+          (c) => c.id === id,
+        );
+        return component ? component.atomIds : [];
+      }),
+    );
+    const atoms = { ...this.state.atoms };
+    for (const atomId of inside) {
+      const atom = atoms[atomId];
+      atoms[atomId] = {
+        ...atom,
+        position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y },
+      };
+    }
+    const zones = this.state.zones.map((z) =>
+      z.id === zoneId ? { ...z, x: z.x + delta.x, y: z.y + delta.y } : z,
+    );
+    this.setState({ ...this.state, atoms, zones });
+  }
+
+  /** FR-13 (v0.22): изменение размера зоны. */
+  resizeZone(zoneId: string, width: number, height: number): void {
+    const zones = this.state.zones.map((z) =>
+      z.id === zoneId
+        ? {
+            ...z,
+            width: Math.max(ZONE_MIN_WIDTH, width),
+            height: Math.max(ZONE_MIN_HEIGHT, height),
+          }
+        : z,
+    );
+    this.setState({ ...this.state, zones });
   }
 
   /** Перемещение атома вместе со всей его молекулой (связная группа — единый объект, 4.2). */

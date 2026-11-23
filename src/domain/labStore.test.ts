@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
-import { LabStore, deriveMolecules } from './labStore';
+import { LabStore, deriveMolecules, moleculeIdsInRect, zoneInputRect, zoneResultRect } from './labStore';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 
 describe('DR-1/FR-4: создание связей и объединение в молекулу', () => {
@@ -185,49 +185,100 @@ describe('Выбор молекулы', () => {
   });
 });
 
-describe('FR-13 (v0.16): зона реакции — без заморозки, молекулы свободны', () => {
-  function labWithWaterInZone(): LabStore {
+describe('FR-13 (v0.22): зоны-явления', () => {
+  it('по умолчанию зон нет; addZone создаёт зону с геометрией по умолчанию', () => {
     const lab = new LabStore();
-    lab.addSubstance('h2o', { x: 60, y: 470 }); // центроид внутри DEFAULT_ZONE
-    return lab;
-  }
-
-  it('молекулу внутри зоны можно свободно переместить (в т.ч. вынести из зоны)', () => {
-    const lab = labWithWaterInZone();
-    const anyAtom = Object.keys(lab.getSnapshot().atoms)[0];
-    const before = lab.getSnapshot().atoms[anyAtom].position;
-    lab.moveMoleculeOf(anyAtom, { x: 500, y: -400 });
-    const after = lab.getSnapshot().atoms[anyAtom].position;
-    expect(after).toEqual({ x: before.x + 500, y: before.y - 400 });
+    expect(lab.getSnapshot().zones).toHaveLength(0);
+    const id = lab.addZone();
+    const zones = lab.getSnapshot().zones;
+    expect(zones).toHaveLength(1);
+    expect(zones[0].id).toBe(id);
+    expect(zones[0].title).toBe('');
+    expect(zones[0].width).toBe(480);
+    expect(zones[0].height).toBe(260);
   });
 
-  it('связь молекулы внутри зоны разрывается, кратность меняется по обычным правилам', () => {
-    const lab = labWithWaterInZone();
+  it('removeZone удаляет зону; молекулы остаются на столе', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    lab.addSubstance('h2o', { x: 60, y: 450 });
+    lab.removeZone(zoneId);
+    expect(lab.getSnapshot().zones).toHaveLength(0);
+    expect(Object.keys(lab.getSnapshot().atoms)).toHaveLength(3);
+  });
+
+  it('renameZone сохраняет пользовательское название', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    lab.renameZone(zoneId, 'Получение воды горением');
+    expect(lab.getSnapshot().zones[0].title).toBe('Получение воды горением');
+  });
+
+  it('zoneInputRect/zoneResultRect: вход слева, результат справа под заголовком', () => {
+    const rect = { x: 40, y: 380, width: 480, height: 260 };
+    expect(zoneInputRect(rect)).toEqual({ x: 40, y: 412, width: 240, height: 228 });
+    expect(zoneResultRect(rect)).toEqual({ x: 280, y: 412, width: 240, height: 228 });
+  });
+
+  it('moveZoneBy переносит зону вместе со всем содержимым', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone(); // (40, 380, 480, 260)
+    lab.addSubstance('h2o', { x: 100, y: 450 }); // центроид внутри зоны
+    lab.addSubstance('o2', { x: 700, y: 100 }); // снаружи
+
+    const before = Object.values(lab.getSnapshot().atoms).map((a) => ({ ...a.position }));
+    lab.moveZoneBy(zoneId, { x: 50, y: 30 });
+
+    const zone = lab.getSnapshot().zones[0];
+    expect(zone.x).toBe(90);
+    expect(zone.y).toBe(410);
+
+    const after = Object.values(lab.getSnapshot().atoms).map((a) => a.position);
+    // Первые три атома (вода) сдвинулись на дельту, атомы O₂ — нет.
+    for (let i = 0; i < 3; i++) {
+      expect(after[i]).toEqual({ x: before[i].x + 50, y: before[i].y + 30 });
+    }
+    for (let i = 3; i < after.length; i++) {
+      expect(after[i]).toEqual(before[i]);
+    }
+  });
+
+  it('молекулы внутри зоны свободны: двигаются, связи рвутся (v0.16 сохраняется)', () => {
+    const lab = new LabStore();
+    lab.addZone();
+    lab.addSubstance('h2o', { x: 100, y: 450 });
+
+    const anyAtom = Object.keys(lab.getSnapshot().atoms)[0];
+    const beforePos = lab.getSnapshot().atoms[anyAtom].position;
+    lab.moveMoleculeOf(anyAtom, { x: 500, y: -400 });
+    expect(lab.getSnapshot().atoms[anyAtom].position).toEqual({
+      x: beforePos.x + 500,
+      y: beforePos.y - 400,
+    });
+
     const bondId = Object.keys(lab.getSnapshot().bonds)[0];
     lab.breakBond(bondId);
     expect(Object.keys(lab.getSnapshot().bonds)).toHaveLength(1);
-    expect(lab.getSnapshot().lastRejection).toBeNull();
-
-    const co2lab = new LabStore();
-    co2lab.addSubstance('co2', { x: 60, y: 470 });
-    const bondId2 = Object.keys(co2lab.getSnapshot().bonds)[0];
-    // Обычная валидация DR-1 продолжает работать: двойную C=O в тройную нельзя.
-    const result = co2lab.changeBond(bondId2, 3, 'covalent');
-    expect(result.ok).toBe(false);
   });
 
-  it('moveZoneBy/resizeZone меняют геометрию зоны; минимальный размер ограничен', () => {
+  it('resizeZone с минимальным размером 320×200', () => {
     const lab = new LabStore();
-    lab.moveZoneBy({ x: 40, y: -30 });
-    expect(lab.getSnapshot().zone.x).toBe(56);
-    expect(lab.getSnapshot().zone.y).toBe(400);
+    const zoneId = lab.addZone();
+    lab.resizeZone(zoneId, 100, 50);
+    expect(lab.getSnapshot().zones[0].width).toBe(320);
+    expect(lab.getSnapshot().zones[0].height).toBe(200);
+    lab.resizeZone(zoneId, 600, 400);
+    expect(lab.getSnapshot().zones[0].width).toBe(600);
+    expect(lab.getSnapshot().zones[0].height).toBe(400);
+  });
 
-    lab.resizeZone(100, 50);
-    expect(lab.getSnapshot().zone.width).toBe(200); // минимум
-    expect(lab.getSnapshot().zone.height).toBe(140); // минимум
-
-    lab.resizeZone(500, 300);
-    expect(lab.getSnapshot().zone.width).toBe(500);
-    expect(lab.getSnapshot().zone.height).toBe(300);
+  it('принадлежность области — по центроиду: moleculeIdsInRect', () => {
+    const lab = new LabStore();
+    lab.addSubstance('h2o', { x: 100, y: 450 }); // внутри (40,380,480,260) и входа
+    lab.addSubstance('o2', { x: 700, y: 100 });
+    const input = zoneInputRect({ x: 40, y: 380, width: 480, height: 260 });
+    expect(moleculeIdsInRect(lab.getSnapshot(), input)).toHaveLength(1);
+    const result = zoneResultRect({ x: 40, y: 380, width: 480, height: 260 });
+    expect(moleculeIdsInRect(lab.getSnapshot(), result)).toHaveLength(0);
   });
 });
