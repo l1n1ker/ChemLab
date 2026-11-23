@@ -8,9 +8,14 @@ import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
-import { planRun, type RunResult } from './reactionEngine';
+import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
 import { checkBond, checkBondUpdate, type BondRejection } from './validation';
+
+/** Результат обратного разложения (FR-39). */
+export type DecomposeResult =
+  | { ok: true; reactionId: string }
+  | { ok: false; reason: 'no-reaction' | 'not-enough'; need?: number; have?: number };
 
 /**
  * LabStore — единственная точка входа UI в Domain Core (SPEC.md, раздел 9):
@@ -28,6 +33,8 @@ export interface LabState {
   reactionOutcome: RunResult | null;
   /** Зоны-явления (FR-13, v0.22): по умолчанию на столе зон нет. */
   zones: ReactionZone[];
+  /** Призраки израсходованных реагентов по зонам (FR-13, v0.23). */
+  ghosts: Record<string, GhostRecord>;
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
@@ -45,6 +52,14 @@ export interface ReactionZone extends ReactionZoneRect {
   id: string;
   /** Пользовательское название; пустая строка — показывается дефолт. */
   title: string;
+}
+
+/** Призраки израсходованных реагентов запуска (FR-13, v0.23). */
+export interface GhostRecord {
+  atoms: Record<string, AtomInstance>;
+  bonds: Record<string, Bond>;
+  /** Атомы продуктов этого запуска — возврат возможен, пока они целы. */
+  productAtomIds: string[];
 }
 
 export const ZONE_DEFAULT_WIDTH = 480;
@@ -88,6 +103,29 @@ export function moleculeIdsInRect(state: LabState, rect: ReactionZoneRect): stri
     .map((c) => c.id);
 }
 
+/** FR-13 (v0.23): зона растёт вниз/вправо, чтобы вместить содержимое (сама не уменьшается). */
+export function growZoneToFit(zone: ReactionZone, state: LabState): ReactionZone {
+  const padding = 40;
+  let right = zone.x + zone.width;
+  let bottom = zone.y + zone.height;
+  let changed = false;
+  for (const component of connectedComponents(state.atoms, state.bonds)) {
+    const points = component.atomIds.map((id) => state.atoms[id].position);
+    if (!centroidInRect(points, zone)) continue;
+    for (const p of points) {
+      if (p.x + padding > right) {
+        right = p.x + padding;
+        changed = true;
+      }
+      if (p.y + padding > bottom) {
+        bottom = p.y + padding;
+        changed = true;
+      }
+    }
+  }
+  return changed ? { ...zone, width: right - zone.x, height: bottom - zone.y } : zone;
+}
+
 type Listener = () => void;
 
 function newId(): string {
@@ -102,6 +140,7 @@ export class LabStore {
     lastRejection: null,
     reactionOutcome: null,
     zones: [],
+    ghosts: {},
   };
   private listeners = new Set<Listener>();
 
@@ -153,9 +192,20 @@ export class LabStore {
     return zone.id;
   }
 
-  /** FR-13 (v0.22): удалить зону; содержимое остаётся на столе. */
+  /** FR-13 (v0.22): удалить зону; содержимое остаётся, призраки возвращаются активными (v0.23). */
   removeZone(zoneId: string): void {
-    this.setState({ ...this.state, zones: this.state.zones.filter((z) => z.id !== zoneId) });
+    const ghost = this.state.ghosts[zoneId];
+    const atoms = { ...this.state.atoms, ...(ghost ? ghost.atoms : {}) };
+    const bonds = { ...this.state.bonds, ...(ghost ? ghost.bonds : {}) };
+    const ghosts = { ...this.state.ghosts };
+    delete ghosts[zoneId];
+    this.setState({
+      ...this.state,
+      atoms,
+      bonds,
+      ghosts,
+      zones: this.state.zones.filter((z) => z.id !== zoneId),
+    });
   }
 
   /** FR-13 (v0.22): пользовательское название зоны. */
@@ -215,7 +265,11 @@ export class LabStore {
       const atom = atoms[id];
       atoms[id] = { ...atom, position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y } };
     }
-    this.setState({ ...this.state, atoms });
+    // FR-13 (v0.23): зоны подрастают под сдвинутое содержимое.
+    const zones = this.state.zones.map((z) =>
+      growZoneToFit(z, { ...this.state, atoms }),
+    );
+    this.setState({ ...this.state, atoms, zones });
   }
 
   /**
@@ -263,25 +317,35 @@ export class LabStore {
   }
 
   /**
-   * FR-13…17: запуск реакции. Израсходованные молекулы снимаются со стола,
-   * продукты размещаются как реальные молекулы рядком в зоне реакции,
-   * избыток остаётся. Исход доступен в state.reactionOutcome.
+   * FR-13…17: запуск реакции. Продукты размещаются как реальные молекулы
+   * рядком в области результата зоны, избыток остаётся. Исход — state.reactionOutcome.
+   * v0.23: израсходованные реагенты не удаляются, а становятся призраками зоны
+   * (видно, что ушло в реакцию); возврат — revertReaction. Зона подрастает под продукты.
    */
-  runReaction(moleculeIds: string[], area: { origin: Vec2; width: number }): RunResult {
+  runReaction(moleculeIds: string[], area: { origin: Vec2; width: number }, zoneId?: string): RunResult {
     const molecules = deriveMolecules(this.state).filter((m) => moleculeIds.includes(m.id));
     const result = planRun(
       molecules.map((m) => ({ id: m.id, substanceId: m.substance?.id ?? null })),
     );
 
-    let { atoms, bonds } = this.state;
+    let { atoms, bonds, zones } = this.state;
+    let ghosts = this.state.ghosts;
     if (result.ok) {
       const consumed = new Set(result.consumeMoleculeIds);
       const components = connectedComponents(atoms, bonds).filter((c) => consumed.has(c.id));
       atoms = { ...atoms };
       bonds = { ...bonds };
+      const ghostAtoms: Record<string, AtomInstance> = {};
+      const ghostBonds: Record<string, Bond> = {};
       for (const component of components) {
-        for (const atomId of component.atomIds) delete atoms[atomId];
-        for (const bondId of component.bondIds) delete bonds[bondId];
+        for (const atomId of component.atomIds) {
+          ghostAtoms[atomId] = atoms[atomId];
+          delete atoms[atomId];
+        }
+        for (const bondId of component.bondIds) {
+          ghostBonds[bondId] = bonds[bondId];
+          delete bonds[bondId];
+        }
       }
       // FR-17: продукты появляются на столе как реальные молекулы.
       const occupied = Object.values(atoms).map((a) => a.position);
@@ -291,15 +355,71 @@ export class LabStore {
         area.width,
         area.origin,
       );
+      const productAtomIds: string[] = [];
       result.productSubstanceIds.forEach((substanceId, i) => {
         const built = buildMoleculeFromSubstance(substanceId, positions[i], newId);
-        for (const atom of built.atoms) atoms[atom.id] = atom;
+        for (const atom of built.atoms) {
+          atoms[atom.id] = atom;
+          productAtomIds.push(atom.id);
+        }
         for (const bond of built.bonds) bonds[bond.id] = bond;
       });
+
+      if (zoneId) {
+        // v0.23: призраки запуска заменяют прежние призраки этой зоны.
+        ghosts = { ...ghosts, [zoneId]: { atoms: ghostAtoms, bonds: ghostBonds, productAtomIds } };
+        // v0.23: зона подрастает под продукты (включая вышедшие за текущие границы).
+        zones = zones.map((z) => {
+          if (z.id !== zoneId) return z;
+          const grown = growZoneToFit(z, { ...this.state, atoms, bonds, zones, ghosts });
+          let right = grown.x + grown.width;
+          let bottom = grown.y + grown.height;
+          for (const id of productAtomIds) {
+            const p = atoms[id].position;
+            right = Math.max(right, p.x + 40);
+            bottom = Math.max(bottom, p.y + 40);
+          }
+          return { ...grown, width: right - grown.x, height: bottom - grown.y };
+        });
+      }
     }
 
-    this.setState({ ...this.state, atoms, bonds, reactionOutcome: result });
+    this.setState({ ...this.state, atoms, bonds, zones, ghosts, reactionOutcome: result });
     return result;
+  }
+
+  /** FR-13 (v0.23): возврат возможен, пока продукты запуска целы. */
+  canRevertZone(zoneId: string): boolean {
+    const ghost = this.state.ghosts[zoneId];
+    if (!ghost) return false;
+    return ghost.productAtomIds.every((id) => id in this.state.atoms);
+  }
+
+  /**
+   * FR-13 (v0.23): откат запуска — продукты убираются,
+   * призраки реагентов возвращаются активными молекулами.
+   */
+  revertReaction(zoneId: string): boolean {
+    if (!this.canRevertZone(zoneId)) return false;
+    const ghost = this.state.ghosts[zoneId];
+
+    const productAtomIds = new Set(ghost.productAtomIds);
+    const components = connectedComponents(this.state.atoms, this.state.bonds).filter((c) =>
+      c.atomIds.some((id) => productAtomIds.has(id)),
+    );
+    const atoms = { ...this.state.atoms };
+    const bonds = { ...this.state.bonds };
+    for (const component of components) {
+      for (const atomId of component.atomIds) delete atoms[atomId];
+      for (const bondId of component.bondIds) delete bonds[bondId];
+    }
+    Object.assign(atoms, ghost.atoms);
+    Object.assign(bonds, ghost.bonds);
+
+    const ghosts = { ...this.state.ghosts };
+    delete ghosts[zoneId];
+    this.setState({ ...this.state, atoms, bonds, ghosts });
+    return true;
   }
 
   clearReactionOutcome(): void {
@@ -357,6 +477,86 @@ export class LabStore {
     const bonds = { ...this.state.bonds };
     for (const id of component.bondIds) delete bonds[id];
     this.setState({ ...this.state, bonds, lastRejection: null });
+  }
+
+  /**
+   * FR-39: «Разложить на реагенты» — обращение библиотечной реакции,
+   * в которой вещество — продукт. Раскладывается коэффициентное количество
+   * молекул; реагенты появляются рядком на месте разложенных.
+   */
+  decomposeMolecule(moleculeId: string): DecomposeResult {
+    const views = deriveMolecules(this.state);
+    const view = views.find((m) => m.id === moleculeId);
+    const substance = view?.substance;
+    if (!substance) return { ok: false, reason: 'no-reaction' };
+
+    const reaction = findProductionReaction(substance.id);
+    if (!reaction) return { ok: false, reason: 'no-reaction' };
+
+    const need = reaction.products[substance.id];
+    const available = views.filter((m) => m.substance?.id === substance.id);
+    if (available.length < need) {
+      return { ok: false, reason: 'not-enough', need, have: available.length };
+    }
+
+    // Целевая молекула — первая среди разлагаемых.
+    const consumed = [view, ...available.filter((m) => m.id !== moleculeId)].slice(0, need);
+    const consumedIds = new Set(consumed.map((m) => m.id));
+    const components = connectedComponents(this.state.atoms, this.state.bonds).filter((c) =>
+      consumedIds.has(c.id),
+    );
+    const anchor = (() => {
+      const points = components.flatMap((c) => c.atomIds.map((id) => this.state.atoms[id].position));
+      return {
+        x: points.reduce((s, p) => s + p.x, 0) / points.length,
+        y: points.reduce((s, p) => s + p.y, 0) / points.length,
+      };
+    })();
+
+    const atoms = { ...this.state.atoms };
+    const bonds = { ...this.state.bonds };
+    for (const component of components) {
+      for (const atomId of component.atomIds) delete atoms[atomId];
+      for (const bondId of component.bondIds) delete bonds[bondId];
+    }
+
+    const reactantIds = Object.entries(reaction.reactants).flatMap(([id, coeff]) =>
+      Array.from({ length: coeff }, () => id),
+    );
+    const occupied = Object.values(atoms).map((a) => a.position);
+    const positions = placeCart(
+      reactantIds.map(() => ({ width: 200 })),
+      occupied,
+      480,
+      { x: anchor.x - 100, y: anchor.y },
+    );
+    reactantIds.forEach((substanceId, i) => {
+      const built = buildMoleculeFromSubstance(substanceId, positions[i], newId);
+      for (const atom of built.atoms) atoms[atom.id] = atom;
+      for (const bond of built.bonds) bonds[bond.id] = bond;
+    });
+
+    this.setState({ ...this.state, atoms, bonds, lastRejection: null });
+    return { ok: true, reactionId: reaction.id };
+  }
+
+  /** FR-13 (v0.23): копия зоны целиком — с названием и дубликатами содержимого. */
+  cloneZone(zoneId: string): string | null {
+    const zone = this.state.zones.find((z) => z.id === zoneId);
+    if (!zone) return null;
+    const offset = { x: 40, y: 40 };
+    const clone: ReactionZone = {
+      ...zone,
+      id: newId(),
+      x: zone.x + offset.x,
+      y: zone.y + offset.y,
+    };
+    this.setState({ ...this.state, zones: [...this.state.zones, clone] });
+    const inside = moleculeIdsInRect(this.state, zone);
+    for (const moleculeId of inside) {
+      this.cloneMolecule(moleculeId, offset);
+    }
+    return clone.id;
   }
 
   /** Выбор молекулы по любому её атому; null — снять выбор. */

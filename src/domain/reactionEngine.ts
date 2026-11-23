@@ -166,3 +166,8 @@ export function planRun(molecules: ReactionMolecule[]): RunResult {
     productSubstanceIds,
   };
 }
+
+/** FR-39: библиотечная реакция, в которой вещество — продукт (для обратного разложения). */
+export function findProductionReaction(substanceId: string): Reaction | null {
+  return REACTIONS.find((reaction) => substanceId in reaction.products) ?? null;
+}
