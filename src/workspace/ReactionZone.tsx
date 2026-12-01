@@ -203,15 +203,15 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
         >
           {t('reaction.run')}
         </button>
-        {/* FR-13 (v0.23): откат запуска — продукты обратно в реагенты */}
+        {/* FR-13 (v0.24): универсальный возврат — откат либо разложение продуктов во вход */}
         <button
           type="button"
           aria-label={t('zone.revert')}
           title={t('zone.revert')}
-          disabled={!store.canRevertZone(zone.id)}
+          disabled={!store.canRevertZoneAction(zone.id)}
           className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-amber-100 hover:text-amber-700 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-400 dark:hover:bg-amber-900/40 dark:hover:text-amber-300"
           onPointerDown={(e) => e.stopPropagation()}
-          onClick={() => store.revertReaction(zone.id)}
+          onClick={() => store.revertZone(zone.id)}
         >
           ↩
         </button>

@@ -323,10 +323,12 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 </button>
                 <button
                   type="button"
-                  className="rounded bg-slate-200 px-1.5 py-0.5 text-[10px] hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600"
+                  aria-label={t('result.open')}
+                  title={t('result.open')}
+                  className="flex h-5 w-5 items-center justify-center rounded-full border border-slate-400 text-[10px] font-bold text-slate-600 hover:bg-slate-200 dark:border-slate-500 dark:text-slate-300 dark:hover:bg-slate-700"
                   onClick={() => onInspect(molecule.id)}
                 >
-                  {t('result.open')}
+                  ⓘ
                 </button>
                 {/* FR-34 (v0.12): копия молекулы без магазина */}
                 <button

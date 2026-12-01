@@ -929,3 +929,72 @@ describe('FR-13/FR-39 (v0.23): призраки, возврат, копия зо
     expect(atomNodes(container)).toHaveLength(3);
   });
 });
+
+describe('FR-13 (v0.24): универсальная кнопка возврата зоны', () => {
+  function dragBy(node: HTMLElement, dx: number, dy: number) {
+    fireEvent.pointerDown(node, { clientX: 0, clientY: 0 });
+    fireEvent.pointerMove(window, { clientX: dx, clientY: dy });
+    fireEvent.pointerUp(window, { clientX: dx, clientY: dy });
+  }
+
+  function dragToPoint(node: HTMLElement, x: number, y: number) {
+    dragBy(node, x - parseFloat(node.style.left), y - parseFloat(node.style.top));
+  }
+
+  function zoneRect(index = 0) {
+    const el = screen.getAllByTestId('reaction-zone')[index];
+    return {
+      x: parseFloat(el.style.left),
+      y: parseFloat(el.style.top),
+      width: parseFloat(el.style.width),
+      height: parseFloat(el.style.height),
+    };
+  }
+
+  async function placeSubstances(user: ReturnType<typeof userEvent.setup>, ids: string[]) {
+    await openShop(user);
+    await user.click(screen.getByRole('tab', { name: 'Вещества' }));
+    for (const id of ids) {
+      await user.click(card(id));
+    }
+    await user.click(screen.getByRole('button', { name: 'Готово' }));
+  }
+
+  it('↩ неактивна в пустой зоне', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    expect(screen.getByRole('button', { name: 'Вернуть реагенты' })).toBeDisabled();
+  });
+
+  it('↩ раскладывает продукты области результата в реагенты области входа', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    await placeSubstances(user, ['h2o', 'h2o']);
+
+    // Обе молекулы воды переносим в область результата (правая половина зоны).
+    const zone = zoneRect();
+    const result = { x: zone.x + zone.width * 0.75, y: zone.y + 80 };
+    dragToPoint(atomNodes(container)[0], result.x, result.y);
+    dragToPoint(atomNodes(container)[3], result.x, result.y + 30);
+
+    const revert = screen.getByRole('button', { name: 'Вернуть реагенты' });
+    expect(revert).toBeEnabled();
+    await user.click(revert);
+
+    // Продукты разложены: 2 H₂ + O₂.
+    const labels = [...container.querySelectorAll('[data-molecule-label]')].map((l) => l.textContent);
+    expect(labels.filter((t) => t?.includes('H2'))).toHaveLength(2);
+    expect(labels.filter((t) => t?.includes('O2'))).toHaveLength(1);
+
+    // Реагенты размещены в области входа (левая половина зоны).
+    const grown = zoneRect();
+    const xs = atomNodes(container).map((n) => parseFloat(n.style.left));
+    const avg = xs.reduce((a, b) => a + b, 0) / xs.length;
+    expect(avg).toBeLessThan(grown.x + grown.width / 2);
+
+    // После разложения ↩ снова неактивна.
+    expect(screen.getByRole('button', { name: 'Вернуть реагенты' })).toBeDisabled();
+  });
+});
