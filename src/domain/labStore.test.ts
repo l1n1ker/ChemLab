@@ -412,3 +412,69 @@ describe('FR-13 (v0.23): копия зоны и авторастягивание
     expect(zone.y + zone.height).toBeGreaterThanOrEqual(Math.max(...ys) + 40);
   });
 });
+
+describe('FR-13 (v0.24): универсальный возврат зоны — призраки или разложение продуктов', () => {
+  it('2 H₂O в области результата: ↩ раскладывает их в реагенты области входа', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    lab.addSubstance('h2o', { x: 320, y: 450 });
+    lab.addSubstance('h2o', { x: 420, y: 450 });
+
+    expect(lab.canRevertZoneAction(zoneId)).toBe(true);
+    expect(lab.revertZone(zoneId)).toBe(true);
+
+    const state = lab.getSnapshot();
+    const substances = deriveMolecules(state).map((m) => m.substance?.id).sort();
+    expect(substances).toEqual(['h2', 'h2', 'o2']);
+    // Реагенты размещены в области входа зоны.
+    const zoneRect = state.zones.find((z) => z.id === zoneId)!;
+    expect(moleculeIdsInRect(state, zoneInputRect(zoneRect))).toHaveLength(3);
+    expect(lab.canRevertZoneAction(zoneId)).toBe(false);
+  });
+
+  it('3 H₂O: раскладывается пакет коэффициентного количества, остаток остаётся', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    lab.addSubstance('h2o', { x: 300, y: 450 });
+    lab.addSubstance('h2o', { x: 380, y: 450 });
+    lab.addSubstance('h2o', { x: 460, y: 450 });
+
+    expect(lab.revertZone(zoneId)).toBe(true);
+    const substances = deriveMolecules(lab.getSnapshot()).map((m) => m.substance?.id).sort();
+    expect(substances).toEqual(['h2', 'h2', 'h2o', 'o2']);
+  });
+
+  it('CH₄ в области результата: возврат недоступен (нет библиотечного пути получения)', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    lab.addSubstance('ch4', { x: 320, y: 450 });
+
+    expect(lab.canRevertZoneAction(zoneId)).toBe(false);
+    expect(lab.revertZone(zoneId)).toBe(false);
+  });
+
+  it('пустая зона: возврат недоступен', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    expect(lab.canRevertZoneAction(zoneId)).toBe(false);
+    expect(lab.revertZone(zoneId)).toBe(false);
+  });
+
+  it('приоритет призраков: после запуска ↩ делает откат, а не разложение продуктов', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone();
+    lab.addSubstance('h2', { x: 60, y: 470 });
+    lab.addSubstance('h2', { x: 140, y: 470 });
+    lab.addSubstance('o2', { x: 220, y: 470 });
+    const molecules = deriveMolecules(lab.getSnapshot());
+    lab.runReaction(molecules.map((m) => m.id), { origin: { x: 300, y: 450 }, width: 160 }, zoneId);
+
+    expect(lab.canRevertZoneAction(zoneId)).toBe(true);
+    expect(lab.revertZone(zoneId)).toBe(true);
+
+    const state = lab.getSnapshot();
+    expect(state.ghosts[zoneId]).toBeUndefined();
+    const substances = deriveMolecules(state).map((m) => m.substance?.id).sort();
+    expect(substances).toEqual(['h2', 'h2', 'o2']);
+  });
+});

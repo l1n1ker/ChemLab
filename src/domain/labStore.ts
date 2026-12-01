@@ -9,6 +9,7 @@ import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
 import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
+import type { Reaction } from './data/reactions';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
 import { checkBond, checkBondUpdate, type BondRejection } from './validation';
 
@@ -393,6 +394,114 @@ export class LabStore {
     const ghost = this.state.ghosts[zoneId];
     if (!ghost) return false;
     return ghost.productAtomIds.every((id) => id in this.state.atoms);
+  }
+
+  /**
+   * FR-13 (v0.24): возврат зоны в реагенты доступен, если есть откат
+   * призраков или раскладываемые продукты в области результата.
+   */
+  canRevertZoneAction(zoneId: string): boolean {
+    if (this.canRevertZone(zoneId)) return true;
+    const zone = this.state.zones.find((z) => z.id === zoneId);
+    if (!zone) return false;
+    return this.decomposableResultGroups(zone).length > 0;
+  }
+
+  /**
+   * FR-13 (v0.24): универсальный возврат — откат призраков запуска,
+   * иначе разложение продуктов области результата в область входа (FR-39,
+   * пакетами коэффициентного количества; остаток остаётся).
+   */
+  revertZone(zoneId: string): boolean {
+    if (this.canRevertZone(zoneId)) return this.revertReaction(zoneId);
+    const zone = this.state.zones.find((z) => z.id === zoneId);
+    if (!zone) return false;
+    const groups = this.decomposableResultGroups(zone);
+    if (groups.length === 0) return false;
+
+    const atoms = { ...this.state.atoms };
+    const bonds = { ...this.state.bonds };
+    const reactantSpawns: string[] = [];
+    for (const group of groups) {
+      const consumeIds = new Set(
+        group.molecules.slice(0, group.batches * group.need).map((m) => m.id),
+      );
+      const components = connectedComponents(atoms, bonds).filter((c) =>
+        consumeIds.has(c.id),
+      );
+      for (const component of components) {
+        for (const atomId of component.atomIds) delete atoms[atomId];
+        for (const bondId of component.bondIds) delete bonds[bondId];
+      }
+      for (let batch = 0; batch < group.batches; batch++) {
+        for (const [substanceId, coeff] of Object.entries(group.reaction.reactants)) {
+          for (let i = 0; i < coeff; i++) reactantSpawns.push(substanceId);
+        }
+      }
+    }
+
+    // Реагенты размещаются в области входа зоны.
+    const input = zoneInputRect(zone);
+    const occupied = Object.values(atoms).map((a) => a.position);
+    const positions = placeCart(
+      reactantSpawns.map(() => ({ width: 120 })),
+      occupied,
+      Math.max(80, input.width - 40),
+      { x: input.x + 20, y: input.y + 20 },
+    );
+    const reactantAtomIds: string[] = [];
+    reactantSpawns.forEach((substanceId, i) => {
+      const built = buildMoleculeFromSubstance(substanceId, positions[i], newId);
+      // Центроид молекулы — точно в якорь раскладки: строитель раскладывает
+      // дерево со смещением, а принадлежность области определяется по центроиду.
+      const cx = built.atoms.reduce((s, a) => s + a.position.x, 0) / built.atoms.length;
+      const cy = built.atoms.reduce((s, a) => s + a.position.y, 0) / built.atoms.length;
+      const dx = positions[i].x - cx;
+      const dy = positions[i].y - cy;
+      for (const atom of built.atoms) {
+        atoms[atom.id] = { ...atom, position: { x: atom.position.x + dx, y: atom.position.y + dy } };
+        reactantAtomIds.push(atom.id);
+      }
+      for (const bond of built.bonds) bonds[bond.id] = bond;
+    });
+
+    // Зона подрастает под реагенты (включая вышедшие за текущие границы).
+    const zones = this.state.zones.map((z) => {
+      if (z.id !== zoneId) return z;
+      const grown = growZoneToFit(z, { ...this.state, atoms, bonds });
+      let right = grown.x + grown.width;
+      let bottom = grown.y + grown.height;
+      for (const id of reactantAtomIds) {
+        const p = atoms[id].position;
+        right = Math.max(right, p.x + 40);
+        bottom = Math.max(bottom, p.y + 40);
+      }
+      return { ...grown, width: right - grown.x, height: bottom - grown.y };
+    });
+    this.setState({ ...this.state, atoms, bonds, zones, lastRejection: null });
+    return true;
+  }
+
+  /** Группы продуктов в области результата, раскладываемые по FR-39. */
+  private decomposableResultGroups(
+    zone: ReactionZone,
+  ): { molecules: MoleculeView[]; need: number; batches: number; reaction: Reaction }[] {
+    const resultIds = new Set(moleculeIdsInRect(this.state, zoneResultRect(zone)));
+    const views = deriveMolecules(this.state).filter((m) => resultIds.has(m.id) && m.substance);
+    const bySubstance = new Map<string, MoleculeView[]>();
+    for (const view of views) {
+      const substanceId = view.substance!.id;
+      bySubstance.set(substanceId, [...(bySubstance.get(substanceId) ?? []), view]);
+    }
+    const groups: { molecules: MoleculeView[]; need: number; batches: number; reaction: Reaction }[] = [];
+    for (const [substanceId, molecules] of bySubstance) {
+      const reaction = findProductionReaction(substanceId);
+      if (!reaction) continue;
+      const need = reaction.products[substanceId];
+      const batches = Math.floor(molecules.length / need);
+      if (batches > 0) groups.push({ molecules, need, batches, reaction });
+    }
+    return groups;
   }
 
   /**
