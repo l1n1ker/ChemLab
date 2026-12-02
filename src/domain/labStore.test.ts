@@ -5,6 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { LabStore, deriveMolecules, moleculeIdsInRect, zoneInputRect, zoneResultRect } from './labStore';
 import { ELEMENTS } from './data/elements';
+import { ELEMENT_FACTS } from './data/elementsFacts.generated';
 import { freeValence } from './validation';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 
@@ -585,5 +586,52 @@ describe('v0.28: расширение набора элементов до 31 (S
       expect(rejectionMessage(result.rejection)).toContain('благородный газ');
     }
     expect(freeValence(lab.getSnapshot().atoms[he], lab.getSnapshot().bonds)).toBe(0);
+  });
+});
+
+describe('v0.29: каталог под элементы расширения и TR-7', () => {
+  it('ZnO, ZnCl₂, PbO, AgCl и простые Zn/Pb распознаются по структуре (DR-6)', () => {
+    const lab = new LabStore();
+    for (const id of ['zno', 'zncl2', 'pbo', 'agcl', 'zn', 'pb']) {
+      lab.addSubstance(id, { x: 100, y: 100 });
+    }
+    const recognized = deriveMolecules(lab.getSnapshot())
+      .map((m) => m.substance?.id)
+      .sort();
+    expect(recognized).toEqual(['agcl', 'pb', 'pbo', 'zn', 'zncl2', 'zno']);
+  });
+
+  it('Zn + Cl2 → ZnCl2 запускается из библиотеки (v0.29)', () => {
+    const lab = new LabStore();
+    lab.addSubstance('zn', { x: 100, y: 100 });
+    lab.addSubstance('cl2', { x: 300, y: 100 });
+    const molecules = deriveMolecules(lab.getSnapshot());
+    const outcome = lab.runReaction(molecules.map((m) => m.id), { origin: { x: 500, y: 100 }, width: 200 });
+    expect(outcome.ok).toBe(true);
+    const substances = deriveMolecules(lab.getSnapshot()).map((m) => m.substance?.id);
+    expect(substances).toEqual(['zncl2']);
+  });
+
+  it('AgCl — FR-39 честно недоступен (без пути получения)', () => {
+    const lab = new LabStore();
+    lab.addSubstance('agcl', { x: 100, y: 100 });
+    const [molecule] = deriveMolecules(lab.getSnapshot());
+    expect(lab.decomposeMolecule(molecule.id)).toEqual({ ok: false, reason: 'no-reaction' });
+  });
+});
+
+describe('TR-7: факты элементов из снапшота (генератор tools/buildElements.mjs)', () => {
+  it('118 элементов; ЭО Полинга — где справочно определена', () => {
+    expect(Object.keys(ELEMENT_FACTS)).toHaveLength(118);
+    expect(ELEMENT_FACTS.Zn.electronegativity).toBeCloseTo(1.65);
+    expect(ELEMENT_FACTS.He.electronegativity).toBeUndefined();
+    expect(ELEMENT_FACTS.O.atomicMass).toBeCloseTo(15.999, 3);
+  });
+
+  it('справочник собран из фактов и overlay: массы не изменились', () => {
+    expect(ELEMENTS.H.atomicMass).toBeCloseTo(1.008, 3);
+    expect(ELEMENTS.O.atomicMass).toBeCloseTo(15.999, 3);
+    expect(ELEMENTS.He.atomicMass).toBeCloseTo(4.003, 3);
+    expect(ELEMENTS.Pb.electronegativity).toBeCloseTo(2.33);
   });
 });

@@ -375,6 +375,49 @@ const SEEDS: SubstanceSeed[] = [
     properties: { mp: 1538, density: 7.87, densityUnit: 'g/cm3' },
     structure: { atoms: [atom('Fe')], bonds: [] },
   },
+  // Дополнение v0.29 (SPEC.md 7.2): под элементы расширения v0.28;
+  // справочной геометрии нет — эвристика с ярлыком «схематичная геометрия» (R2).
+  // Простые вещества Zn, Pb — в атомарной записи для стола-реагентов (как v0.14).
+  {
+    id: 'zn', formula: 'Zn', name: 'Цинк', molarMass: mm([['Zn', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    properties: { mp: 420, density: 7.13, densityUnit: 'g/cm3' },
+    structure: { atoms: [atom('Zn')], bonds: [] },
+  },
+  {
+    id: 'pb', formula: 'Pb', name: 'Свинец', molarMass: mm([['Pb', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    properties: { mp: 327, density: 11.34, densityUnit: 'g/cm3' },
+    structure: { atoms: [atom('Pb')], bonds: [] },
+  },
+  {
+    id: 'zno', formula: 'ZnO', name: 'Оксид цинка', molarMass: mm([['Zn', 1], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    properties: { mp: 1975, density: 5.61, densityUnit: 'g/cm3' },
+    structure: { atoms: [atom('Zn'), atom('O')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  {
+    id: 'zncl2', formula: 'ZnCl2', name: 'Хлорид цинка', molarMass: mm([['Zn', 1], ['Cl', 2]]),
+    class: 'salt', stateAtSTP: 'solid',
+    properties: { mp: 292, bp: 756, density: 2.91, densityUnit: 'g/cm3' },
+    structure: {
+      atoms: [atom('Zn'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'pbo', formula: 'PbO', name: 'Оксид свинца(II)', molarMass: mm([['Pb', 1], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    properties: { mp: 886, density: 9.53, densityUnit: 'g/cm3' },
+    structure: { atoms: [atom('Pb'), atom('O')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  // AgCl — без библиотечного пути получения: FR-39 честно недоступен (P1).
+  {
+    id: 'agcl', formula: 'AgCl', name: 'Хлорид серебра', molarMass: mm([['Ag', 1], ['Cl', 1]]),
+    class: 'salt', stateAtSTP: 'solid',
+    properties: { mp: 455, density: 5.56, densityUnit: 'g/cm3' },
+    structure: { atoms: [atom('Ag'), atom('Cl')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
 ];
 
 /** Каталог веществ: displayFormula заполнена канонической школьной записью (FR-6, v0.26). */

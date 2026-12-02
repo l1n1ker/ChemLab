@@ -52,6 +52,10 @@ export const REACTIONS: Reaction[] = [
   reaction('n2-o2', 'N2 + O2 → 2NO', 'combination', { n2: 1, o2: 1 }, { no: 2 }),
   reaction('fe-hcl', 'Fe + 2HCl → FeCl2 + H2', 'substitution', { fe: 1, hcl: 2 }, { fecl2: 1, h2: 1 }),
   reaction('cl2-kbr', 'Cl2 + 2KBr → 2KCl + Br2', 'substitution', { cl2: 1, kbr: 2 }, { kcl: 2, br2: 1 }),
+  // Дополнение v0.29 (SPEC.md 7.3): под элементы расширения v0.28.
+  reaction('zn-cl2', 'Zn + Cl2 → ZnCl2', 'combination', { zn: 1, cl2: 1 }, { zncl2: 1 }),
+  reaction('zn-o2', '2Zn + O2 → 2ZnO', 'combination', { zn: 2, o2: 1 }, { zno: 2 }),
+  reaction('pb-o2', '2Pb + O2 → 2PbO', 'combination', { pb: 2, o2: 1 }, { pbo: 2 }),
 ];
 
 export function getReaction(id: string): Reaction {
