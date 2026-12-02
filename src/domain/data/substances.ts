@@ -399,7 +399,7 @@ const SEEDS: SubstanceSeed[] = [
   {
     id: 'zncl2', formula: 'ZnCl2', name: 'Хлорид цинка', molarMass: mm([['Zn', 1], ['Cl', 2]]),
     class: 'salt', stateAtSTP: 'solid',
-    properties: { mp: 292, bp: 756, density: 2.91, densityUnit: 'g/cm3' },
+    properties: { mp: 292, bp: 732, density: 2.91, densityUnit: 'g/cm3' },
     structure: {
       atoms: [atom('Zn'), atom('Cl'), atom('Cl')],
       bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic')],
