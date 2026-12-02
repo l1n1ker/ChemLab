@@ -4,6 +4,8 @@
 
 import { describe, expect, it } from 'vitest';
 import { LabStore, deriveMolecules, moleculeIdsInRect, zoneInputRect, zoneResultRect } from './labStore';
+import { ELEMENTS } from './data/elements';
+import { freeValence } from './validation';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 
 describe('DR-1/FR-4: создание связей и объединение в молекулу', () => {
@@ -535,5 +537,53 @@ describe('FR-1/FR-34 (v0.27): удаление атомов и молекул', 
     const state = lab.getSnapshot();
     expect(Object.keys(state.atoms)).toHaveLength(0);
     expect(Object.keys(state.bonds)).toHaveLength(0);
+  });
+});
+
+describe('v0.28: расширение набора элементов до 31 (SPEC.md 7.1)', () => {
+  it('справочник содержит 31 элемент; валентности расширения — из спеки', () => {
+    expect(Object.keys(ELEMENTS)).toHaveLength(31);
+    expect(ELEMENTS.Li.valences).toEqual([1]);
+    expect(ELEMENTS.Pb.valences).toEqual([2, 4]);
+    expect(ELEMENTS.Mn.valences).toEqual([2, 4, 7]);
+    expect(ELEMENTS.He.valences).toEqual([]);
+    expect(ELEMENTS.Ne.valences).toEqual([]);
+    // Электроотрицательность у благородных газов не выдумывается (P1).
+    expect(ELEMENTS.He.electronegativity).toBeUndefined();
+  });
+
+  it('Zn (валентность II): две связи допустимы, третья отклонена', () => {
+    const lab = new LabStore();
+    const zn = lab.addAtom('Zn', { x: 100, y: 100 });
+    const cl1 = lab.addAtom('Cl', { x: 40, y: 100 });
+    const cl2 = lab.addAtom('Cl', { x: 160, y: 100 });
+    const cl3 = lab.addAtom('Cl', { x: 100, y: 180 });
+    expect(lab.createBond(zn, cl1, 1).ok).toBe(true);
+    expect(lab.createBond(zn, cl2, 1).ok).toBe(true);
+    expect(lab.createBond(zn, cl3, 1).ok).toBe(false);
+  });
+
+  it('Pb [2, 4]: автоматическая эскалация на старшую валентность (DR-2)', () => {
+    const lab = new LabStore();
+    const pb = lab.addAtom('Pb', { x: 100, y: 100 });
+    const hs = [0, 1, 2, 3].map((i) => lab.addAtom('H', { x: 100 + i * 60, y: 200 }));
+    for (const h of hs) {
+      expect(lab.createBond(pb, h, 1).ok).toBe(true);
+    }
+    const h5 = lab.addAtom('H', { x: 100, y: 300 });
+    expect(lab.createBond(pb, h5, 1).ok).toBe(false);
+  });
+
+  it('He: связь отклоняется — «благородный газ не образует соединений» (FR-5)', () => {
+    const lab = new LabStore();
+    const he = lab.addAtom('He', { x: 100, y: 100 });
+    const h = lab.addAtom('H', { x: 160, y: 100 });
+    const result = lab.createBond(he, h, 1);
+    expect(result.ok).toBe(false);
+    if (!result.ok) {
+      expect(result.rejection.code).toBe('inert-gas');
+      expect(rejectionMessage(result.rejection)).toContain('благородный газ');
+    }
+    expect(freeValence(lab.getSnapshot().atoms[he], lab.getSnapshot().bonds)).toBe(0);
   });
 });

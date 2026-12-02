@@ -16,7 +16,8 @@ export interface Element {
   /** Цвет по CPK. */
   cpkColor: string;
   /** Электроотрицательность по Полингу — для степеней окисления (FR-6, v0.6). */
-  electronegativity: number;
+  /** Электроотрицательность по Полингу; отсутствует для благородных газов (P1, v0.28). */
+  electronegativity?: number;
 }
 
 export interface Vec2 {

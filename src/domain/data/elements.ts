@@ -6,9 +6,13 @@ import type { Element } from '../types';
 
 /**
  * Справочник элементов M1 — 18 элементов (SPEC.md 7.1).
+ * Расширение v0.28 (+13, итого 31): He, Li, Be, B, Ne, Zn, Ag, Ba, Pb, Sn, Mn, Cr, Ni;
+ * фактические данные — Wikidata (CC0), валентности — школьная модель из спеки.
  * NFR-4: данные версионируются как часть спеки; изменение = ревизия спеки.
- * Валентности — школьная модель (DR-2: список допустимых).
- * Электроотрицательность по Полингу — для степеней окисления (FR-6, v0.6).
+ * Валентности — школьная модель (DR-2: список допустимых); у благородных
+ * газов список пуст — соединений нет, связи отклоняются (FR-5).
+ * Электроотрицательность по Полингу — для степеней окисления (FR-6, v0.6);
+ * у благородных газов не задана (P1).
  */
 export const ELEMENTS: Record<string, Element> = {
   H: { symbol: 'H', name: 'Водород', atomicNumber: 1, atomicMass: 1.008, valences: [1], cpkColor: '#FFFFFF', electronegativity: 2.2 },
@@ -29,6 +33,20 @@ export const ELEMENTS: Record<string, Element> = {
   Cu: { symbol: 'Cu', name: 'Медь', atomicNumber: 29, atomicMass: 63.546, valences: [1, 2], cpkColor: '#C88033', electronegativity: 1.9 },
   Br: { symbol: 'Br', name: 'Бром', atomicNumber: 35, atomicMass: 79.904, valences: [1], cpkColor: '#A62929', electronegativity: 2.96 },
   I: { symbol: 'I', name: 'Иод', atomicNumber: 53, atomicMass: 126.904, valences: [1], cpkColor: '#940094', electronegativity: 2.66 },
+  // Расширение v0.28 (SPEC.md 7.1) — факты Wikidata (CC0), валентности из спеки.
+  He: { symbol: 'He', name: 'Гелий', atomicNumber: 2, atomicMass: 4.003, valences: [], cpkColor: '#D9FFFF' },
+  Li: { symbol: 'Li', name: 'Литий', atomicNumber: 3, atomicMass: 6.94, valences: [1], cpkColor: '#CC80FF', electronegativity: 0.98 },
+  Be: { symbol: 'Be', name: 'Бериллий', atomicNumber: 4, atomicMass: 9.012, valences: [2], cpkColor: '#C5A400', electronegativity: 1.57 },
+  B: { symbol: 'B', name: 'Бор', atomicNumber: 5, atomicMass: 10.81, valences: [3], cpkColor: '#FFB5B5', electronegativity: 2.04 },
+  Ne: { symbol: 'Ne', name: 'Неон', atomicNumber: 10, atomicMass: 20.18, valences: [], cpkColor: '#B3E3F5' },
+  Mn: { symbol: 'Mn', name: 'Марганец', atomicNumber: 25, atomicMass: 54.938, valences: [2, 4, 7], cpkColor: '#9C7AC7', electronegativity: 1.55 },
+  Cr: { symbol: 'Cr', name: 'Хром', atomicNumber: 24, atomicMass: 51.996, valences: [2, 3, 6], cpkColor: '#8A99C7', electronegativity: 1.66 },
+  Ni: { symbol: 'Ni', name: 'Никель', atomicNumber: 28, atomicMass: 58.693, valences: [2], cpkColor: '#50D050', electronegativity: 1.91 },
+  Zn: { symbol: 'Zn', name: 'Цинк', atomicNumber: 30, atomicMass: 65.38, valences: [2], cpkColor: '#7D80B0', electronegativity: 1.65 },
+  Ag: { symbol: 'Ag', name: 'Серебро', atomicNumber: 47, atomicMass: 107.868, valences: [1], cpkColor: '#C0C0C0', electronegativity: 1.93 },
+  Sn: { symbol: 'Sn', name: 'Олово', atomicNumber: 50, atomicMass: 118.71, valences: [2, 4], cpkColor: '#668080', electronegativity: 1.96 },
+  Ba: { symbol: 'Ba', name: 'Барий', atomicNumber: 56, atomicMass: 137.327, valences: [2], cpkColor: '#00C900', electronegativity: 0.89 },
+  Pb: { symbol: 'Pb', name: 'Свинец', atomicNumber: 82, atomicMass: 207.2, valences: [2, 4], cpkColor: '#323961', electronegativity: 2.33 },
 };
 
 export function getElement(symbol: string): Element {

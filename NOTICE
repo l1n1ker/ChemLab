@@ -23,6 +23,11 @@ Runtime-зависимости:
 - komed3/periodic-table (https://github.com/komed3/periodic-table) — MIT;
   источник позиций/категорий/фаз элементов в src/domain/data/periodicTable.ts
   (снимок 2026-11-22, генератор tools/buildPeriodicTable.mjs; TR-3 — dev-time).
+- Wikidata (https://www.wikidata.org) — CC0 1.0;
+  источник фактических данных элементов (атомная масса, электроотрицательность
+  по Полингу) для расширения v0.28 в src/domain/data/elements.ts.
+- Цвета CPK (https://jmol.sourceforge.net/jscolors/) — общепринятая палитра Jmol;
+  факты, не охраняемые авторским правом.
 
 Заимствованного кода на данный момент нет; вся химия и UI —
 собственная реализация по SPEC.md.

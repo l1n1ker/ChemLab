@@ -29,6 +29,8 @@ export function oxidationStates(
     const weight = bond.kind === 'ionic' ? 1 : bond.order;
     const enA = getElement(a.element).electronegativity;
     const enB = getElement(b.element).electronegativity;
+    // Элемент без справочной ЭО (благородный газ, v0.28) — связь не оцениваем (P1).
+    if (enA === undefined || enB === undefined) continue;
     if (enA === enB) continue;
     const [winner, loser] = enA > enB ? [a.id, b.id] : [b.id, a.id];
     states.set(winner, states.get(winner)! - weight);

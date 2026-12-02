@@ -16,6 +16,8 @@ export function rejectionMessage(rejection: BondRejection): string {
       return t('error.bond-kind-mismatch');
     case 'ionic-exists':
       return t('error.ionic-exists');
+    case 'inert-gas':
+      return t('error.inert', { element: rejection.element ?? '' });
     case 'monovalent':
       return rejection.element === 'H'
         ? t('error.monovalent.H')

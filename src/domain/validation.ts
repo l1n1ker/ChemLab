@@ -16,7 +16,8 @@ export type BondRejectionCode =
   | 'valence-exceeded'
   | 'monovalent'
   | 'bond-kind-mismatch'
-  | 'ionic-exists';
+  | 'ionic-exists'
+  | 'inert-gas';
 
 export interface BondRejection {
   code: BondRejectionCode;
@@ -53,6 +54,8 @@ export function usedValence(
  */
 export function currentValence(elementSymbol: string, used: number): number {
   const { valences } = getElement(elementSymbol);
+  // Благородные газы (v0.28): пустой список — соединений нет, валентность 0.
+  if (valences.length === 0) return 0;
   for (const v of [...valences].sort((a, b) => a - b)) {
     if (v >= used) return v;
   }
@@ -120,6 +123,10 @@ export function checkBond(
   for (const atomId of [aId, bId]) {
     const atom = atoms[atomId];
     const element = getElement(atom.element);
+    // Благородный газ (v0.28): соединений нет, любая связь отклоняется (FR-5).
+    if (element.valences.length === 0) {
+      return { ok: false, rejection: { code: 'inert-gas', element: atom.element } };
+    }
     const max = Math.max(...element.valences);
     const current = usedValence(atomId, bonds, existing?.id);
     if (current + effectiveOrder > max) {
@@ -158,6 +165,10 @@ export function checkBondUpdate(
   for (const atomId of bond.atomIds) {
     const atom = atoms[atomId];
     const element = getElement(atom.element);
+    // Благородный газ (v0.28): соединений нет, любая связь отклоняется (FR-5).
+    if (element.valences.length === 0) {
+      return { ok: false, rejection: { code: 'inert-gas', element: atom.element } };
+    }
     const max = Math.max(...element.valences);
     const current = usedValence(atomId, bonds, bondId);
     if (current + effectiveOrder > max) {

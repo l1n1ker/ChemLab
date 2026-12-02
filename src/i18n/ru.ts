@@ -43,6 +43,7 @@ export const ru = {
   'error.bond-kind-mismatch': 'Между этими атомами уже есть связь другого типа',
   'error.ionic-exists': 'Ионная связь между этими атомами уже есть',
   'error.monovalent.H': 'Водород одновалентен',
+  'error.inert': '{element} — благородный газ и не образует соединений',
   'error.monovalent.other': 'У атома {element} уже заняты все валентности ({used} из {max})',
   'error.valence-exceeded': 'У атома {element} не хватает валентности: нужно {used}, доступно {max}',
   'error.dismiss': 'Скрыть сообщение',
