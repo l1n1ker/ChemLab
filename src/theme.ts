@@ -33,6 +33,20 @@ export function applyTheme(mode: ThemeMode): void {
   document.documentElement.classList.toggle('dark', dark);
 }
 
+/** Событие смены темы — синхронизация переключателя при установке темы извне (FR-23). */
+export const THEME_CHANGED = 'chemlab:theme-changed';
+
+/** Установить тему извне (загрузка файла рабочего пространства, FR-23). */
+export function setStoredTheme(mode: ThemeMode): void {
+  try {
+    localStorage.setItem(STORAGE_KEY, mode);
+  } catch {
+    // игнорируем — тема просто не сохранится между сессиями
+  }
+  applyTheme(mode);
+  window.dispatchEvent(new CustomEvent(THEME_CHANGED, { detail: mode }));
+}
+
 export function useTheme(): { mode: ThemeMode; setMode: (mode: ThemeMode) => void } {
   const [mode, setModeState] = useState<ThemeMode>(readStoredTheme);
 
@@ -44,6 +58,13 @@ export function useTheme(): { mode: ThemeMode; setMode: (mode: ThemeMode) => voi
     media.addEventListener('change', onChange);
     return () => media.removeEventListener('change', onChange);
   }, [mode]);
+
+  // FR-23: тема, пришедшая из файла рабочего пространства, отражается в переключателе.
+  useEffect(() => {
+    const onExternal = (e: Event) => setModeState((e as CustomEvent<ThemeMode>).detail);
+    window.addEventListener(THEME_CHANGED, onExternal);
+    return () => window.removeEventListener(THEME_CHANGED, onExternal);
+  }, []);
 
   const setMode = (next: ThemeMode) => {
     try {

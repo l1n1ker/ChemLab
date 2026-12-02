@@ -4,8 +4,10 @@
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { deriveMolecules, LabStore } from './domain/labStore';
+import { parseWorkspace } from './domain/workspaceFile';
 import { ResultModal } from './graph/ResultModal';
 import { t } from './i18n/ru';
+import { readStoredTheme, setStoredTheme } from './theme';
 import { ThemeSwitcher } from './ThemeSwitcher';
 import { AtomCardContent } from './workspace/AtomCard';
 import { getLayout } from './workspace/layouts';
@@ -25,7 +27,35 @@ export function App() {
   const [infoSymbol, setInfoSymbol] = useState<string | null>(null);
 
   const workspaceEl = useRef<HTMLDivElement | null>(null);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const [fileError, setFileError] = useState(false);
   const inspected = molecules.find((m) => m.id === inspectedId) ?? null;
+
+  // FR-23: сохранить стол в файл рабочего пространства (JSON, со скачиванием).
+  function handleSave() {
+    const json = store.exportState({ layout: layoutId, theme: readStoredTheme() });
+    const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = 'chemlab-workspace.json';
+    anchor.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // FR-23: загрузить файл — стол заменяется, настройки применяются (FR-30/FR-38).
+  async function handleFile(file: File) {
+    const text = await file.text();
+    const parsed = parseWorkspace(text);
+    if (!parsed.ok) {
+      setFileError(true);
+      return;
+    }
+    setFileError(false);
+    store.importState(text);
+    const { layout, theme } = parsed.file.settings;
+    if (layout) setLayoutId(layout);
+    if (theme) setStoredTheme(theme);
+  }
 
   // FR-28/FR-31: «Готово» — корзина размещается рядком от верхнего левого угла.
   function handleCartDone(cart: CartEntry[]) {
@@ -45,9 +75,44 @@ export function App() {
     <div className="flex h-screen flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <header className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800">
         <h1 className="text-lg font-bold">{t('app.title')}</h1>
-        {/* FR-38: выбор темы — справа вверху */}
-        <ThemeSwitcher />
+        <div className="flex items-center gap-2">
+          {/* FR-23: файл рабочего пространства */}
+          <button
+            type="button"
+            className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+            onClick={handleSave}
+          >
+            {t('file.save')}
+          </button>
+          <button
+            type="button"
+            className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+            onClick={() => fileInputRef.current?.click()}
+          >
+            {t('file.load')}
+          </button>
+          <input
+            ref={fileInputRef}
+            data-testid="workspace-file-input"
+            type="file"
+            accept="application/json,.json"
+            className="hidden"
+            onChange={(e) => {
+              const file = e.target.files?.[0];
+              if (file) void handleFile(file);
+              e.target.value = '';
+            }}
+          />
+          {/* FR-38: выбор темы — справа вверху */}
+          <ThemeSwitcher />
+        </div>
       </header>
+
+      {fileError && (
+        <div role="alert" className="bg-red-900/90 px-4 py-2 text-sm text-red-100">
+          {t('file.error')}
+        </div>
+      )}
 
       <main className="flex min-h-0 flex-1">
         <WorkspaceCanvas

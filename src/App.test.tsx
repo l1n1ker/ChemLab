@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it } from 'vitest';
 import { App } from './App';
@@ -1028,5 +1028,47 @@ describe('FR-6 (v0.26): запись формулы в UI', () => {
     expect(screen.getByRole('menu', { name: 'Свойства вещества' }).textContent).not.toContain(
       'запись по Хиллу',
     );
+  });
+});
+
+describe('FR-23: сохранение и загрузка файла рабочего пространства', () => {
+  it('круговой путь: стол сохраняется в файл и восстанавливается при загрузке', async () => {
+    const user = userEvent.setup();
+    const { container, unmount } = render(<App />);
+    await buildWater(container, user);
+
+    let savedBlob: Blob | null = null;
+    const originalCreate = URL.createObjectURL;
+    URL.createObjectURL = ((blob: Blob) => {
+      savedBlob = blob;
+      return 'blob:mock';
+    }) as typeof URL.createObjectURL;
+    URL.revokeObjectURL = () => {};
+    await user.click(screen.getByRole('button', { name: 'Сохранить стол' }));
+    URL.createObjectURL = originalCreate;
+    const text = await savedBlob!.text();
+    unmount();
+
+    const { container: container2 } = render(<App />);
+    const input = screen.getByTestId('workspace-file-input');
+    fireEvent.change(input, {
+      target: { files: [new File([text], 'workspace.json', { type: 'application/json' })] },
+    });
+    await waitFor(() => {
+      expect(atomNodes(container2)).toHaveLength(3);
+    });
+    expect(container2.querySelector('[data-molecule-label]')!.textContent).toContain('H2O');
+  });
+
+  it('повреждённый файл — сообщение об ошибке, стол не меняется', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await buildWater(container, user);
+
+    const input = screen.getByTestId('workspace-file-input');
+    fireEvent.change(input, { target: { files: [new File(['{broken'], 'broken.json')] } });
+    const alert = await screen.findByRole('alert');
+    expect(alert.textContent).toContain('Файл не похож на рабочее пространство ChemLab');
+    expect(atomNodes(container)).toHaveLength(3);
   });
 });

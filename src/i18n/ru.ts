@@ -80,6 +80,9 @@ export const ru = {
   'converter.volume': 'Объём (н.у.), л',
 
   'shop.open': 'Магазин',
+  'file.save': 'Сохранить стол',
+  'file.load': 'Загрузить стол',
+  'file.error': 'Файл не похож на рабочее пространство ChemLab',
   'shop.tab.atoms': 'Атомы',
   'shop.tab.substances': 'Вещества',
   'shop.cart': 'Корзина',
