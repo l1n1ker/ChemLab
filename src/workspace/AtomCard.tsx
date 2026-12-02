@@ -37,7 +37,9 @@ export function AtomCardContent({ symbol, freeValence, layoutId }: AtomCardConte
   if (element) {
     rows.push([
       t('atomcard.valences'),
-      element.valences.map((v) => ROMAN[v - 1]).join(', '),
+      element.valences.length === 0
+        ? '—'
+        : element.valences.map((v) => ROMAN[v - 1]).join(', '),
     ]);
   }
   if (entry.stateAtSTP) {

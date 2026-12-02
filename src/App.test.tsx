@@ -130,14 +130,14 @@ describe('FR-28: магазин — модалка с периодической
 });
 
 describe('FR-29: фильтры и поиск таблицы', () => {
-  it('фильтр «неметалл»: 10 совпадений, сетка не перестраивается, затемнённые некликабельны', async () => {
+  it('фильтр «неметалл»: 12 совпадений, сетка не перестраивается, затемнённые некликабельны', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
 
     await user.selectOptions(screen.getByLabelText('Категория'), 'nonmetal');
 
-    expect(screen.getByText('Совпадений: 10')).toBeInTheDocument();
+    expect(screen.getByText('Совпадений: 12')).toBeInTheDocument();
     const na = cell('Na');
     expect(na.dataset.dimmed).toBe('true');
     // Позиция Na не изменилась (gridColumn всё ещё 2).
@@ -147,7 +147,7 @@ describe('FR-29: фильтры и поиск таблицы', () => {
     expect(screen.getByText('Элемент не соответствует фильтру')).toBeInTheDocument();
 
     await user.click(within(screen.getByRole('status')).getByRole('button', { name: 'Сбросить фильтры' }));
-    expect(screen.getByText('Совпадений: 18')).toBeInTheDocument();
+    expect(screen.getByText('Совпадений: 31')).toBeInTheDocument();
   });
 
   it('текстовый поиск по названию и символу', async () => {
@@ -186,7 +186,7 @@ describe('FR-30: раскладки таблицы', () => {
 
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: '17' })).toBeInTheDocument();
-    expect(screen.getByText('Совпадений: 10')).toBeInTheDocument();
+    expect(screen.getByText('Совпадений: 12')).toBeInTheDocument();
   });
 });
 
@@ -1148,6 +1148,39 @@ describe('v0.27: удаление объектов стола красной ✕
     await user.click(within(label).getByRole('button', { name: 'Удалить молекулу' }));
 
     expect(atomNodes(container)).toHaveLength(0);
+    expect(container.querySelector('[data-molecule-label]')).toBeNull();
+  });
+});
+
+describe('v0.28: расширенная таблица элементов (31 активный)', () => {
+  it('Zn активен в таблице: берётся в корзину, на столе карточка «Цинк»', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['Zn']);
+    const zinc = atomByElement(container, 'Zn');
+    expect(zinc).toBeDefined();
+
+    // FR-33: карточка атома.
+    fireEvent.pointerDown(zinc, { clientX: 0, clientY: 0 });
+    fireEvent.pointerUp(window, { clientX: 0, clientY: 0 });
+    const card = container.querySelector('[data-atom-card]') as HTMLElement;
+    expect(card.textContent).toContain('Цинк');
+  });
+
+  it('He: бейдж валентности 0; связь отклонена с объяснением «благородный газ»', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['He', 'H']);
+    const helium = atomByElement(container, 'He');
+    const hydrogen = atomByElement(container, 'H');
+
+    // FR-3: свободных валентностей нет — бейдж 0.
+    expect(helium.textContent).toContain('0');
+
+    createBond(helium, hydrogen);
+    const alert = screen.getByRole('alert');
+    expect(alert.textContent).toContain('благородный газ и не образует соединений');
+    // Связь не создана — молекула не появилась.
     expect(container.querySelector('[data-molecule-label]')).toBeNull();
   });
 });
