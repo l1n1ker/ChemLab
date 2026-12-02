@@ -5,6 +5,8 @@
 import { describe, expect, it } from 'vitest';
 import type { AtomInstance, Bond, BondOrder } from '../domain/types';
 import { computeGeometry } from './geometry';
+import { SUBSTANCES } from '../domain/data/substances';
+import { SUBSTANCE_FACTS } from '../domain/data/substanceFacts.generated';
 
 let seq = 0;
 function atom(element: string): AtomInstance {
@@ -78,18 +80,17 @@ describe('FR-11: справочная геометрия каталожных в
 });
 
 describe('FR-11/R2: эвристическая геометрия помечается как схематичная', () => {
-  it('H₂O₂: справочных координат нет — schematic', () => {
-    const h1 = atom('H');
-    const o1 = atom('O');
-    const o2 = atom('O');
-    const h2 = atom('H');
+  it('NaCl: ни справочной геометрии, ни 3D-конформера PubChem нет — schematic', () => {
+    const na = atom('Na');
+    const cl = atom('Cl');
+    seq += 1;
     const result = computeGeometry(
-      [h1, o1, o2, h2],
-      [bond(h1, o1, 1), bond(o1, o2, 1), bond(o2, h2, 1)],
+      [na, cl],
+      [{ id: `b${seq}`, atomIds: [na.id, cl.id], order: 1, kind: 'ionic' }],
     );
 
     expect(result.schematic).toBe(true);
-    expect(result.positions.size).toBe(4);
+    expect(result.positions.size).toBe(2);
   });
 
   it('некаталожное соединение (CH3): эвристика, все атомы размещены', () => {
@@ -145,5 +146,37 @@ describe('FR-11: геометрия M1', () => {
       result.positions.get(os_[1].id)!,
     );
     expect(angle).toBeCloseTo(120, 1);
+  });
+});
+
+describe('TR-7: 3D-геометрия из конформеров PubChem (снапшоты)', () => {
+  it('H₂O₂ без справочной геометрии в каталоге — конформер PubChem, не эвристика', () => {
+    const h1 = atom('H');
+    const o1 = atom('O');
+    const o2 = atom('O');
+    const h2 = atom('H');
+    const result = computeGeometry(
+      [h1, o1, o2, h2],
+      [bond(h1, o1, 1), bond(o1, o2, 1), bond(o2, h2, 1)],
+    );
+
+    expect(result.schematic).toBe(false);
+    const angle = angleDeg(
+      result.positions.get(h1.id)!,
+      result.positions.get(o1.id)!,
+      result.positions.get(o2.id)!,
+    );
+    // H–O–O у H₂O₂ ~95° (справочно 94,8°; конформер PubChem — расчётный).
+    expect(angle).toBeGreaterThan(90);
+    expect(angle).toBeLessThan(105);
+  });
+
+  it('все вещества каталога покрыты фактами снапшота; ионные — честно без 3D (P1)', () => {
+    for (const substance of SUBSTANCES) {
+      expect(SUBSTANCE_FACTS[substance.id]).toBeDefined();
+    }
+    expect(SUBSTANCE_FACTS.h2o.coords).toHaveLength(3);
+    expect(SUBSTANCE_FACTS.nacl.coords).toBeUndefined();
+    expect(SUBSTANCE_FACTS.zncl2.coords).toBeUndefined();
   });
 });

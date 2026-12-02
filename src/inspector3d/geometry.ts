@@ -3,11 +3,13 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { findCatalogMatch } from '../domain/matching';
+import { SUBSTANCE_FACTS } from '../domain/data/substanceFacts.generated';
 import type { AtomInstance, Bond } from '../domain/types';
 
 /**
  * FR-11: геометрия каталожных веществ — по справочным координатам
- * (вода ~104,5°, метан ~109,5°, CO₂ линейная).
+ * (вода ~104,5°, метан ~109,5°, CO₂ линейная); если в каталоге координат
+ * нет — 3D-конформер PubChem из снапшота (TR-7, substanceFacts.generated).
  * Для прочих — эвристика по числу связей (SPEC.md 4.3), помечается
  * как «схематичная геометрия» (риск R2, принцип P1).
  */
@@ -60,13 +62,25 @@ function directionTemplate(degree: number): Vec3[] {
 
 export function computeGeometry(atoms: AtomInstance[], bonds: Bond[]): GeometryResult {
   const match = findCatalogMatch(atoms, bonds);
-  if (match && match.substance.structure.atoms.every((a) => a.position)) {
-    const positions = new Map<string, Vec3>();
-    for (const atom of atoms) {
-      const index = match.mapping.get(atom.id)!;
-      positions.set(atom.id, match.substance.structure.atoms[index].position!);
+  if (match) {
+    if (match.substance.structure.atoms.every((a) => a.position)) {
+      const positions = new Map<string, Vec3>();
+      for (const atom of atoms) {
+        const index = match.mapping.get(atom.id)!;
+        positions.set(atom.id, match.substance.structure.atoms[index].position!);
+      }
+      return { positions, schematic: false };
     }
-    return { positions, schematic: false };
+    // TR-7: справочных координат в каталоге нет — конформер PubChem из снапшота.
+    const facts = SUBSTANCE_FACTS[match.substance.id];
+    if (facts?.coords && facts.coords.length === match.substance.structure.atoms.length) {
+      const positions = new Map<string, Vec3>();
+      for (const atom of atoms) {
+        const index = match.mapping.get(atom.id)!;
+        positions.set(atom.id, facts.coords[index]);
+      }
+      return { positions, schematic: false };
+    }
   }
   return heuristicGeometry(atoms, bonds);
 }
