@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
+import { formatFormulaInput } from '../domain/formulaFormat';
 import { lookupSubstances, type LookupResult } from '../domain/formulaSearch';
 import type { Substance } from '../domain/types';
 import { Formula } from '../graph/format';
@@ -47,7 +48,8 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
         placeholder={t('builder.placeholder')}
         className="w-56 rounded-md border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900 focus:border-sky-400 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         onChange={(e) => {
-          setQuery(e.target.value);
+          // FR-25 (v0.30): живой шаблон — химическая запись по мере ввода.
+          setQuery(formatFormulaInput(e.target.value));
           setOutcome(null);
         }}
         onKeyDown={(e) => {

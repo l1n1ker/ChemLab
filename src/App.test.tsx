@@ -1184,3 +1184,24 @@ describe('v0.28: расширенная таблица элементов (31 а
     expect(container.querySelector('[data-molecule-label]')).toBeNull();
   });
 });
+
+describe('FR-25 (v0.30): живой шаблон ввода формулы в UI', () => {
+  it('поле приводит ввод к химической записи по мере набора', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    const input = screen.getByRole('textbox', { name: 'Собрать' });
+
+    await user.type(input, 'h2so4');
+    expect(input).toHaveValue('H₂SO₄');
+
+    await user.clear(input);
+    await user.type(input, 'вода');
+    expect(input).toHaveValue('вода');
+
+    // Собранная из строчного ввода формула работает как раньше.
+    await user.clear(input);
+    await user.type(input, 'h2so4');
+    await user.click(screen.getByRole('button', { name: 'Собрать' }));
+    expect(atomNodes(container)).toHaveLength(7);
+  });
+});
