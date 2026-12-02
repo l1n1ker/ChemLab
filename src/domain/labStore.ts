@@ -700,11 +700,12 @@ export function deriveMolecules(state: LabState): MoleculeView[] {
       id: component.id,
       atomIds: component.atomIds,
       bondIds: component.bondIds,
-      formula: hillFormula(counts),
+      formula: match ? match.substance.displayFormula : hillFormula(counts),
       molarMass: molarMass(counts),
       fractions: massFractions(counts),
       substance: match?.substance ?? null,
       isHypothetical: match === null,
+      isHillFormula: match === null,
       oxidationStates: oxidationStatesByElement(atoms, bonds),
     };
   });

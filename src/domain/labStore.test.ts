@@ -478,3 +478,32 @@ describe('FR-13 (v0.24): универсальный возврат зоны — 
     expect(substances).toEqual(['h2', 'h2', 'o2']);
   });
 });
+
+describe('FR-6 (v0.26): двухрежимная запись формулы — каноническая школьная, Хилл fallback', () => {
+  it('каталожное вещество — каноническая школьная запись: H₂SO₄, а не H2O4S по Хиллу', () => {
+    const lab = new LabStore();
+    lab.addSubstance('h2so4', { x: 100, y: 100 });
+    const [molecule] = deriveMolecules(lab.getSnapshot());
+    expect(molecule.formula).toBe('H2SO4');
+    expect(molecule.isHillFormula).toBe(false);
+  });
+
+  it('Ca(OH)₂ — каноническая запись с выделенной функциональной группой', () => {
+    const lab = new LabStore();
+    lab.addSubstance('caoh2', { x: 100, y: 100 });
+    const [molecule] = deriveMolecules(lab.getSnapshot());
+    expect(molecule.formula).toBe('Ca(OH)2');
+    expect(molecule.isHillFormula).toBe(false);
+  });
+
+  it('некаталожное соединение — формула по Хиллу с флагом пометки', () => {
+    const lab = new LabStore();
+    const o = lab.addAtom('O', { x: 100, y: 100 });
+    const h = lab.addAtom('H', { x: 160, y: 100 });
+    expect(lab.createBond(o, h, 1).ok).toBe(true);
+    const [molecule] = deriveMolecules(lab.getSnapshot());
+    expect(molecule.isHypothetical).toBe(true);
+    expect(molecule.formula).toBe('HO');
+    expect(molecule.isHillFormula).toBe(true);
+  });
+});

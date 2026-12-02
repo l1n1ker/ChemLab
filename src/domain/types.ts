@@ -67,6 +67,8 @@ export type SubstanceClass = 'simple' | 'oxide' | 'acid' | 'base' | 'salt';
 export interface Substance {
   id: string;
   formula: string;
+  /** Каноническая школьная запись формулы — представление (FR-6, v0.26); идентификация — по структуре (DR-6). */
+  displayFormula: string;
   name: string;
   molarMass: number;
   /** Класс; отсутствует, если ни один класс школьной классификации не подходит (P1). */
@@ -107,6 +109,8 @@ export interface MoleculeView {
   substance: Substance | null;
   /** Валентно-корректно, но неизвестно каталогу (DR-5, FR-6). */
   isHypothetical: boolean;
+  /** Формула записана по Хиллу (fallback FR-6, v0.26) — соединение вне каталога. */
+  isHillFormula: boolean;
   /** Степени окисления по элементам (FR-6, v0.6). */
   oxidationStates: Map<string, number[]>;
 }

@@ -67,6 +67,7 @@ describe('lookupSubstances (FR-25): поиск по каталогу', () => {
     const stub = (id: string): Substance => ({
       id,
       formula: 'C2H6O',
+      displayFormula: 'C2H6O',
       name: id,
       molarMass: 46,
       structure: { atoms: [], bonds: [] },

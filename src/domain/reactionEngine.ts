@@ -87,7 +87,7 @@ function entry(substanceId: string, moles: number): ReactionReportEntry {
   return {
     substanceId,
     name: substance.name,
-    formula: substance.formula,
+    formula: substance.displayFormula,
     moles,
     grams: moles * substance.molarMass,
   };

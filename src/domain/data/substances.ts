@@ -103,7 +103,10 @@ const so3O = trigonalPlanar(1.42);
 const nh3H = pyramidal(107.8, 1.015);
 const ch4H = tetrahedral(1.09);
 
-export const SUBSTANCES: Substance[] = [
+/** Запись каталога до нормализации: displayFormula выводится из formula (v0.26), переопределяется при расхождении. */
+type SubstanceSeed = Omit<Substance, 'displayFormula'> & { displayFormula?: string };
+
+const SEEDS: SubstanceSeed[] = [
   {
     id: 'h2', formula: 'H2', name: 'Водород', molarMass: mm([['H', 2]]),
     class: 'simple', stateAtSTP: 'gas',
@@ -373,6 +376,12 @@ export const SUBSTANCES: Substance[] = [
     structure: { atoms: [atom('Fe')], bonds: [] },
   },
 ];
+
+/** Каталог веществ: displayFormula заполнена канонической школьной записью (FR-6, v0.26). */
+export const SUBSTANCES: Substance[] = SEEDS.map((seed) => ({
+  ...seed,
+  displayFormula: seed.displayFormula ?? seed.formula,
+}));
 
 export function getSubstance(id: string): Substance {
   const substance = SUBSTANCES.find((s) => s.id === id);
