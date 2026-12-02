@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { getSubstance } from './data/substances';
+import { newId } from './ids';
 import type { AtomInstance, Bond, Vec2 } from './types';
 
 /**
@@ -109,7 +110,7 @@ function layoutTree(atomCount: number, bonds: { atoms: [number, number] }[]): Ve
 export function buildMoleculeFromSubstance(
   substanceId: string,
   origin: Vec2,
-  makeId: () => string = () => crypto.randomUUID(),
+  makeId: () => string = newId,
 ): { atoms: AtomInstance[]; bonds: Bond[] } {
   const substance = getSubstance(substanceId);
   const positions = layoutTree(substance.structure.atoms.length, substance.structure.bonds);

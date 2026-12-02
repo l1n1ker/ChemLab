@@ -8,6 +8,7 @@ import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
+import { newId } from './ids';
 import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceSettings } from './workspaceFile';
 import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
 import type { Reaction } from './data/reactions';
@@ -131,10 +132,6 @@ export function growZoneToFit(zone: ReactionZone, state: LabState): ReactionZone
 }
 
 type Listener = () => void;
-
-function newId(): string {
-  return crypto.randomUUID();
-}
 
 export class LabStore {
   private state: LabState = {

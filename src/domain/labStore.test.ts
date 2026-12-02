@@ -635,3 +635,23 @@ describe('TR-7: факты элементов из снапшота (генер�
     expect(ELEMENTS.Pb.electronegativity).toBeCloseTo(2.33);
   });
 });
+
+describe('newId fallback: хостинг по LAN (http://<IP> — незащищённый контекст)', () => {
+  it('стол работает без crypto.randomUUID: addAtom/addSubstance создают объекты', () => {
+    const original = crypto.randomUUID;
+    // Эмуляция незащищённого контекста: randomUUID отсутствует.
+    Object.defineProperty(crypto, 'randomUUID', { value: undefined, configurable: true });
+    try {
+      const lab = new LabStore();
+      const a = lab.addAtom('O', { x: 0, y: 0 });
+      const b = lab.addAtom('H', { x: 10, y: 10 });
+      expect(a).not.toBe(b);
+      expect(a).toMatch(/^[0-9a-f-]{36}$/);
+      expect(Object.keys(lab.getSnapshot().atoms)).toHaveLength(2);
+      lab.addSubstance('h2o', { x: 100, y: 100 });
+      expect(Object.keys(lab.getSnapshot().atoms)).toHaveLength(5);
+    } finally {
+      Object.defineProperty(crypto, 'randomUUID', { value: original, configurable: true });
+    }
+  });
+});
