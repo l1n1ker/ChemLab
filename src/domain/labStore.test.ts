@@ -507,3 +507,33 @@ describe('FR-6 (v0.26): двухрежимная запись формулы —
     expect(molecule.isHillFormula).toBe(true);
   });
 });
+
+describe('FR-1/FR-34 (v0.27): удаление атомов и молекул', () => {
+  it('удаление атома убирает его связи; молекула распадается на части', () => {
+    const lab = new LabStore();
+    const o = lab.addAtom('O', { x: 100, y: 100 });
+    const h1 = lab.addAtom('H', { x: 40, y: 100 });
+    const h2 = lab.addAtom('H', { x: 160, y: 100 });
+    lab.createBond(o, h1, 1);
+    lab.createBond(o, h2, 1);
+
+    lab.removeAtom(o);
+    const state = lab.getSnapshot();
+    expect(Object.keys(state.atoms)).toHaveLength(2);
+    expect(Object.keys(state.bonds)).toHaveLength(0);
+    const molecules = deriveMolecules(state);
+    expect(molecules).toHaveLength(2);
+    expect(molecules.every((m) => m.atomIds.length === 1)).toBe(true);
+  });
+
+  it('удаление молекулы убирает компонент целиком', () => {
+    const lab = new LabStore();
+    lab.addSubstance('h2o', { x: 100, y: 100 });
+    const [molecule] = deriveMolecules(lab.getSnapshot());
+
+    lab.removeMolecule(molecule.id);
+    const state = lab.getSnapshot();
+    expect(Object.keys(state.atoms)).toHaveLength(0);
+    expect(Object.keys(state.bonds)).toHaveLength(0);
+  });
+});

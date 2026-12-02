@@ -568,6 +568,34 @@ export class LabStore {
     this.setState({ ...this.state, reactionOutcome: null });
   }
 
+  /**
+   * FR-1 (v0.27): удаление атома вместе с его связями —
+   * молекула распадается/сокращается, свойства пересчитываются.
+   */
+  removeAtom(atomId: string): void {
+    if (!this.state.atoms[atomId]) return;
+    const atoms = { ...this.state.atoms };
+    const bonds = { ...this.state.bonds };
+    delete atoms[atomId];
+    for (const [bondId, bond] of Object.entries(bonds)) {
+      if (bond.atomIds.includes(atomId)) delete bonds[bondId];
+    }
+    this.setState({ ...this.state, atoms, bonds, lastRejection: null });
+  }
+
+  /** FR-34 (v0.27): удаление молекулы со стола целиком. */
+  removeMolecule(moleculeId: string): void {
+    const component = connectedComponents(this.state.atoms, this.state.bonds).find(
+      (c) => c.id === moleculeId,
+    );
+    if (!component) return;
+    const atoms = { ...this.state.atoms };
+    const bonds = { ...this.state.bonds };
+    for (const atomId of component.atomIds) delete atoms[atomId];
+    for (const bondId of component.bondIds) delete bonds[bondId];
+    this.setState({ ...this.state, atoms, bonds, lastRejection: null });
+  }
+
   /** FR-34 (v0.12): копия молекулы на столе — структурный дубликат со сдвигом. */
   cloneMolecule(moleculeId: string, offset: Vec2 = { x: 70, y: 50 }): void {
     const component = connectedComponents(this.state.atoms, this.state.bonds).find(
