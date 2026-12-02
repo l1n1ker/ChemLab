@@ -8,6 +8,7 @@ import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
+import { serializeWorkspace, parseWorkspace, type WorkspaceSettings } from './workspaceFile';
 import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
 import type { Reaction } from './data/reactions';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
@@ -528,6 +529,33 @@ export class LabStore {
     const ghosts = { ...this.state.ghosts };
     delete ghosts[zoneId];
     this.setState({ ...this.state, atoms, bonds, ghosts });
+    return true;
+  }
+
+  /**
+   * FR-23: экспорт стола в файл рабочего пространства (JSON).
+   * Призраки и производные данные не сериализуются.
+   */
+  exportState(settings: WorkspaceSettings = {}): string {
+    return JSON.stringify(serializeWorkspace(this.state, settings));
+  }
+
+  /**
+   * FR-23: загрузка файла рабочего пространства; стол заменяется содержимым
+   * файла. При невалидном файле состояние не меняется, возвращается false.
+   */
+  importState(json: string): boolean {
+    const parsed = parseWorkspace(json);
+    if (!parsed.ok) return false;
+    this.setState({
+      atoms: parsed.file.atoms,
+      bonds: parsed.file.bonds,
+      zones: parsed.file.zones,
+      ghosts: {},
+      selectedMoleculeId: null,
+      lastRejection: null,
+      reactionOutcome: null,
+    });
     return true;
   }
 
