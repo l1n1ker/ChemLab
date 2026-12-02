@@ -87,6 +87,8 @@ export const ru = {
   'note.placeholder': 'Текст заметки…',
   'note.delete': 'Удалить заметку',
   'note.resize': 'Изменить размер заметки',
+  'atom.delete': 'Удалить атом',
+  'molecule.delete': 'Удалить молекулу',
   'shop.tab.atoms': 'Атомы',
   'shop.tab.substances': 'Вещества',
   'shop.cart': 'Корзина',

@@ -298,6 +298,21 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
               >
                 +
               </span>
+              {/* FR-1 (v0.27): удаление атома вместе со связями */}
+              <span
+                role="button"
+                tabIndex={0}
+                aria-label={t('atom.delete')}
+                title={t('atom.delete')}
+                className="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full border border-slate-400 bg-red-700 text-[10px] font-bold text-white hover:bg-red-600"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  store.removeAtom(atom.id);
+                }}
+                onPointerDown={(e) => e.stopPropagation()}
+              >
+                ✕
+              </span>
             </div>
           );
         })}
@@ -347,6 +362,16 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                   onClick={() => store.cloneMolecule(molecule.id)}
                 >
                   +
+                </button>
+                {/* FR-34 (v0.27): удаление молекулы */}
+                <button
+                  type="button"
+                  aria-label={t('molecule.delete')}
+                  title={t('molecule.delete')}
+                  className="rounded bg-red-800 px-1.5 py-0.5 text-[10px] font-bold text-red-100 hover:bg-red-700"
+                  onClick={() => store.removeMolecule(molecule.id)}
+                >
+                  ✕
                 </button>
               </div>
             );

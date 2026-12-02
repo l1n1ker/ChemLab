@@ -1123,3 +1123,31 @@ describe('FR-35: текстовые карточки на столе', () => {
     expect(screen.getByRole('textbox', { name: 'Текст заметки…' })).toHaveValue('Условие задачи');
   });
 });
+
+describe('v0.27: удаление объектов стола красной ✕', () => {
+  it('✕ на атоме удаляет его вместе со связями', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await buildWater(container, user);
+    expect(atomNodes(container)).toHaveLength(3);
+
+    const oxygen = atomByElement(container, 'O');
+    await user.click(within(oxygen).getByRole('button', { name: 'Удалить атом' }));
+
+    // Остались два атома H без связей — молекула распалась, подписи нет.
+    expect(atomNodes(container)).toHaveLength(2);
+    expect(container.querySelector('[data-molecule-label]')).toBeNull();
+  });
+
+  it('✕ в подписи удаляет молекулу целиком', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await buildWater(container, user);
+
+    const label = container.querySelector('[data-molecule-label]') as HTMLElement;
+    await user.click(within(label).getByRole('button', { name: 'Удалить молекулу' }));
+
+    expect(atomNodes(container)).toHaveLength(0);
+    expect(container.querySelector('[data-molecule-label]')).toBeNull();
+  });
+});
