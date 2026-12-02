@@ -27,6 +27,10 @@ Runtime-зависимости:
   tools/buildElements.mjs; TR-3/TR-7 — dev-time).
 - Цвета CPK (https://jmol.sourceforge.net/jscolors/) — общепринятая палитра Jmol;
   факты, не охраняемые авторским правом.
+- PubChem, NCBI (https://pubchem.ncbi.nlm.nih.gov) — данные в общественном
+  достоянии (public domain); снапшоты записей веществ в content/sources/pubchem/
+  (атомы, связи, 3D-конформеры), генераторы tools/fetchPubChem.mjs и
+  tools/buildSubstances.mjs (TR-7, dev-time).
 
 Заимствованного кода на данный момент нет; вся химия и UI —
 собственная реализация по SPEC.md.
