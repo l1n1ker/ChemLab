@@ -15,6 +15,7 @@ import { join } from 'node:path';
 
 const MAP_FILE = 'tools/substances.map.json';
 const OUT_DIR = 'content/sources/pubchem';
+const VIEW_DIR = 'content/sources/pubchem-view';
 const DELAY_MS = 300;
 
 const map = JSON.parse(readFileSync(MAP_FILE, 'utf-8'));
@@ -44,6 +45,7 @@ async function resolveCid(queries) {
 }
 
 mkdirSync(OUT_DIR, { recursive: true });
+mkdirSync(VIEW_DIR, { recursive: true });
 
 const results = [];
 for (const entry of map) {
@@ -66,6 +68,15 @@ for (const entry of map) {
       );
     }
     writeFileSync(join(OUT_DIR, `${found.cid}.json`), JSON.stringify(record));
+    // PUG View: физические свойства (mp/bp/density) живут только здесь.
+    try {
+      const view = await fetchJson(
+        `https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/${found.cid}/JSON`,
+      );
+      writeFileSync(join(VIEW_DIR, `${found.cid}.json`), JSON.stringify(view));
+    } catch {
+      console.log(`NOTE: ${entry.id} → CID ${found.cid}: нет PUG View (свойства не сняты)`);
+    }
     console.log(`OK: ${entry.id} → CID ${found.cid} (${found.query})`);
     results.push({ ...entry, cid: found.cid });
   } catch (error) {

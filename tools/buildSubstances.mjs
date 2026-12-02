@@ -24,6 +24,7 @@ import { join } from 'node:path';
 
 const MAP_FILE = 'tools/substances.map.json';
 const SNAPSHOT_DIR = 'content/sources/pubchem';
+const VIEW_DIR = 'content/sources/pubchem-view';
 const SUBSTANCES_TS = 'src/domain/data/substances.ts';
 const TARGET = 'src/domain/data/substanceFacts.generated.ts';
 
@@ -66,6 +67,90 @@ function parseOurStructures() {
     structures[id] = { atoms, bonds };
   }
   return structures;
+}
+
+/** Кураторские свойства из substances.ts — для сверки со снапшотом. */
+function parseCuratedProperties() {
+  const source = readFileSync(SUBSTANCES_TS, 'utf-8');
+  const props = {};
+  const idRe = /id: '([a-z0-9]+)',[\s\S]*?properties: \{([\s\S]*?)\}/g;
+  for (const m of source.matchAll(idRe)) {
+    const body = m[2];
+    const num = (key) => {
+      const match = body.match(new RegExp(`${key}: (-?[\\d.]+)`));
+      return match ? Number(match[1]) : undefined;
+    };
+    const unit = body.match(/densityUnit: '(g\/cm3|g\/L)'/);
+    props[m[1]] = {
+      ...(num('mp') !== undefined ? { mp: num('mp') } : {}),
+      ...(num('bp') !== undefined ? { bp: num('bp') } : {}),
+      ...(num('density') !== undefined ? { density: num('density') } : {}),
+      ...(unit ? { densityUnit: unit[1] } : {}),
+    };
+  }
+  return props;
+}
+
+// --- Свойства из PUG View ---
+
+function walkSections(sections, heading, values) {
+  for (const section of sections ?? []) {
+    if (section.TOCHeading === heading) {
+      for (const info of section.Information ?? []) {
+        if (info.Value) values.push(info.Value);
+      }
+    }
+    walkSections(section.Section, heading, values);
+  }
+}
+
+function numberOrCelsius(values) {
+  // Приоритет — строкам с явным °C: голые Number могут быть в других условиях/единицах.
+  for (const value of values) {
+    for (const item of value.StringWithMarkup ?? []) {
+      const match = item.String.match(/(-?[\d,]+(?:\.\d+)?)\s*°C/);
+      if (match) return Number(match[1].replace(/,/g, ''));
+    }
+  }
+  for (const value of values) {
+    if (Array.isArray(value.Number)) return value.Number[0];
+  }
+  return undefined;
+}
+
+function extractDensity(values) {
+  for (const value of values) {
+    for (const item of value.StringWithMarkup ?? []) {
+      const match = item.String.match(/(\d+(?:\.\d+)?)\s*g\/(cm3|cu cm|mL|cc)/);
+      if (match) return { density: Number(match[1]), densityUnit: 'g/cm3' };
+      const matchL = item.String.match(/(\d+(?:\.\d+)?)\s*g\/L/);
+      if (matchL) return { density: Number(matchL[1]), densityUnit: 'g/L' };
+    }
+  }
+  return undefined;
+}
+
+function extractViewProperties(cid) {
+  let view;
+  try {
+    view = JSON.parse(readFileSync(`${VIEW_DIR}/${cid}.json`, 'utf-8'));
+  } catch {
+    return {};
+  }
+  const sections = view.Record?.Section ?? [];
+  const collect = (heading) => {
+    const values = [];
+    walkSections(sections, heading, values);
+    return values;
+  };
+  const mp = numberOrCelsius(collect('Melting Point'));
+  const bp = numberOrCelsius(collect('Boiling Point'));
+  const density = extractDensity(collect('Density'));
+  const props = {};
+  if (mp !== undefined) props.mp = mp;
+  if (bp !== undefined) props.bp = bp;
+  if (density) Object.assign(props, density);
+  return props;
 }
 
 // --- Снапшот PubChem ---
@@ -161,8 +246,16 @@ function alignByElementOrder(our, snap) {
 
 const map = JSON.parse(readFileSync(MAP_FILE, 'utf-8'));
 const structures = parseOurStructures();
+const curated = parseCuratedProperties();
 const facts = {};
 let warnings = 0;
+
+function diff(field, ours, theirs, tolerance) {
+  if (ours === undefined || theirs === undefined) return null;
+  const delta = Math.abs(ours - theirs);
+  if (delta <= tolerance) return null;
+  return `${field}: каталог ${ours} vs PubChem ${theirs}`;
+}
 
 for (const entry of map) {
   if (!entry.cid) {
@@ -190,10 +283,23 @@ for (const entry of map) {
   }
 
   const coords = snap.coords3d ? mapping.map((snapIndex) => snap.coords3d[snapIndex]) : null;
+  const viewProps = extractViewProperties(entry.cid);
+  const ourProps = curated[entry.id] ?? {};
+  for (const note of [
+    diff('mp', ourProps.mp, viewProps.mp, 2),
+    diff('bp', ourProps.bp, viewProps.bp, 2),
+    diff('density', ourProps.density, viewProps.density, 0.05 * Math.max(ourProps.density ?? 1, 1)),
+  ]) {
+    if (note) {
+      console.log(`WARN: ${entry.id} — ${note}`);
+      warnings += 1;
+    }
+  }
   facts[entry.id] = {
     cid: entry.cid,
     topologyMatch,
     ...(coords ? { coords } : {}),
+    ...(Object.keys(viewProps).length > 0 ? { properties: viewProps } : {}),
   };
 }
 
@@ -202,7 +308,10 @@ const body = Object.entries(facts)
     const coords = f.coords
       ? `, coords: ${JSON.stringify(f.coords)}`
       : '';
-    return `  ${id}: { cid: ${f.cid}, topologyMatch: ${f.topologyMatch}${coords} },`;
+    const properties = f.properties
+      ? `, properties: ${JSON.stringify(f.properties)}`
+      : '';
+    return `  ${id}: { cid: ${f.cid}, topologyMatch: ${f.topologyMatch}${coords}${properties} },`;
   })
   .join('\n');
 
@@ -220,6 +329,8 @@ export interface SubstanceFacts {
   topologyMatch: boolean;
   /** 3D-конформер PubChem в порядке атомов structure каталога (только если есть 3D-запись). */
   coords?: [number, number, number][];
+  /** Свойства из PUG View (mp/bp — °C); не подменяют кураторские значения каталога. */
+  properties?: { mp?: number; bp?: number; density?: number; densityUnit?: 'g/cm3' | 'g/L' };
 }
 
 export const SUBSTANCE_FACTS: Record<string, SubstanceFacts> = {

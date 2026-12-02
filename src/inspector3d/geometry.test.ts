@@ -180,3 +180,14 @@ describe('TR-7: 3D-геометрия из конформеров PubChem (сн�
     expect(SUBSTANCE_FACTS.zncl2.coords).toBeUndefined();
   });
 });
+
+  it('свойства из PUG View извлечены в факты; кураторские значения не подменяются', () => {
+    const waterFacts = SUBSTANCE_FACTS.h2o.properties;
+    expect(waterFacts?.mp).toBeCloseTo(0, 0);
+    expect(waterFacts?.bp).toBeCloseTo(100, 0);
+    expect(waterFacts?.density).toBeCloseTo(1, 1);
+    // Отображаются кураторские значения каталога (P1): факты — для сверки.
+    const water = SUBSTANCES.find((s) => s.id === 'h2o')!;
+    expect(water.properties?.bp).toBe(100);
+    expect(water.properties?.mp).toBe(0);
+  });
