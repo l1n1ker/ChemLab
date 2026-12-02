@@ -64,3 +64,42 @@ describe('FR-23: файл рабочего пространства — сери
     expect(file.notes).toEqual([]);
   });
 });
+
+describe('FR-35: текстовые карточки — команды и файл рабочего пространства', () => {
+  it('создание, редактирование текста, перенос, размер, удаление', () => {
+    const lab = new LabStore();
+    const id = lab.addNote({ x: 100, y: 120 });
+    lab.updateNoteText(id, 'Получите воду');
+    lab.moveNoteBy(id, { x: 40, y: -20 });
+    lab.resizeNote(id, 300, 140);
+
+    const note = lab.getSnapshot().notes[0];
+    expect(note.text).toBe('Получите воду');
+    expect(note.x).toBe(140);
+    expect(note.y).toBe(100);
+    expect(note.width).toBe(300);
+    expect(note.height).toBe(140);
+
+    // Минимальный размер.
+    lab.resizeNote(id, 10, 10);
+    expect(lab.getSnapshot().notes[0].width).toBe(120);
+    expect(lab.getSnapshot().notes[0].height).toBe(60);
+
+    lab.removeNote(id);
+    expect(lab.getSnapshot().notes).toHaveLength(0);
+  });
+
+  it('карточки сериализуются в файл и восстанавливаются при загрузке', () => {
+    const lab = new LabStore();
+    const id = lab.addNote({ x: 80, y: 90 });
+    lab.updateNoteText(id, 'Условие задачи');
+
+    const target = new LabStore();
+    expect(target.importState(lab.exportState())).toBe(true);
+    const notes = target.getSnapshot().notes;
+    expect(notes).toHaveLength(1);
+    expect(notes[0].text).toBe('Условие задачи');
+    expect(notes[0].x).toBe(80);
+    expect(notes[0].y).toBe(90);
+  });
+});

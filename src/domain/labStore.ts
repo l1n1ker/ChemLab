@@ -8,7 +8,7 @@ import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
-import { serializeWorkspace, parseWorkspace, type WorkspaceSettings } from './workspaceFile';
+import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceSettings } from './workspaceFile';
 import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
 import type { Reaction } from './data/reactions';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
@@ -37,6 +37,8 @@ export interface LabState {
   zones: ReactionZone[];
   /** Призраки израсходованных реагентов по зонам (FR-13, v0.23). */
   ghosts: Record<string, GhostRecord>;
+  /** Текстовые карточки на столе (FR-35, [M3]). */
+  notes: TextNote[];
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
@@ -143,6 +145,7 @@ export class LabStore {
     reactionOutcome: null,
     zones: [],
     ghosts: {},
+    notes: [],
   };
   private listeners = new Set<Listener>();
 
@@ -552,6 +555,7 @@ export class LabStore {
       bonds: parsed.file.bonds,
       zones: parsed.file.zones,
       ghosts: {},
+      notes: parsed.file.notes,
       selectedMoleculeId: null,
       lastRejection: null,
       reactionOutcome: null,
@@ -694,6 +698,49 @@ export class LabStore {
       this.cloneMolecule(moleculeId, offset);
     }
     return clone.id;
+  }
+
+  /** FR-35: текстовая карточка — не химический объект, только текст и геометрия. */
+  addNote(position: Vec2 = { x: 60, y: 60 }): string {
+    const note: TextNote = {
+      id: newId(),
+      text: '',
+      x: position.x,
+      y: position.y,
+      width: 180,
+      height: 100,
+    };
+    this.setState({ ...this.state, notes: [...this.state.notes, note] });
+    return note.id;
+  }
+
+  /** FR-35: редактирование текста карточки. */
+  updateNoteText(noteId: string, text: string): void {
+    const notes = this.state.notes.map((n) => (n.id === noteId ? { ...n, text } : n));
+    this.setState({ ...this.state, notes });
+  }
+
+  /** FR-35: перенос карточки. */
+  moveNoteBy(noteId: string, delta: Vec2): void {
+    const notes = this.state.notes.map((n) =>
+      n.id === noteId ? { ...n, x: n.x + delta.x, y: n.y + delta.y } : n,
+    );
+    this.setState({ ...this.state, notes });
+  }
+
+  /** FR-35: размер карточки (минимум 120×60). */
+  resizeNote(noteId: string, width: number, height: number): void {
+    const notes = this.state.notes.map((n) =>
+      n.id === noteId
+        ? { ...n, width: Math.max(120, width), height: Math.max(60, height) }
+        : n,
+    );
+    this.setState({ ...this.state, notes });
+  }
+
+  /** FR-35: удаление карточки. */
+  removeNote(noteId: string): void {
+    this.setState({ ...this.state, notes: this.state.notes.filter((n) => n.id !== noteId) });
   }
 
   /** Выбор молекулы по любому её атому; null — снять выбор. */

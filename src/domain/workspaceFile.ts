@@ -45,9 +45,8 @@ export const WORKSPACE_VERSION = 1;
 
 /** Сериализация состояния стола в файл (без призраков и производных данных). */
 export function serializeWorkspace(
-  state: Pick<LabState, 'atoms' | 'bonds' | 'zones'>,
+  state: Pick<LabState, 'atoms' | 'bonds' | 'zones' | 'notes'>,
   settings: WorkspaceSettings = {},
-  notes: TextNote[] = [],
 ): WorkspaceFile {
   return {
     format: WORKSPACE_FORMAT,
@@ -55,7 +54,7 @@ export function serializeWorkspace(
     atoms: state.atoms,
     bonds: state.bonds,
     zones: state.zones,
-    notes,
+    notes: state.notes,
     settings,
   };
 }
