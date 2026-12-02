@@ -785,7 +785,7 @@ describe('FR-25/FR-27 / US-7: конструктор по формуле', () =>
 
     // 7 атомов, подпись молекулы с формулой.
     expect(atomNodes(container)).toHaveLength(7);
-    expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2O4S');
+    expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2SO4');
 
     // Модалка результата: распознано как серная кислота.
     inspect(atomNodes(container)[0]);
@@ -810,7 +810,7 @@ describe('FR-25/FR-27 / US-7: конструктор по формуле', () =>
     const user = userEvent.setup();
     const { container } = render(<App />);
     await buildByFormula(user, 'Серная кислота');
-    expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2O4S');
+    expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2SO4');
   });
 
   it('нет в каталоге → честный отказ (P1), стол не меняется', async () => {
@@ -996,5 +996,37 @@ describe('FR-13 (v0.24): универсальная кнопка возврат�
 
     // После разложения ↩ снова неактивна.
     expect(screen.getByRole('button', { name: 'Вернуть реагенты' })).toBeDisabled();
+  });
+});
+
+describe('FR-6 (v0.26): запись формулы в UI', () => {
+  it('некаталожное соединение — пометка «запись по Хиллу» в меню свойств', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['O', 'H']);
+    createBond(atomByElement(container, 'O'), atomByElement(container, 'H'));
+
+    const label = container.querySelector('[data-molecule-label]') as HTMLElement;
+    expect(label.textContent).toContain('HO');
+    await user.click(within(label).getByRole('button', { name: 'Свойства вещества' }));
+    expect(screen.getByRole('menu', { name: 'Свойства вещества' }).textContent).toContain(
+      'запись по Хиллу',
+    );
+  });
+
+  it('каталожное вещество — каноническая запись в подписи, без хилловской пометки', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await openShop(user);
+    await user.click(screen.getByRole('tab', { name: 'Вещества' }));
+    await user.click(card('h2so4'));
+    await user.click(screen.getByRole('button', { name: 'Готово' }));
+
+    const label = container.querySelector('[data-molecule-label]') as HTMLElement;
+    expect(label.textContent).toContain('H2SO4');
+    await user.click(within(label).getByRole('button', { name: 'Свойства вещества' }));
+    expect(screen.getByRole('menu', { name: 'Свойства вещества' }).textContent).not.toContain(
+      'запись по Хиллу',
+    );
   });
 });

@@ -73,7 +73,7 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
               onClick={() => choose(substance)}
             >
               <span className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                <Formula formula={substance.formula} />
+                <Formula formula={substance.displayFormula} />
               </span>
               <span className="text-xs text-slate-600 dark:text-slate-300">{substance.name}</span>
             </button>

@@ -69,6 +69,11 @@ export function MoleculeMenu({ store, molecule, onClose }: MoleculeMenuProps) {
       )}
       <p className="mt-0.5 text-lg font-semibold text-slate-900 dark:text-slate-100">
         <Formula formula={molecule.formula} />
+        {molecule.isHillFormula && (
+          <span className="ml-2 text-[10px] font-normal text-slate-400 dark:text-slate-500">
+            {t('formula.hillNote')}
+          </span>
+        )}
       </p>
 
       <dl className="mt-2 space-y-1">

@@ -47,6 +47,11 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
           <dt className="text-slate-500 dark:text-slate-400">{t('properties.formula')}</dt>
           <dd className="text-lg font-semibold text-slate-900 dark:text-slate-100">
             <Formula formula={molecule.formula} />
+            {molecule.isHillFormula && (
+              <span className="ml-2 text-xs font-normal text-slate-400 dark:text-slate-500">
+                {t('formula.hillNote')}
+              </span>
+            )}
           </dd>
         </div>
         <div className="flex justify-between gap-2">

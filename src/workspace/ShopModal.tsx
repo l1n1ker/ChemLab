@@ -155,7 +155,7 @@ export function ShopModal({ open, onClose, layout, onLayoutChange, onDone, onEle
                   onClick={() => decrement(key)}
                   className="rounded-full bg-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-800 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-100 dark:hover:bg-slate-600"
                 >
-                  {kind === 'substance' ? <Formula formula={getSubstance(id).formula} /> : id}
+                  {kind === 'substance' ? <Formula formula={getSubstance(id).displayFormula} /> : id}
                   {count > 1 ? ` ×${count}` : ''}
                 </button>
               );

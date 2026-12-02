@@ -55,7 +55,7 @@ function Outcome({ outcome, onClose }: { outcome: RunResult; onClose: () => void
           <ul className="mt-1 text-slate-600 dark:text-slate-300">
             {outcome.missing.map((m) => (
               <li key={m.substanceId}>
-                <Formula formula={getSubstance(m.substanceId).formula} /> {getSubstance(m.substanceId).name}:{' '}
+                <Formula formula={getSubstance(m.substanceId).displayFormula} /> {getSubstance(m.substanceId).name}:{' '}
                 {t('reaction.need', { need: m.need, have: m.have })}
               </li>
             ))}

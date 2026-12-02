@@ -54,6 +54,7 @@ export const ru = {
   'properties.molarMass.unit': 'г/моль',
   'properties.composition': 'Состав',
   'properties.hypothetical': 'Гипотетическое соединение — валентности соблюдены, но такого вещества нет в каталоге',
+  'formula.hillNote': 'запись по Хиллу — соединение вне каталога',
   'properties.atomCount': '{count} ат.',
   'properties.state.gas': 'газ',
   'properties.state.liquid': 'жидкость',
