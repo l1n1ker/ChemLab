@@ -142,6 +142,14 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
             <path d="M6 2h4M7 2v4.2L3.2 12a2 2 0 0 0 1.8 2.8h6a2 2 0 0 0 1.8-2.8L9 6.2V2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </button>
+        {/* FR-35: добавить текстовую карточку */}
+        <button
+          type="button"
+          className="rounded-md border border-slate-300 px-2.5 py-1.5 text-sm text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+          onClick={() => store.addNote({ x: 60 + state.notes.length * 20, y: 60 })}
+        >
+          {t('note.add')}
+        </button>
       </div>
 
       <div
@@ -462,6 +470,79 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
             </button>
           </div>
         )}
+
+        {/* FR-35: текстовые карточки — «лист задания» на столе */}
+        {state.notes.map((note) => (
+          <div
+            key={note.id}
+            data-note-id={note.id}
+            className="absolute flex flex-col rounded-lg bg-amber-50 text-slate-800 shadow-sm ring-1 ring-amber-300 dark:bg-amber-900/30 dark:text-amber-100 dark:ring-amber-700"
+            style={{ left: note.x, top: note.y, width: note.width, height: note.height }}
+          >
+            <div
+              data-note-header
+              className="flex h-6 cursor-grab items-center justify-end rounded-t-lg bg-amber-100/80 px-1 dark:bg-amber-800/40"
+              onPointerDown={(e) => {
+                e.stopPropagation();
+                const drag = { lastX: e.clientX, lastY: e.clientY };
+                const onMove = (ev: PointerEvent) => {
+                  const dx = ev.clientX - drag.lastX;
+                  const dy = ev.clientY - drag.lastY;
+                  drag.lastX = ev.clientX;
+                  drag.lastY = ev.clientY;
+                  store.moveNoteBy(note.id, { x: dx, y: dy });
+                };
+                const onUp = () => {
+                  window.removeEventListener('pointermove', onMove);
+                  window.removeEventListener('pointerup', onUp);
+                };
+                window.addEventListener('pointermove', onMove);
+                window.addEventListener('pointerup', onUp);
+              }}
+            >
+              <button
+                type="button"
+                aria-label={t('note.delete')}
+                title={t('note.delete')}
+                className="flex h-5 w-5 items-center justify-center rounded text-xs text-slate-500 hover:bg-red-100 hover:text-red-700 dark:hover:bg-red-900/40 dark:hover:text-red-300"
+                onClick={() => store.removeNote(note.id)}
+              >
+                ✕
+              </button>
+            </div>
+            <textarea
+              value={note.text}
+              placeholder={t('note.placeholder')}
+              aria-label={t('note.placeholder')}
+              onChange={(e) => store.updateNoteText(note.id, e.target.value)}
+              onPointerDown={(e) => e.stopPropagation()}
+              className="min-h-0 flex-1 resize-none bg-transparent px-2 py-1 text-xs outline-none placeholder:text-slate-400 dark:placeholder:text-amber-200/50"
+            />
+            <span
+              role="button"
+              aria-label={t('note.resize')}
+              title={t('note.resize')}
+              className="absolute bottom-0 right-0 h-3 w-3 cursor-nwse-resize rounded-tl-md bg-amber-300 hover:bg-amber-400 dark:bg-amber-700"
+              onPointerDown={(e) => {
+                e.stopPropagation();
+                const start = { x: e.clientX, y: e.clientY, w: note.width, h: note.height };
+                const onMove = (ev: PointerEvent) => {
+                  store.resizeNote(
+                    note.id,
+                    start.w + (ev.clientX - start.x),
+                    start.h + (ev.clientY - start.y),
+                  );
+                };
+                const onUp = () => {
+                  window.removeEventListener('pointermove', onMove);
+                  window.removeEventListener('pointerup', onUp);
+                };
+                window.addEventListener('pointermove', onMove);
+                window.addEventListener('pointerup', onUp);
+              }}
+            />
+          </div>
+        ))}
 
         {/* FR-13…17: зона реакции */}
         <ReactionZone store={store} state={state} molecules={molecules} />

@@ -1072,3 +1072,54 @@ describe('FR-23: сохранение и загрузка файла рабоч�
     expect(atomNodes(container)).toHaveLength(3);
   });
 });
+
+describe('FR-35: текстовые карточки на столе', () => {
+  it('добавление, редактирование, перенос за заголовок и удаление', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Заметка' }));
+
+    const note = container.querySelector('[data-note-id]') as HTMLElement;
+    expect(note).not.toBeNull();
+
+    const textarea = within(note).getByRole('textbox');
+    await user.type(textarea, 'Получите воду');
+    expect(textarea).toHaveValue('Получите воду');
+
+    const header = note.querySelector('[data-note-header]') as HTMLElement;
+    const before = parseFloat(note.style.left);
+    fireEvent.pointerDown(header, { clientX: 0, clientY: 0 });
+    fireEvent.pointerMove(window, { clientX: 120, clientY: 60 });
+    fireEvent.pointerUp(window, { clientX: 120, clientY: 60 });
+    expect(parseFloat(note.style.left)).toBe(before + 120);
+
+    await user.click(within(note).getByRole('button', { name: 'Удалить заметку' }));
+    expect(container.querySelector('[data-note-id]')).toBeNull();
+  });
+
+  it('карточка с текстом сохраняется в файл и восстанавливается при загрузке', async () => {
+    const user = userEvent.setup();
+    const { unmount } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Заметка' }));
+    await user.type(screen.getByRole('textbox', { name: 'Текст заметки…' }), 'Условие задачи');
+
+    let savedBlob: Blob | null = null;
+    const originalCreate = URL.createObjectURL;
+    URL.createObjectURL = ((blob: Blob) => {
+      savedBlob = blob;
+      return 'blob:mock';
+    }) as typeof URL.createObjectURL;
+    URL.revokeObjectURL = () => {};
+    await user.click(screen.getByRole('button', { name: 'Сохранить стол' }));
+    URL.createObjectURL = originalCreate;
+    const text = await savedBlob!.text();
+    unmount();
+
+    const { container: container2 } = render(<App />);
+    fireEvent.change(screen.getByTestId('workspace-file-input'), {
+      target: { files: [new File([text], 'workspace.json', { type: 'application/json' })] },
+    });
+    await waitFor(() => expect(container2.querySelector('[data-note-id]')).not.toBeNull());
+    expect(screen.getByRole('textbox', { name: 'Текст заметки…' })).toHaveValue('Условие задачи');
+  });
+});
