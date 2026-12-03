@@ -4,8 +4,10 @@
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { deriveMolecules, LabStore } from './domain/labStore';
+import { MissionEngine, type MissionPack } from './domain/missions';
 import { parseWorkspace } from './domain/workspaceFile';
 import { ResultModal } from './graph/ResultModal';
+import { MissionPanel } from './graph/MissionPanel';
 import { t } from './i18n/ru';
 import { readStoredTheme, setStoredTheme } from './theme';
 import { ThemeSwitcher } from './ThemeSwitcher';
@@ -14,6 +16,10 @@ import { getLayout } from './workspace/layouts';
 import { placeCart } from './domain/placement';
 import { ShopModal, type CartEntry } from './workspace/ShopModal';
 import { WorkspaceCanvas } from './workspace/WorkspaceCanvas';
+import waterPackJson from '../content/missions/water.json';
+
+/** FR-36: встроенные миссия-пакеты (content-as-code, TR-6). */
+const MISSION_PACKS: MissionPack[] = [waterPackJson as MissionPack];
 
 export function App() {
   const [store] = useState(() => new LabStore());
@@ -21,6 +27,14 @@ export function App() {
   const molecules = useMemo(() => deriveMolecules(state), [state]);
 
   const [shopOpen, setShopOpen] = useState(false);
+  const [missionOpen, setMissionOpen] = useState(false);
+  // FR-36: движок заданий живёт рядом со стором и слушает его события.
+  const [missionEngine] = useState(() => new MissionEngine(store));
+  const missionState = useSyncExternalStore(
+    missionEngine.subscribe,
+    missionEngine.getSnapshot,
+    missionEngine.getSnapshot,
+  );
   // FR-30: выбор раскладки запоминается в пределах сессии.
   const [layoutId, setLayoutId] = useState('mendeleev');
   const [inspectedId, setInspectedId] = useState<string | null>(null);
@@ -103,6 +117,14 @@ export function App() {
               e.target.value = '';
             }}
           />
+          {/* FR-36: панель заданий */}
+          <button
+            type="button"
+            className="rounded-md border border-emerald-300 px-3 py-1 text-sm text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-300 dark:hover:bg-emerald-900/30"
+            onClick={() => setMissionOpen((v) => !v)}
+          >
+            {t('mission.open')}
+          </button>
           {/* FR-38: выбор темы — справа вверху */}
           <ThemeSwitcher />
         </div>
@@ -144,7 +166,14 @@ export function App() {
           store.dismantleMolecule(id);
           setInspectedId(null);
         }}
+        onCompute={(substanceId, field, values) =>
+          store.reportCalculation({ substanceId, editedField: field, values })
+        }
       />
+
+      {missionOpen && (
+        <MissionPanel packs={MISSION_PACKS} engine={missionEngine} state={missionState} />
+      )}
 
       {/* FR-33: карточка элемента из магазина (иконка ℹ) */}
       {infoSymbol && (

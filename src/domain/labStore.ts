@@ -11,6 +11,7 @@ import { placeCart } from './placement';
 import { newId } from './ids';
 import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceSettings } from './workspaceFile';
 import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
+import type { QuantityField } from './quantity';
 import type { Reaction } from './data/reactions';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
 import { checkBond, checkBondUpdate, type BondRejection } from './validation';
@@ -43,6 +44,21 @@ export interface LabState {
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
+
+/**
+ * События Domain Core (SPEC.md, раздел 9): UI и движок заданий (FR-36)
+ * подписываются на них отдельно от состояния; события не меняют state.
+ */
+export interface CalculationEvent {
+  type: 'calculation';
+  /** Каталожный id вещества, чей конвертер пересчитан; null — некаталожное. */
+  substanceId: string | null;
+  editedField: QuantityField;
+  /** Числовые значения всех полей конвертера после пересчёта. */
+  values: Record<QuantityField, number>;
+}
+
+export type LabEvent = CalculationEvent;
 
 /** Прямоугольник на столе (зона реакции или её часть). */
 export interface ReactionZoneRect {
@@ -145,11 +161,27 @@ export class LabStore {
     notes: [],
   };
   private listeners = new Set<Listener>();
+  private eventListeners = new Set<(event: LabEvent) => void>();
 
   subscribe = (listener: Listener): (() => void) => {
     this.listeners.add(listener);
     return () => this.listeners.delete(listener);
   };
+
+  /** Подписка на события Domain Core (FR-36), а не на состояние. */
+  subscribeEvents = (listener: (event: LabEvent) => void): (() => void) => {
+    this.eventListeners.add(listener);
+    return () => this.eventListeners.delete(listener);
+  };
+
+  private emit(event: LabEvent): void {
+    for (const listener of this.eventListeners) listener(event);
+  }
+
+  /** FR-36: конвертер сообщает о выполненном пересчёте (предикат «рассчитай»). */
+  reportCalculation(entry: Omit<CalculationEvent, 'type'>): void {
+    this.emit({ type: 'calculation', ...entry });
+  }
 
   getSnapshot = (): LabState => this.state;
 

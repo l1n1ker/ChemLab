@@ -10,6 +10,7 @@ import {
   molesFromVolume,
   moleculesFromMoles,
   volumeFromMoles,
+  type QuantityField,
 } from '../domain/quantity';
 import { t } from '../i18n/ru';
 
@@ -17,13 +18,15 @@ import { t } from '../i18n/ru';
  * FR-8: конвертер количества. Ввод любого поля пересчитывает остальные
  * через молярную массу, число Авогадро и молярный объём (газы, v0.6).
  * Поле объёма показывается только для газов (SPEC.md, FR-8).
+ * FR-36: onCompute сообщает домену о выполненном пересчёте (предикат «рассчитай»).
  */
 
-type Field = 'mass' | 'moles' | 'molecules' | 'volume';
+type Field = QuantityField;
 
 interface QuantityConverterProps {
   molarMass: number;
   isGas: boolean;
+  onCompute?: (editedField: Field, values: Record<Field, number>) => void;
 }
 
 function parseValue(raw: string): number | null {
@@ -53,7 +56,7 @@ function formatMolecules(value: number): string {
   return `${mantissa.toFixed(3).replace('.', ',')}·10${sup}`;
 }
 
-export function QuantityConverter({ molarMass, isGas }: QuantityConverterProps) {
+export function QuantityConverter({ molarMass, isGas, onCompute }: QuantityConverterProps) {
   const [values, setValues] = useState<Record<Field, string>>({
     mass: '',
     moles: '',
@@ -62,11 +65,8 @@ export function QuantityConverter({ molarMass, isGas }: QuantityConverterProps) 
   });
 
   function handleChange(field: Field, raw: string) {
-    setValues((prev) => {
-      const next = { ...prev, [field]: raw };
-      const value = parseValue(raw);
-      if (value === null) return next;
-
+    const value = parseValue(raw);
+    if (value !== null) {
       let moles: number;
       switch (field) {
         case 'mass': moles = molesFromMass(value, molarMass); break;
@@ -74,6 +74,23 @@ export function QuantityConverter({ molarMass, isGas }: QuantityConverterProps) 
         case 'molecules': moles = molesFromMolecules(value); break;
         case 'volume': moles = molesFromVolume(value); break;
       }
+      onCompute?.(field, {
+        mass: massFromMoles(moles, molarMass),
+        moles,
+        molecules: moleculesFromMoles(moles),
+        volume: volumeFromMoles(moles),
+      });
+    }
+
+    setValues((prev) => {
+      const next = { ...prev, [field]: raw };
+      if (value === null) return next;
+
+      const moles =
+        field === 'mass' ? molesFromMass(value, molarMass)
+        : field === 'moles' ? value
+        : field === 'molecules' ? molesFromMolecules(value)
+        : molesFromVolume(value);
 
       if (field !== 'mass') next.mass = formatPlain(massFromMoles(moles, molarMass));
       if (field !== 'moles') next.moles = formatPlain(moles);

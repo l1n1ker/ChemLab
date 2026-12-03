@@ -32,5 +32,11 @@ Runtime-зависимости:
   (атомы, связи, 3D-конформеры), генераторы tools/fetchPubChem.mjs и
   tools/buildSubstances.mjs (TR-7, dev-time).
 
+Задачи и учебный контент (FR-36/FR-37):
+- OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.,
+  https://openstax.org/details/books/chemistry-2e) — CC BY 4.0;
+  снапшот фрагмента в content/sources/openstax/, адаптированные переводы
+  задач — в content/missions/ (каждая задача несёт поле attribution).
+
 Заимствованного кода на данный момент нет; вся химия и UI —
 собственная реализация по SPEC.md.

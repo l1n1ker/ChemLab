@@ -9,6 +9,9 @@
 
 export const AVOGADRO = 6.022e23;
 
+/** Поля конвертера количества (FR-8). */
+export type QuantityField = 'mass' | 'moles' | 'molecules' | 'volume';
+
 /** Молярный объём газа при н.у., л/моль. */
 export const MOLAR_VOLUME = 22.4;
 

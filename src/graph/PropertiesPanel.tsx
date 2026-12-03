@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { MoleculeView } from '../domain/types';
+import type { QuantityField } from '../domain/quantity';
 import { t } from '../i18n/ru';
 import { fmt, Formula, formatOxidation } from './format';
 import { QuantityConverter } from './QuantityConverter';
@@ -13,7 +14,13 @@ import { QuantityConverter } from './QuantityConverter';
  * только из каталога (P1).
  */
 
-export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null }) {
+interface PropertiesPanelProps {
+  molecule: MoleculeView | null;
+  /** FR-36: пересчёт конвертера уходит событием в Domain Core. */
+  onCompute?: (substanceId: string | null, field: QuantityField, values: Record<QuantityField, number>) => void;
+}
+
+export function PropertiesPanel({ molecule, onCompute }: PropertiesPanelProps) {
   if (!molecule) {
     return (
       <section aria-label={t('properties.title')} className="p-4">
@@ -127,6 +134,7 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
         key={molecule.id}
         molarMass={molecule.molarMass}
         isGas={substance?.stateAtSTP === 'gas'}
+        onCompute={(field, values) => onCompute?.(substance?.id ?? null, field, values)}
       />
     </section>
   );

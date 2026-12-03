@@ -167,6 +167,18 @@ export const ru = {
   'inspector.schematic': 'Схематичная геометрия',
   'inspector.reference': 'Справочная геометрия',
   'inspector.webglError': 'WebGL недоступен в этом браузере',
+
+  'mission.open': 'Задания',
+  'mission.collapse': 'Свернуть задания',
+  'mission.start': 'Начать',
+  'mission.restart': 'Пройти заново',
+  'mission.stop': 'Завершить пакет',
+  'mission.progress': 'Задание {current} из {total}',
+  'mission.hint': 'Подсказка',
+  'mission.taskDone': 'Верно! Задание выполнено.',
+  'mission.packDone': 'Пакет пройден — отличная работа!',
+  'mission.source': 'Источник',
+  'mission.topics': 'Тема',
 } as const;
 
 export type I18nKey = keyof typeof ru;

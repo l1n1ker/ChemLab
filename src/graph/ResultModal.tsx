@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { useEffect } from 'react';
+import { useEffect, type ComponentProps } from 'react';
 import type { LabState } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
@@ -20,9 +20,12 @@ interface ResultModalProps {
   state: LabState;
   onClose: () => void;
   onDismantle: (moleculeId: string) => void;
+  onCompute?: PropertiesPanelCompute;
 }
 
-export function ResultModal({ molecule, state, onClose, onDismantle }: ResultModalProps) {
+type PropertiesPanelCompute = ComponentProps<typeof PropertiesPanel>['onCompute'];
+
+export function ResultModal({ molecule, state, onClose, onDismantle, onCompute }: ResultModalProps) {
   useEffect(() => {
     if (!molecule) return;
     const onKey = (e: KeyboardEvent) => {
@@ -61,7 +64,7 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
 
         <div className="grid min-h-0 flex-1 grid-cols-2 overflow-hidden">
           <div className="min-h-0 overflow-y-auto border-r border-slate-200 dark:border-slate-800">
-            <PropertiesPanel molecule={molecule} />
+            <PropertiesPanel molecule={molecule} onCompute={onCompute} />
           </div>
           <div className="min-h-0">
             <Inspector3D molecule={molecule} state={state} />
