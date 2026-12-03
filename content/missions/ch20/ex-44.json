@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow does hybridization of the substituted carbon atom change when an alcohol is converted into an aldehyde? An aldehyde to a carboxylic acid?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.44, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак меняется гибридизация замещённого атома углерода при превращении спирта в альдегид? При превращении альдегида в карбоновую кислоту?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.44, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex44",
     "topic": "Органическая химия",
-    "prompt": "How does hybridization of the substituted carbon atom change when an alcohol is converted into an aldehyde? An aldehyde to a carboxylic acid",
+    "prompt": "Как меняется гибридизация замещённого атома углерода при превращении спирта в альдегид? При превращении альдегида в карбоновую кислоту?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.44"
     },
-    "attribution": "Оригинал упр. 20.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nEthylene can be produced by the pyrolysis of ethane:\nC2H6⟶C2H4+H2C2H6⟶C2H4+H2\nHow many kilograms of ethylene is produced by the pyrolysis of 1.000 ×× 103 kg of ethane, assuming a 100.0% yield?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.29, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭтилен можно получить пиролизом этана:\nC2H6 ⟶ C2H4 + H2\nСколько килограммов этилена образуется при пиролизе 1,000 × 10³ кг этана, если выход продукта составляет 100,0%?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.29, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex29",
     "topic": "Органическая химия",
-    "prompt": "Ethylene can be produced by the pyrolysis of ethane:",
+    "prompt": "Этилен можно получить пиролизом этана:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.29"
     },
-    "attribution": "Оригинал упр. 20.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite Lewis structures and describe the molecular geometry at each carbon atom in the following compounds:\n(a) cis-3-hexene\n(b) cis-1-chloro-2-bromoethene\n(c) 2-pentyne\n(d) trans-6-ethyl-7-methyl-2-octene\n\nИсточник: OpenStax Chemistry 2e, упр. 20.22, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы и опишите молекулярную геометрию у каждого атома углерода в следующих соединениях:\n(a) цис-3-гексен\n(b) цис-1-хлор-2-бромоэтен\n(c) 2-пентин\n(d) транс-6-этил-7-метил-2-октен\n\nИсточник: OpenStax Chemistry 2e, упр. 20.22, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex22",
     "topic": "Органическая химия",
-    "prompt": "Write Lewis structures and describe the molecular geometry at each carbon atom in the following compounds:",
+    "prompt": "Напишите структурные формулы и опишите молекулярную геометрию у каждого атома углерода в следующих соединениях:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.22"
     },
-    "attribution": "Оригинал упр. 20.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

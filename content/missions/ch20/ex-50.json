@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures:\n(a) ethanol reacts with propionic acid\n(b) benzoic acid, C6H5CO2H, is added to a solution of sodium hydroxide\n\nИсточник: OpenStax Chemistry 2e, упр. 20.50, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\n(a) Этанол реагирует с пропионовой кислотой:\nКраткая структурная формула:\nC2H5OH + CH3CH2CO2H → CH3CH2CO2C2H5 + H2O\nСтруктурная формула:\nCH3–CH2–OH + CH3–CH2–CO–OH → CH3–CH2–CO–O–CH2–CH3 + H–OH\n\n(b) Бензойная кислота, C6H5CO2H, добавляется к раствору гидроксида натрия:\nКраткая структурная формула:\nC6H5CO2H + NaOH → C6H5CO2Na + H2O\nСтруктурная формула:\nC6H5–CO–OH + Na–OH → C6H5–CO–O⁻ Na⁺ + H–OH\n\nИсточник: OpenStax Chemistry 2e, упр. 20.50, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex50",
     "topic": "Органическая химия",
-    "prompt": "Write two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures:",
+    "prompt": "(a) Этанол реагирует с пропионовой кислотой:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.50"
     },
-    "attribution": "Оригинал упр. 20.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

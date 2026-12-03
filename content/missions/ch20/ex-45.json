@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFatty acids are carboxylic acids that have long hydrocarbon chains attached to a carboxylate group. How does a saturated fatty acid differ from an unsaturated fatty acid? How are they similar?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.45, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЖирные кислоты — это карбоновые кислоты, у которых к группе карбоксилата присоединены длинные углеводородные цепи. Чем отличается насыщенная жирная кислота от ненасыщенной? В чём они похожи?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.45, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex45",
     "topic": "Органическая химия",
-    "prompt": "Fatty acids are carboxylic acids that have long hydrocarbon chains attached to a carboxylate group. How does a saturated fatty acid differ f",
+    "prompt": "Жирные кислоты — это карбоновые кислоты, у которых к группе карбоксилата присоединены длинные углеводородные цепи. Чем отличается насыщенная",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.45"
     },
-    "attribution": "Оригинал упр. 20.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA molecule with the formula AB3 could have one of four different shapes. Give the shape and the hybridization of the central A atom for each.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.13, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМолекула с формулой AB3 может иметь одну из четырёх различных форм. Укажите форму и гибридизацию центрального атома А для каждого случая.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.13, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex13",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "A molecule with the formula AB3 could have one of four different shapes. Give the shape and the hybridization of the central A atom for each",
+    "prompt": "Молекула с формулой AB3 может иметь одну из четырёх различных форм. Укажите форму и гибридизацию центрального атома А для каждого случая.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.13"
     },
-    "attribution": "Оригинал упр. 8.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

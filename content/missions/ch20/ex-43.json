@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why it is not possible to prepare a ketone that contains only two carbon atoms.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.43, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему невозможно получить кетон, содержащий только два атома углерода.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.43, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex43",
     "topic": "Органическая химия",
-    "prompt": "Explain why it is not possible to prepare a ketone that contains only two carbon atoms.",
+    "prompt": "Объясните, почему невозможно получить кетон, содержащий только два атома углерода.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.43"
     },
-    "attribution": "Оригинал упр. 20.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

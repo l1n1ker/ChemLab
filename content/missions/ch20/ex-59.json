@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite two complete balanced equations for the following reaction, one using condensed formulas and one using Lewis structures.\nMethyl amine is added to a solution of HCl.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.59, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите два полных уравнения сбалансированной реакции ниже: одно с использованием кратких структурных формул и другое — с использованием структурных формул Льюиса.\nМетиламин добавляют к раствору HCl.\n\nCH₃NH₂ + HCl → CH₃NH₃⁺Cl⁻\n\nH    H\n|    |\nH—C—N—H  +  H—Cl  →  [H—C—N—H]⁺ Cl⁻\n|    |                  |   |\nH    H                  H   H\n\nИсточник: OpenStax Chemistry 2e, упр. 20.59, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex59",
     "topic": "Органическая химия",
-    "prompt": "Write two complete balanced equations for the following reaction, one using condensed formulas and one using Lewis structures.",
+    "prompt": "Напишите два полных уравнения сбалансированной реакции ниже: одно с использованием кратких структурных формул и другое — с использованием ст",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.59"
     },
-    "attribution": "Оригинал упр. 20.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why unbranched alkenes can form geometric isomers while unbranched alkanes cannot. Does this explanation involve the macroscopic domain or the microscopic domain?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.5, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему ненасыщенные алифатические углеводороды (алкены) без разветвлений могут образовывать геометрические изомеры, тогда как насыщенные алифатические углеводороды (алканы) без разветвлений не могут. Включает ли это объяснение макроскопическую или микроскопическую область?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.5, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex5",
     "topic": "Органическая химия",
-    "prompt": "Explain why unbranched alkenes can form geometric isomers while unbranched alkanes cannot. Does this explanation involve the macroscopic dom",
+    "prompt": "Объясните, почему ненасыщенные алифатические углеводороды (алкены) без разветвлений могут образовывать геометрические изомеры, тогда как нас",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.5"
     },
-    "attribution": "Оригинал упр. 20.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite two complete balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures.\n(a) 1-butanol reacts with acetic acid\n(b) propionic acid is poured onto solid calcium carbonate\n\nИсточник: OpenStax Chemistry 2e, упр. 20.51, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите два полных уравнения для каждой из следующих реакций: одно с использованием кратких структурных формул, а другое — с использованием структурных формул Льюиса.\n(a) 1-бутанол реагирует с уксусной кислотой\n(b) пропионовая кислота выливается на твёрдый карбонат кальция\n\nИсточник: OpenStax Chemistry 2e, упр. 20.51, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex51",
     "topic": "Органическая химия",
-    "prompt": "Write two complete balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures.",
+    "prompt": "Напишите два полных уравнения для каждой из следующих реакций: одно с использованием кратких структурных формул, а другое — с использованием",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.51"
     },
-    "attribution": "Оригинал упр. 20.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

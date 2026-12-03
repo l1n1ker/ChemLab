@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider nitrous acid, HNO2 (HONO).\n(a) Write a Lewis structure.\n(b) What are the electron pair and molecular geometries of the internal oxygen and nitrogen atoms in the HNO2 molecule?\n(c) What is the hybridization on the internal oxygen and nitrogen atoms in HNO2?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.18, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим азотистую кислоту, HNO2 (HONO).\n(a) Напишите структурную формулу.\n(b) Каковы геометрия электронного облака и молекулярная геометрия внутренних атомов кислорода и азота в молекуле HNO2?\n(c) Какая гибридизация у внутренних атомов кислорода и азота в HNO2?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.18, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex18",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Consider nitrous acid, HNO2 (HONO).",
+    "prompt": "Рассмотрим азотистую кислоту, HNO2 (HONO).",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.18"
     },
-    "attribution": "Оригинал упр. 8.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

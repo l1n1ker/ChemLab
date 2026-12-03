@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why N22+N22+ is diamagnetic, while O24+,O24+, which has the same number of valence electrons, is paramagnetic.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.49, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему N₂²⁺ + N₂²⁺ является диамагнитным, тогда как O₂⁴⁺ + O₂⁴⁺, имеющее такое же количество валентных электронов, является парамагнитным.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.49, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex49",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Explain why N22+N22+ is diamagnetic, while O24+,O24+, which has the same number of valence electrons, is paramagnetic.",
+    "prompt": "Объясните, почему N₂²⁺ + N₂²⁺ является диамагнитным, тогда как O₂⁴⁺ + O₂⁴⁺, имеющее такое же количество валентных электронов, является парам",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.49"
     },
-    "attribution": "Оригинал упр. 8.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

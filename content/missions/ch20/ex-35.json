@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the condensed structures of all isomers with the formula C2H6O2. Label the functional group (or groups) of each isomer.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.35, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите краткие структурные формулы всех изомеров с формулой C2H6O2. Укажите функциональную группу (или группы) для каждого изомера.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.35, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex35",
     "topic": "Органическая химия",
-    "prompt": "Write the condensed structures of all isomers with the formula C2H6O2. Label the functional group (or groups) of each isomer.",
+    "prompt": "Напишите краткие структурные формулы всех изомеров с формулой C2H6O2. Укажите функциональную группу (или группы) для каждого изомера.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.35"
     },
-    "attribution": "Оригинал упр. 20.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

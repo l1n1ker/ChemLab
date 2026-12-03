@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe the molecular geometry and hybridization of the N, P, or S atoms in each of the following compounds.\n(a) H3PO4, phosphoric acid, used in cola soft drinks\n(b) NH4NO3, ammonium nitrate, a fertilizer and explosive\n(c) S2Cl2, disulfur dichloride, used in vulcanizing rubber\n(d) K4[O3POPO3], potassium pyrophosphate, an ingredient in some toothpastes\n\nИсточник: OpenStax Chemistry 2e, упр. 8.28, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпишите молекулярную геометрию и гибридизацию атомов N, P или S в каждом из следующих соединений:\n(a) H3PO4, ортофосфорная кислота, используемая в газированных напитках типа колы;\n(b) NH4NO3, нитрат аммония, удобрение и взрывчатое вещество;\n(c) S2Cl2, дисульфид ди хлора, применяемый при вулканизации резины;\n(d) K4[O3POPO3], пирофосфат калия, ингредиент некоторых зубных паст.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.28, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex28",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Describe the molecular geometry and hybridization of the N, P, or S atoms in each of the following compounds.",
+    "prompt": "Опишите молекулярную геометрию и гибридизацию атомов N, P или S в каждом из следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.28"
     },
-    "attribution": "Оригинал упр. 8.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

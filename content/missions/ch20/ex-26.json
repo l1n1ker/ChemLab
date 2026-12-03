@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures.\n(a) 2-butene reacts with chlorine.\n(b) benzene burns in air.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.26, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите два полных уравнения для каждой из следующих реакций: одно с использованием кратких структурных формул и другое — с использованием структурных формул Льюиса.\n(a) 2-бутен реагирует с хлором.\n(b) бензин горит в воздухе.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.26, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex26",
     "topic": "Органическая химия",
-    "prompt": "Write two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures.",
+    "prompt": "Напишите два полных уравнения для каждой из следующих реакций: одно с использованием кратких структурных формул и другое — с использованием ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.26"
     },
-    "attribution": "Оригинал упр. 20.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

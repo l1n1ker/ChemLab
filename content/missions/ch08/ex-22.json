@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn addition to NF3, two other fluoro derivatives of nitrogen are known: N2F4 and N2F2. What shapes do you predict for these two molecules? What is the hybridization for the nitrogen in each molecule?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.22, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПомимо NF3 известны ещё два фторпроизводных азота: N2F4 и N2F2. Какую форму вы предсказываете для этих двух молекул? Какова гибридизация азота в каждой из этих молекул?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.22, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex22",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "In addition to NF3, two other fluoro derivatives of nitrogen are known: N2F4 and N2F2. What shapes do you predict for these two molecules? W",
+    "prompt": "Помимо NF3 известны ещё два фторпроизводных азота: N2F4 и N2F2. Какую форму вы предсказываете для этих двух молекул? Какова гибридизация азо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.22"
     },
-    "attribution": "Оригинал упр. 8.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

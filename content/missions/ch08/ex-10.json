@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the shape that describes each hybrid orbital set:\n(a) sp2\n(b) sp3d\n(c) sp\n(d) sp3d2\n\nИсточник: OpenStax Chemistry 2e, упр. 8.10, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите форму, описывающую каждый набор гибридных орбиталей:\n(a) sp²\n(b) sp³d\n(c) sp\n(d) sp³d²\n\nИсточник: OpenStax Chemistry 2e, упр. 8.10, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex10",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Give the shape that describes each hybrid orbital set:",
+    "prompt": "Укажите форму, описывающую каждый набор гибридных орбиталей:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.10"
     },
-    "attribution": "Оригинал упр. 8.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

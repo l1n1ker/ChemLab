@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the period 2 homonuclear diatomic molecules are predicted to be paramagnetic?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.44, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из гомоядерных двухатомных молекул второго периода предсказываются как парамагнитные?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.44, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex44",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Which of the period 2 homonuclear diatomic molecules are predicted to be paramagnetic?",
+    "prompt": "Какие из гомоядерных двухатомных молекул второго периода предсказываются как парамагнитные?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.44"
     },
-    "attribution": "Оригинал упр. 8.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

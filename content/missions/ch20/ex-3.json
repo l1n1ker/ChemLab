@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOn a microscopic level, how does the reaction of bromine with a saturated hydrocarbon differ from its reaction with an unsaturated hydrocarbon? How are they similar?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.3, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа микроскопическом уровне реакция брома с насыщенным углеводородом отличается от его реакции с ненасыщенным углеводородом тем, что в первом случае происходит замещение атома водорода на атом брома (реакция радикального замещения), тогда как во втором — происходит присоепление атома брома к двойной или тройной связи (реакция электрофильного присоединения). Они похожи тем, что в обоих случаях исходный углеводород реагирует с элементарным бромом, образуя органическое соединение, содержащее бром.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.3, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex3",
     "topic": "Органическая химия",
-    "prompt": "On a microscopic level, how does the reaction of bromine with a saturated hydrocarbon differ from its reaction with an unsaturated hydrocarb",
+    "prompt": "На микроскопическом уровне реакция брома с насыщенным углеводородом отличается от его реакции с ненасыщенным углеводородом тем, что в первом",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.3"
     },
-    "attribution": "Оригинал упр. 20.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

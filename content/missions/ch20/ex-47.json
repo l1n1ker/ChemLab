@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.\n(a) 2-propanol\n(b) acetone\n(c) dimethyl ether\n(d) acetic acid\n(e) 3-methyl-1-hexene\n\nИсточник: OpenStax Chemistry 2e, упр. 20.47, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите краткую структурную формулу, такую как CH3CH3, и опишите молекулярную геометрию у каждого атома углерода.\n(a) 2-пропанол\n(b) ацетон\n(c) диметиловый эфир\n(d) уксусная кислота\n(e) 3-метил-1-гексен\n\nИсточник: OpenStax Chemistry 2e, упр. 20.47, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex47",
     "topic": "Органическая химия",
-    "prompt": "Write a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.",
+    "prompt": "Напишите краткую структурную формулу, такую как CH3CH3, и опишите молекулярную геометрию у каждого атома углерода.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.47"
     },
-    "attribution": "Оригинал упр. 20.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the chemical formula and Lewis structure of the following, each of which contains five carbon atoms:\n(a) an alkane\n(b) an alkene\n(c) an alkyne\n\nИсточник: OpenStax Chemistry 2e, упр. 20.1, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите химическую формулу и структурную формулу для следующих соединений, каждое из которых содержит пять атомов углерода:\n(a) алкан\n(b) алкен\n(c) алкин\n\nИсточник: OpenStax Chemistry 2e, упр. 20.1, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex1",
     "topic": "Органическая химия",
-    "prompt": "Write the chemical formula and Lewis structure of the following, each of which contains five carbon atoms:",
+    "prompt": "Напишите химическую формулу и структурную формулу для следующих соединений, каждое из которых содержит пять атомов углерода:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.1"
     },
-    "attribution": "Оригинал упр. 20.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

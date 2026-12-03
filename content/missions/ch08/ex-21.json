@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite Lewis structures for NF3 and PF5. On the basis of hybrid orbitals, explain the fact that NF3, PF3, and PF5 are stable molecules, but NF5 does not exist.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.21, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы для NF₃ и PF₅. Объясните на основе гибридизации орбиталей тот факт, что молекулы NF₃, PF₃ и PF₅ являются стабильными, в то время как NF₅ не существует.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.21, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex21",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Write Lewis structures for NF3 and PF5. On the basis of hybrid orbitals, explain the fact that NF3, PF3, and PF5 are stable molecules, but N",
+    "prompt": "Напишите структурные формулы для NF₃ и PF₅. Объясните на основе гибридизации орбиталей тот факт, что молекулы NF₃, PF₃ и PF₅ являются стабил",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.21"
     },
-    "attribution": "Оригинал упр. 8.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

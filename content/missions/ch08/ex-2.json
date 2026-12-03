@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw a curve that describes the energy of a system with H and Cl atoms at varying distances. Then, find the minimum energy of this curve two ways.\n(a) Use the bond energy found in Table 8.1 to calculate the energy for one single HCl bond (Hint: How many bonds are in a mole?)\n(b) Use the enthalpy of reaction and the bond energies for H2 and Cl2 to solve for the energy of one mole of HCl bonds.\nH\n2\n(\ng\n)\n+\nCl\n2\n(\ng\n)\n⇌\n2\nHCl\n(\ng\n)\nΔ\nH\nrxn\n°\n=\n−184.7 kJ/mol\nH\n2\n(\ng\n)\n+\nCl\n2\n(\ng\n)\n⇌\n2\nHCl\n(\ng\n)\nΔ\nH\nrxn\n°\n=\n−184.7 kJ/mol\n\nИсточник: OpenStax Chemistry 2e, упр. 8.2, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте кривую, описывающую энергию системы с атомами H и Cl при различных расстояниях. Затем найдите минимальную энергию этой кривой двумя способами:\n(a) Используйте энергию связи, найденную в таблице 8.1, для расчета энергии одной одиночной связи HCl (Подсказка: сколько связей содержится в моле?).\n(b) Используйте энтальпию реакции и энергии связей для H2 и Cl2, чтобы найти энергию одного моля связей HCl.\nH2(г) + Cl2(г) ⇌ 2HCl(г) ΔH°rxn = −184,7 кДж/моль\n\nИсточник: OpenStax Chemistry 2e, упр. 8.2, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex2",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Draw a curve that describes the energy of a system with H and Cl atoms at varying distances. Then, find the minimum energy of this curve two",
+    "prompt": "Нарисуйте кривую, описывающую энергию системы с атомами H и Cl при различных расстояниях. Затем найдите минимальную энергию этой кривой двум",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.2"
     },
-    "attribution": "Оригинал упр. 8.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

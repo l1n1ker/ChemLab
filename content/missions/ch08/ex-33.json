@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow are the following similar, and how do they differ?\n(a) σ molecular orbitals and π molecular orbitals\n(b) ψ for an atomic orbital and ψ for a molecular orbital\n(c) bonding orbitals and antibonding orbitals\n\nИсточник: OpenStax Chemistry 2e, упр. 8.33, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКаким образом следующие пары объектов подобны и в чём они различаются?\n(a) молекулярные орбитали σ и π;\n(b) волновая функция ψ для атомной орбитали и волновая функция ψ для молекулярной орбитали;\n(c) связывающие и разрыхляющие орбитали.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.33, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex33",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "How are the following similar, and how do they differ?",
+    "prompt": "Каким образом следующие пары объектов подобны и в чём они различаются?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.33"
     },
-    "attribution": "Оригинал упр. 8.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

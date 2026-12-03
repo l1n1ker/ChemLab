@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the bond order for an ion with this configuration:\n(\nσ\n2\ns\n)\n2\n(\nσ\n2\ns\n*\n)\n2\n(\nσ\n2\np\nx\n)\n2\n(\nπ\n2\np\ny\n,\nπ\n2\np\nz\n)\n4\n(\nπ\n2\np\ny\n*\n,\nπ\n2\np\nz\n*\n)\n3\n(\nσ\n2\ns\n)\n2\n(\nσ\n2\ns\n*\n)\n2\n(\nσ\n2\np\nx\n)\n2\n(\nπ\n2\np\ny\n,\nπ\n2\np\nz\n)\n4\n(\nπ\n2\np\ny\n*\n,\nπ\n2\np\nz\n*\n)\n3\n\nИсточник: OpenStax Chemistry 2e, упр. 8.38, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассчитайте порядок связи для иона со следующей конфигурацией:\n(σ2s)²(σ*2s)²(σ2px)²(π2py, π2pz)⁴(π*2py*, π*2pz*)³\n\nИсточник: OpenStax Chemistry 2e, упр. 8.38, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex38",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Calculate the bond order for an ion with this configuration:",
+    "prompt": "Рассчитайте порядок связи для иона со следующей конфигурацией:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.38"
     },
-    "attribution": "Оригинал упр. 8.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

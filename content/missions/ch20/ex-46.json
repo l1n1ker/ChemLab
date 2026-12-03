@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.\n(a) propene\n(b) 1-butanol\n(c) ethyl propyl ether\n(d) cis-4-bromo-2-heptene\n(e) 2,2,3-trimethylhexane\n(f) formaldehyde\n\nИсточник: OpenStax Chemistry 2e, упр. 20.46, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите краткую структурную формулу (например, CH3CH3) и опишите молекулярную геометрию у каждого атома углерода.\n(a) пропен\n(b) 1-бутанол\n(c) этилпропиловый эфир\n(d) цис-4-бромо-2-гептен\n(e) 2,2,3-триметилгексан\n(f) формальдегид\n\nИсточник: OpenStax Chemistry 2e, упр. 20.46, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex46",
     "topic": "Органическая химия",
-    "prompt": "Write a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.",
+    "prompt": "Напишите краткую структурную формулу (например, CH3CH3) и опишите молекулярную геометрию у каждого атома углерода.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.46"
     },
-    "attribution": "Оригинал упр. 20.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

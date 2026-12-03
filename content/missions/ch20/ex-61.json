@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify any carbon atoms that change hybridization and the change in hybridization during the reactions in Exercise 20.26.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.61, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите любые атомы углерода, изменяющие гибридизацию, и характер этого изменения в ходе реакций из упражнения 20.26.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.61, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex61",
     "topic": "Органическая химия",
-    "prompt": "Identify any carbon atoms that change hybridization and the change in hybridization during the reactions in Exercise 20.26.",
+    "prompt": "Определите любые атомы углерода, изменяющие гибридизацию, и характер этого изменения в ходе реакций из упражнения 20.26.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.61"
     },
-    "attribution": "Оригинал упр. 20.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

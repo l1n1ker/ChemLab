@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite Lewis structures and IUPAC names for the alkyne isomers of C4H6.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.18, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы и названия по номенклатуре ИЮПАК для изомеров алкинов состава C4H6.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.18, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex18",
     "topic": "Органическая химия",
-    "prompt": "Write Lewis structures and IUPAC names for the alkyne isomers of C4H6.",
+    "prompt": "Напишите структурные формулы и названия по номенклатуре ИЮПАК для изомеров алкинов состава C4H6.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.18"
     },
-    "attribution": "Оригинал упр. 20.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

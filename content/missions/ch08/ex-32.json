@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSketch the distribution of electron density in the bonding and antibonding molecular orbitals formed from two s orbitals and from two p orbitals.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.32, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте распределение электронной плотности в связывающих и разрыхляющих молекулярных орбитах, образованных из двух s-орбиталей и из двух p-орбиталей.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.32, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex32",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Sketch the distribution of electron density in the bonding and antibonding molecular orbitals formed from two s orbitals and from two p orbi",
+    "prompt": "Нарисуйте распределение электронной плотности в связывающих и разрыхляющих молекулярных орбитах, образованных из двух s-орбиталей и из двух ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.32"
     },
-    "attribution": "Оригинал упр. 8.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

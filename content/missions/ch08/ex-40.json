@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the valence electron molecular orbital configurations for the following, and state whether they will be stable or unstable ions.\n(a) Na22+Na22+\n(b) Mg22+Mg22+\n(c) Al22+Al22+\n(d) Si22+Si22+\n(e) P22+P22+\n(f) S22+S22+\n(g) F22+F22+\n(h) Ar22+Ar22+\n\nИсточник: OpenStax Chemistry 2e, упр. 8.40, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите молекулярно-орбитальную конфигурацию валентных электронов для следующих частиц и укажите, будут ли они стабильными или нестабильными ионами:\n(a) Na₂²⁺\n(b) Mg₂²⁺\n(c) Al₂²⁺\n(d) Si₂²⁺\n(e) P₂²⁺\n(f) S₂²⁺\n(g) F₂²⁺\n(h) Ar₂²⁺\n\nИсточник: OpenStax Chemistry 2e, упр. 8.40, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex40",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Predict the valence electron molecular orbital configurations for the following, and state whether they will be stable or unstable ions.",
+    "prompt": "Предскажите молекулярно-орбитальную конфигурацию валентных электронов для следующих частиц и укажите, будут ли они стабильными или нестабиль",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.40"
     },
-    "attribution": "Оригинал упр. 8.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

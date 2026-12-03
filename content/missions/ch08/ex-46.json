@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTrue or false: Boron contains 2s22p1 valence electrons, so only one p orbital is needed to form molecular orbitals.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.46, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВерно или неверно: бор содержит валентные электроны конфигурации 2s²2p¹, поэтому для образования молекулярных орбиталей требуется только один p-орбиталь.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.46, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex46",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "True or false: Boron contains 2s22p1 valence electrons, so only one p orbital is needed to form molecular orbitals.",
+    "prompt": "Верно или неверно: бор содержит валентные электроны конфигурации 2s²2p¹, поэтому для образования молекулярных орбиталей требуется только оди",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.46"
     },
-    "attribution": "Оригинал упр. 8.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

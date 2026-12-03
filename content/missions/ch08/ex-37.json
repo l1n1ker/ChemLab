@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy are bonding molecular orbitals lower in energy than the parent atomic orbitals?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.37, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему молекулярные орбитали связывания имеют более низкую энергию, чем исходные атомные орбитали?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.37, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex37",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Why are bonding molecular orbitals lower in energy than the parent atomic orbitals?",
+    "prompt": "Почему молекулярные орбитали связывания имеют более низкую энергию, чем исходные атомные орбитали?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.37"
     },
-    "attribution": "Оригинал упр. 8.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

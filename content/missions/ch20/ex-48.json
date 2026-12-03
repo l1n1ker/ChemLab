@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe foul odor of rancid butter is caused by butyric acid, CH3CH2CH2CO2H.\n(a) Draw the Lewis structure and determine the oxidation number and hybridization for each carbon atom in the molecule.\n(b) The esters formed from butyric acid are pleasant-smelling compounds found in fruits and used in perfumes. Draw the Lewis structure for the ester formed from the reaction of butyric acid with 2-propanol.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.48, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПлохой запах прогорклого масла вызван масляной кислотой, CH3CH2CH2CO2H.\n(a) Нарисуйте структурную формулу и определите степень окисления и тип гибридизации для каждого атома углерода в молекуле.\n(b) Эфиры, образующиеся из масляной кислоты, представляют собой вещества с приятным запахом, содержащиеся в фруктах и используемые в парфюмерии. Нарисуйте структурную формулу эфира, образующегося в результате реакции между масляной кислотой и 2-пропанолом.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.48, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex48",
     "topic": "Органическая химия",
-    "prompt": "The foul odor of rancid butter is caused by butyric acid, CH3CH2CH2CO2H.",
+    "prompt": "Плохой запах прогорклого масла вызван масляной кислотой, CH3CH2CH2CO2H.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.48"
     },
-    "attribution": "Оригинал упр. 20.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

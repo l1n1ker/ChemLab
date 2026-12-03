@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the molecular structure about the nitrogen atom in trimethyl amine and in the trimethyl ammonium ion, (CH3)3NH+? What is the hybridization of the nitrogen atom in trimethyl amine and in the trimethyl ammonium ion?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.55, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова молекулярная структура атома азота в триметиламине и в ионе триметиламмония, (CH3)3NH+? Какова гибридизация атома азота в триметиламине и в ионе триметиламмония?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.55, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex55",
     "topic": "Органическая химия",
-    "prompt": "What is the molecular structure about the nitrogen atom in trimethyl amine and in the trimethyl ammonium ion, (CH3)3NH+? What is the hybridi",
+    "prompt": "Какова молекулярная структура атома азота в триметиламине и в ионе триметиламмония, (CH3)3NH+? Какова гибридизация атома азота в триметилами",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.55"
     },
-    "attribution": "Оригинал упр. 20.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

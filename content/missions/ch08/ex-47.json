@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat charge would be needed on F2 to generate an ion with a bond order of 2?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.47, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой заряд необходим для иона F₂, чтобы получить порядок связи, равный 2?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.47, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex47",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "What charge would be needed on F2 to generate an ion with a bond order of 2?",
+    "prompt": "Какой заряд необходим для иона F₂, чтобы получить порядок связи, равный 2?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.47"
     },
-    "attribution": "Оригинал упр. 8.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

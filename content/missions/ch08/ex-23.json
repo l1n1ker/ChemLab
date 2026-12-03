@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe bond energy of a C–C single bond averages 347 kJ mol−1; that of a C≡CC≡C triple bond averages 839 kJ mol−1. Explain why the triple bond is not three times as strong as a single bond.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.23, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭнергия связи одинарной связи C–C в среднем составляет 347 кДж·моль⁻¹, а энергии связи тройной связи C≡C — 839 кДж·моль⁻¹. Объясните, почему тройная связь не является в три раза прочнее одинарной.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.23, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex23",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "The bond energy of a C–C single bond averages 347 kJ mol−1; that of a C≡CC≡C triple bond averages 839 kJ mol−1. Explain why the triple bond ",
+    "prompt": "Энергия связи одинарной связи C–C в среднем составляет 347 кДж·моль⁻¹, а энергии связи тройной связи C≡C — 839 кДж·моль⁻¹. Объясните, почему",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.23"
     },
-    "attribution": "Оригинал упр. 8.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

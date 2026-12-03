@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nName and write the structures of all isomers of the propyl and butyl alkyl groups.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.20, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНазовите и запишите структуры всех изомеров пропильных и бутильных алкильных групп.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.20, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex20",
     "topic": "Органическая химия",
-    "prompt": "Name and write the structures of all isomers of the propyl and butyl alkyl groups.",
+    "prompt": "Назовите и запишите структуры всех изомеров пропильных и бутильных алкильных групп.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.20"
     },
-    "attribution": "Оригинал упр. 20.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

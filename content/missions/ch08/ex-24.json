@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the carbonate ion, CO32−,CO32−, draw all of the resonance structures. Identify which orbitals overlap to create each bond.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.24, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля иона карбоната, CO₃²⁻, нарисуйте все резонансные структуры. Укажите, какие орбитали перекрываются для образования каждой связи.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.24, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex24",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "For the carbonate ion, CO32−,CO32−, draw all of the resonance structures. Identify which orbitals overlap to create each bond.",
+    "prompt": "Для иона карбоната, CO₃²⁻, нарисуйте все резонансные структуры. Укажите, какие орбитали перекрываются для образования каждой связи.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.24"
     },
-    "attribution": "Оригинал упр. 8.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

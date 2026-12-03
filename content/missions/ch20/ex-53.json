@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAlcohols A, B, and C all have the composition C4H10O. Molecules of alcohol A contain a branched carbon chain and can be oxidized to an aldehyde; molecules of alcohol B contain a linear carbon chain and can be oxidized to a ketone; and molecules of alcohol C can be oxidized to neither an aldehyde nor a ketone. Write the Lewis structures of these molecules.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.53, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАлканы A, B и C имеют состав C4H10O. Молекулы спирта A содержат разветвлённую углеродную цепь и могут окисляться до альдегида; молекулы спирта B содержат линейную углеродную цепь и могут окисляться до кетона; а молекулы спирта C не могут окисляться ни до альдегида, ни до кетона. Напишите структурные формулы этих молекул.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.53, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex53",
     "topic": "Органическая химия",
-    "prompt": "Alcohols A, B, and C all have the composition C4H10O. Molecules of alcohol A contain a branched carbon chain and can be oxidized to an aldeh",
+    "prompt": "Алканы A, B и C имеют состав C4H10O. Молекулы спирта A содержат разветвлённую углеродную цепь и могут окисляться до альдегида; молекулы спир",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.53"
     },
-    "attribution": "Оригинал упр. 20.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw Lewis structures for pyridine and its conjugate acid, the pyridinium ion, C5H5NH+. What are the hybridizations, electron domain geometries, and molecular geometries about the nitrogen atoms in pyridine and in the pyridinium ion?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.57, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте структурные формулы пиридина и его сопряженной кислоты — иона пиридиния, C5H5NH+. Каковы гибридизация, геометрия электронных доменов и молекулярная геометрия вокруг атомов азота в пиридине и в ионе пиридиния?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.57, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex57",
     "topic": "Органическая химия",
-    "prompt": "Draw Lewis structures for pyridine and its conjugate acid, the pyridinium ion, C5H5NH+. What are the hybridizations, electron domain geometr",
+    "prompt": "Нарисуйте структурные формулы пиридина и его сопряженной кислоты — иона пиридиния, C5H5NH+. Каковы гибридизация, геометрия электронных домен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.57"
     },
-    "attribution": "Оригинал упр. 20.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

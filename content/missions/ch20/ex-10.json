@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the chemical formula, condensed formula, and Lewis structure for each of the following hydrocarbons:\n(a) heptane\n(b) 3-methylhexane\n(c) trans-3-heptene\n(d) 4-methyl-1-hexene\n(e) 2-heptyne\n(f) 3,4-dimethyl-1-pentyne\n\nИсточник: OpenStax Chemistry 2e, упр. 20.10, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите химическую формулу, краткую структурную формулу и структурную формулу для каждого из следующих углеводородов:\n(a) гептан\n(b) 3-метилгексан\n(c) транс-3-гептен\n(d) 4-метил-1-гексен\n(e) 2-гептин\n(f) 3,4-диметил-1-пентин\n\nИсточник: OpenStax Chemistry 2e, упр. 20.10, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex10",
     "topic": "Органическая химия",
-    "prompt": "Write the chemical formula, condensed formula, and Lewis structure for each of the following hydrocarbons:",
+    "prompt": "Напишите химическую формулу, краткую структурную формулу и структурную формулу для каждого из следующих углеводородов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.10"
     },
-    "attribution": "Оригинал упр. 20.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBenzene is one of the compounds used as an octane enhancer in unleaded gasoline. It is manufactured by the catalytic conversion of acetylene to benzene:\n3C2H2⟶C6H63C2H2⟶C6H6\nDraw Lewis structures for these compounds, with resonance structures as appropriate, and determine the hybridization of the carbon atoms in each.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.23, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБензол является одним из соединений, используемых в качестве улучшителя октанового числа в бензине без свинца. Он производится каталитическим превращением ацетилена в бензол:\n3C2H2 ⟶ C6H6\nНарисуйте структурные формулы этих соединений, включая резонансные структуры при необходимости, и определите гибридизацию атомов углерода в каждом из них.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.23, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex23",
     "topic": "Органическая химия",
-    "prompt": "Benzene is one of the compounds used as an octane enhancer in unleaded gasoline. It is manufactured by the catalytic conversion of acetylene",
+    "prompt": "Бензол является одним из соединений, используемых в качестве улучшителя октанового числа в бензине без свинца. Он производится каталитически",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.23"
     },
-    "attribution": "Оригинал упр. 20.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

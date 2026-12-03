@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the bond order of each member of the following groups, and determine which member of each group is predicted by the molecular orbital model to have the strongest bond.\n(a) H2, H2+,H2+, H2−H2−\n(b) O2, O22+,O22+, O22−O22−\n(c) Li2, Be2+,Be2+, Be2\n(d) F2, F2+,F2+, F2−F2−\n(e) N2, N2+,N2+, N2−N2−\n\nИсточник: OpenStax Chemistry 2e, упр. 8.41, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите порядок связи для каждого члена следующих групп и укажите, какой член каждой группы, согласно молекулярно-орбитальной модели, должен иметь наиболее прочную связь.\n(a) H2, H2+, H2−\n(b) O2, O22+, O22−\n(c) Li2, Be2+, Be2\n(d) F2, F2+, F2−\n(e) N2, N2+, N2−\n\nИсточник: OpenStax Chemistry 2e, упр. 8.41, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex41",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Determine the bond order of each member of the following groups, and determine which member of each group is predicted by the molecular orbi",
+    "prompt": "Определите порядок связи для каждого члена следующих групп и укажите, какой член каждой группы, согласно молекулярно-орбитальной модели, дол",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.41"
     },
-    "attribution": "Оригинал упр. 8.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

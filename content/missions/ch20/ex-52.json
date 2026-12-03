@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nYields in organic reactions are sometimes low. What is the percent yield of a process that produces 13.0 g of ethyl acetate from 10.0 g of CH3CO2H?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.52, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыход продуктов в органических реакциях иногда бывает низким. Каков процентный выход процесса, при котором из 10,0 г уксусной кислоты (CH3CO2H) получается 13,0 г этилацетата?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.52, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex52",
     "topic": "Органическая химия",
-    "prompt": "Yields in organic reactions are sometimes low. What is the percent yield of a process that produces 13.0 g of ethyl acetate from 10.0 g of C",
+    "prompt": "Выход продуктов в органических реакциях иногда бывает низким. Каков процентный выход процесса, при котором из 10,0 г уксусной кислоты (CH3CO",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.52"
     },
-    "attribution": "Оригинал упр. 20.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

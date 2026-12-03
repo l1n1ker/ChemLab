@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite structures for the three isomers of the aromatic hydrocarbon xylene, C6H4(CH3)2.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.16, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы для трёх изомеров ароматического углеводорода ксилола, C6H4(CH3)2.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.16, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex16",
     "topic": "Органическая химия",
-    "prompt": "Write structures for the three isomers of the aromatic hydrocarbon xylene, C6H4(CH3)2.",
+    "prompt": "Напишите структурные формулы для трёх изомеров ароматического углеводорода ксилола, C6H4(CH3)2.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.16"
     },
-    "attribution": "Оригинал упр. 20.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

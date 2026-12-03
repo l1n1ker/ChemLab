@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat mass of 2-bromopropane could be prepared from 25.5 g of propene? Assume a 100% yield of product.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.27, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакая масса 2-бромпропана может быть получена из 25,5 г пропена? Предположим, что выход продукта составляет 100%.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.27, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex27",
     "topic": "Органическая химия",
-    "prompt": "What mass of 2-bromopropane could be prepared from 25.5 g of propene? Assume a 100% yield of product.",
+    "prompt": "Какая масса 2-бромпропана может быть получена из 25,5 г пропена? Предположим, что выход продукта составляет 100%.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.27"
     },
-    "attribution": "Оригинал упр. 20.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the first ionization energy for an N2 molecule, what molecular orbital is the electron removed from?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.42, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля первой энергии ионизации молекулы N₂, с какой молекулярной орбитали удаляется электрон?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.42, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex42",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "For the first ionization energy for an N2 molecule, what molecular orbital is the electron removed from?",
+    "prompt": "Для первой энергии ионизации молекулы N₂, с какой молекулярной орбитали удаляется электрон?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.42"
     },
-    "attribution": "Оригинал упр. 8.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

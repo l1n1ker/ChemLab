@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCompare the atomic and molecular orbital diagrams to identify the member of each of the following pairs that has the highest first ionization energy (the most tightly bound electron) in the gas phase:\n(a) H and H2\n(b) N and N2\n(c) O and O2\n(d) C and C2\n(e) B and B2\n\nИсточник: OpenStax Chemistry 2e, упр. 8.43, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСравните диаграммы атомных и молекулярных орбиталей, чтобы определить элемент каждой из следующих пар с наибольшей первой энергией ионизации (наиболее сильно связанной электроном) в газовой фазе:\n(a) H и H2\n(b) N и N2\n(c) O и O2\n(d) C и C2\n(e) B и B2\n\nИсточник: OpenStax Chemistry 2e, упр. 8.43, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch8-ex43",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Compare the atomic and molecular orbital diagrams to identify the member of each of the following pairs that has the highest first ionizatio",
+    "prompt": "Сравните диаграммы атомных и молекулярных орбиталей, чтобы определить элемент каждой из следующих пар с наибольшей первой энергией ионизации",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.43"
     },
-    "attribution": "Оригинал упр. 8.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

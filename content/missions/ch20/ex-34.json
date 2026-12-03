@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the condensed structures of both isomers with the formula C2H6O. Label the functional group of each isomer.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.34, CC BY 4.0",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите краткие структурные формулы обоих изомеров с формулой C2H6O. Укажите функциональную группу каждого изомера.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.34, CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch20-ex34",
     "topic": "Органическая химия",
-    "prompt": "Write the condensed structures of both isomers with the formula C2H6O. Label the functional group of each isomer.",
+    "prompt": "Напишите краткие структурные формулы обоих изомеров с формулой C2H6O. Укажите функциональную группу каждого изомера.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.34"
     },
-    "attribution": "Оригинал упр. 20.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }
