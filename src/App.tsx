@@ -4,7 +4,7 @@
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { deriveMolecules, LabStore } from './domain/labStore';
-import { MissionEngine, type MissionPack } from './domain/missions';
+import { MissionEngine, type MissionTree } from './domain/missions';
 import { parseWorkspace } from './domain/workspaceFile';
 import { ResultModal } from './graph/ResultModal';
 import { MissionPanel } from './graph/MissionPanel';
@@ -16,10 +16,18 @@ import { getLayout } from './workspace/layouts';
 import { placeCart } from './domain/placement';
 import { ShopModal, type CartEntry } from './workspace/ShopModal';
 import { WorkspaceCanvas } from './workspace/WorkspaceCanvas';
-import waterPackJson from '../content/missions/water.json';
 
-/** FR-36: встроенные миссия-пакеты (content-as-code, TR-6). */
-const MISSION_PACKS: MissionPack[] = [waterPackJson as MissionPack];
+/**
+ * FR-36 (v0.35): задания — файлы рабочего пространства в content/missions/
+ * (content-as-code, TR-6), попадают в бандл статикой; бэкенд не нужен (NFR-3).
+ */
+const missionFiles = import.meta.glob('../content/missions/**/*.json', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+const MISSION_TREE: MissionTree = JSON.parse(missionFiles['../content/missions/index.json']);
 
 export function App() {
   const [store] = useState(() => new LabStore());
@@ -83,6 +91,17 @@ export function App() {
         store.addSubstance(entry.id, positions[i]);
       }
     });
+  }
+
+  // FR-36 (v0.35): старт задания — стол загружается из файла рабочего
+  // пространства, движок запускается на встроенном дескрипторе `mission`.
+  function handleStartTask(file: string) {
+    const raw = missionFiles[`../content/missions/${file}`];
+    if (!raw) return;
+    const parsed = parseWorkspace(raw);
+    if (!parsed.ok || !parsed.file.mission) return;
+    store.importState(raw);
+    missionEngine.startTask(parsed.file.mission);
   }
 
   return (
@@ -172,7 +191,12 @@ export function App() {
       />
 
       {missionOpen && (
-        <MissionPanel packs={MISSION_PACKS} engine={missionEngine} state={missionState} />
+        <MissionPanel
+          tree={MISSION_TREE}
+          engine={missionEngine}
+          state={missionState}
+          onStartTask={handleStartTask}
+        />
       )}
 
       {/* FR-33: карточка элемента из магазина (иконка ℹ) */}

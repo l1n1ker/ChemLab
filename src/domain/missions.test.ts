@@ -3,22 +3,29 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /**
- * FR-36: движок заданий — критерии приёмки предиката «рассчитай» (v0.34),
- * лицензионный контракт дескриптора (v0.32).
+ * FR-36: движок заданий — критерии приёмки предиката «рассчитай»,
+ * лицензионный контракт дескриптора (v0.32), задание = файл рабочего
+ * пространства с дескриптором `mission` (v0.35).
  */
 
 import { describe, expect, it } from 'vitest';
 import { LabStore } from './labStore';
-import { matchesCalculate, MissionEngine, type MissionPack } from './missions';
-import waterPackJson from '../../content/missions/water.json';
+import {
+  matchesCalculate,
+  MissionEngine,
+  type MissionTree,
+  type TaskDescriptor,
+} from './missions';
+import { parseWorkspace } from './workspaceFile';
+import indexJson from '../../content/missions/index.json';
+import waterTaskRaw from '../../content/missions/water/01-moles-36g.json?raw';
 
-const waterPack = waterPackJson as MissionPack;
+const tree = indexJson as MissionTree;
 
-function packWithTwoTasks(): MissionPack {
-  return {
-    ...waterPack,
-    tasks: [waterPack.tasks[0], { ...waterPack.tasks[0], id: 'second' }],
-  };
+function waterTask(): TaskDescriptor {
+  const parsed = parseWorkspace(waterTaskRaw);
+  if (!parsed.ok || !parsed.file.mission) throw new Error('Файл задания не разобран');
+  return parsed.file.mission;
 }
 
 /** Эмуляция пересчёта конвертера: масса m г воды. */
@@ -36,38 +43,37 @@ function reportWaterMass(store: LabStore, grams: number): void {
 }
 
 describe('FR-36: предикат «рассчитай»', () => {
-  it('задача не выполнена до пересчёта конвертера', () => {
+  it('задание не выполнено до пересчёта конвертера', () => {
     const engine = new MissionEngine(new LabStore());
-    engine.startPack(waterPack);
-    expect(engine.getSnapshot().done).toHaveLength(0);
-    expect(engine.getSnapshot().finished).toBe(false);
+    engine.startTask(waterTask());
+    expect(engine.getSnapshot().done).toBe(false);
   });
 
-  it('Given вода и масса 36 г, When пересчёт в конвертере, Then задача засчитана (2 моль)', () => {
+  it('Given вода и масса 36 г, When пересчёт в конвертере, Then задание засчитано (2 моль)', () => {
     const store = new LabStore();
     const engine = new MissionEngine(store);
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
 
     reportWaterMass(store, 36);
 
-    expect(engine.getSnapshot().done).toEqual(['water-moles-36g']);
-    expect(engine.getSnapshot().finished).toBe(true);
+    expect(engine.getSnapshot().done).toBe(true);
+    expect(engine.getSnapshot().completedIds).toEqual(['water-moles-36g']);
   });
 
-  it('When введена другая масса (18 г → 1 моль), Then задача не засчитана', () => {
+  it('When введена другая масса (18 г → 1 моль), Then задание не засчитано', () => {
     const store = new LabStore();
     const engine = new MissionEngine(store);
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
 
     reportWaterMass(store, 18);
 
-    expect(engine.getSnapshot().done).toHaveLength(0);
+    expect(engine.getSnapshot().done).toBe(false);
   });
 
-  it('When пересчитано другое вещество, Then задача не засчитана', () => {
+  it('When пересчитано другое вещество, Then задание не засчитано', () => {
     const store = new LabStore();
     const engine = new MissionEngine(store);
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
 
     store.reportCalculation({
       substanceId: 'co2',
@@ -75,13 +81,13 @@ describe('FR-36: предикат «рассчитай»', () => {
       values: { mass: 36, moles: 36 / 44.01, molecules: 0, volume: 0 },
     });
 
-    expect(engine.getSnapshot().done).toHaveLength(0);
+    expect(engine.getSnapshot().done).toBe(false);
   });
 
   it('When ученик вводит ответ в поле «моль» напрямую, Then не засчитано (нужен ввод данного)', () => {
     const store = new LabStore();
     const engine = new MissionEngine(store);
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
 
     store.reportCalculation({
       substanceId: 'h2o',
@@ -89,40 +95,24 @@ describe('FR-36: предикат «рассчитай»', () => {
       values: { mass: 36, moles: 2, molecules: 0, volume: 0 },
     });
 
-    expect(engine.getSnapshot().done).toHaveLength(0);
+    expect(engine.getSnapshot().done).toBe(false);
   });
 
   it('допуски: 35,7 г воды — в пределах inputTolerance, результат 1,98 моль — в пределах resultTolerance', () => {
     const store = new LabStore();
     const engine = new MissionEngine(store);
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
 
     reportWaterMass(store, 35.7);
 
-    expect(engine.getSnapshot().done).toEqual(['water-moles-36g']);
-  });
-
-  it('после выполнения первой задачи движок переходит к следующей, подсказки сбрасываются', () => {
-    const store = new LabStore();
-    const engine = new MissionEngine(store);
-    engine.startPack(packWithTwoTasks());
-    engine.useHint();
-
-    reportWaterMass(store, 36);
-
-    const state = engine.getSnapshot();
-    expect(state.done).toEqual(['water-moles-36g']);
-    expect(state.finished).toBe(false);
-    expect(state.taskIndex).toBe(1);
-    expect(state.hintsShown).toBe(0);
-    expect(engine.currentTask()?.id).toBe('second');
+    expect(engine.getSnapshot().done).toBe(true);
   });
 });
 
-describe('FR-36: подсказки и управление пакетом', () => {
+describe('FR-36: подсказки и управление заданием', () => {
   it('подсказки открываются по одной и не выходят за пределы списка', () => {
     const engine = new MissionEngine(new LabStore());
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
 
     engine.useHint();
     engine.useHint();
@@ -132,42 +122,60 @@ describe('FR-36: подсказки и управление пакетом', () 
     expect(engine.getSnapshot().hintsShown).toBe(3);
   });
 
-  it('stop() отписывается от событий: дальнейшие пересчёты не засчитываются', () => {
+  it('stop() отписывается от событий; выполненные за сессию сохраняются', () => {
     const store = new LabStore();
     const engine = new MissionEngine(store);
-    engine.startPack(waterPack);
+    engine.startTask(waterTask());
+    reportWaterMass(store, 36);
     engine.stop();
 
     reportWaterMass(store, 36);
 
-    expect(engine.getSnapshot().pack).toBeNull();
-    expect(engine.getSnapshot().done).toHaveLength(0);
+    expect(engine.getSnapshot().task).toBeNull();
+    expect(engine.getSnapshot().completedIds).toEqual(['water-moles-36g']);
   });
 });
 
-describe('FR-36 (v0.32): лицензионный контракт контента', () => {
-  it('заимствованная задача несёт source, license CC BY 4.0 и атрибуцию с пометкой перевода', () => {
-    for (const task of waterPack.tasks) {
-      expect(task.license).toBe('CC BY 4.0');
-      expect(task.source?.name).toContain('OpenStax');
-      expect(task.source?.url).toMatch(/^https:\/\/openstax\.org\//);
-      expect(task.attribution).toContain('Адаптированный перевод');
-    }
+describe('FR-36 (v0.35): задание = файл рабочего пространства', () => {
+  it('индекс дерева ссылается на существующую тему и файл задания', () => {
+    expect(tree.topics.length).toBeGreaterThan(0);
+    const task = tree.topics[0].tasks[0];
+    expect(task.id).toBe('water-moles-36g');
+    expect(task.file).toBe('water/01-moles-36g.json');
   });
 
-  it('цель-предикат задачи про воду соответствует спеке пакета (36 г → 2 моль)', () => {
-    const target = waterPack.tasks[0].target;
+  it('файл задания — валидное рабочее пространство с водой на столе и дескриптором mission', () => {
+    const parsed = parseWorkspace(waterTaskRaw);
+    expect(parsed.ok).toBe(true);
+    if (!parsed.ok) return;
+    // На столе — молекула воды (3 атома, 2 связи).
+    expect(Object.keys(parsed.file.atoms)).toHaveLength(3);
+    expect(Object.keys(parsed.file.bonds)).toHaveLength(2);
+    expect(parsed.file.mission?.id).toBe('water-moles-36g');
+  });
+
+  it('заимствованная задача несёт source, license CC BY 4.0 и атрибуцию с пометкой перевода (v0.32)', () => {
+    const task = waterTask();
+    expect(task.license).toBe('CC BY 4.0');
+    expect(task.source?.name).toContain('OpenStax');
+    expect(task.source?.url).toMatch(/^https:\/\/openstax\.org\//);
+    expect(task.attribution).toContain('Адаптированный перевод');
+  });
+
+  it('цель-предикат задачи про воду самосогласован (36 г → 2 моль)', () => {
+    const target = waterTask().target;
     expect(target.substanceId).toBe('h2o');
     expect(target.inputField).toBe('mass');
     expect(target.inputValue).toBe(36);
     expect(target.resultField).toBe('moles');
     expect(target.resultValue).toBe(2);
-    // Молярная масса воды в каталоге даёт ровно 2 моль для 36 г — предикат самосогласован.
-    expect(matchesCalculate(target, {
-      type: 'calculation',
-      substanceId: 'h2o',
-      editedField: 'mass',
-      values: { mass: 36, moles: 36 / 18.015, molecules: 0, volume: 0 },
-    })).toBe(true);
+    expect(
+      matchesCalculate(target, {
+        type: 'calculation',
+        substanceId: 'h2o',
+        editedField: 'mass',
+        values: { mass: 36, moles: 36 / 18.015, molecules: 0, volume: 0 },
+      }),
+    ).toBe(true);
   });
 });

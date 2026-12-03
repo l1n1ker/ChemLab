@@ -3,9 +3,11 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 /**
- * FR-36: движок заданий и миссия-пакеты (первичный пользователь — самоучка).
- * Дескрипторы декларативны (content/missions/, TR-6); движок проверяет
- * цель-предикат по событиям Domain Core и не вводит новых доменных механик.
+ * FR-36: движок заданий (первичный пользователь — самоучка).
+ * Задание = файл рабочего пространства с встроенным дескриптором `mission`
+ * (v0.35, content/missions/, TR-6); дерево заданий по тематикам — индексный
+ * файл content/missions/index.json. Движок проверяет цель-предикат по
+ * событиям Domain Core и не вводит новых доменных механик.
  * Лицензионные поля (v0.32): source/license/attribution обязательны
  * для заимствованных задач.
  */
@@ -47,27 +49,36 @@ export interface TaskDescriptor {
   attribution?: string;
 }
 
-export interface MissionPack {
+/** Дерево заданий по тематикам (v0.35): content/missions/index.json. */
+export interface MissionTreeTask {
   id: string;
   title: string;
-  description: string;
-  topic: string;
-  tasks: TaskDescriptor[];
+  /** Путь к файлу задания относительно content/missions/. */
+  file: string;
+}
+
+export interface MissionTreeTopic {
+  id: string;
+  title: string;
+  tasks: MissionTreeTask[];
+}
+
+export interface MissionTree {
+  topics: MissionTreeTopic[];
 }
 
 export interface MissionState {
-  pack: MissionPack | null;
-  /** Индекс текущей задачи в пакете. */
-  taskIndex: number;
-  /** Id выполненных задач. */
-  done: string[];
-  /** Сколько подсказок текущей задачи уже открыто. */
+  /** Активное задание (null — не запущено). */
+  task: TaskDescriptor | null;
+  /** Активное задание выполнено. */
+  done: boolean;
+  /** Сколько подсказок активного задания открыто. */
   hintsShown: number;
-  /** Все задачи пакета выполнены. */
-  finished: boolean;
+  /** Id заданий, выполненных за сессию (отметки в дереве). */
+  completedIds: string[];
 }
 
-const IDLE: MissionState = { pack: null, taskIndex: 0, done: [], hintsShown: 0, finished: false };
+const IDLE: MissionState = { task: null, done: false, hintsShown: 0, completedIds: [] };
 
 /** Проверка предиката «рассчитай» по событию конвертера. */
 export function matchesCalculate(target: CalculateTarget, event: CalculationEvent): boolean {
@@ -101,45 +112,38 @@ export class MissionEngine {
     for (const listener of this.listeners) listener();
   }
 
-  /** Запуск пакета: прогресс обнуляется, движок слушает события стола. */
-  startPack(pack: MissionPack): void {
+  /** Запуск задания по его дескриптору (стол уже загружен из файла задания). */
+  startTask(task: TaskDescriptor): void {
     this.unsubscribe?.();
     this.unsubscribe = this.store.subscribeEvents((event) => this.handleEvent(event));
-    this.setState({ pack, taskIndex: 0, done: [], hintsShown: 0, finished: false });
+    this.setState({ ...this.state, task, done: false, hintsShown: 0 });
   }
 
+  /** Снять активное задание; выполненные за сессию сохраняются. */
   stop(): void {
     this.unsubscribe?.();
     this.unsubscribe = null;
-    this.setState(IDLE);
+    this.setState({ ...this.state, task: null, done: false, hintsShown: 0 });
   }
 
-  currentTask(): TaskDescriptor | null {
-    const { pack, taskIndex, finished } = this.state;
-    if (!pack || finished) return null;
-    return pack.tasks[taskIndex] ?? null;
-  }
-
-  /** Открыть следующую подсказку текущей задачи. */
+  /** Открыть следующую подсказку активного задания. */
   useHint(): void {
-    const task = this.currentTask();
-    if (!task || this.state.hintsShown >= task.hints.length) return;
-    this.setState({ ...this.state, hintsShown: this.state.hintsShown + 1 });
+    const { task, hintsShown } = this.state;
+    if (!task || hintsShown >= task.hints.length) return;
+    this.setState({ ...this.state, hintsShown: hintsShown + 1 });
   }
 
   private handleEvent(event: LabEvent): void {
-    const task = this.currentTask();
-    if (!task || event.type !== 'calculation') return;
+    const { task, done } = this.state;
+    if (!task || done || event.type !== 'calculation') return;
     if (!matchesCalculate(task.target, event)) return;
 
-    const done = [...this.state.done, task.id];
-    const finished = done.length === this.state.pack!.tasks.length;
     this.setState({
       ...this.state,
-      done,
-      finished,
-      taskIndex: finished ? this.state.taskIndex : this.state.taskIndex + 1,
-      hintsShown: 0,
+      done: true,
+      completedIds: this.state.completedIds.includes(task.id)
+        ? this.state.completedIds
+        : [...this.state.completedIds, task.id],
     });
   }
 }

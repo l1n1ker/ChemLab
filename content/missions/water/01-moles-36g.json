@@ -1,0 +1,43 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {
+    "w-o": { "id": "w-o", "element": "O", "position": { "x": 300, "y": 200 } },
+    "w-h1": { "id": "w-h1", "element": "H", "position": { "x": 230, "y": 245 } },
+    "w-h2": { "id": "w-h2", "element": "H", "position": { "x": 370, "y": 245 } }
+  },
+  "bonds": {
+    "w-b1": { "id": "w-b1", "atomIds": ["w-o", "w-h1"], "order": 1, "kind": "covalent" },
+    "w-b2": { "id": "w-b2", "atomIds": ["w-o", "w-h2"], "order": 1, "kind": "covalent" }
+  },
+  "zones": [],
+  "notes": [],
+  "settings": {},
+  "mission": {
+    "id": "water-moles-36g",
+    "type": "calculate",
+    "topic": "Количество вещества",
+    "prompt": "На столе — молекула воды. Сколько молей содержится в 36 г воды? Откройте её «Подробнее» и введите массу 36 в конвертер количества.",
+    "hints": [
+      "Молярная масса воды H₂O ≈ 18 г/моль — она показана в панели свойств.",
+      "Количество вещества считается по формуле n = m / M. Подставьте m = 36 г.",
+      "Введите 36 в поле «Масса, г» конвертера — поле «Количество, моль» покажет ответ."
+    ],
+    "target": {
+      "substanceId": "h2o",
+      "inputField": "mass",
+      "inputValue": 36,
+      "inputTolerance": 0.5,
+      "resultField": "moles",
+      "resultValue": 2,
+      "resultTolerance": 0.05
+    },
+    "license": "CC BY 4.0",
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.1.16"
+    },
+    "attribution": "Адаптированный перевод упр. 3.1.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1206,51 +1206,44 @@ describe('FR-25 (v0.30): живой шаблон ввода формулы в UI
   });
 });
 
-describe('FR-36 (v0.34): миссия «Вода» — путь ученика end-to-end', () => {
-  it('Задания → Начать → вода на столе → 36 г в конвертере → «Пакет пройден»', async () => {
+describe('FR-36 (v0.35): задания — дерево тем, задание = рабочее пространство', () => {
+  it('Задания → выбор в дереве → стол загружен из файла → 36 г в конвертере → «Верно!»', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
-    // Открываем панель заданий и стартуем пакет.
+    // Открываем панель: дерево тем с заданием.
     await user.click(screen.getByRole('button', { name: 'Задания' }));
     const panel = screen.getByRole('complementary', { name: 'Задания' });
-    await user.click(within(panel).getByRole('button', { name: 'Начать' }));
-    expect(within(panel).getByText(/Сколько молей содержится в 36 г воды/)).toBeInTheDocument();
+    expect(within(panel).getByText('Количество вещества. Молярная масса')).toBeInTheDocument();
+
+    // Старт задания: стол загружается из файла рабочего пространства.
+    await user.click(within(panel).getByRole('button', { name: /Сколько молей в 36 г воды/ }));
+    expect(atomNodes(container)).toHaveLength(3);
+    expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2O');
+    expect(within(panel).getByText(/На столе — молекула воды/)).toBeInTheDocument();
 
     // Подсказка открывается по кнопке.
     await user.click(within(panel).getByRole('button', { name: /Подсказка/ }));
     expect(within(panel).getByText(/Молярная масса воды/)).toBeInTheDocument();
 
-    // Берём воду из магазина и открываем «Подробнее» (конвертер внутри).
-    await openShop(user);
-    await user.click(screen.getByRole('tab', { name: 'Вещества' }));
-    await user.click(card('h2o'));
-    await user.click(screen.getByRole('button', { name: 'Готово' }));
+    // Открываем «Подробнее» и вводим массу 36 г — предикат засчитывает задание.
     inspect(atomNodes(container)[0]);
-
-    // Вводим массу 36 г — предикат засчитывает задачу.
     fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '36' } });
 
-    expect(within(panel).getByText('Пакет пройден — отличная работа!')).toBeInTheDocument();
+    expect(within(panel).getByText('Верно! Задание выполнено.')).toBeInTheDocument();
   });
 
-  it('неверный пересчёт (18 г → 1 моль) задачу не засчитывает', async () => {
+  it('неверный пересчёт (18 г → 1 моль) задание не засчитывает', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
     await user.click(screen.getByRole('button', { name: 'Задания' }));
     const panel = screen.getByRole('complementary', { name: 'Задания' });
-    await user.click(within(panel).getByRole('button', { name: 'Начать' }));
-
-    await openShop(user);
-    await user.click(screen.getByRole('tab', { name: 'Вещества' }));
-    await user.click(card('h2o'));
-    await user.click(screen.getByRole('button', { name: 'Готово' }));
+    await user.click(within(panel).getByRole('button', { name: /Сколько молей в 36 г воды/ }));
     inspect(atomNodes(container)[0]);
 
     fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '18' } });
 
-    expect(within(panel).queryByText('Пакет пройден — отличная работа!')).toBeNull();
-    expect(within(panel).getByText('Задание 1 из 1')).toBeInTheDocument();
+    expect(within(panel).queryByText('Верно! Задание выполнено.')).toBeNull();
   });
 });

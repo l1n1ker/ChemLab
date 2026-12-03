@@ -1,0 +1,15 @@
+{
+  "topics": [
+    {
+      "id": "quantity",
+      "title": "Количество вещества. Молярная масса",
+      "tasks": [
+        {
+          "id": "water-moles-36g",
+          "title": "Сколько молей в 36 г воды?",
+          "file": "water/01-moles-36g.json"
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@
 
 import type { AtomInstance, Bond } from './types';
 import type { LabState, ReactionZone } from './labStore';
+import type { TaskDescriptor } from './missions';
 
 /**
  * FR-23: файл рабочего пространства — единый артефакт обмена (JSON,
@@ -11,7 +12,9 @@ import type { LabState, ReactionZone } from './labStore';
  * и геометрией, текстовые карточки (FR-35) и настройки (раскладка FR-30,
  * тема FR-38). Молекулы не хранятся — выводятся из атомов и связей;
  * призраки реагентов не сериализуются (после загрузки возврат запуска
- * недоступен). Дескриптор задания (FR-36) — зарезервирован [M3].
+ * недоступен).
+ * FR-36 (v0.35): опциональное поле `mission` — дескриптор задания;
+ * файл задания из content/missions/ — это готовое рабочее пространство.
  */
 
 /** Текстовая карточка на столе (FR-35, [M3]) — схема зарезервирована в v1. */
@@ -38,6 +41,8 @@ export interface WorkspaceFile {
   zones: ReactionZone[];
   notes: TextNote[];
   settings: WorkspaceSettings;
+  /** FR-36 (v0.35): встроенный дескриптор задания (в файлах из content/missions/). */
+  mission?: TaskDescriptor;
 }
 
 export const WORKSPACE_FORMAT = 'chemlab-workspace';
@@ -88,6 +93,9 @@ export function parseWorkspace(json: string): ParseWorkspaceResult {
       zones: file.zones,
       notes: Array.isArray(file.notes) ? file.notes : [],
       settings: file.settings ?? {},
+      ...(typeof file.mission === 'object' && file.mission !== null
+        ? { mission: file.mission }
+        : {}),
     },
   };
 }

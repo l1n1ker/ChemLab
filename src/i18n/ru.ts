@@ -170,15 +170,10 @@ export const ru = {
 
   'mission.open': 'Задания',
   'mission.collapse': 'Свернуть задания',
-  'mission.start': 'Начать',
-  'mission.restart': 'Пройти заново',
-  'mission.stop': 'Завершить пакет',
-  'mission.progress': 'Задание {current} из {total}',
   'mission.hint': 'Подсказка',
   'mission.taskDone': 'Верно! Задание выполнено.',
-  'mission.packDone': 'Пакет пройден — отличная работа!',
+  'mission.back': 'К списку заданий',
   'mission.source': 'Источник',
-  'mission.topics': 'Тема',
 } as const;
 
 export type I18nKey = keyof typeof ru;
