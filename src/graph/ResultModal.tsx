@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { useEffect, type ComponentProps } from 'react';
+import { useEffect } from 'react';
 import type { LabState } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
@@ -10,8 +10,8 @@ import { Inspector3D } from '../inspector3d/Inspector3D';
 import { PropertiesPanel } from './PropertiesPanel';
 
 /**
- * FR-34: модалка «Просмотр результата» — полное описание (FR-6),
- * конвертер (FR-8) и интерактивная 3D-модель (FR-9…11) в одном окне.
+ * FR-34: модалка «Просмотр результата» — полное описание (FR-6)
+ * и интерактивная 3D-модель (FR-9…11) в одном окне.
  * Read-only (P3): редактирование связей — только на 2D-столе.
  */
 
@@ -20,12 +20,9 @@ interface ResultModalProps {
   state: LabState;
   onClose: () => void;
   onDismantle: (moleculeId: string) => void;
-  onCompute?: PropertiesPanelCompute;
 }
 
-type PropertiesPanelCompute = ComponentProps<typeof PropertiesPanel>['onCompute'];
-
-export function ResultModal({ molecule, state, onClose, onDismantle, onCompute }: ResultModalProps) {
+export function ResultModal({ molecule, state, onClose, onDismantle }: ResultModalProps) {
   useEffect(() => {
     if (!molecule) return;
     const onKey = (e: KeyboardEvent) => {
@@ -64,7 +61,7 @@ export function ResultModal({ molecule, state, onClose, onDismantle, onCompute }
 
         <div className="grid min-h-0 flex-1 grid-cols-2 overflow-hidden">
           <div className="min-h-0 overflow-y-auto border-r border-slate-200 dark:border-slate-800">
-            <PropertiesPanel molecule={molecule} onCompute={onCompute} />
+            <PropertiesPanel molecule={molecule} />
           </div>
           <div className="min-h-0">
             <Inspector3D molecule={molecule} state={state} />

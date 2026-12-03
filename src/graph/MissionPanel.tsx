@@ -2,25 +2,24 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { MissionState, MissionTree } from '../domain/missions';
+import type { MissionTree } from '../domain/missions';
 import { t } from '../i18n/ru';
 
 /**
- * FR-36 (v0.36): выезжающая боковая панель у правого края — только
+ * FR-36 (v0.36/v0.37): выезжающая боковая панель у правого края — только
  * список ссылок: дерево разделов/тем → названия заданий. Условие задания —
  * предзаполненная карточка на столе (FR-35 внутри файла задания), панель
- * содержимого задания не показывает.
+ * содержимого задания не показывает. Автопроверка отключена (v0.37, TBD).
  */
 
 interface MissionPanelProps {
   open: boolean;
   tree: MissionTree;
-  state: MissionState;
   onStartTask: (file: string) => void;
   onClose: () => void;
 }
 
-export function MissionPanel({ open, tree, state, onStartTask, onClose }: MissionPanelProps) {
+export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelProps) {
   return (
     <aside
       aria-label={t('mission.open')}
@@ -32,11 +31,6 @@ export function MissionPanel({ open, tree, state, onStartTask, onClose }: Missio
       <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-700">
         <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
           {t('mission.open')}
-          {state.completedIds.length > 0 && (
-            <span className="ml-2 text-emerald-600 dark:text-emerald-400">
-              {state.completedIds.length}✓
-            </span>
-          )}
         </h2>
         <button
           type="button"
@@ -57,26 +51,17 @@ export function MissionPanel({ open, tree, state, onStartTask, onClose }: Missio
                   {topic.title}
                 </summary>
                 <ul className="mt-1 space-y-1 pl-2">
-                  {topic.tasks.map((item) => {
-                    const completed = state.completedIds.includes(item.id);
-                    const active = state.task?.id === item.id && !state.done;
-                    return (
-                      <li key={item.id}>
-                        <button
-                          type="button"
-                          className={`w-full rounded-md border px-3 py-2 text-left text-sm ${
-                            active
-                              ? 'border-emerald-400 bg-emerald-50 text-emerald-900 dark:border-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-100'
-                              : 'border-slate-200 text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800'
-                          }`}
-                          onClick={() => onStartTask(item.file)}
-                        >
-                          {completed && '✓ '}
-                          {item.title}
-                        </button>
-                      </li>
-                    );
-                  })}
+                  {topic.tasks.map((item) => (
+                    <li key={item.id}>
+                      <button
+                        type="button"
+                        className="w-full rounded-md border border-slate-200 px-3 py-2 text-left text-sm text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                        onClick={() => onStartTask(item.file)}
+                      >
+                        {item.title}
+                      </button>
+                    </li>
+                  ))}
                 </ul>
               </details>
             </li>

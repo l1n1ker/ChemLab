@@ -4,7 +4,7 @@
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { deriveMolecules, LabStore } from './domain/labStore';
-import { MissionEngine, type MissionTree } from './domain/missions';
+import type { MissionTree } from './domain/missions';
 import { parseWorkspace } from './domain/workspaceFile';
 import { ResultModal } from './graph/ResultModal';
 import { MissionPanel } from './graph/MissionPanel';
@@ -36,13 +36,6 @@ export function App() {
 
   const [shopOpen, setShopOpen] = useState(false);
   const [missionOpen, setMissionOpen] = useState(false);
-  // FR-36: движок заданий живёт рядом со стором и слушает его события.
-  const [missionEngine] = useState(() => new MissionEngine(store));
-  const missionState = useSyncExternalStore(
-    missionEngine.subscribe,
-    missionEngine.getSnapshot,
-    missionEngine.getSnapshot,
-  );
   // FR-30: выбор раскладки запоминается в пределах сессии.
   const [layoutId, setLayoutId] = useState('mendeleev');
   const [inspectedId, setInspectedId] = useState<string | null>(null);
@@ -93,15 +86,14 @@ export function App() {
     });
   }
 
-  // FR-36 (v0.35): старт задания — стол загружается из файла рабочего
-  // пространства, движок запускается на встроенном дескрипторе `mission`.
+  // FR-36 (v0.35/v0.37): старт задания — стол загружается из файла рабочего
+  // пространства (условие — карточка на столе; автопроверка отключена, TBD).
   function handleStartTask(file: string) {
     const raw = missionFiles[`../content/missions/${file}`];
     if (!raw) return;
     const parsed = parseWorkspace(raw);
     if (!parsed.ok || !parsed.file.mission) return;
     store.importState(raw);
-    missionEngine.startTask(parsed.file.mission);
   }
 
   return (
@@ -185,15 +177,11 @@ export function App() {
           store.dismantleMolecule(id);
           setInspectedId(null);
         }}
-        onCompute={(substanceId, field, values) =>
-          store.reportCalculation({ substanceId, editedField: field, values })
-        }
       />
 
       <MissionPanel
         open={missionOpen}
         tree={MISSION_TREE}
-        state={missionState}
         onStartTask={handleStartTask}
         onClose={() => setMissionOpen(false)}
       />

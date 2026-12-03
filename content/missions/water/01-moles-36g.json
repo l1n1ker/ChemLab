@@ -1,42 +1,24 @@
 {
   "format": "chemlab-workspace",
   "version": 1,
-  "atoms": {
-    "w-o": { "id": "w-o", "element": "O", "position": { "x": 340, "y": 220 } },
-    "w-h1": { "id": "w-h1", "element": "H", "position": { "x": 270, "y": 265 } },
-    "w-h2": { "id": "w-h2", "element": "H", "position": { "x": 410, "y": 265 } }
-  },
-  "bonds": {
-    "w-b1": { "id": "w-b1", "atomIds": ["w-o", "w-h1"], "order": 1, "kind": "covalent" },
-    "w-b2": { "id": "w-b2", "atomIds": ["w-o", "w-h2"], "order": 1, "kind": "covalent" }
-  },
+  "atoms": {},
+  "bonds": {},
   "zones": [],
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ. Сколько молей содержится в 36 г воды?\n\nНа столе — молекула воды. Откройте её «Подробнее» и введите массу 36 в конвертер количества.\n\nПодсказки:\n1) Молярная масса воды H₂O ≈ 18 г/моль — она показана в панели свойств.\n2) Количество вещества n = m / M. Подставьте m = 36 г.\n3) Введите 36 в поле «Масса, г» конвертера — поле «Количество, моль» покажет ответ.\n\nИсточник: адаптированный перевод упр. 3.1.16 из OpenStax Chemistry 2e (Flowers P. и др.), CC BY 4.0",
+      "text": "ЗАДАНИЕ. Сколько молей содержится в 36 г воды?\n\nСоберите молекулу воды из атомов (магазин слева) и найдите нужные данные в её карточке («Подробнее»).\n\nИсточник: адаптированный перевод упр. 3.1.16 из OpenStax Chemistry 2e (Flowers P. и др.), CC BY 4.0",
       "x": 60,
       "y": 60,
       "width": 280,
-      "height": 230
+      "height": 170
     }
   ],
   "settings": {},
   "mission": {
     "id": "water-moles-36g",
-    "type": "calculate",
     "topic": "Количество вещества",
     "prompt": "Сколько молей содержится в 36 г воды?",
-    "noteId": "task-note",
-    "target": {
-      "substanceId": "h2o",
-      "inputField": "mass",
-      "inputValue": 36,
-      "inputTolerance": 0.5,
-      "resultField": "moles",
-      "resultValue": 2,
-      "resultTolerance": 0.05
-    },
     "license": "CC BY 4.0",
     "source": {
       "name": "OpenStax Chemistry 2e",

@@ -377,7 +377,6 @@ describe('FR-34: модалка «Просмотр результата»', () =
     expect(modal.textContent).toContain('18,015');
     expect(modal.textContent).toContain('11,2');
     expect(modal.textContent).toContain('88,8');
-    expect(within(modal).getByLabelText('Масса, г')).toBeInTheDocument();
     // 3D-инспектор внутри модалки (в jsdom — fallback WebGL).
     expect(within(modal).getByLabelText('3D-инспектор')).toBeInTheDocument();
     // Стол под модалкой не изменился.
@@ -396,19 +395,6 @@ describe('FR-34: модалка «Просмотр результата»', () =
     expect(atomNodes(container)).toHaveLength(3);
     expect(screen.queryAllByLabelText('Связь (клик — меню)')).toHaveLength(0);
     expect(container.querySelectorAll('[data-molecule-label]')).toHaveLength(0);
-  });
-
-  it('FR-8: конвертер внутри модалки — 36 г воды → 2 моль, 1,203·10²⁴ молекул', async () => {
-    const user = userEvent.setup();
-    const { container } = render(<App />);
-    const oxygen = await buildWater(container, user);
-    inspect(oxygen);
-
-    fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '36' } });
-
-    expect(screen.getByLabelText('Количество, моль')).toHaveValue('2');
-    expect(screen.getByLabelText('Число молекул')).toHaveValue('1,203·10²⁴');
-    expect(screen.queryByLabelText('Объём (н.у.), л')).not.toBeInTheDocument();
   });
 });
 
@@ -1206,8 +1192,8 @@ describe('FR-25 (v0.30): живой шаблон ввода формулы в UI
   });
 });
 
-describe('FR-36 (v0.36): задания — ссылки справа, условие — карточка на столе', () => {
-  it('Задания → ссылка в дереве → стол загружен (вода + карточка условия) → 36 г → отметка в карточке', async () => {
+describe('FR-36 (v0.37): задания — ссылки справа, условие — карточка на пустом столе', () => {
+  it('Задания → ссылка в дереве → пустой стол с карточкой условия (без готовых веществ)', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
@@ -1216,39 +1202,13 @@ describe('FR-36 (v0.36): задания — ссылки справа, усло�
     const panel = screen.getByRole('complementary', { name: 'Задания' });
     expect(within(panel).getByText('Количество вещества. Молярная масса')).toBeInTheDocument();
 
-    // Старт задания: стол загружается из файла — вода и карточка с условием.
+    // Старт задания: стол загружается из файла — только карточка с условием.
     await user.click(within(panel).getByRole('button', { name: /Сколько молей в 36 г воды/ }));
-    expect(atomNodes(container)).toHaveLength(3);
-    expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2O');
-    const noteText = () =>
-      (container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement).value;
-    expect(noteText()).toContain('ЗАДАНИЕ');
-    expect(noteText()).toContain('36 г воды');
-
-    // Открываем «Подробнее» и вводим массу 36 г — предикат засчитывает задание.
-    inspect(atomNodes(container)[0]);
-    fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '36' } });
-
-    // Отметка о выполнении дописана в карточку условия на столе.
-    expect(noteText()).toContain('Верно! Задание выполнено.');
-    // Ссылка в дереве помечена выполненной.
-    expect(
-      within(panel).getByRole('button', { name: /✓ Сколько молей в 36 г воды/ }),
-    ).toBeInTheDocument();
-  });
-
-  it('неверный пересчёт (18 г → 1 моль) задание не засчитывает', async () => {
-    const user = userEvent.setup();
-    const { container } = render(<App />);
-
-    await user.click(screen.getByRole('button', { name: 'Задания' }));
-    const panel = screen.getByRole('complementary', { name: 'Задания' });
-    await user.click(within(panel).getByRole('button', { name: /Сколько молей в 36 г воды/ }));
-    inspect(atomNodes(container)[0]);
-
-    fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '18' } });
-
+    expect(atomNodes(container)).toHaveLength(0);
     const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
-    expect(note.value).not.toContain('Верно! Задание выполнено.');
+    expect(note.value).toContain('ЗАДАНИЕ');
+    expect(note.value).toContain('36 г воды');
+    expect(note.value).toContain('OpenStax');
+    expect(note.value).not.toContain('Подсказки');
   });
 });
