@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the most important type of intermolecular attraction responsible for solvation in each of the following solutions:\n(a) the solutions in Figure 11.7\n(b) methanol, CH3OH, dissolved in ethanol, C2H5OH\n(c) methane, CH4, dissolved in benzene, C6H6\n(d) the polar halocarbon CF2Cl2 dissolved in the polar halocarbon CF2ClCFCl2\n(e) O2(l) in N2(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 11.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите наиболее важный тип межмолекулярного взаимодействия, ответственный за сольватацию в каждом из следующих растворов:\n(a) растворы на рисунке 11.7\n(b) метанол, CH3OH, растворённый в этаноле, C2H5OH\n(c) метан, CH4, растворённый в бензоле, C6H6\n(d) полярный галогенуглеводород CF2Cl2, растворённый в полярном галогенуглеводороде CF2ClCFCl2\n(e) O2(ж) в N2(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 11.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex15",
     "topic": "Растворы и коллоиды",
-    "prompt": "Indicate the most important type of intermolecular attraction responsible for solvation in each of the following solutions:",
+    "prompt": "Укажите наиболее важный тип межмолекулярного взаимодействия, ответственный за сольватацию в каждом из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.15"
     },
-    "attribution": "Оригинал упр. 11.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

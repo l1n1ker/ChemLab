@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat mass of CaH2 is necessary to react with water to provide enough hydrogen gas to fill a balloon at 20 °C and 0.8 atm pressure with a volume of 4.5 L? The balanced equation is:\nCaH2(s)+2H2O(l)⟶Ca(OH)2(aq)+2H2(g)CaH2(s)+2H2O(l)⟶Ca(OH)2(aq)+2H2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 18.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакая масса CaH2 необходима для реакции с водой, чтобы получить достаточно газообразного водорода для заполнения баллона объемом 4,5 л при температуре 20 °C и давлении 0,8 атм? Сбалансированное уравнение:\nCaH2(тв.) + 2H2O(ж) ⟶ Ca(OH)2(р-р) + 2H2(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 18.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex54",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "What mass of CaH2 is necessary to react with water to provide enough hydrogen gas to fill a balloon at 20 °C and 0.8 atm pressure with a vol",
+    "prompt": "Какая масса CaH2 необходима для реакции с водой, чтобы получить достаточно газообразного водорода для заполнения баллона объемом 4,5 л при т",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.54"
     },
-    "attribution": "Оригинал упр. 18.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

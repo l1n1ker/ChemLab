@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH for the reaction described by the equation. (Hint: Use the value for the approximate amount of heat absorbed by the reaction that you calculated in a previous exercise.)\nBa(OH)2·8H2O(s)+2NH4SCN(aq)⟶Ba(SCN)2(aq)+2NH3(aq)+10H2O(l)Ba(OH)2·8H2O(s)+2NH4SCN(aq)⟶Ba(SCN)2(aq)+2NH3(aq)+10H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите ΔH для реакции, описываемой уравнением. (Подсказка: используйте значение приблизительного количества тепла, поглощенного реакцией, которое вы рассчитали в предыдущем упражнении.) Ba(OH)2·8H2O(тв)+2NH4SCN(р-р)⟶Ba(SCN)2(р-р)+2NH3(р-р)+10H2O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex42",
     "topic": "Термохимия",
-    "prompt": "Calculate ΔH for the reaction described by the equation. (Hint: Use the value for the approximate amount of heat absorbed by the reaction th",
+    "prompt": "Вычислите ΔH для реакции, описываемой уравнением. (Подсказка: используйте значение приблизительного количества тепла, поглощенного реакцией,",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.42"
     },
-    "attribution": "Оригинал упр. 5.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

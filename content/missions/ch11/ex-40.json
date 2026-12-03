@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe concentration of glucose, C6H12O6, in normal spinal fluid is 75mg100g.75mg100g. What is the molality of the solution?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКонцентрация глюкозы, C6H12O6, в нормальной спинномозговой жидкости составляет 75 мг/100 г. Какова моляльность этого раствора?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex40",
     "topic": "Растворы и коллоиды",
-    "prompt": "The concentration of glucose, C6H12O6, in normal spinal fluid is 75mg100g.75mg100g. What is the molality of the solution?",
+    "prompt": "Концентрация глюкозы, C6H12O6, в нормальной спинномозговой жидкости составляет 75 мг/100 г. Какова моляльность этого раствора?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.40"
     },
-    "attribution": "Оригинал упр. 11.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

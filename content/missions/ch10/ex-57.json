@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the phase diagram for carbon dioxide in Figure 10.34, determine the state of CO2 at:\n(a) 20 °C and 1000 kPa\n(b) 10 °C and 2000 kPa\n(c) 10 °C and 100 kPa\n(d) −40 °C and 500 kPa\n(e) −80 °C and 1500 kPa\n(f) −80 °C and 10 kPa\n\nИсточник: OpenStax Chemistry 2e, упр. 10.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИз фазовой диаграммы углекислого газа на рисунке 10.34 определите состояние CO2 при:\n(a) 20 °C и 1000 кПа\n(b) 10 °C и 2000 кПа\n(c) 10 °C и 100 кПа\n(d) −40 °C и 500 кПа\n(e) −80 °C и 1500 кПа\n(f) −80 °C и 10 кПа\n\nИсточник: OpenStax Chemistry 2e, упр. 10.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex57",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "From the phase diagram for carbon dioxide in Figure 10.34, determine the state of CO2 at:",
+    "prompt": "Из фазовой диаграммы углекислого газа на рисунке 10.34 определите состояние CO2 при:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.57"
     },
-    "attribution": "Оригинал упр. 10.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

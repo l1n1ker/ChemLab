@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOne method of analyzing amino acids is the van Slyke method. The characteristic amino groups (−NH2) in protein material are allowed to react with nitrous acid, HNO2, to form N2 gas. From the volume of the gas, the amount of amino acid can be determined. A 0.0604-g sample of a biological sample containing glycine, CH2(NH2)COOH, was analyzed by the van Slyke method and yielded 3.70 mL of N2 collected over water at a pressure of 735 torr and 29 °C. What was the percentage of glycine in the sample?\nCH2(NH2)CO2H+HNO2⟶CH2(OH)CO2H+H2O+N2CH2(NH2)CO2H+HNO2⟶CH2(OH)CO2H+H2O+N2\n\nИсточник: OpenStax Chemistry 2e, упр. 9.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОдним из методов анализа аминокислот является метод ван-Слайка. Характерные аминогруппы (−NH2) в белковом материале позволяют реагировать с азотистой кислотой, HNO2, с образованием газа N2. Из объема газа можно определить количество аминокислоты. Образец биологического материала массой 0,0604 г, содержащий глицин CH2(NH2)COOH, был проанализирован методом ван-Слайка и дал выход 3,70 мл N2, собранного над водой при давлении 735 торр и температуре 29 °C. Каков процент содержания глицина в образце?\nCH2(NH2)CO2H+HNO2⟶CH2(OH)CO2H+H2O+N2\n\nИсточник: OpenStax Chemistry 2e, упр. 9.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex80",
     "topic": "Газы",
-    "prompt": "One method of analyzing amino acids is the van Slyke method. The characteristic amino groups (−NH2) in protein material are allowed to react",
+    "prompt": "Одним из методов анализа аминокислот является метод ван-Слайка. Характерные аминогруппы (−NH2) в белковом материале позволяют реагировать с ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.80"
     },
-    "attribution": "Оригинал упр. 9.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

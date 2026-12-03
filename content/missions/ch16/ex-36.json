@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIs the formation of ozone (O3(g)) from oxygen (O2(g)) spontaneous at room temperature under standard state conditions?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЯвляется ли образование озона (O3(г)) из кислорода (O2(г)) спонтанным процессом при комнатной температуре и стандартных условиях?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex36",
     "topic": "Термодинамика",
-    "prompt": "Is the formation of ozone (O3(g)) from oxygen (O2(g)) spontaneous at room temperature under standard state conditions?",
+    "prompt": "Является ли образование озона (O3(г)) из кислорода (O2(г)) спонтанным процессом при комнатной температуре и стандартных условиях?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.36"
     },
-    "attribution": "Оригинал упр. 16.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

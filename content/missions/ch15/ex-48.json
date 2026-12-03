@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe calcium ions in human blood serum are necessary for coagulation (Figure 15.5). Potassium oxalate, K2C2O4, is used as an anticoagulant when a blood sample is drawn for laboratory tests because it removes the calcium as a precipitate of CaC2O4·H2O. It is necessary to remove all but 1.0% of the Ca2+ in serum in order to prevent coagulation. If normal blood serum with a buffered pH of 7.40 contains 9.5 mg of Ca2+ per 100 mL of serum, what mass of K2C2O4 is required to prevent the coagulation of a 10 mL blood sample that is 55% serum by volume? (All volumes are accurate to two significant figures. Note that the volume of serum in a 10-mL blood sample is 5.5 mL. Assume that the Ksp value for CaC2O4 in serum is the same as in water.)\n\nИсточник: OpenStax Chemistry 2e, упр. 15.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИоны кальция в сыворотке крови человека необходимы для свертывания (рис. 15.5). Оксалат калия, K2C2O4, используется как антикоагулянт при заборе образца крови для лабораторных исследований, поскольку он удаляет кальций в виде осадка CaC2O4·H2O. Необходимо удалить все ионы Ca2+, кроме 1,0%, из сыворотки, чтобы предотвратить свертывание. Если нормальная сыворотка крови с буферным pH 7,40 содержит 9,5 мг Ca2+ на 100 мл сыворотки, то какая масса K2C2O4 требуется для предотвращения свертывания 10 мл образца крови, содержащего 55% сыворотки по объему? (Все объемы указаны с точностью до двух значащих цифр. Обратите внимание, что объем сыворотки в 10-мл образце крови составляет 5,5 мл. Предположим, что значение Ksp для CaC2O4 в сыворотке такое же, как и в воде.)\n\nИсточник: OpenStax Chemistry 2e, упр. 15.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex48",
     "topic": "Другие виды равновесий",
-    "prompt": "The calcium ions in human blood serum are necessary for coagulation (Figure 15.5). Potassium oxalate, K2C2O4, is used as an anticoagulant wh",
+    "prompt": "Ионы кальция в сыворотке крови человека необходимы для свертывания (рис. 15.5). Оксалат калия, K2C2O4, используется как антикоагулянт при за",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.48"
     },
-    "attribution": "Оригинал упр. 15.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

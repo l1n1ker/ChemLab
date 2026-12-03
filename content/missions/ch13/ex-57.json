@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen heated, iodine vapor dissociates according to this equation:\nI\n2\n(\ng\n)\n⇌\n2\nI\n(\ng\n)\nI\n2\n(\ng\n)\n⇌\n2\nI\n(\ng\n)\nAt 1274 K, a sample exhibits a partial pressure of I2 of 0.1122 atm and a partial pressure due to I atoms of 0.1378 atm. Determine the value of the equilibrium constant, KP, for the decomposition at 1274 K.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри нагревании пар иода диссоциирует согласно уравнению:\nI₂(г) ⇌ 2 I(г)\nПри температуре 1274 К образец демонстрирует парциальное давление I₂, равное 0,1122 атм, и парциальное давление атомов I, равное 0,1378 атм. Определите значение константы равновесия Kp для разложения при температуре 1274 К.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex57",
     "topic": "Химическое равновесие",
-    "prompt": "When heated, iodine vapor dissociates according to this equation:",
+    "prompt": "При нагревании пар иода диссоциирует согласно уравнению:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.57"
     },
-    "attribution": "Оригинал упр. 13.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

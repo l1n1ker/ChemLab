@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWould the amount of heat absorbed by the dissolution in Example 5.6 appear greater, lesser, or remain the same if the heat capacity of the calorimeter were taken into account? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПоявится ли количество тепла, поглощаемого при растворении в примере 5.6, больше, меньше или останется прежним, если учесть теплоемкость калориметра? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex17",
     "topic": "Термохимия",
-    "prompt": "Would the amount of heat absorbed by the dissolution in Example 5.6 appear greater, lesser, or remain the same if the heat capacity of the c",
+    "prompt": "Появится ли количество тепла, поглощаемого при растворении в примере 5.6, больше, меньше или останется прежним, если учесть теплоемкость кал",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.17"
     },
-    "attribution": "Оригинал упр. 5.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

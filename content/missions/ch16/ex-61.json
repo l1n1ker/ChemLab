@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn glycolysis, the reaction of glucose (Glu) to form glucose-6-phosphate (G6P) requires ATP to be present as described by the following equation:\nGlu+ATP⟶G6P+ADPΔG°=−17 kJGlu+ATP⟶G6P+ADPΔG°=−17 kJ\nIn this process, ATP becomes ADP summarized by the following equation:\nATP⟶ADPΔG°=−30 kJATP⟶ADPΔG°=−30 kJ\nDetermine the standard free energy change for the following reaction, and explain why ATP is necessary to drive this process:\nGlu⟶G6PΔG°=?Glu⟶G6PΔG°=?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ процессе гликолиза реакция превращения глюкозы (Glu) в глюкозо-6-фосфат (G6P) требует наличия АТФ, что описывается следующим уравнением:\nGlu + АТФ ⟶ G6P + АДФ ΔG° = −17 кДж\nВ этом процессе АТФ превращается в АДФ, что суммируется следующим уравнением:\nАТП ⟶ АДФ ΔG° = −30 кДж\nОпределите изменение стандартной свободной энергии для следующей реакции и объясните, почему необходим АТФ для протекания этого процесса:\nGlu ⟶ G6P ΔG° = ?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex61",
     "topic": "Термодинамика",
-    "prompt": "In glycolysis, the reaction of glucose (Glu) to form glucose-6-phosphate (G6P) requires ATP to be present as described by the following equa",
+    "prompt": "В процессе гликолиза реакция превращения глюкозы (Glu) в глюкозо-6-фосфат (G6P) требует наличия АТФ, что описывается следующим уравнением:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.61"
     },
-    "attribution": "Оригинал упр. 16.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

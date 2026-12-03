@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe indicator dinitrophenol is an acid with a Ka of 1.1 ×× 10−4. In a 1.0 ×× 10−4-M solution, it is colorless in acid and yellow in base. Calculate the pH range over which it goes from 10% ionized (colorless) to 90% ionized (yellow).\n\nИсточник: OpenStax Chemistry 2e, упр. 14.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИндикатор динитрофенол — это кислота с Ka = 1,1 × 10−4. В растворе концентрации 1,0 × 10−4 М он бесцветен в кислой среде и жёлтый в щелочной. Рассчитайте диапазон pH, при котором происходит переход от 10% ионизации (бесцветный) к 90% ионизации (жёлтый).\n\nИсточник: OpenStax Chemistry 2e, упр. 14.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex95",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "The indicator dinitrophenol is an acid with a Ka of 1.1 ×× 10−4. In a 1.0 ×× 10−4-M solution, it is colorless in acid and yellow in base. Ca",
+    "prompt": "Индикатор динитрофенол — это кислота с Ka = 1,1 × 10−4. В растворе концентрации 1,0 × 10−4 М он бесцветен в кислой среде и жёлтый в щелочной",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.95"
     },
-    "attribution": "Оригинал упр. 14.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

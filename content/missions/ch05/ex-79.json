@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe enthalpy of combustion of hard coal averages −35 kJ/g, that of gasoline, 1.28 ×× 105 kJ/gal. How many kilograms of hard coal provide the same amount of heat as is available from 1.0 gallon of gasoline? Assume that the density of gasoline is 0.692 g/mL (the same as the density of isooctane).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭнтальпия сгорания каменного угля в среднем составляет −35 кДж/г, тогда как для бензина она равна 1,28 × 10^5 кДж/гал. Сколько килограммов каменного угля необходимо для выделения такого же количества тепла, которое содержится в 1,0 галлоне бензина? Предположим, что плотность бензина составляет 0,692 г/мл (такая же, как у изооктана).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex79",
     "topic": "Термохимия",
-    "prompt": "The enthalpy of combustion of hard coal averages −35 kJ/g, that of gasoline, 1.28 ×× 105 kJ/gal. How many kilograms of hard coal provide the",
+    "prompt": "Энтальпия сгорания каменного угля в среднем составляет −35 кДж/г, тогда как для бензина она равна 1,28 × 10^5 кДж/гал. Сколько килограммов к",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.79"
     },
-    "attribution": "Оригинал упр. 5.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

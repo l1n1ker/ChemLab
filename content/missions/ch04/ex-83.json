@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of gallium bromide, GaBr3, weighing 0.165 g was dissolved in water and treated with silver nitrate, AgNO3, resulting in the precipitation of 0.299 g AgBr. Use these data to compute the %Ga (by mass) GaBr3.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба галлиевого бромида GaBr3 массой 0,165 г была растворена в воде и обработана нитратом серебра AgNO3, что привело к выпадению осадка 0,299 г AgBr. Используйте эти данные для вычисления массовой доли Ga (%) в GaBr3.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex83",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "A sample of gallium bromide, GaBr3, weighing 0.165 g was dissolved in water and treated with silver nitrate, AgNO3, resulting in the precipi",
+    "prompt": "Проба галлиевого бромида GaBr3 массой 0,165 г была растворена в воде и обработана нитратом серебра AgNO3, что привело к выпадению осадка 0,2",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.83"
     },
-    "attribution": "Оригинал упр. 4.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

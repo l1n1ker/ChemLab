@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA solution is 0.15 M in both Pb2+ and Ag+. If Cl– is added to this solution, what is [Ag+] when PbCl2 begins to precipitate?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаствор содержит 0,15 моль/л ионов Pb²⁺ и Ag⁺. Если в этот раствор добавить хлорид-ионы Cl⁻, какова концентрация [Ag⁺] в момент начала выпадения осадка PbCl₂?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex44",
     "topic": "Другие виды равновесий",
-    "prompt": "A solution is 0.15 M in both Pb2+ and Ag+. If Cl– is added to this solution, what is [Ag+] when PbCl2 begins to precipitate?",
+    "prompt": "Раствор содержит 0,15 моль/л ионов Pb²⁺ и Ag⁺. Если в этот раствор добавить хлорид-ионы Cl⁻, какова концентрация [Ag⁺] в момент начала выпад",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.44"
     },
-    "attribution": "Оригинал упр. 15.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is [OH−] in a solution of 0.125 M CH3NH2 and 0.130 M CH3NH3Cl?\nCH3NH2(aq)+H2O(l)⇌CH3NH3+(aq)+OH−(aq)Kb=4.4×10−4CH3NH2(aq)+H2O(l)⇌CH3NH3+(aq)+OH−(aq)Kb=4.4×10−4\n\nИсточник: OpenStax Chemistry 2e, упр. 14.82, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова концентрация [OH−] в растворе 0,125 моль/л CH3NH2 и 0,130 моль/л CH3NH3Cl?\nCH3NH2(р-р) + H2O(ж) ⇌ CH3NH3+(р-р) + OH−(р-р) Kb = 4,4 × 10−4\n\nИсточник: OpenStax Chemistry 2e, упр. 14.82, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex82",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "What is [OH−] in a solution of 0.125 M CH3NH2 and 0.130 M CH3NH3Cl?",
+    "prompt": "Какова концентрация [OH−] в растворе 0,125 моль/л CH3NH2 и 0,130 моль/л CH3NH3Cl?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.82"
     },
-    "attribution": "Оригинал упр. 14.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

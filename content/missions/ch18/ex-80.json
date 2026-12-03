@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing equations, describe the reaction of water with potassium and with potassium oxide.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя уравнения, опишите реакцию воды с калием и с оксидом калия.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex80",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Using equations, describe the reaction of water with potassium and with potassium oxide.",
+    "prompt": "Используя уравнения, опишите реакцию воды с калием и с оксидом калия.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.80"
     },
-    "attribution": "Оригинал упр. 18.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

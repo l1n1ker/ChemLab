@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe equilibrium constant (Kc) for this reaction is 5.0 at a given temperature.\nCO\n(\ng\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\nCO\n2\n(\ng\n)\n+\nH\n2\n(\ng\n)\nCO\n(\ng\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\nCO\n2\n(\ng\n)\n+\nH\n2\n(\ng\n)\n(a) On analysis, an equilibrium mixture of the substances present at the given temperature was found to contain 0.20 mol of CO, 0.30 mol of water vapor, and 0.90 mol of H2 in a liter. How many moles of CO2 were there in the equilibrium mixture?\n(b) Maintaining the same temperature, additional H2 was added to the system, and some water vapor was removed by drying. A new equilibrium mixture was thereby established containing 0.40 mol of CO, 0.30 mol of water vapor, and 1.2 mol of H2 in a liter. How many moles of CO2 were in the new equilibrium mixture? Compare this with the quantity in part (a), and discuss whether the second value is reasonable. Explain how it is possible for the water vapor concentration to be the same in the two equilibrium solutions even though some vapor was removed before the second equilibrium was established.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПостоянная равновесия ($K_c$) для данной реакции при заданной температуре составляет 5,0.\nCO(г) + H2O(г) ⇌ CO2(г) + H2(г)\n(a) При анализе было установлено, что равновесная смесь веществ, присутствующих при данной температуре, содержит 0,20 моль CO, 0,30 моль водяного пара и 0,90 моль H2 в литре. Сколько молей CO2 содержалось в равновесной смеси?\n(b) При сохранении той же температуры в систему добавляли дополнительное H2, а часть водяного пара удалялась путем сушки. Тем самым была установлена новая равновесная смесь, содержащая 0,40 моль CO, 0,30 моль водяного пара и 1,2 моль H2 в литре. Сколько молей CO2 содержалось в новой равновесной смеси? Сравните это значение с количеством из части (a) и обсудите, является ли второе значение разумным. Объясните, как возможно, чтобы концентрация водяного пара была одинаковой в обоих равновесных растворах, несмотря на то, что часть пара была удалена до установления второго равновесия.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex84",
     "topic": "Химическое равновесие",
-    "prompt": "The equilibrium constant (Kc) for this reaction is 5.0 at a given temperature.",
+    "prompt": "Постоянная равновесия ($K_c$) для данной реакции при заданной температуре составляет 5,0.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.84"
     },
-    "attribution": "Оригинал упр. 13.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

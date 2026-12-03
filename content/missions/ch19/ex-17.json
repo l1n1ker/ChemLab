@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the products of each of the following reactions. (Note: In addition to using the information in this chapter, also use the knowledge you have accumulated at this stage of your study, including information on the prediction of reaction products.)\n(a) Fe(s)+H2SO4(aq)⟶Fe(s)+H2SO4(aq)⟶\n(b) FeCl3(aq)+NaOH(aq)⟶FeCl3(aq)+NaOH(aq)⟶\n(c) Mn(OH)2(s)+HBr(aq)⟶Mn(OH)2(s)+HBr(aq)⟶\n(d) Cr(s)+O2(g)⟶Cr(s)+O2(g)⟶\n(e) Mn2O3(s)+HCl(aq)⟶Mn2O3(s)+HCl(aq)⟶\n(f) Ti(s)+xsF2(g)⟶Ti(s)+xsF2(g)⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 19.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите продукты каждой из следующих реакций. (Примечание: кроме информации, содержащейся в этой главе, используйте также знания, полученные на данном этапе изучения курса, включая информацию о предсказании продуктов реакций.)\n(a) Fe(тв.) + H2SO4(водн.) ⟶\n(b) FeCl3(водн.) + NaOH(водн.) ⟶\n(c) Mn(OH)2(тв.) + HBr(водн.) ⟶\n(d) Cr(тв.) + O2(газ) ⟶\n(e) Mn2O3(тв.) + HCl(водн.) ⟶\n(f) Ti(тв.) + xsF2(газ) ⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 19.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex17",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Predict the products of each of the following reactions. (Note: In addition to using the information in this chapter, also use the knowledge",
+    "prompt": "Предскажите продукты каждой из следующих реакций. (Примечание: кроме информации, содержащейся в этой главе, используйте также знания, получе",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.17"
     },
-    "attribution": "Оригинал упр. 19.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

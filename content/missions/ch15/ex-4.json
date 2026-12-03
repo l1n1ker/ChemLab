@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow do the concentrations of Pb2+ and S2– change when K2S is added to a saturated solution of PbS?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак изменяются концентрации ионов Pb²⁺ и S²⁻ при добавлении K₂S к насыщенному раствору PbS?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex4",
     "topic": "Другие виды равновесий",
-    "prompt": "How do the concentrations of Pb2+ and S2– change when K2S is added to a saturated solution of PbS?",
+    "prompt": "Как изменяются концентрации ионов Pb²⁺ и S²⁻ при добавлении K₂S к насыщенному раствору PbS?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.4"
     },
-    "attribution": "Оригинал упр. 15.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

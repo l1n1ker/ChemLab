@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNeon and HF have approximately the same molecular masses.\n(a) Explain why the boiling points of Neon and HF differ.\n(b) Compare the change in the boiling points of Ne, Ar, Kr, and Xe with the change of the boiling points of HF, HCl, HBr, and HI, and explain the difference between the changes with increasing atomic or molecular mass.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНеон и HF имеют приблизительно одинаковые молярные массы.\n(a) Объясните, почему точки кипения неона и HF различаются.\n(b) Сравните изменение точек кипения Ne, Ar, Kr и Xe с изменением точек кипения HF, HCl, HBr и HI и объясните разницу в изменениях при увеличении атомной или молекулярной массы.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex10",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Neon and HF have approximately the same molecular masses.",
+    "prompt": "Неон и HF имеют приблизительно одинаковые молярные массы.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.10"
     },
-    "attribution": "Оригинал упр. 10.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

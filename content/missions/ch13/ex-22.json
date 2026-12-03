@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the systems described in Exercise 13.16 are homogeneous equilibria? Which are heterogeneous equilibria?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из систем, описанных в упражнении 13.16, являются гомогенными равновесиями? Какие — гетерогенными равновесиями?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex22",
     "topic": "Химическое равновесие",
-    "prompt": "Which of the systems described in Exercise 13.16 are homogeneous equilibria? Which are heterogeneous equilibria?",
+    "prompt": "Какие из систем, описанных в упражнении 13.16, являются гомогенными равновесиями? Какие — гетерогенными равновесиями?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.22"
     },
-    "attribution": "Оригинал упр. 13.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

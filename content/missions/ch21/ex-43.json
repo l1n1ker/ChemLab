@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA\n58B\n58B\natom (mass = 8.0246 amu) decays into a 48Be\n48Be\natom (mass = 8.0053 amu) by loss of a β+ particle (mass = 0.00055 amu) or by electron capture. How much energy (in millions of electron volts) is produced by this reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАтом (масса = 8,0246 а.е.м.) распадается на атом 48Be (масса = 8,0053 а.е.м.) с выделением β+-частицы (масса = 0,00055 а.е.м.) или путём электронного захвата. Сколько энергии (в миллионах электрон-вольт) выделяется в этой реакции?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex43",
     "topic": "Ядерная химия",
-    "prompt": "A",
+    "prompt": "Атом (масса = 8,0246 а.е.м.) распадается на атом 48Be (масса = 8,0053 а.е.м.) с выделением β+-частицы (масса = 0,00055 а.е.м.) или путём эле",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.43"
     },
-    "attribution": "Оригинал упр. 21.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

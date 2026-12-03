@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite two balanced chemical equations in which sulfuric acid acts as an oxidizing agent.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.97, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите два уравнения химических реакций, в которых серная кислота выступает в роли окислителя:\n(a) Cu + 2H2SO4(конц.) → CuSO4 + SO2↑ + 2H2O\n(b) C + 2H2SO4(конц.) → CO2↑ + 2SO2↑ + 2H2O\n\nИсточник: OpenStax Chemistry 2e, упр. 18.97, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex97",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Write two balanced chemical equations in which sulfuric acid acts as an oxidizing agent.",
+    "prompt": "Напишите два уравнения химических реакций, в которых серная кислота выступает в роли окислителя:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.97"
     },
-    "attribution": "Оригинал упр. 18.97 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.97 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

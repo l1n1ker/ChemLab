@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy is the H–N–H angle in NH3 smaller than the H–C–H bond angle in CH4? Why is the H–N–H angle in NH4+NH4+ identical to the H–C–H bond angle in CH4?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.88, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему угол H–N–H в NH3 меньше угла H–C–H в CH4? Почему угол H–N–H в ионе NH4+ идентичен углу H–C–H в CH4?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.88, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex88",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Why is the H–N–H angle in NH3 smaller than the H–C–H bond angle in CH4? Why is the H–N–H angle in NH4+NH4+ identical to the H–C–H bond angle",
+    "prompt": "Почему угол H–N–H в NH3 меньше угла H–C–H в CH4? Почему угол H–N–H в ионе NH4+ идентичен углу H–C–H в CH4?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.88"
     },
-    "attribution": "Оригинал упр. 7.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

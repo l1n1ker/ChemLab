@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following nuclei is most likely to decay by positron emission? Explain your choice.\n(a) chromium-53\n(b) manganese-51\n(c) iron-59\n\nИсточник: OpenStax Chemistry 2e, упр. 21.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из следующих ядер наиболее вероятно подвергается распаду с испусканием позитрона? Объясните свой выбор.\n(a) хром-53\n(b) марганец-51\n(c) железо-59\n\nИсточник: OpenStax Chemistry 2e, упр. 21.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex25",
     "topic": "Ядерная химия",
-    "prompt": "Which of the following nuclei is most likely to decay by positron emission? Explain your choice.",
+    "prompt": "Какой из следующих ядер наиболее вероятно подвергается распаду с испусканием позитрона? Объясните свой выбор.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.25"
     },
-    "attribution": "Оригинал упр. 21.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

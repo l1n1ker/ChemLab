@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAn important source of copper is from the copper ore, chalcocite, a form of copper(I) sulfide. When heated, the Cu2S decomposes to form copper and sulfur described by the following equation:\nCu2S(s)⟶Cu(s)+S(s)Cu2S(s)⟶Cu(s)+S(s)\n(a) Determine ΔG°ΔG° for the decomposition of Cu2S(s).\n(b) The reaction of sulfur with oxygen yields sulfur dioxide as the only product. Write an equation that describes this reaction, and determine ΔG°ΔG° for the process.\n(c) The production of copper from chalcocite is performed by roasting the Cu2S in air to produce the Cu. By combining the equations from Parts (a) and (b), write the equation that describes the roasting of the chalcocite, and explain why coupling these reactions together makes for a more efficient process for the production of the copper.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВажным источником меди является медная руда халькозин — форма сульфида(I) меди. При нагревании Cu2S разлагается с образованием меди и серы, что описывается следующим уравнением:\nCu2S(тв) ⟶ Cu(тв) + S(тв)\n(a) Определите ΔG° для разложения Cu2S(тв).\n(b) Реакция серы с кислородом дает диоксид серы как единственный продукт. Составьте уравнение, описывающее эту реакцию, и определите ΔG° для процесса.\n(c) Производство меди из халькозина осуществляется путем обжига Cu2S на воздухе с целью получения меди. Объединяя уравнения из пунктов (a) и (b), составьте уравнение, описывающее обжиг халькозина, и объясните, почему сопряжение этих реакций делает процесс производства меди более эффективным.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex65",
     "topic": "Термодинамика",
-    "prompt": "An important source of copper is from the copper ore, chalcocite, a form of copper(I) sulfide. When heated, the Cu2S decomposes to form copp",
+    "prompt": "Важным источником меди является медная руда халькозин — форма сульфида(I) меди. При нагревании Cu2S разлагается с образованием меди и серы, ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.65"
     },
-    "attribution": "Оригинал упр. 16.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

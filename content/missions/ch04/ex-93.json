@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many milliliters of a 0.1500-M solution of KOH will be required to titrate 40.00 mL of a 0.0656-M solution of H3PO4?\nH3PO4(aq)+2KOH(aq)⟶K2HPO4(aq)+2H2O(l)H3PO4(aq)+2KOH(aq)⟶K2HPO4(aq)+2H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.93, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько миллилитров раствора KOH с концентрацией 0,1500 моль/л потребуется для титрования 40,00 мл раствора H3PO4 с концентрацией 0,0656 моль/л?\nH3PO4(р-р)+2KOH(р-р)⟶K2HPO4(р-р)+2H2O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.93, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex93",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "How many milliliters of a 0.1500-M solution of KOH will be required to titrate 40.00 mL of a 0.0656-M solution of H3PO4?",
+    "prompt": "Сколько миллилитров раствора KOH с концентрацией 0,1500 моль/л потребуется для титрования 40,00 мл раствора H3PO4 с концентрацией 0,0656 мол",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.93"
     },
-    "attribution": "Оригинал упр. 4.93 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.93 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

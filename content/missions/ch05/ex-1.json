@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA burning match and a bonfire may have the same temperature, yet you would not sit around a burning match on a fall evening to stay warm. Why not?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИскра от спички и костёр могут иметь одинаковую температуру, однако вы не будете сидеть у искры от спички в осенний вечер, чтобы согреться. Почему?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex1",
     "topic": "Термохимия",
-    "prompt": "A burning match and a bonfire may have the same temperature, yet you would not sit around a burning match on a fall evening to stay warm. Wh",
+    "prompt": "Искра от спички и костёр могут иметь одинаковую температуру, однако вы не будете сидеть у искры от спички в осенний вечер, чтобы согреться. ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.1"
     },
-    "attribution": "Оригинал упр. 5.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

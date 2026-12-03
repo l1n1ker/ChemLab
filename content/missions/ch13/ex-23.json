@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor which of the reactions in Exercise 13.15 does Kc (calculated using concentrations) equal KP (calculated using pressures)?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля какой из реакций в упражнении 13.15 значение константы равновесия Kc (расчитанной по концентрациям) равно значению KP (расчитанной по давлениям)?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex23",
     "topic": "Химическое равновесие",
-    "prompt": "For which of the reactions in Exercise 13.15 does Kc (calculated using concentrations) equal KP (calculated using pressures)?",
+    "prompt": "Для какой из реакций в упражнении 13.15 значение константы равновесия Kc (расчитанной по концентрациям) равно значению KP (расчитанной по да",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.23"
     },
-    "attribution": "Оригинал упр. 13.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

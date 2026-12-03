@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf a hospital were storing radioisotopes, what is the minimum containment needed to protect against:\n(a) cobalt-60 (a strong γ emitter used for irradiation)\n(b) molybdenum-99 (a beta emitter used to produce technetium-99 for imaging)\n\nИсточник: OpenStax Chemistry 2e, упр. 21.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЕсли больница хранит радиоизотопы, какой минимальный уровень защиты необходим для предотвращения:\n(a) кобальта-60 (сильный γ-излучатель, используемый для облучения);\n(b) молибдена-99 (β-излучатель, используемый для получения технеция-99 для визуализации)?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex58",
     "topic": "Ядерная химия",
-    "prompt": "If a hospital were storing radioisotopes, what is the minimum containment needed to protect against:",
+    "prompt": "Если больница хранит радиоизотопы, какой минимальный уровень защиты необходим для предотвращения:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.58"
     },
-    "attribution": "Оригинал упр. 21.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

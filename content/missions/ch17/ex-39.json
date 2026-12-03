@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAluminum (EAl3+/Al°=−2.07 V)(EAl3+/Al°=−2.07 V) is more easily oxidized than iron (EFe3+/Fe°=−0.477 V),(EFe3+/Fe°=−0.477 V), and yet when both are exposed to the environment, untreated aluminum has very good corrosion resistance while the corrosion resistance of untreated iron is poor. What might explain this observation?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАлюминий (E°Al³⁺/Al = −2,07 В) окисляется легче, чем железо (E°Fe³⁺/Fe = −0,477 В), однако при воздействии окружающей среды необработанный алюминий обладает очень высокой коррозионной стойкостью, тогда как необработанное железо имеет низкую коррозионную стойкость. Что может объяснить это наблюдение?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex39",
     "topic": "Электрохимия",
-    "prompt": "Aluminum (EAl3+/Al°=−2.07 V)(EAl3+/Al°=−2.07 V) is more easily oxidized than iron (EFe3+/Fe°=−0.477 V),(EFe3+/Fe°=−0.477 V), and yet when bo",
+    "prompt": "Алюминий (E°Al³⁺/Al = −2,07 В) окисляется легче, чем железо (E°Fe³⁺/Fe = −0,477 В), однако при воздействии окружающей среды необработанный а",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.39"
     },
-    "attribution": "Оригинал упр. 17.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

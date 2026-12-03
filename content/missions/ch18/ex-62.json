@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the oxidation state of nitrogen in each of the following. You may wish to review the chapter on chemical bonding for relevant examples.\n(a) NCl3\n(b) ClNO\n(c) N2O5\n(d) N2O3\n(e) NO2−NO2−\n(f) N2O4\n(g) N2O\n(h) NO3−NO3−\n(i) HNO2\n(j) HNO3\n\nИсточник: OpenStax Chemistry 2e, упр. 18.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите степень окисления азота в каждом из следующих соединений. Возможно, вам будет полезно просмотреть главу о химической связи для соответствующих примеров.\n(a) NCl3\n(b) ClNO\n(c) N2O5\n(d) N2O3\n(e) NO2−\n(f) N2O4\n(g) N2O\n(h) NO3−\n(i) HNO2\n(j) HNO3\n\nИсточник: OpenStax Chemistry 2e, упр. 18.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex62",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Determine the oxidation state of nitrogen in each of the following. You may wish to review the chapter on chemical bonding for relevant exam",
+    "prompt": "Определите степень окисления азота в каждом из следующих соединений. Возможно, вам будет полезно просмотреть главу о химической связи для со",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.62"
     },
-    "attribution": "Оригинал упр. 18.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

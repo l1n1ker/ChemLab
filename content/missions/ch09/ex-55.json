@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe density of a certain gaseous fluoride of phosphorus is 3.93 g/L at STP. Calculate the molar mass of this fluoride and determine its molecular formula.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПлотность определённого газообразного фторида фосфора при н. у. составляет 3,93 г/л. Вычислите молярную массу этого фторида и определите его молекулярную формулу.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex55",
     "topic": "Газы",
-    "prompt": "The density of a certain gaseous fluoride of phosphorus is 3.93 g/L at STP. Calculate the molar mass of this fluoride and determine its mole",
+    "prompt": "Плотность определённого газообразного фторида фосфора при н. у. составляет 3,93 г/л. Вычислите молярную массу этого фторида и определите его",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.55"
     },
-    "attribution": "Оригинал упр. 9.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

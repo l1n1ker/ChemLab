@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the molality of each of the following solutions:\n(a) 0.710 kg of sodium carbonate (washing soda), Na2CO3, in 10.0 kg of water—a saturated solution at 0°C\n(b) 125 g of NH4NO3 in 275 g of water—a mixture used to make an instant ice pack\n(c) 25 g of Cl2 in 125 g of dichloromethane, CH2Cl2\n(d) 0.372 g of tetrahydropyridine, C5H9N, in 125 g of chloroform, CHCl3\n\nИсточник: OpenStax Chemistry 2e, упр. 11.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите моляльность каждого из следующих растворов:\n(a) 0,710 кг карбоната натрия (сода для стирки), Na2CO3, в 10,0 кг воды — насыщенный раствор при 0°C\n(b) 125 г NH4NO3 в 275 г воды — смесь для приготовления мгновенного пакета со льдом\n(c) 25 г Cl2 в 125 г дихлорметана, CH2Cl2\n(d) 0,372 г тетрагидропиридина, C5H9N, в 125 г хлороформа, CHCl3\n\nИсточник: OpenStax Chemistry 2e, упр. 11.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex39",
     "topic": "Растворы и коллоиды",
-    "prompt": "Calculate the molality of each of the following solutions:",
+    "prompt": "Вычислите моляльность каждого из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.39"
     },
-    "attribution": "Оригинал упр. 11.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

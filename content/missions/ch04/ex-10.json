@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA novel process for obtaining magnesium from sea water involves several reactions. Write a balanced chemical equation for each step of the process.\n(a) The first step is the decomposition of solid calcium carbonate from seashells to form solid calcium oxide and gaseous carbon dioxide.\n(b) The second step is the formation of solid calcium hydroxide as the only product from the reaction of the solid calcium oxide with liquid water.\n(c) Solid calcium hydroxide is then added to the seawater, reacting with dissolved magnesium chloride to yield solid magnesium hydroxide and aqueous calcium chloride.\n(d) The solid magnesium hydroxide is added to a hydrochloric acid solution, producing dissolved magnesium chloride and liquid water.\n(e) Finally, the magnesium chloride is melted and electrolyzed to yield liquid magnesium metal and diatomic chlorine gas.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНовый процесс получения магния из морской воды включает несколько реакций. Запишите уравнение химической реакции для каждого этапа процесса.\n(a) Первым этапом является разложение твердого карбоната кальция из раковин морских обитателей с образованием твердого оксида кальция и газообразного углекислого газа.\n(b) Вторым этапом является образование твердого гидроксида кальция как единственного продукта реакции твердого оксида кальция с жидкой водой.\n(c) Затем твердый гидроксид кальция добавляют в морскую воду, где он реагирует с растворенным хлоридом магния с образованием твердого гидроксида магния и водного раствора хлорида кальция.\n(d) Твердый гидроксид магния добавляют к раствору соляной кислоты, что приводит к образованию растворенного хлорида магния и жидкой воды.\n(e) Наконец, хлорид магния расплавляют и подвергают электролизу с получением жидкого металлического магния и двухатомного газообразного хлора.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex10",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "A novel process for obtaining magnesium from sea water involves several reactions. Write a balanced chemical equation for each step of the p",
+    "prompt": "Новый процесс получения магния из морской воды включает несколько реакций. Запишите уравнение химической реакции для каждого этапа процесса.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.10"
     },
-    "attribution": "Оригинал упр. 4.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt a temperature of 60 °C, the vapor pressure of water is 0.196 atm. What is the value of the equilibrium constant KP for the vaporization equilibrium at 60 °C?\nH\n2\nO\n(\nl\n)\n⇌\nH\n2\nO\n(\ng\n)\nH\n2\nO\n(\nl\n)\n⇌\nH\n2\nO\n(\ng\n)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри температуре 60 °C давление насыщенного пара воды составляет 0,196 атм. Чему равна константа равновесия Kp для равновесия испарения при 60 °C?\nH₂O(ж) ⇌ H₂O(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex59",
     "topic": "Химическое равновесие",
-    "prompt": "At a temperature of 60 °C, the vapor pressure of water is 0.196 atm. What is the value of the equilibrium constant KP for the vaporization e",
+    "prompt": "При температуре 60 °C давление насыщенного пара воды составляет 0,196 атм. Чему равна константа равновесия Kp для равновесия испарения при 6",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.59"
     },
-    "attribution": "Оригинал упр. 13.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

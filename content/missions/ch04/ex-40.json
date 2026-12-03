@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance each of the following equations according to the half-reaction method:\n(a) Zn(s)+NO3−(aq)⟶Zn2+(aq)+N2(g)(in acid)Zn(s)+NO3−(aq)⟶Zn2+(aq)+N2(g)(in acid)\n(b) Zn(s)+NO3−(aq)⟶Zn2+(aq)+NH3(aq)(in base)Zn(s)+NO3−(aq)⟶Zn2+(aq)+NH3(aq)(in base)\n(c) CuS(s)+NO3−(aq)⟶Cu2+(aq)+S(s)+NO(g)(in acid)CuS(s)+NO3−(aq)⟶Cu2+(aq)+S(s)+NO(g)(in acid)\n(d) NH3(aq)+O2(g)⟶NO2(g)(gas phase)NH3(aq)+O2(g)⟶NO2(g)(gas phase)\n(e) H2O2(aq)+MnO4−(aq)⟶Mn2+(aq)+O2(g)(in acid)H2O2(aq)+MnO4−(aq)⟶Mn2+(aq)+O2(g)(in acid)\n(f) NO2(g)⟶NO3−(aq)+NO2−(aq)(in base)NO2(g)⟶NO3−(aq)+NO2−(aq)(in base)\n(g) Fe3+(aq)+I−(aq)⟶Fe2+(aq)+I2(aq)Fe3+(aq)+I−(aq)⟶Fe2+(aq)+I2(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСбалансируйте каждое из следующих уравнений методом полуреакций:\n(a) Zn(тв.) + NO3−(р-р) ⟶ Zn2+(р-р) + N2(г) (кислая среда)\n(b) Zn(тв.) + NO3−(р-р) ⟶ Zn2+(р-р) + NH3(р-р) (основная среда)\n(c) CuS(тв.) + NO3−(р-р) ⟶ Cu2+(р-р) + S(тв.) + NO(г) (кислая среда)\n(d) NH3(р-р) + O2(г) ⟶ NO2(г) (газовая фаза)\n(e) H2O2(р-р) + MnO4−(р-р) ⟶ Mn2+(р-р) + O2(г) (кислая среда)\n(f) NO2(г) ⟶ NO3−(р-р) + NO2−(р-р) (основная среда)\n(g) Fe3+(р-р) + I−(р-р) ⟶ Fe2+(р-р) + I2(р-р)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex40",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Balance each of the following equations according to the half-reaction method:",
+    "prompt": "Сбалансируйте каждое из следующих уравнений методом полуреакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.40"
     },
-    "attribution": "Оригинал упр. 4.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

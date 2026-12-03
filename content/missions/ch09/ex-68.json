@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAutomobile air bags are inflated with nitrogen gas, which is formed by the decomposition of solid sodium azide (NaN3). The other product is sodium metal. Calculate the volume of nitrogen gas at 27 °C and 756 torr formed by the decomposition of 125 g of sodium azide.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВоздушные подушки автомобилей надуваются азотом, который образуется при разложении твердого азид натрия (NaN3). Другим продуктом реакции является металлический натрий. Рассчитайте объем азота при 27 °C и 756 торр, образующегося при разложении 125 г азидата натрия.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex68",
     "topic": "Газы",
-    "prompt": "Automobile air bags are inflated with nitrogen gas, which is formed by the decomposition of solid sodium azide (NaN3). The other product is ",
+    "prompt": "Воздушные подушки автомобилей надуваются азотом, который образуется при разложении твердого азид натрия (NaN3). Другим продуктом реакции явл",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.68"
     },
-    "attribution": "Оригинал упр. 9.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

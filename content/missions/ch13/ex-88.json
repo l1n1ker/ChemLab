@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nLiquid N2O3 is dark blue at low temperatures, but the color fades and becomes greenish at higher temperatures as the compound decomposes to NO and NO2. At 25 °C, a value of KP = 1.91 has been established for this decomposition. If 0.236 moles of N2O3 are placed in a 1.52-L vessel at 25 °C, calculate the equilibrium partial pressures of N2O3(g), NO2(g), and NO(g).\n\nИсточник: OpenStax Chemistry 2e, упр. 13.88, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЖидкий N2O3 имеет темно-синий цвет при низких температурах, однако при повышении температуры окраска бледнеет и становится зеленоватой вследствие разложения соединения на NO и NO2. При 25 °C для этого разложения установлено значение KP = 1,91. Если в сосуд объёмом 1,52 л поместить 0,236 моль N2O3 при температуре 25 °C, рассчитайте равновесные парциальные давления N2O3(г), NO2(г) и NO(г).\n\nИсточник: OpenStax Chemistry 2e, упр. 13.88, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex88",
     "topic": "Химическое равновесие",
-    "prompt": "Liquid N2O3 is dark blue at low temperatures, but the color fades and becomes greenish at higher temperatures as the compound decomposes to ",
+    "prompt": "Жидкий N2O3 имеет темно-синий цвет при низких температурах, однако при повышении температуры окраска бледнеет и становится зеленоватой вслед",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.88"
     },
-    "attribution": "Оригинал упр. 13.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

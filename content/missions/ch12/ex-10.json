@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn the PhET Reactions & Rates interactive, use the “Many Collisions” tab to observe how multiple atoms and molecules interact under varying conditions. Select a molecule to pump into the chamber. Set the initial temperature and select the current amounts of each reactant. Select “Show bonds” under Options. How is the rate of the reaction affected by concentration and temperature?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ интерактивном модуле PhET «Реакции и скорости» используйте вкладку «Множественные столкновения», чтобы наблюдать за взаимодействием множества атомов и молекул при различных условиях. Выберите молекулу для закачки в камеру. Установите начальную температуру и выберите текущие количества каждого реагента. В разделе «Параметры» включите отображение связей. Как концентрация и температура влияют на скорость реакции?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex10",
     "topic": "Кинетика",
-    "prompt": "In the PhET Reactions & Rates interactive, use the “Many Collisions” tab to observe how multiple atoms and molecules interact under varying ",
+    "prompt": "В интерактивном модуле PhET «Реакции и скорости» используйте вкладку «Множественные столкновения», чтобы наблюдать за взаимодействием множес",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.10"
     },
-    "attribution": "Оригинал упр. 12.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

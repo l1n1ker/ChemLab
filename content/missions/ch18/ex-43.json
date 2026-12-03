@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSuppose you discovered a diamond completely encased in a silicate rock. How would you chemically free the diamond without harming it?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредположим, что вы обнаружили алмаз, полностью заключённый в силикатной породе. Как бы вы химически освободили алмаз, не повредив его?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex43",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Suppose you discovered a diamond completely encased in a silicate rock. How would you chemically free the diamond without harming it?",
+    "prompt": "Предположим, что вы обнаружили алмаз, полностью заключённый в силикатной породе. Как бы вы химически освободили алмаз, не повредив его?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.43"
     },
-    "attribution": "Оригинал упр. 18.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

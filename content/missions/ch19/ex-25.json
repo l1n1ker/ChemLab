@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the oxidation state of the metal for each of the following oxides of the first transition series. (Hint: Oxides of formula M3O4 are examples of mixed valence compounds in which the metal ion is present in more than one oxidation state. It is possible to write these compound formulas in the equivalent format MO·M2O3, to permit estimation of the metal’s two oxidation states.)\n(a) Sc2O3\n(b) TiO2\n(c) V2O5\n(d) CrO3\n(e) MnO2\n(f) Fe3O4\n(g) Co3O4\n(h) NiO\n(i) Cu2O\n\nИсточник: OpenStax Chemistry 2e, упр. 19.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите степень окисления металла для каждого из следующих оксидов первых переходных элементов. (Подсказка: Оксиды с формулой M3O4 являются примерами соединений смешанной валентности, в которых ион металла присутствует в более чем одной степени окисления. Эти формулы соединений можно записать в эквивалентном формате MO·M2O3 для оценки двух степеней окисления металла.)\n(a) Sc2O3\n(b) TiO2\n(c) V2O5\n(d) CrO3\n(e) MnO2\n(f) Fe3O4\n(g) Co3O4\n(h) NiO\n(i) Cu2O\n\nИсточник: OpenStax Chemistry 2e, упр. 19.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex25",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Give the oxidation state of the metal for each of the following oxides of the first transition series. (Hint: Oxides of formula M3O4 are exa",
+    "prompt": "Определите степень окисления металла для каждого из следующих оксидов первых переходных элементов. (Подсказка: Оксиды с формулой M3O4 являют",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.25"
     },
-    "attribution": "Оригинал упр. 19.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

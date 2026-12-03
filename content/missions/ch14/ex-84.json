@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the effect on the concentration of acetic acid, hydronium ion, and acetate ion when the following are added to an acidic buffer solution of equal concentrations of acetic acid and sodium acetate:\n(a) HCl\n(b) KCH3CO2\n(c) NaCl\n(d) KOH\n(e) CH3CO2H\n\nИсточник: OpenStax Chemistry 2e, упр. 14.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак изменяется концентрация уксусной кислоты, иона гидроксония и ацетат-иона при добавлении следующего к буферному раствору с равными концентрациями уксусной кислоты и ацетата натрия:\n(a) HCl\n(b) KCH3CO2\n(c) NaCl\n(d) KOH\n(e) CH3CO2H\n\nИсточник: OpenStax Chemistry 2e, упр. 14.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex84",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "What is the effect on the concentration of acetic acid, hydronium ion, and acetate ion when the following are added to an acidic buffer solu",
+    "prompt": "Как изменяется концентрация уксусной кислоты, иона гидроксония и ацетат-иона при добавлении следующего к буферному раствору с равными концен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.84"
     },
-    "attribution": "Оригинал упр. 14.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

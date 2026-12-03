@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA cubic unit cell contains manganese ions at the corners and fluoride ions at the center of each edge.\n(a) What is the empirical formula of this compound? Explain your answer.\n(b) What is the coordination number of the Mn3+ ion?\n(c) Calculate the edge length of the unit cell if the radius of a Mn3+ ion is 0.65 A.\n(d) Calculate the density of the compound.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.100, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКубическая элементарная ячейка содержит ионы марганца в углах и ионы фтора в центре каждой грани.\n(a) Какова эмпирическая формула этого соединения? Объясните свой ответ.\n(b) Каково координационное число иона Mn3+?\n(c) Рассчитайте длину ребра элементарной ячейки, если радиус иона Mn3+ составляет 0,65 Å.\n(d) Рассчитайте плотность соединения.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.100, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex100",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "A cubic unit cell contains manganese ions at the corners and fluoride ions at the center of each edge.",
+    "prompt": "Кубическая элементарная ячейка содержит ионы марганца в углах и ионы фтора в центре каждой грани.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.100"
     },
-    "attribution": "Оригинал упр. 10.100 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.100 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

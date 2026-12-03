@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNitrogen and oxygen react at high temperatures.\n(a) Write the expression for the equilibrium constant (Kc) for the reversible reaction\nN2(g)+O2(g)⇌2NO(g)ΔH=181kJN2(g)+O2(g)⇌2NO(g)ΔH=181kJ\n(b) What will happen to the concentrations of N2, O2, and NO at equilibrium if more O2 is added?\n(c) What will happen to the concentrations of N2, O2, and NO at equilibrium if N2 is removed?\n(d) What will happen to the concentrations of N2, O2, and NO at equilibrium if NO is added?\n(e) What will happen to the concentrations of N2, O2, and NO at equilibrium if the volume of the reaction vessel is decreased?\n(f) What will happen to the concentrations of N2, O2, and NO at equilibrium if the temperature of the system is increased?\n(g) What will happen to the concentrations of N2, O2, and NO at equilibrium if a catalyst is added?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАзот и кислород реагируют при высоких температурах.\n(a) Запишите выражение для константы равновесия (Kc) для обратимой реакции:\nN2(g)+O2(g)⇌2NO(g)ΔH=181 кДж\n(b) Что произойдёт с концентрациями N2, O2 и NO в состоянии равновесия, если добавить больше O2?\n(c) Что произойдёт с концентрациями N2, O2 и NO в состоянии равновесия, если удалить N2?\n(d) Что произойдёт с концентрациями N2, O2 и NO в состоянии равновесия, если добавить NO?\n(e) Что произойдёт с концентрациями N2, O2 и NO в состоянии равновесия, если уменьшить объём реакционного сосуда?\n(f) Что произойдёт с концентрациями N2, O2 и NO в состоянии равновесия, если повысить температуру системы?\n(g) Что произойдёт с концентрациями N2, O2 и NO в состоянии равновесия, если добавить катализатор?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex41",
     "topic": "Химическое равновесие",
-    "prompt": "Nitrogen and oxygen react at high temperatures.",
+    "prompt": "Азот и кислород реагируют при высоких температурах.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.41"
     },
-    "attribution": "Оригинал упр. 13.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

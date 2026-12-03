@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is [OH−] in a solution of 1.25 M NH3 and 0.78 M NH4NO3?\nNH3(aq)+H2O(l)⇌NH4+(aq)+OH−(aq)Kb=1.8×10−5NH3(aq)+H2O(l)⇌NH4+(aq)+OH−(aq)Kb=1.8×10−5\n\nИсточник: OpenStax Chemistry 2e, упр. 14.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова концентрация [OH−] в растворе 1,25 м NH3 и 0,78 м NH4NO3?\nNH3(р-р) + H2O(ж) ⇌ NH4+(р-р) + OH−(р-р) Kb = 1,8 × 10−5\n\nИсточник: OpenStax Chemistry 2e, упр. 14.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex83",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "What is [OH−] in a solution of 1.25 M NH3 and 0.78 M NH4NO3?",
+    "prompt": "Какова концентрация [OH−] в растворе 1,25 м NH3 и 0,78 м NH4NO3?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.83"
     },
-    "attribution": "Оригинал упр. 14.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

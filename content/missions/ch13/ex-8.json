@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf you observe the following reaction at equilibrium, is it possible to tell whether the reaction started with pure NO2 or with pure N2O4?\n2NO2(g)⇌N2O4(g)2NO2(g)⇌N2O4(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЕсли вы наблюдаете следующую реакцию в состоянии равновесия, можно ли определить, началась ли она с чистого NO₂ или с чистого N₂O₄?\n2NO₂(г) ⇌ N₂O₄(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex8",
     "topic": "Химическое равновесие",
-    "prompt": "If you observe the following reaction at equilibrium, is it possible to tell whether the reaction started with pure NO2 or with pure N2O4?",
+    "prompt": "Если вы наблюдаете следующую реакцию в состоянии равновесия, можно ли определить, началась ли она с чистого NO₂ или с чистого N₂O₄?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.8"
     },
-    "attribution": "Оригинал упр. 13.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

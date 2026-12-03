@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe the effect of each of the following on the rate of the reaction of magnesium metal with a solution of hydrochloric acid: the molarity of the hydrochloric acid, the temperature of the solution, and the size of the pieces of magnesium.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпишите влияние каждого из следующих факторов на скорость реакции магниевого металла с раствором соляной кислоты: молярность соляной кислоты, температура раствора и размер кусочков магния.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex7",
     "topic": "Кинетика",
-    "prompt": "Describe the effect of each of the following on the rate of the reaction of magnesium metal with a solution of hydrochloric acid: the molari",
+    "prompt": "Опишите влияние каждого из следующих факторов на скорость реакции магниевого металла с раствором соляной кислоты: молярность соляной кислоты",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.7"
     },
-    "attribution": "Оригинал упр. 12.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn dilute aqueous solution HF acts as a weak acid. However, pure liquid HF (boiling point = 19.5 °C) is a strong acid. In liquid HF, HNO3 acts like a base and accepts protons. The acidity of liquid HF can be increased by adding one of several inorganic fluorides that are Lewis acids and accept F– ion (for example, BF3 or SbF5). Write balanced chemical equations for the reaction of pure HNO3 with pure HF and of pure HF with BF3.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.82, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ разбавленном водном растворе HF действует как слабая кислота. Однако чистая жидкая HF (температура кипения = 19,5 °C) является сильной кислотой. В жидкой HF HNO3 ведет себя как основание и принимает протоны. Кислотность жидкой HF можно увеличить путем добавления одного из нескольких неорганических фторидов, которые являются кислотами Льюиса и принимают ион F– (например, BF3 или SbF5). Составьте уравнения химических реакций для взаимодействия чистого HNO3 с чистой HF и чистой HF с BF3.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.82, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex82",
     "topic": "Другие виды равновесий",
-    "prompt": "In dilute aqueous solution HF acts as a weak acid. However, pure liquid HF (boiling point = 19.5 °C) is a strong acid. In liquid HF, HNO3 ac",
+    "prompt": "В разбавленном водном растворе HF действует как слабая кислота. Однако чистая жидкая HF (температура кипения = 19,5 °C) является сильной кис",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.82"
     },
-    "attribution": "Оригинал упр. 15.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

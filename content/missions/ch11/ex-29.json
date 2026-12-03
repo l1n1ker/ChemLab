@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA solution of potassium nitrate, an electrolyte, and a solution of glycerin (C3H5(OH)3), a nonelectrolyte, both boil at 100.3 °C. What other physical properties of the two solutions are identical?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаствор нитрата калия, электролита, и раствор глицерина (C3H5(OH)3), неэлектролита, оба кипят при 100,3 °C. Какие другие физические свойства этих двух растворов идентичны?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex29",
     "topic": "Растворы и коллоиды",
-    "prompt": "A solution of potassium nitrate, an electrolyte, and a solution of glycerin (C3H5(OH)3), a nonelectrolyte, both boil at 100.3 °C. What other",
+    "prompt": "Раствор нитрата калия, электролита, и раствор глицерина (C3H5(OH)3), неэлектролита, оба кипят при 100,3 °C. Какие другие физические свойства",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.29"
     },
-    "attribution": "Оригинал упр. 11.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

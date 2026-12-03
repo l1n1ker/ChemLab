@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the Lewis electron dot structures for these molecules, including resonance structures where appropriate:\n(a) CS32−CS32−\n(b) CS2\n(c) CS\n(d) predict the molecular shapes for CS32−CS32− and CS2 and explain how you arrived at your predictions\n\nИсточник: OpenStax Chemistry 2e, упр. 7.109, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте структурные формулы с точками валентных электронов для этих молекул, включая резонансные структуры при необходимости:\n(a) CS₃²⁻\n(b) CS₂\n(c) CS\n(d) предскажите геометрические формы молекул CS₃²⁻ и CS₂ и объясните, как вы пришли к этим предсказаниям\n\nИсточник: OpenStax Chemistry 2e, упр. 7.109, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex109",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Draw the Lewis electron dot structures for these molecules, including resonance structures where appropriate:",
+    "prompt": "Нарисуйте структурные формулы с точками валентных электронов для этих молекул, включая резонансные структуры при необходимости:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.109"
     },
-    "attribution": "Оригинал упр. 7.109 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.109 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

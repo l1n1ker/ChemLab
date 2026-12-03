@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBoth technetium-99 and thallium-201 are used to image heart muscle in patients with suspected heart problems. The half-lives are 6 h and 73 h, respectively. What percent of the radioactivity would remain for each of the isotopes after 2 days (48 h)?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТехнеций-99 и таллий-201 используются для визуализации сердечной мышцы у пациентов с подозрением на проблемы с сердцем. Периоды полураспада составляют соответственно 6 ч и 73 ч. Какой процент радиоактивности останется у каждого из изотопов через 2 дня (48 ч)?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex43",
     "topic": "Кинетика",
-    "prompt": "Both technetium-99 and thallium-201 are used to image heart muscle in patients with suspected heart problems. The half-lives are 6 h and 73 ",
+    "prompt": "Технеций-99 и таллий-201 используются для визуализации сердечной мышцы у пациентов с подозрением на проблемы с сердцем. Периоды полураспада ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.43"
     },
-    "attribution": "Оригинал упр. 12.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

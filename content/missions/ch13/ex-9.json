@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAmong the solubility rules previously discussed is the statement: All chlorides are soluble except Hg2Cl2, AgCl, PbCl2, and CuCl.\n(a) Write the expression for the equilibrium constant for the reaction represented by the equation AgCl(s)⇌Ag+(aq)+Cl−(aq).AgCl(s)⇌Ag+(aq)+Cl−(aq). Is Kc > 1, < 1, or ≈ 1? Explain your answer.\n(b) Write the expression for the equilibrium constant for the reaction represented by the equation Pb2+(aq)+2Cl−(aq)⇌PbCl2(s).Pb2+(aq)+2Cl−(aq)⇌PbCl2(s). Is Kc > 1, < 1, or ≈ 1? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСреди ранее обсуждавшихся правил растворимости есть следующее утверждение: все хлориды растворимы, за исключением Hg2Cl2, AgCl, PbCl2 и CuCl.\n(a) Запишите выражение для константы равновесия реакции, представленной уравнением AgCl(тв.)⇌Ag+(р-р)+Cl−(р-р). Является ли Kc > 1, < 1 или ≈ 1? Объясните свой ответ.\n(b) Запишите выражение для константы равновесия реакции, представленной уравнением Pb2+(р-р)+2Cl−(р-р)⇌PbCl2(тв.). Является ли Kc > 1, < 1 или ≈ 1? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex9",
     "topic": "Химическое равновесие",
-    "prompt": "Among the solubility rules previously discussed is the statement: All chlorides are soluble except Hg2Cl2, AgCl, PbCl2, and CuCl.",
+    "prompt": "Среди ранее обсуждавшихся правил растворимости есть следующее утверждение: все хлориды растворимы, за исключением Hg2Cl2, AgCl, PbCl2 и CuCl",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.9"
     },
-    "attribution": "Оригинал упр. 13.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

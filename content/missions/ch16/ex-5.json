@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMany plastic materials are organic polymers that contain carbon and hydrogen. The oxidation of these plastics in air to form carbon dioxide and water is a spontaneous process; however, plastic materials tend to persist in the environment. Explain.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМногие пластмассовые материалы являются органическими полимерами, содержащими углерод и водород. Окисление этих пластиков в воздухе с образованием углекислого газа и воды — это спонтанный процесс; однако пластмассовые материалы склонны сохраняться в окружающей среде. Объясните почему.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex5",
     "topic": "Термодинамика",
-    "prompt": "Many plastic materials are organic polymers that contain carbon and hydrogen. The oxidation of these plastics in air to form carbon dioxide ",
+    "prompt": "Многие пластмассовые материалы являются органическими полимерами, содержащими углерод и водород. Окисление этих пластиков в воздухе с образо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.5"
     },
-    "attribution": "Оригинал упр. 16.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

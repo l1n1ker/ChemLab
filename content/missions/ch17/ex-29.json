@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the standard cell potential and the cell potential under the stated conditions for the electrochemical reactions described here. State whether each is spontaneous or nonspontaneous under each set of conditions at 298.15 K.\n(a) Hg(l)+S2−(aq, 0.10M)+2Ag+(aq, 0.25M)⟶2Ag(s)+HgS(s)Hg(l)+S2−(aq, 0.10M)+2Ag+(aq, 0.25M)⟶2Ag(s)+HgS(s)\n(b) The cell made from an anode half-cell consisting of an aluminum electrode in 0.015 M aluminum nitrate solution and a cathode half-cell consisting of a nickel electrode in 0.25 M nickel(II) nitrate solution.\n(c) The cell comprised of a half-cell in which aqueous bromide ion (1.0 M) is being oxidized to aqueous bromine (0.11 M) and a half-cell in which Al3+ (0.023 M) is being reduced to aluminum metal.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите стандартный потенциал ячейки и потенциал ячейки при указанных условиях для электрохимических реакций, описанных ниже. Укажите, является ли каждая реакция спонтанной или неспонтанной при каждом наборе условий при температуре 298,15 К.\n(a) Hg(ж)+S2−(водн., 0,10 М)+2Ag+(водн., 0,25 М)⟶2Ag(тв)+HgS(тв)\n(b) Ячейка, состоящая из анодного полуреактора, представляющего собой алюминиевый электрод в растворе нитрата алюминия с концентрацией 0,015 М, и катодного полуреактора, представляющего собой никелевый электрод в растворе нитрата никеля(II) с концентрацией 0,25 М.\n(c) Ячейка, состоящая из полуреактора, в котором ион брома (1,0 М) в водном растворе окисляется до брома (0,11 М) в водном растворе, и полуреактора, в котором Al3+ (0,023 М) восстанавливается до металлического алюминия.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex29",
     "topic": "Электрохимия",
-    "prompt": "Determine the standard cell potential and the cell potential under the stated conditions for the electrochemical reactions described here. S",
+    "prompt": "Определите стандартный потенциал ячейки и потенциал ячейки при указанных условиях для электрохимических реакций, описанных ниже. Укажите, яв",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.29"
     },
-    "attribution": "Оригинал упр. 17.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

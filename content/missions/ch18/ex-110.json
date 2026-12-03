@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPhysiological saline concentration—that is, the sodium chloride concentration in our bodies—is approximately 0.16 M. A saline solution for contact lenses is prepared to match the physiological concentration. If you purchase 25 mL of contact lens saline solution, how many grams of sodium chloride have you bought?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.110, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКонцентрация физиологического раствора (то есть концентрация хлорида натрия в нашем организме) составляет приблизительно 0,16 моль/л. Раствор для контактных линз готовят с целью соответствия физиологической концентрации. Если вы приобрели 25 мл раствора для контактных линз, сколько граммов хлорида натрия вы купили?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.110, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex110",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Physiological saline concentration—that is, the sodium chloride concentration in our bodies—is approximately 0.16 M. A saline solution for c",
+    "prompt": "Концентрация физиологического раствора (то есть концентрация хлорида натрия в нашем организме) составляет приблизительно 0,16 моль/л. Раство",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.110"
     },
-    "attribution": "Оригинал упр. 18.110 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.110 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

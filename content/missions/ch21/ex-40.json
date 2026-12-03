@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA laboratory investigation shows that a sample of uranium ore contains 5.37 mg of\n92238U\n92238U\nand 2.52 mg of\n82206Pb\n.\n82206Pb\n. Calculate the age of the ore. The half-life of\n92238U\n92238U\nis 4.5 ×× 109 yr.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЛабораторное исследование показывает, что образец урановой руды содержит 5,37 мг изотопа ²³⁸₉₂U и 2,52 мг изотопа ²⁰⁶₈₂Pb. Рассчитайте возраст руды. Период полураспада ²³⁸₉₂U составляет 4,5 × 10⁹ лет.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex40",
     "topic": "Ядерная химия",
-    "prompt": "A laboratory investigation shows that a sample of uranium ore contains 5.37 mg of",
+    "prompt": "Лабораторное исследование показывает, что образец урановой руды содержит 5,37 мг изотопа ²³⁸₉₂U и 2,52 мг изотопа ²⁰⁶₈₂Pb. Рассчитайте возра",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.40"
     },
-    "attribution": "Оригинал упр. 21.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

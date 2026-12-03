@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat feature of a Lewis structure can be used to tell if a molecule’s (or ion’s) electron-pair geometry and molecular structure will be identical?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакую особенность структурной формулы Льюиса можно использовать для определения того, будут ли геометрия электронного облака и молекулярная структура молекулы (или иона) идентичными?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex86",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "What feature of a Lewis structure can be used to tell if a molecule’s (or ion’s) electron-pair geometry and molecular structure will be iden",
+    "prompt": "Какую особенность структурной формулы Льюиса можно использовать для определения того, будут ли геометрия электронного облака и молекулярная ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.86"
     },
-    "attribution": "Оригинал упр. 7.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

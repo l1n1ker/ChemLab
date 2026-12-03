@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA reaction has ΔH°ΔH° = 100 kJ/mol and ΔS°=250 J/mol·K.ΔS°=250 J/mol·K. Is the reaction spontaneous at room temperature? If not, under what temperature conditions will it become spontaneous?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция имеет ΔH° = 100 кДж/моль и ΔS° = 250 Дж/(моль·К). Является ли реакция спонтанной при комнатной температуре? Если нет, то при каких температурных условиях она станет спонтанной?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex31",
     "topic": "Термодинамика",
-    "prompt": "A reaction has ΔH°ΔH° = 100 kJ/mol and ΔS°=250 J/mol·K.ΔS°=250 J/mol·K. Is the reaction spontaneous at room temperature? If not, under what ",
+    "prompt": "Реакция имеет ΔH° = 100 кДж/моль и ΔS° = 250 Дж/(моль·К). Является ли реакция спонтанной при комнатной температуре? Если нет, то при каких т",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.31"
     },
-    "attribution": "Оригинал упр. 16.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

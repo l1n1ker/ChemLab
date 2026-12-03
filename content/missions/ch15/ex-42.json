@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIron concentrations greater than 5.4 ×× 10–6 M in water used for laundry purposes can cause staining. What [OH–] is required to reduce [Fe2+] to this level by precipitation of Fe(OH)2?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКонцентрация железа, превышающая 5,4 × 10⁻⁶ моль/л в воде для стирки, может вызывать появление пятен. Какой концентрацией [OH⁻] необходимо достичь, чтобы снизить концентрацию [Fe²⁺] до этого уровня за счёт осаждения Fe(OH)₂?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex42",
     "topic": "Другие виды равновесий",
-    "prompt": "Iron concentrations greater than 5.4 ×× 10–6 M in water used for laundry purposes can cause staining. What [OH–] is required to reduce [Fe2+",
+    "prompt": "Концентрация железа, превышающая 5,4 × 10⁻⁶ моль/л в воде для стирки, может вызывать появление пятен. Какой концентрацией [OH⁻] необходимо д",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.42"
     },
-    "attribution": "Оригинал упр. 15.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

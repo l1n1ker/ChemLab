@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the concentration of NaCl in a solution if titration of 15.00 mL of the solution with 0.2503 M AgNO3 requires 20.22 mL of the AgNO3 solution to reach the end point?\nAgNO3(aq)+NaCl(aq)⟶AgCl(s)+NaNO3(aq)AgNO3(aq)+NaCl(aq)⟶AgCl(s)+NaNO3(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова концентрация NaCl в растворе, если титрование 15,00 мл этого раствора раствором AgNO3 с концентрацией 0,2503 моль/л требует 20,22 мл раствора AgNO3 для достижения точки эквивалентности?\nAgNO3(р-р) + NaCl(р-р) ⟶ AgCl(тв.) + NaNO3(р-р)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex80",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "What is the concentration of NaCl in a solution if titration of 15.00 mL of the solution with 0.2503 M AgNO3 requires 20.22 mL of the AgNO3 ",
+    "prompt": "Какова концентрация NaCl в растворе, если титрование 15,00 мл этого раствора раствором AgNO3 с концентрацией 0,2503 моль/л требует 20,22 мл ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.80"
     },
-    "attribution": "Оригинал упр. 4.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

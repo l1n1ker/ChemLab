@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRadioactive phosphorus is used in the study of biochemical reaction mechanisms because phosphorus atoms are components of many biochemical molecules. The location of the phosphorus (and the location of the molecule it is bound in) can be detected from the electrons (beta particles) it produces:\n1532P⟶\n1632S+e−1532P⟶\n1632S+e−\nrate = 4.85 ×× 10−2 day−1[32P]day−1[32P]\nWhat is the instantaneous rate of production of electrons in a sample with a phosphorus concentration of 0.0033 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРадиоактивный фосфор используется при изучении механизмов биохимических реакций, поскольку атомы фосфора входят в состав многих биохимических молекул. Расположение фосфора (и расположение молекулы, в которой он связан) можно определить по электронам (бета-частицам), которые он испускает:\n$$^{32}_{15}\\text{P} \\longrightarrow ^{32}_{16}\\text{S} + e^-$$\nскорость = $4.85 \\times 10^{-2} \\, \\text{день}^{-1} [\\text{^{32}P}]$\nКакова мгновенная скорость образования электронов в образце с концентрацией фосфора 0,0033 моль/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex18",
     "topic": "Кинетика",
-    "prompt": "Radioactive phosphorus is used in the study of biochemical reaction mechanisms because phosphorus atoms are components of many biochemical m",
+    "prompt": "Радиоактивный фосфор используется при изучении механизмов биохимических реакций, поскольку атомы фосфора входят в состав многих биохимически",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.18"
     },
-    "attribution": "Оригинал упр. 12.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

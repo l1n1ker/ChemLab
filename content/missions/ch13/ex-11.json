@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBenzene is one of the compounds used as octane enhancers in unleaded gasoline. It is manufactured by the catalytic conversion of acetylene to benzene: 3C2H2(g)⇌C6H6(g).3C2H2(g)⇌C6H6(g). Which value of Kc would make this reaction most useful commercially? Kc ≈ 0.01, Kc ≈ 1, or Kc ≈ 10. Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБензол является одним из соединений, используемых в качестве улучшителей октанового числа в бензине без свинца. Он производится каталитическим превращением ацетилена в бензол: 3C2H2(г)⇌C6H6(г). Какое значение константы равновесия Kc сделало бы эту реакцию наиболее полезной с коммерческой точки зрения? Kc ≈ 0,01, Kc ≈ 1 или Kc ≈ 10. Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex11",
     "topic": "Химическое равновесие",
-    "prompt": "Benzene is one of the compounds used as octane enhancers in unleaded gasoline. It is manufactured by the catalytic conversion of acetylene t",
+    "prompt": "Бензол является одним из соединений, используемых в качестве улучшителей октанового числа в бензине без свинца. Он производится каталитическ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.11"
     },
-    "attribution": "Оригинал упр. 13.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

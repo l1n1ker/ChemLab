@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNitric acid reacts with insoluble copper(II) oxide to form soluble copper(II) nitrate, Cu(NO3)2, a compound that has been used to prevent the growth of algae in swimming pools. Write the balanced chemical equation for the reaction of an aqueous solution of HNO3 with CuO.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nHNO3(aq) + CuO(s) → Cu(NO3)2(aq) + H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex34",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Nitric acid reacts with insoluble copper(II) oxide to form soluble copper(II) nitrate, Cu(NO3)2, a compound that has been used to prevent th",
+    "prompt": "HNO3(aq) + CuO(s) → Cu(NO3)2(aq) + H2O(l)",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.34"
     },
-    "attribution": "Оригинал упр. 14.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

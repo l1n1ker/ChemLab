@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following concentrations are found in mixtures of ions in equilibrium with slightly soluble solids. From the concentrations given, calculate Ksp for each of the slightly soluble solids indicated:\n(a) AgBr: [Ag+] = 5.7 ×× 10–7 M, [Br–] = 5.7 ×× 10–7 M\n(b) CaCO3: [Ca2+] = 5.3 ×× 10–3 M, [CO32−][CO32−] = 9.0 ×× 10–7 M\n(c) PbF2: [Pb2+] = 2.1 ×× 10–3 M, [F–] = 4.2 ×× 10–3 M\n(d) Ag2CrO4: [Ag+] = 5.3 ×× 10–5 M, 3.2 ×× 10–3 M\n(e) InF3: [In3+] = 2.3 ×× 10–3 M, [F–] = 7.0 ×× 10–3 M\n\nИсточник: OpenStax Chemistry 2e, упр. 15.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены концентрации в смесях ионов, находящихся в равновесии с малорастворимыми твердыми веществами. Вычислите Ksp для каждого указанного малорастворимого твердого вещества на основе приведенных концентраций:\n(a) AgBr: [Ag+] = 5,7 × 10–7 М, [Br–] = 5,7 × 10–7 М\n(b) CaCO3: [Ca2+] = 5,3 × 10–3 М, [CO32−] = 9,0 × 10–7 М\n(c) PbF2: [Pb2+] = 2,1 × 10–3 М, [F–] = 4,2 × 10–3 М\n(d) Ag2CrO4: [Ag+] = 5,3 × 10–5 М, [CrO42−] = 3,2 × 10–3 М\n(e) InF3: [In3+] = 2,3 × 10–3 М, [F–] = 7,0 × 10–3 М\n\nИсточник: OpenStax Chemistry 2e, упр. 15.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex28",
     "topic": "Другие виды равновесий",
-    "prompt": "The following concentrations are found in mixtures of ions in equilibrium with slightly soluble solids. From the concentrations given, calcu",
+    "prompt": "Ниже приведены концентрации в смесях ионов, находящихся в равновесии с малорастворимыми твердыми веществами. Вычислите Ksp для каждого указа",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.28"
     },
-    "attribution": "Оригинал упр. 15.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming ideal solution behavior, what is the boiling point of a solution of 9.04 g of I2 in 75.5 g of benzene, assuming the I2 is nonvolatile?\n(a) Outline the steps necessary to answer the question.\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри условии идеального поведения раствора, какова температура кипения раствора, содержащего 9,04 г I₂ в 75,5 г бензола, при условии, что I₂ нелетуч?\n(a) Опишите шаги, необходимые для ответа на этот вопрос.\n(b) Ответьте на вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex44",
     "topic": "Растворы и коллоиды",
-    "prompt": "Assuming ideal solution behavior, what is the boiling point of a solution of 9.04 g of I2 in 75.5 g of benzene, assuming the I2 is nonvolati",
+    "prompt": "При условии идеального поведения раствора, какова температура кипения раствора, содержащего 9,04 г I₂ в 75,5 г бензола, при условии, что I₂ ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.44"
     },
-    "attribution": "Оригинал упр. 11.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

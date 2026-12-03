@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCobalt metal crystallizes in a hexagonal closest packed structure. What is the coordination number of a cobalt atom?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМеталл кобальта кристаллизуется в гексагональной плотнейшей упаковке. Какова координационное число атома кобальта?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex79",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Cobalt metal crystallizes in a hexagonal closest packed structure. What is the coordination number of a cobalt atom?",
+    "prompt": "Металл кобальта кристаллизуется в гексагональной плотнейшей упаковке. Какова координационное число атома кобальта?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.79"
     },
-    "attribution": "Оригинал упр. 10.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

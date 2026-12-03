@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA molecule with the formula AB3, in which A and B represent different atoms, could have one of three different shapes. Sketch and name the three different shapes that this molecule might have. Give an example of a molecule or ion that has each shape.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.108, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМолекула с формулой AB₃, в которой А и В обозначают различные атомы, может иметь одну из трёх различных форм. Нарисуйте и назовите три возможные формы такой молекулы. Приведите пример молекулы или иона для каждой формы.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.108, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex108",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "A molecule with the formula AB3, in which A and B represent different atoms, could have one of three different shapes. Sketch and name the t",
+    "prompt": "Молекула с формулой AB₃, в которой А и В обозначают различные атомы, может иметь одну из трёх различных форм. Нарисуйте и назовите три возмо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.108"
     },
-    "attribution": "Оригинал упр. 7.108 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.108 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

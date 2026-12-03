@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why the addition of NH3 or HNO3 to a saturated solution of Ag2CO3 in contact with solid Ag2CO3 increases the solubility of the solid.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему добавление NH3 или HNO3 к насыщенному раствору Ag2CO3, находящемуся в контакте с твёрдым Ag2CO3, увеличивает растворимость этого твёрдого вещества.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex63",
     "topic": "Другие виды равновесий",
-    "prompt": "Explain why the addition of NH3 or HNO3 to a saturated solution of Ag2CO3 in contact with solid Ag2CO3 increases the solubility of the solid",
+    "prompt": "Объясните, почему добавление NH3 или HNO3 к насыщенному раствору Ag2CO3, находящемуся в контакте с твёрдым Ag2CO3, увеличивает растворимость",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.63"
     },
-    "attribution": "Оригинал упр. 15.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

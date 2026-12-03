@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following nuclei do not lie in the band of stability. How would they be expected to decay? Explain your answer.\n(a)\n1534P\n1534P\n(b)\n92239U\n92239U\n(c)\n2038Ca\n2038Ca\n(d)\n13H\n13H\n(e)\n94245Pu\n94245Pu\n\nИсточник: OpenStax Chemistry 2e, упр. 21.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены ядра, которые не находятся в зоне стабильности. Как ожидается, они будут распадаться? Объясните свой ответ.\n(a) 1534P\n(b) 92239U\n(c) 2038Ca\n(d) 13H\n(e) 94245Pu\n\nИсточник: OpenStax Chemistry 2e, упр. 21.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex26",
     "topic": "Ядерная химия",
-    "prompt": "The following nuclei do not lie in the band of stability. How would they be expected to decay? Explain your answer.",
+    "prompt": "Ниже приведены ядра, которые не находятся в зоне стабильности. Как ожидается, они будут распадаться? Объясните свой ответ.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.26"
     },
-    "attribution": "Оригинал упр. 21.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

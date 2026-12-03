@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe phosphorus pentoxide used to produce phosphoric acid for cola soft drinks is prepared by burning phosphorus in oxygen.\n(a) What is the limiting reactant when 0.200 mol of P4 and 0.200 mol of O2 react according to P4+5O2⟶P4O10P4+5O2⟶P4O10\n(b) Calculate the percent yield if 10.0 g of P4O10 is isolated from the reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПятиокись фосфора, используемая для производства ортофосфорной кислоты для газированных напитков кола, готовится путем сжигания фосфора в кислороде.\n(a) Какой реагент является лимитирующим при реакции 0,200 моль P4 и 0,200 моль O2 согласно уравнению P4 + 5O2 ⟶ P4O10?\n(b) Рассчитайте выход продукта, если из реакции выделено 10,0 г P4O10.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex76",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "The phosphorus pentoxide used to produce phosphoric acid for cola soft drinks is prepared by burning phosphorus in oxygen.",
+    "prompt": "Пятиокись фосфора, используемая для производства ортофосфорной кислоты для газированных напитков кола, готовится путем сжигания фосфора в ки",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.76"
     },
-    "attribution": "Оригинал упр. 4.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

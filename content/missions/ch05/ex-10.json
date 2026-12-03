@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA piece of unknown substance weighs 44.7 g and requires 2110 J to increase its temperature from 23.2 °C to 89.6 °C.\n(a) What is the specific heat of the substance?\n(b) If it is one of the substances found in Table 5.1, what is its likely identity?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНеизвестное вещество массой 44,7 г требует 2110 Дж для повышения его температуры с 23,2 °C до 89,6 °C.\n(a) Какова удельная теплоёмкость этого вещества?\n(b) Если оно является одним из веществ, приведённых в таблице 5.1, каково его вероятное название?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex10",
     "topic": "Термохимия",
-    "prompt": "A piece of unknown substance weighs 44.7 g and requires 2110 J to increase its temperature from 23.2 °C to 89.6 °C.",
+    "prompt": "Неизвестное вещество массой 44,7 г требует 2110 Дж для повышения его температуры с 23,2 °C до 89,6 °C.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.10"
     },
-    "attribution": "Оригинал упр. 5.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

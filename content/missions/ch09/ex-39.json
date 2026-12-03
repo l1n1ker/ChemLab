@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 20.0-L cylinder containing 11.34 kg of butane, C4H10, was opened to the atmosphere. Calculate the mass of the gas remaining in the cylinder if it were opened and the gas escaped until the pressure in the cylinder was equal to the atmospheric pressure, 0.983 atm, and a temperature of 27 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЦилиндр объёмом 20,0 л, содержащий 11,34 кг бутана C4H10, был открыт на атмосферу. Рассчитайте массу газа, оставшегося в цилиндре, если он был открыт и газ вытекла до тех пор, пока давление в цилиндре не стало равным атмосферному давлению 0,983 атм при температуре 27 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex39",
     "topic": "Газы",
-    "prompt": "A 20.0-L cylinder containing 11.34 kg of butane, C4H10, was opened to the atmosphere. Calculate the mass of the gas remaining in the cylinde",
+    "prompt": "Цилиндр объёмом 20,0 л, содержащий 11,34 кг бутана C4H10, был открыт на атмосферу. Рассчитайте массу газа, оставшегося в цилиндре, если он б",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.39"
     },
-    "attribution": "Оригинал упр. 9.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

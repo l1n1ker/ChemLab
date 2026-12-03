@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many grams of Epsom salts (MgSO4⋅7H2O) will form from 5.0 kg of magnesium?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько граммов сульфата магния (MgSO₄·7H₂O) образуется из 5,0 кг магния?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex99",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "How many grams of Epsom salts (MgSO4⋅7H2O) will form from 5.0 kg of magnesium?",
+    "prompt": "Сколько граммов сульфата магния (MgSO₄·7H₂O) образуется из 5,0 кг магния?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.99"
     },
-    "attribution": "Оригинал упр. 18.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe addition of 3.15 g of Ba(OH)2·8H2O to a solution of 1.52 g of NH4SCN in 100 g of water in a calorimeter caused the temperature to fall by 3.1 °C. Assuming the specific heat of the solution and products is 4.20 J/g °C, calculate the approximate amount of heat absorbed by the reaction, which can be represented by the following equation:\nBa(OH)2·8H2O(s) + 2NH4SCN(aq) ⟶ Ba(SCN)2(aq) + 2NH3(aq) + 10H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДобавление 3,15 г Ba(OH)₂·8H₂O к раствору 1,52 г NH₄SCN в 100 г воды в калориметре вызвало падение температуры на 3,1 °C. При условии, что удельная теплоемкость раствора и продуктов составляет 4,20 Дж/(г·°C), рассчитайте приблизительное количество теплоты, поглощенное реакцией, которую можно описать следующим уравнением:\nBa(OH)₂·8H₂O(тв.) + 2NH₄SCN(р-р) ⟶ Ba(SCN)₂(р-р) + 2NH₃(р-р) + 10H₂O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex27",
     "topic": "Термохимия",
-    "prompt": "The addition of 3.15 g of Ba(OH)2·8H2O to a solution of 1.52 g of NH4SCN in 100 g of water in a calorimeter caused the temperature to fall b",
+    "prompt": "Добавление 3,15 г Ba(OH)₂·8H₂O к раствору 1,52 г NH₄SCN в 100 г воды в калориметре вызвало падение температуры на 3,1 °C. При условии, что у",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.27"
     },
-    "attribution": "Оригинал упр. 5.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\n“Thermite” reactions have been used for welding metal parts such as railway rails and in metal refining. One such thermite reaction is Fe2O3(s)+2Al(s)⟶Al2O3(s)+2Fe(s).Fe2O3(s)+2Al(s)⟶Al2O3(s)+2Fe(s).\nIs the reaction spontaneous at room temperature under standard conditions? During the reaction, the surroundings absorb 851.8 kJ/mol of heat.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакции «термитного» типа используются для сварки металлических деталей, таких как железнодорожные рельсы, и в металлургии. Одной из таких термитных реакций является Fe2O3(тв)+2Al(тв)⟶Al2O3(тв)+2Fe(тв). Является ли реакция спонтанной при комнатной температуре в стандартных условиях? В ходе реакции окружающая среда поглощает 851,8 кДж/моль тепла.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex24",
     "topic": "Термодинамика",
-    "prompt": "“Thermite” reactions have been used for welding metal parts such as railway rails and in metal refining. One such thermite reaction is Fe2O3",
+    "prompt": "Реакции «термитного» типа используются для сварки металлических деталей, таких как железнодорожные рельсы, и в металлургии. Одной из таких т",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.24"
     },
-    "attribution": "Оригинал упр. 16.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

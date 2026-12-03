@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the data given in Appendix G, determine the standard enthalpy change and the standard free energy change for each of the following reactions:\n(a) BF3(g)+3H2O(l)⟶B(OH)3(s)+3HF(g)BF3(g)+3H2O(l)⟶B(OH)3(s)+3HF(g)\n(b) BCl3(g)+3H2O(l)⟶B(OH)3(s)+3HCl(g)BCl3(g)+3H2O(l)⟶B(OH)3(s)+3HCl(g)\n(c) B2H6(g)+6H2O(l)⟶2B(OH)3(s)+6H2(g)B2H6(g)+6H2O(l)⟶2B(OH)3(s)+6H2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 18.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя данные, приведенные в Приложении G, определите стандартное изменение энтальпии и стандартное изменение свободной энергии для каждой из следующих реакций:\n(a) BF3(г) + 3H2O(ж) ⟶ B(OH)3(тв.) + 3HF(г)\n(b) BCl3(г) + 3H2O(ж) ⟶ B(OH)3(тв.) + 3HCl(г)\n(c) B2H6(г) + 6H2O(ж) ⟶ 2B(OH)3(тв.) + 6H2(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 18.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex41",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "From the data given in Appendix G, determine the standard enthalpy change and the standard free energy change for each of the following reac",
+    "prompt": "Используя данные, приведенные в Приложении G, определите стандартное изменение энтальпии и стандартное изменение свободной энергии для каждо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.41"
     },
-    "attribution": "Оригинал упр. 18.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

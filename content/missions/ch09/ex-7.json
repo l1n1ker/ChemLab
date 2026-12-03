@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCanadian tire pressure gauges are marked in units of kilopascals. What reading on such a gauge corresponds to 32 psi?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nШины в Канаде маркируются в килопаскалях. Какое значение на таком манометре соответствует давлению 32 psi?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex7",
     "topic": "Газы",
-    "prompt": "Canadian tire pressure gauges are marked in units of kilopascals. What reading on such a gauge corresponds to 32 psi?",
+    "prompt": "Шины в Канаде маркируются в килопаскалях. Какое значение на таком манометре соответствует давлению 32 psi?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.7"
     },
-    "attribution": "Оригинал упр. 9.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

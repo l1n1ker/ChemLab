@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the balanced molecular equations, write the complete ionic and net ionic equations for the following:\n(a) K2C2O4(aq)+Ba(OH)2(aq)⟶2KOH(aq)+BaC2O4(s)K2C2O4(aq)+Ba(OH)2(aq)⟶2KOH(aq)+BaC2O4(s)\n(b) Pb(NO3)2(aq)+H2SO4(aq)⟶PbSO4(s)+2HNO3(aq)Pb(NO3)2(aq)+H2SO4(aq)⟶PbSO4(s)+2HNO3(aq)\n(c) CaCO3(s)+H2SO4(aq)⟶CaSO4(s)+CO2(g)+H2O(l)CaCO3(s)+H2SO4(aq)⟶CaSO4(s)+CO2(g)+H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИз сбалансированных молекулярных уравнений составьте полные ионные и сокращённые ионные уравнения для следующих реакций:\n(a) K2C2O4(р-р) + Ba(OH)2(р-р) ⟶ 2KOH(р-р) + BaC2O4(тв.)\n(b) Pb(NO3)2(р-р) + H2SO4(р-р) ⟶ PbSO4(тв.) + 2HNO3(р-р)\n(c) CaCO3(тв.) + H2SO4(р-р) ⟶ CaSO4(тв.) + CO2(г.) + H2O(ж.)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex11",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "From the balanced molecular equations, write the complete ionic and net ionic equations for the following:",
+    "prompt": "Из сбалансированных молекулярных уравнений составьте полные ионные и сокращённые ионные уравнения для следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.11"
     },
-    "attribution": "Оригинал упр. 4.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

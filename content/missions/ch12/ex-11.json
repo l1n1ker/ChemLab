@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn the PhET Reactions & Rates interactive, on the Many Collisions tab, set up a simulation with 15 molecules of A and 10 molecules of BC. Select “Show Bonds” under Options.\n(a) Leave the Initial Temperature at the default setting. Observe the reaction. Is the rate of reaction fast or slow?\n(b) Click “Pause” and then “Reset All,” and then enter 15 molecules of A and 10 molecules of BC once again. Select “Show Bonds” under Options. This time, increase the initial temperature until, on the graph, the total average energy line is completely above the potential energy curve. Describe what happens to the reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ интерактивном модуле PhET «Реакции и скорости» на вкладке «Множество столкновений» настройте симуляцию с 15 молекулами A и 10 молекулами BC. Выберите опцию «Показывать связи».\n(a) Оставьте начальную температуру по умолчанию. Наблюдайте за реакцией. Быстро или медленно протекает реакция?\n(b) Нажмите кнопку «Пауза», затем «Сбросить всё» и снова введите 15 молекул A и 10 молекул BC. Выберите опцию «Показывать связи». На этот раз увеличьте начальную температуру до тех пор, пока на графике линия средней полной энергии не окажется полностью выше кривой потенциальной энергии. Опишите, что происходит с реакцией.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex11",
     "topic": "Кинетика",
-    "prompt": "In the PhET Reactions & Rates interactive, on the Many Collisions tab, set up a simulation with 15 molecules of A and 10 molecules of BC. Se",
+    "prompt": "В интерактивном модуле PhET «Реакции и скорости» на вкладке «Множество столкновений» настройте симуляцию с 15 молекулами A и 10 молекулами B",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.11"
     },
-    "attribution": "Оригинал упр. 12.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

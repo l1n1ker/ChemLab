@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIs it possible to liquefy nitrogen at room temperature (about 25 °C)? Is it possible to liquefy sulfur dioxide at room temperature? Explain your answers.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВозможно ли сжижение азота при комнатной температуре (около 25 °C)? Возможно ли сжижение диоксида серы при комнатной температуре? Объясните свои ответы.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex62",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Is it possible to liquefy nitrogen at room temperature (about 25 °C)? Is it possible to liquefy sulfur dioxide at room temperature? Explain ",
+    "prompt": "Возможно ли сжижение азота при комнатной температуре (около 25 °C)? Возможно ли сжижение диоксида серы при комнатной температуре? Объясните ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.62"
     },
-    "attribution": "Оригинал упр. 10.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA solution of 0.075 M CoBr2 is saturated with H2S ([H2S] = 0.10 M). What is the minimum pH at which CoS begins to precipitate?\nCoS(s)⇌\nCo2+(aq)\n+S2−(aq)\nKsp=2.3×\n1027CoS(s)⇌\nCo2+(aq)\n+S2−(aq)\nKsp=2.3×\n1027\nH2S(aq)+2\nH2O(l)⇌2H3O+\n(aq)\n+S2−\n(aq)\nK=8.9×10−27H2S(aq)+2\nH2O(l)⇌2H3O+\n(aq)\n+S2−\n(aq)\nK=8.9×10−27\n\nИсточник: OpenStax Chemistry 2e, упр. 15.98, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаствор 0,075 моль/л CoBr2 насыщен H2S ([H2S] = 0,10 моль/л). При каком минимальном pH начинается выпадение осадка CoS?\nCoS(тв) ⇌ Co2+(водн.) + S2−(водн.)\nKsp = 2,3 × 10⁻²⁷\nH2S(водн.) + 2 H2O(ж) ⇌ 2 H3O+(водн.) + S2−(водн.)\nK = 8,9 × 10⁻²⁷\n\nИсточник: OpenStax Chemistry 2e, упр. 15.98, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex98",
     "topic": "Другие виды равновесий",
-    "prompt": "A solution of 0.075 M CoBr2 is saturated with H2S ([H2S] = 0.10 M). What is the minimum pH at which CoS begins to precipitate?",
+    "prompt": "Раствор 0,075 моль/л CoBr2 насыщен H2S ([H2S] = 0,10 моль/л). При каком минимальном pH начинается выпадение осадка CoS?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.98"
     },
-    "attribution": "Оригинал упр. 15.98 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.98 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

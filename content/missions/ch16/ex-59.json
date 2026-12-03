@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the standard enthalpy change, entropy change, and free energy change for the conversion of diamond to graphite. Discuss the spontaneity of the conversion with respect to the enthalpy and entropy changes. Explain why diamond spontaneously changing into graphite is not observed.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите стандартное изменение энтальпии, энтропии и энергии Гиббса для превращения алмаза в графит. Обсудите спонтанность этого процесса с точки зрения изменений энтальпии и энтропии. Объясните, почему не наблюдается самопроизвольное превращение алмаза в графит.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex59",
     "topic": "Термодинамика",
-    "prompt": "Determine the standard enthalpy change, entropy change, and free energy change for the conversion of diamond to graphite. Discuss the sponta",
+    "prompt": "Определите стандартное изменение энтальпии, энтропии и энергии Гиббса для превращения алмаза в графит. Обсудите спонтанность этого процесса ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.59"
     },
-    "attribution": "Оригинал упр. 16.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

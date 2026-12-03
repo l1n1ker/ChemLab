@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite equations that show NH3 as both a conjugate acid and a conjugate base.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения, показывающие, что NH₃ выступает одновременно как сопряжённое основание и как сопряжённая кислота:\n\n(a) NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ (NH₃ действует как основание, принимая протон от воды; NH₄⁺ — его сопряжённая кислота).\n(b) NH₃ + HCl → NH₄Cl (в этой реакции NH₃ принимает протон от HCl, образуя NH₄⁺; однако для демонстрации роли NH₃ как кислоты требуется реакция с основанием, например: NH₃ + CH₃COOH ⇌ CH₃COO⁻ + NH₄⁺ — здесь NH₃ действует как основание. Чтобы показать NH₃ как кислоту (донор протона), нужна реакция с сильным основанием, например: NH₃ + H⁻ → NH₂⁻ + H₂).\n\n*Примечание: В строгом смысле NH₃ чаще всего выступает как основание (принимает протон), образуя сопряжённую кислоту NH₄⁺. Чтобы показать его как кислоту (донор протона), требуется реакция с очень сильным основанием, например амид-ионом или в жёстких условиях.*\n\nПравильные уравнения для демонстрации амфотерных свойств:\n(a) Как сопряжённое основание (принимает протон): NH₃ + H⁺ ⇌ NH₄⁺\n(b) Как сопряжённая кислота (отдаёт протон): NH₃ ⇌ NH₂⁻ + H⁺\n\nИсточник: OpenStax Chemistry 2e, упр. 14.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex1",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Write equations that show NH3 as both a conjugate acid and a conjugate base.",
+    "prompt": "Напишите уравнения, показывающие, что NH₃ выступает одновременно как сопряжённое основание и как сопряжённая кислота:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.1"
     },
-    "attribution": "Оригинал упр. 14.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

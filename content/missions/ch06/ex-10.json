@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPhotons of infrared radiation are responsible for much of the warmth we feel when holding our hands before a fire. These photons will also warm other objects. How many infrared photons with a wavelength of 1.5 ×× 10−6 m must be absorbed by the water to warm a cup of water (175 g) from 25.0 °C to 40 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nФотоны инфракрасного излучения отвечают за большую часть тепла, которое мы ощущаем, держа руки у огня. Эти фотоны также будут нагревать другие объекты. Сколько фотонов инфракрасного излучения с длиной волны 1,5 ×× 10−6 м необходимо поглотить водой для нагрева стакана воды (175 г) от 25,0 °C до 40 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex10",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Photons of infrared radiation are responsible for much of the warmth we feel when holding our hands before a fire. These photons will also w",
+    "prompt": "Фотоны инфракрасного излучения отвечают за большую часть тепла, которое мы ощущаем, держа руки у огня. Эти фотоны также будут нагревать друг",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.10"
     },
-    "attribution": "Оригинал упр. 6.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

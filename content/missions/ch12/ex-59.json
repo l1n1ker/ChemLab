@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe rate constant for the decomposition of acetaldehyde, CH3CHO, to methane, CH4, and carbon monoxide, CO, in the gas phase is 1.1 ×× 10−2 L mol−1 s−1 at 703 K and 4.95 L mol−1 s−1 at 865 K. Determine the activation energy for this decomposition.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПостоянная скорости разложения ацетальдегида, CH3CHO, на метан, CH4, и угарный газ, CO, в газовой фазе составляет 1,1 ×× 10−2 л·моль−1·с−1 при 703 К и 4,95 л·моль−1·с−1 при 865 К. Определите энергию активации для этого разложения.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex59",
     "topic": "Кинетика",
-    "prompt": "The rate constant for the decomposition of acetaldehyde, CH3CHO, to methane, CH4, and carbon monoxide, CO, in the gas phase is 1.1 ×× 10−2 L",
+    "prompt": "Постоянная скорости разложения ацетальдегида, CH3CHO, на метан, CH4, и угарный газ, CO, в газовой фазе составляет 1,1 ×× 10−2 л·моль−1·с−1 п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.59"
     },
-    "attribution": "Оригинал упр. 12.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

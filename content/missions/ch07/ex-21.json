@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the more polar bond in each of the following pairs of bonds:\n(a) HF or HCl\n(b) NO or CO\n(c) SH or OH\n(d) PCl or SCl\n(e) CH or NH\n(f) SO or PO\n(g) CN or NN\n\nИсточник: OpenStax Chemistry 2e, упр. 7.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите более полярную связь в каждой из следующих пар связей:\n(a) HF или HCl\n(b) NO или CO\n(c) SH или OH\n(d) PCl или SCl\n(e) CH или NH\n(f) SO или PO\n(g) CN или NN\n\nИсточник: OpenStax Chemistry 2e, упр. 7.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex21",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Identify the more polar bond in each of the following pairs of bonds:",
+    "prompt": "Определите более полярную связь в каждой из следующих пар связей:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.21"
     },
-    "attribution": "Оригинал упр. 7.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

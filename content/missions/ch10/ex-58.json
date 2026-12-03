@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the phase changes that carbon dioxide undergoes as pressure is increased at a constant temperature of (a) −50 °C and (b) 50 °C. If the temperature is held at −40 °C? At 20 °C? (See the phase diagram in Figure 10.34.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите фазовые переходы, которые испытывает углекислый газ при повышении давления при постоянной температуре: (a) −50 °C и (b) 50 °C. Что произойдёт, если температура будет поддерживаться на уровне −40 °C? А при 20 °C? (См. фазовую диаграмму на рисунке 10.34.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex58",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Determine the phase changes that carbon dioxide undergoes as pressure is increased at a constant temperature of (a) −50 °C and (b) 50 °C. If",
+    "prompt": "Определите фазовые переходы, которые испытывает углекислый газ при повышении давления при постоянной температуре: (a) −50 °C и (b) 50 °C. Чт",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.58"
     },
-    "attribution": "Оригинал упр. 10.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

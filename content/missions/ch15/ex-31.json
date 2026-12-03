@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following compounds precipitates from a solution that has the concentrations indicated? (See Appendix J for Ksp values.)\n(a) CaCO3: [Ca2+] = 0.003 M, [CO32−][CO32−] = 0.003 M\n(b) Co(OH)2: [Co2+] = 0.01 M, [OH–] = 1 ×× 10–7 M\n(c) CaHPO4: [Ca2+] = 0.01 M, [HPO42−][HPO42−] = 2 ×× 10–6 M\n(d) Pb3(PO4)2: [Pb2+] = 0.01 M, [PO43−][PO43−]= 1 ×× 10–13 M\n\nИсточник: OpenStax Chemistry 2e, упр. 15.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из следующих соединений выпадут в осадок из растворов с указанными концентрациями? (См. Приложение J для значений Ksp.)\n(a) CaCO3: [Ca2+] = 0,003 моль/л, [CO32−] = 0,003 моль/л\n(b) Co(OH)2: [Co2+] = 0,01 моль/л, [OH–] = 1 ×× 10–7 моль/л\n(c) CaHPO4: [Ca2+] = 0,01 моль/л, [HPO42−] = 2 ×× 10–6 моль/л\n(d) Pb3(PO4)2: [Pb2+] = 0,01 моль/л, [PO43−] = 1 ×× 10–13 моль/л\n\nИсточник: OpenStax Chemistry 2e, упр. 15.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex31",
     "topic": "Другие виды равновесий",
-    "prompt": "Which of the following compounds precipitates from a solution that has the concentrations indicated? (See Appendix J for Ksp values.)",
+    "prompt": "Какие из следующих соединений выпадут в осадок из растворов с указанными концентрациями? (См. Приложение J для значений Ksp.)",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.31"
     },
-    "attribution": "Оригинал упр. 15.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUnder certain conditions the decomposition of ammonia on a metal surface gives the following data:\n[NH3] (M)\n1.0 ×× 10−3\n2.0 ×× 10−3\n3.0 ×× 10−3\nRate (mol L−1 h−1)\n1.5 ×× 10−6\n1.5 ×× 10−6\n1.5 ×× 10−6\nDetermine the rate law, the rate constant, and the overall order for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри определённых условиях разложение аммиака на металлической поверхности даёт следующие данные:\n[NH3] (М)\n1,0 × 10−3\n2,0 × 10−3\n3,0 × 10−3\nСкорость (моль·л−1·ч−1)\n1,5 × 10−6\n1,5 × 10−6\n1,5 × 10−6\nОпределите закон скорости, константу скорости и общий порядок реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex22",
     "topic": "Кинетика",
-    "prompt": "Under certain conditions the decomposition of ammonia on a metal surface gives the following data:",
+    "prompt": "При определённых условиях разложение аммиака на металлической поверхности даёт следующие данные:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.22"
     },
-    "attribution": "Оригинал упр. 12.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

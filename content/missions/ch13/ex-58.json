@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of ammonium chloride was heated in a closed container.\nNH\n4\nCl\n(\ns\n)\n⇌\nNH\n3\n(\ng\n)\n+\nHCl\n(\ng\n)\nNH\n4\nCl\n(\ns\n)\n⇌\nNH\n3\n(\ng\n)\n+\nHCl\n(\ng\n)\nAt equilibrium, the pressure of NH3(g) was found to be 1.75 atm. What is the value of the equilibrium constant KP for the decomposition at this temperature?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба хлорида аммония была нагрета в закрытом сосуде:\nNH₄Cl(тв.) ⇌ NH₃(г) + HCl(г)\nПри равновесии давление NH₃(г) составило 1,75 атм. Каково значение константы равновесия Kp для разложения при этой температуре?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex58",
     "topic": "Химическое равновесие",
-    "prompt": "A sample of ammonium chloride was heated in a closed container.",
+    "prompt": "Проба хлорида аммония была нагрета в закрытом сосуде:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.58"
     },
-    "attribution": "Оригинал упр. 13.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSuggest two ways in which the equilibrium concentration of Ag+ can be reduced in a solution of Na+, Cl−, Ag+, and NO3−,NO3−, in contact with solid AgCl.\nNa+(aq)+Cl−(aq)+Ag+(aq)+NO3−(aq)⇌AgCl(s)+Na+(aq)+NO3−(aq)Na+(aq)+Cl−(aq)+Ag+(aq)+NO3−(aq)⇌AgCl(s)+Na+(aq)+NO3−(aq)\nΔH=−65.9kJΔH=−65.9kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 13.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредложите два способа снижения равновесной концентрации ионов Ag+ в растворе, содержащем Na+, Cl−, Ag+, NO3−, находящегося в контакте с твёрдым AgCl:\nNa+(aq)+Cl−(aq)+Ag+(aq)+NO3−(aq)⇌AgCl(s)+Na+(aq)+NO3−(aq)\nΔH=−65.9 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 13.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex46",
     "topic": "Химическое равновесие",
-    "prompt": "Suggest two ways in which the equilibrium concentration of Ag+ can be reduced in a solution of Na+, Cl−, Ag+, and NO3−,NO3−, in contact with",
+    "prompt": "Предложите два способа снижения равновесной концентрации ионов Ag+ в растворе, содержащем Na+, Cl−, Ag+, NO3−, находящегося в контакте с твё",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.46"
     },
-    "attribution": "Оригинал упр. 13.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

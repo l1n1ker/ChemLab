@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the Lewis structures of the reactants and product of each of the following equations, and identify the Lewis acid and the Lewis base in each:\n(a) CO2+OH−⟶HCO3−CO2+OH−⟶HCO3−\n(b) B(OH)3+OH−⟶B(OH)4−B(OH)3+OH−⟶B(OH)4−\n(c) I−+I2⟶I3−I−+I2⟶I3−\n(d) AlCl3+Cl−⟶AlCl4−AlCl3+Cl−⟶AlCl4− (use Al-Cl single bonds)\n(e) O2−+SO3⟶SO42−O2−+SO3⟶SO42−\n\nИсточник: OpenStax Chemistry 2e, упр. 15.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы реагентов и продуктов для каждого из следующих уравнений, а также определите кислоту Льюиса и основание Льюиса в каждом случае:\n(a) CO₂ + OH⁻ ⟶ HCO₃⁻\n(b) B(OH)₃ + OH⁻ ⟶ B(OH)₄⁻\n(c) I⁻ + I₂ ⟶ I₃⁻\n(d) AlCl₃ + Cl⁻ ⟶ AlCl₄⁻ (используйте одинарные связи Al–Cl)\n(e) O₂²⁻ + SO₃ ⟶ SO₄²⁻\n\nИсточник: OpenStax Chemistry 2e, упр. 15.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex76",
     "topic": "Другие виды равновесий",
-    "prompt": "Write the Lewis structures of the reactants and product of each of the following equations, and identify the Lewis acid and the Lewis base i",
+    "prompt": "Напишите структурные формулы реагентов и продуктов для каждого из следующих уравнений, а также определите кислоту Льюиса и основание Льюиса ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.76"
     },
-    "attribution": "Оригинал упр. 15.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

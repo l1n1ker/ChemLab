@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAlthough the gas used in an oxyacetylene torch (Figure 5.7) is essentially pure acetylene, the heat produced by combustion of one mole of acetylene in such a torch is likely not equal to the enthalpy of combustion of acetylene listed in Table 5.2. Considering the conditions for which the tabulated data are reported, suggest an explanation.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХотя газ, используемый в кислородно-ацетиленовой горелке (рис. 5.7), представляет собой практически чистый ацетилен, количество тепла, выделяемое при сгорании одного моля ацетилена в такой горелке, вероятно, не равно энтальпии сгорания ацетилена, указанной в табл. 5.2. Учитывая условия, при которых приводятся данные из таблицы, предложите объяснение этого факта.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex44",
     "topic": "Термохимия",
-    "prompt": "Although the gas used in an oxyacetylene torch (Figure 5.7) is essentially pure acetylene, the heat produced by combustion of one mole of ac",
+    "prompt": "Хотя газ, используемый в кислородно-ацетиленовой горелке (рис. 5.7), представляет собой практически чистый ацетилен, количество тепла, выдел",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.44"
     },
-    "attribution": "Оригинал упр. 5.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

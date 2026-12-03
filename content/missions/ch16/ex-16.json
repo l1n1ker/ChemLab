@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the sign of the entropy change for the following processes.\n(a) An ice cube is warmed to near its melting point.\n(b) Exhaled breath forms fog on a cold morning.\n(c) Snow melts.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите знак изменения энтропии для следующих процессов:\n(a) Ледяной кубик нагревается до температуры, близкой к его температуре плавления.\n(b) Выдыхаемый воздух образует туман в холодный утренний день.\n(c) Снег тает.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex16",
     "topic": "Термодинамика",
-    "prompt": "Predict the sign of the entropy change for the following processes.",
+    "prompt": "Определите знак изменения энтропии для следующих процессов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.16"
     },
-    "attribution": "Оригинал упр. 16.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the data provided to graphically determine the order and rate constant of the following reaction: SO2Cl2⟶SO2+Cl2SO2Cl2⟶SO2+Cl2\nTime (s)\n0\n5.00 ×× 103\n1.00 ×× 104\n1.50 ×× 104\n[SO2Cl2] (M)\n0.100\n0.0896\n0.0802\n0.0719\nTime (s)\n2.50 ×× 104\n3.00 ×× 104\n4.00 ×× 104\n[SO2Cl2] (M)\n0.0577\n0.0517\n0.0415\n\nИсточник: OpenStax Chemistry 2e, упр. 12.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте предоставленные данные для графического определения порядка реакции и константы скорости следующей реакции: SO₂Cl₂ ⟶ SO₂ + Cl₂\n\nВремя (с) | [SO₂Cl₂] (М)\n---|---\n0 | 0,100\n5,00 × 10³ | 0,0896\n1,00 × 10⁴ | 0,0802\n1,50 × 10⁴ | 0,0719\n2,50 × 10⁴ | 0,0577\n3,00 × 10⁴ | 0,0517\n4,00 × 10⁴ | 0,0415\n\nИсточник: OpenStax Chemistry 2e, упр. 12.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex33",
     "topic": "Кинетика",
-    "prompt": "Use the data provided to graphically determine the order and rate constant of the following reaction: SO2Cl2⟶SO2+Cl2SO2Cl2⟶SO2+Cl2",
+    "prompt": "Используйте предоставленные данные для графического определения порядка реакции и константы скорости следующей реакции: SO₂Cl₂ ⟶ SO₂ + Cl₂",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.33"
     },
-    "attribution": "Оригинал упр. 12.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

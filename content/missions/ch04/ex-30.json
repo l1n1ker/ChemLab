@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn a common experiment in the general chemistry laboratory, magnesium metal is heated in air to produce MgO. MgO is a white solid, but in these experiments it often looks gray, due to small amounts of Mg3N2, a compound formed as some of the magnesium reacts with nitrogen. Write a balanced equation for each reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ обычном опыте в общей химической лаборатории металлический магний нагревают на воздухе для получения MgO. MgO — это белый твёрдый продукт, но в таких экспериментах он часто выглядит серым из-за небольших количеств Mg3N2, соединения, образующегося при реакции части магния с азотом. Составьте уравнения для каждой реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex30",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "In a common experiment in the general chemistry laboratory, magnesium metal is heated in air to produce MgO. MgO is a white solid, but in th",
+    "prompt": "В обычном опыте в общей химической лаборатории металлический магний нагревают на воздухе для получения MgO. MgO — это белый твёрдый продукт,",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.30"
     },
-    "attribution": "Оригинал упр. 4.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

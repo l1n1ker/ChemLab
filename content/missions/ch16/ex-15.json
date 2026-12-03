@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate which substance in the given pairs has the higher entropy value. Explain your choices.\n(a) C2H5OH(l) or C3H7OH(l)\n(b) C2H5OH(l) or C2H5OH(g)\n(c) 2H(g) or H(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите, какое вещество в каждой паре имеет более высокую энтропию. Объясните свой выбор.\n(a) C2H5OH(ж) или C3H7OH(ж)\n(b) C2H5OH(ж) или C2H5OH(г)\n(c) 2H(г) или H(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex15",
     "topic": "Термодинамика",
-    "prompt": "Indicate which substance in the given pairs has the higher entropy value. Explain your choices.",
+    "prompt": "Укажите, какое вещество в каждой паре имеет более высокую энтропию. Объясните свой выбор.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.15"
     },
-    "attribution": "Оригинал упр. 16.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

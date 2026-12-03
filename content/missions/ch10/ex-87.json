@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCadmium sulfide, sometimes used as a yellow pigment by artists, crystallizes with cadmium, occupying one-half of the tetrahedral holes in a closest packed array of sulfide ions. What is the formula of cadmium sulfide? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.87, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСульфид кадмия, который иногда художники используют в качестве желтого пигмента, кристаллизуется вместе с кадмием, занимая половину тетраэдрических пустот в плотнейшей упаковке ионов сульфида. Какова формула сульфида кадмия? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.87, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex87",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Cadmium sulfide, sometimes used as a yellow pigment by artists, crystallizes with cadmium, occupying one-half of the tetrahedral holes in a ",
+    "prompt": "Сульфид кадмия, который иногда художники используют в качестве желтого пигмента, кристаллизуется вместе с кадмием, занимая половину тетраэдр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.87"
     },
-    "attribution": "Оригинал упр. 10.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

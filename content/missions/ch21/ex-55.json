@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow can a radioactive nuclide be used to show that the equilibrium:\nAgCl(s)⇌Ag+(aq)+Cl−(aq)AgCl(s)⇌Ag+(aq)+Cl−(aq)\nis a dynamic equilibrium?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак радиоактивный нуклид может продемонстрировать, что равновесие AgCl(тв.) ⇌ Ag⁺(водн.) + Cl⁻(водн.) является динамическим?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex55",
     "topic": "Ядерная химия",
-    "prompt": "How can a radioactive nuclide be used to show that the equilibrium:",
+    "prompt": "Как радиоактивный нуклид может продемонстрировать, что равновесие AgCl(тв.) ⇌ Ag⁺(водн.) + Cl⁻(водн.) является динамическим?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.55"
     },
-    "attribution": "Оригинал упр. 21.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

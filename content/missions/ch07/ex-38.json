@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the atoms that correspond to each of the following electron configurations. Then, write the Lewis symbol for the common ion formed from each atom:\n(a) 1s22s22p5\n(b) 1s22s22p63s2\n(c) 1s22s22p63s23p64s23d10\n(d) 1s22s22p63s23p64s23d104p4\n(e) 1s22s22p63s23p64s23d104p1\n\nИсточник: OpenStax Chemistry 2e, упр. 7.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите атомы, соответствующие следующим электронным конфигурациям. Затем запишите структурную формулу для общего иона, образующегося из каждого атома:\n(a) 1s²2s²2p⁵\n(b) 1s²2s²2p⁶3s²\n(c) 1s²2s²2p⁶3s²3p⁶4s²3d¹⁰\n(d) 1s²2s²2p⁶3s²3p⁶4s²3d¹⁰4p⁴\n(e) 1s²2s²2p⁶3s²3p⁶4s²3d¹⁰4p¹\n\nИсточник: OpenStax Chemistry 2e, упр. 7.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex38",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Identify the atoms that correspond to each of the following electron configurations. Then, write the Lewis symbol for the common ion formed ",
+    "prompt": "Определите атомы, соответствующие следующим электронным конфигурациям. Затем запишите структурную формулу для общего иона, образующегося из ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.38"
     },
-    "attribution": "Оригинал упр. 7.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe rate constant for the radioactive decay of 14C is 1.21 ×× 10−4 year−1. The products of the decay are nitrogen atoms and electrons (beta particles):\n614C⟶714N+e−614C⟶714N+e−\nrate=k[614C]rate=k[614C]\nWhat is the instantaneous rate of production of N atoms in a sample with a carbon-14 content of 6.5 ×× 10−9 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКонстанта скорости радиоактивного распада 14C составляет 1,21 × 10−4 год−1. Продуктами распада являются атомы азота и электроны (бета-частицы):\n614C ⟶ 714N + e−\nскорость = k[614C]\nЧему равна мгновенная скорость образования атомов N в образце с содержанием углерода-14, равным 6,5 × 10−9 моль/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex19",
     "topic": "Кинетика",
-    "prompt": "The rate constant for the radioactive decay of 14C is 1.21 ×× 10−4 year−1. The products of the decay are nitrogen atoms and electrons (beta ",
+    "prompt": "Константа скорости радиоактивного распада 14C составляет 1,21 × 10−4 год−1. Продуктами распада являются атомы азота и электроны (бета-частиц",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.19"
     },
-    "attribution": "Оригинал упр. 12.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

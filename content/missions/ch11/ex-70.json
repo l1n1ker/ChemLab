@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA salt is known to be an alkali metal fluoride. A quick approximate determination of freezing point indicates that 4 g of the salt dissolved in 100 g of water produces a solution that freezes at about −1.4 °C. Assuming ideal solution behavior, what is the formula of the salt? Show your calculations.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСоле́ь известно как фторид щелочного металла. Быстрое приблизительное определение точки замерзания показывает, что растворение 4 г соли в 100 г воды даёт раствор, который замерзает при примерно −1,4 °C. При условии идеального поведения раствора определите формулу соли. Приведите расчёты.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex70",
     "topic": "Растворы и коллоиды",
-    "prompt": "A salt is known to be an alkali metal fluoride. A quick approximate determination of freezing point indicates that 4 g of the salt dissolved",
+    "prompt": "Соле́ь известно как фторид щелочного металла. Быстрое приблизительное определение точки замерзания показывает, что растворение 4 г соли в 10",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.70"
     },
-    "attribution": "Оригинал упр. 11.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

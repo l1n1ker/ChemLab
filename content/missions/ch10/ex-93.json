@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the percent by mass of titanium in rutile, a mineral that contains titanium and oxygen, if structure can be described as a closest packed array of oxide ions with titanium ions in one-half of the octahedral holes? What is the oxidation number of titanium?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.93, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова массовая доля титана в рутиле — минерале, содержащем титан и кислород, если его структура описывается как плотнейшая упаковка оксид-ионов с ионами титана, занимающими половину октаэдрических пустот? Каков номер окисления титана?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.93, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex93",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "What is the percent by mass of titanium in rutile, a mineral that contains titanium and oxygen, if structure can be described as a closest p",
+    "prompt": "Какова массовая доля титана в рутиле — минерале, содержащем титан и кислород, если его структура описывается как плотнейшая упаковка оксид-и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.93"
     },
-    "attribution": "Оригинал упр. 10.93 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.93 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

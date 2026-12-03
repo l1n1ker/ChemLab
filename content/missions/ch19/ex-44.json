@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTrimethylphosphine, P(CH3)3, can act as a ligand by donating the lone pair of electrons on the phosphorus atom. If trimethylphosphine is added to a solution of nickel(II) chloride in acetone, a blue compound that has a molecular mass of approximately 270 g and contains 21.5% Ni, 26.0% Cl, and 52.5% P(CH3)3 can be isolated. This blue compound does not have any isomeric forms. What are the geometry and molecular formula of the blue compound?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТриметилфосфин, P(CH3)3, может действовать как лиганд за счет донирования неподеленной пары электронов на атоме фосфора. Если добавить триметилфосфин к раствору хлорида никеля(II) в ацетоне, можно выделить синее соединение с молярной массой около 270 г/моль, содержащее 21,5% Ni, 26,0% Cl и 52,5% P(CH3)3. Это синее соединение не имеет изомерных форм. Какова геометрия и молекулярная формула этого синего соединения?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex44",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Trimethylphosphine, P(CH3)3, can act as a ligand by donating the lone pair of electrons on the phosphorus atom. If trimethylphosphine is add",
+    "prompt": "Триметилфосфин, P(CH3)3, может действовать как лиганд за счет донирования неподеленной пары электронов на атоме фосфора. Если добавить триме",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.44"
     },
-    "attribution": "Оригинал упр. 19.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

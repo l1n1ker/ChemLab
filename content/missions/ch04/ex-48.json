@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nI2 is produced by the reaction of 0.4235 mol of CuCl2 according to the following equation: 2CuCl2+4KI⟶2CuI+4KCl+I2.2CuCl2+4KI⟶2CuI+4KCl+I2.\n(a) How many molecules of I2 are produced?\n(b) What mass of I2 is produced?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nI2 образуется в результате реакции 0,4235 моль CuCl2 согласно следующему уравнению: 2CuCl2 + 4KI ⟶ 2CuI + 4KCl + I2.\n(a) Сколько молекул I2 образуется?\n(b) Какова масса образовавшегося I2?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex48",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "I2 is produced by the reaction of 0.4235 mol of CuCl2 according to the following equation: 2CuCl2+4KI⟶2CuI+4KCl+I2.2CuCl2+4KI⟶2CuI+4KCl+I2.",
+    "prompt": "I2 образуется в результате реакции 0,4235 моль CuCl2 согласно следующему уравнению: 2CuCl2 + 4KI ⟶ 2CuI + 4KCl + I2.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.48"
     },
-    "attribution": "Оригинал упр. 4.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

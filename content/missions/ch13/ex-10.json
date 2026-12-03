@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAmong the solubility rules previously discussed is the statement: Carbonates, phosphates, borates, and arsenates—except those of the ammonium ion and the alkali metals—are insoluble.\n(a) Write the expression for the equilibrium constant for the reaction represented by the equation CaCO3(s)⇌Ca2+(aq)+CO32−(aq).CaCO3(s)⇌Ca2+(aq)+CO32−(aq). Is Kc > 1, < 1, or ≈ 1? Explain your answer.\n(b) Write the expression for the equilibrium constant for the reaction represented by the equation 3Ba2+(aq)+2PO43−(aq)⇌Ba3(PO4)2(s).3Ba2+(aq)+2PO43−(aq)⇌Ba3(PO4)2(s). Is Kc > 1, < 1, or ≈ 1? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСреди ранее обсуждавшихся правил растворимости есть следующее утверждение: карбонаты, фосфаты, бораты и арсенаты — за исключением солей аммония и щелочных металлов — нерастворимы.\n(a) Запишите выражение для константы равновесия реакции, представленной уравнением CaCO3(тв)⇌Ca2+(р-р)+CO32−(р-р). Является ли Kc > 1, < 1 или ≈ 1? Объясните свой ответ.\n(b) Запишите выражение для константы равновесия реакции, представленной уравнением 3Ba2+(р-р)+2PO43−(р-р)⇌Ba3(PO4)2(тв). Является ли Kc > 1, < 1 или ≈ 1? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex10",
     "topic": "Химическое равновесие",
-    "prompt": "Among the solubility rules previously discussed is the statement: Carbonates, phosphates, borates, and arsenates—except those of the ammoniu",
+    "prompt": "Среди ранее обсуждавшихся правил растворимости есть следующее утверждение: карбонаты, фосфаты, бораты и арсенаты — за исключением солей аммо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.10"
     },
-    "attribution": "Оригинал упр. 13.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

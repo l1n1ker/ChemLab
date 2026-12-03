@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen two cotton plugs, one moistened with ammonia and the other with hydrochloric acid, are simultaneously inserted into opposite ends of a glass tube that is 87.0 cm long, a white ring of NH4Cl forms where gaseous NH3 and gaseous HCl first come into contact.\nNH3(g)+HCl(g)⟶NH4Cl(s)NH3(g)+HCl(g)⟶NH4Cl(s) At approximately what distance from the ammonia moistened plug does this occur? (Hint: Calculate the rates of diffusion for both NH3 and HCl, and find out how much faster NH3 diffuses than HCl.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.89, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКогда два ватных тампона, один смоченный аммиаком, а другой — соляной кислотой, одновременно вставляются в противоположные концы стеклянной трубки длиной 87,0 см, белое кольцо NH4Cl образуется там, где газообразный NH3 и газообразный HCl впервые вступают в контакт.\nNH3(г) + HCl(г) ⟶ NH4Cl(тв) NH3(г) + HCl(г) ⟶ NH4Cl(тв) Примерно на каком расстоянии от тампона, смоченного аммиаком, происходит это? (Подсказка: рассчитайте скорости диффузии как для NH3, так и для HCl и выясните, во сколько раз быстрее диффундирует NH3 по сравнению с HCl.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.89, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex89",
     "topic": "Газы",
-    "prompt": "When two cotton plugs, one moistened with ammonia and the other with hydrochloric acid, are simultaneously inserted into opposite ends of a ",
+    "prompt": "Когда два ватных тампона, один смоченный аммиаком, а другой — соляной кислотой, одновременно вставляются в противоположные концы стеклянной ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.89"
     },
-    "attribution": "Оригинал упр. 9.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

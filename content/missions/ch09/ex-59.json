@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of gas isolated from unrefined petroleum contains 90.0% CH4, 8.9% C2H6, and 1.1% C3H8 at a total pressure of 307.2 kPa. What is the partial pressure of each component of this gas? (The percentages given indicate the percent of the total pressure that is due to each component.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба газа, выделенная из неочищенной нефти, содержит 90,0% CH4, 8,9% C2H6 и 1,1% C3H8 при общем давлении 307,2 кПа. Каково парциальное давление каждого компонента этого газа? (Указанные проценты означают процент общего давления, обусловленный каждым компонентом.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex59",
     "topic": "Газы",
-    "prompt": "A sample of gas isolated from unrefined petroleum contains 90.0% CH4, 8.9% C2H6, and 1.1% C3H8 at a total pressure of 307.2 kPa. What is the",
+    "prompt": "Проба газа, выделенная из неочищенной нефти, содержит 90,0% CH4, 8,9% C2H6 и 1,1% C3H8 при общем давлении 307,2 кПа. Каково парциальное давл",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.59"
     },
-    "attribution": "Оригинал упр. 9.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the coordination numbers and write the formulas for each of the following, including all isomers where appropriate:\n(a) tetrahydroxozincate(II) ion (tetrahedral)\n(b) hexacyanopalladate(IV) ion\n(c) dichloroaurate(I) ion (note that aurum is Latin for \"gold\")\n(d) diamminedichloroplatinum(II)\n(e) potassium diamminetetrachlorochromate(III)\n(f) hexaamminecobalt(III) hexacyanochromate(III)\n(g) dibromobis(ethylenediamine) cobalt(III) nitrate\n\nИсточник: OpenStax Chemistry 2e, упр. 19.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите координационные числа и запишите формулы для каждого из следующих соединений, включая все соответствующие изомеры:\n(a) ион тетрагидроксоцинка(II) (тетраэдрический)\n(b) ион гексацианопалладата(IV)\n(c) ион дихлороаурата(I) (обратите внимание, что aurum — это латинское название «золото»)\n(d) диаминодихлороплатина(II)\n(e) калий диаминотетрахлорохромат(III)\n(f) гексаамминкобальт(III) гексацианохромат(III)\n(g) нитрат дибромобис(этилендиамин)кобальта(III)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex27",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Give the coordination numbers and write the formulas for each of the following, including all isomers where appropriate:",
+    "prompt": "Укажите координационные числа и запишите формулы для каждого из следующих соединений, включая все соответствующие изомеры:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.27"
     },
-    "attribution": "Оригинал упр. 19.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

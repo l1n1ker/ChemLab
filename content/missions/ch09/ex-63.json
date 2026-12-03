@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of carbon monoxide was collected over water at a total pressure of 756 torr and a temperature of 18 °C. What is the pressure of the carbon monoxide? (See Table 9.2 for the vapor pressure of water.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПробирка с образцом оксида углерода (II) была собрана над водой при общем давлении 756 торр и температуре 18 °C. Каково давление оксида углерода (II)? (См. таблицу 9.2 для давления насыщенного пара воды.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex63",
     "topic": "Газы",
-    "prompt": "A sample of carbon monoxide was collected over water at a total pressure of 756 torr and a temperature of 18 °C. What is the pressure of the",
+    "prompt": "Пробирка с образцом оксида углерода (II) была собрана над водой при общем давлении 756 торр и температуре 18 °C. Каково давление оксида угле",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.63"
     },
-    "attribution": "Оригинал упр. 9.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

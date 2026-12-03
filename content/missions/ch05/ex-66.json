@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH°ΔH° for the process Co3O4(s)⟶3Co(s)+2O2(g)Co3O4(s)⟶3Co(s)+2O2(g)\nfrom the following information:\nCo(s)+12O2(g)\n⟶CoO(s)ΔH°\n=−237.9kJ3CoO(s)+12O2(g)\n⟶Co3O4(s)ΔH°\n=−177.5kJCo(s)+12O2(g)\n⟶CoO(s)ΔH°\n=−237.9kJ3CoO(s)+12O2(g)\n⟶Co3O4(s)ΔH°\n=−177.5kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.66, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите ΔH° для процесса Co3O4(тв) ⟶ 3Co(тв) + 2O2(г), используя следующую информацию:\nCo(тв) + ½O2(г) ⟶ CoO(тв) ΔH° = −237,9 кДж\n3CoO(тв) + ½O2(г) ⟶ Co3O4(тв) ΔH° = −177,5 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 5.66, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex66",
     "topic": "Термохимия",
-    "prompt": "Calculate ΔH°ΔH° for the process Co3O4(s)⟶3Co(s)+2O2(g)Co3O4(s)⟶3Co(s)+2O2(g)",
+    "prompt": "Вычислите ΔH° для процесса Co3O4(тв) ⟶ 3Co(тв) + 2O2(г), используя следующую информацию:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.66"
     },
-    "attribution": "Оригинал упр. 5.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

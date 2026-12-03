@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn a titration of cyanide ion, 28.72 mL of 0.0100 M AgNO3 is added before precipitation begins. [The reaction of Ag+ with CN– goes to completion, producing the Ag(CN)2−Ag(CN)2− complex.] Precipitation of solid AgCN takes place when excess Ag+ is added to the solution, above the amount needed to complete the formation of Ag(CN)2−.Ag(CN)2−. How many grams of NaCN were in the original sample?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри титровании иона цианида 28,72 мл раствора AgNO3 с концентрацией 0,0100 моль/л добавлено до начала выпадения осадка. [Реакция между Ag+ и CN– протекает до конца, образуя комплексный ион Ag(CN)2−.] Выпадение твердого AgCN происходит при добавлении избытка Ag+ к раствору, превышающего количество, необходимого для завершения образования комплекса Ag(CN)2−. Сколько граммов NaCN содержалось в исходном образце?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex80",
     "topic": "Другие виды равновесий",
-    "prompt": "In a titration of cyanide ion, 28.72 mL of 0.0100 M AgNO3 is added before precipitation begins. [The reaction of Ag+ with CN– goes to comple",
+    "prompt": "При титровании иона цианида 28,72 мл раствора AgNO3 с концентрацией 0,0100 моль/л добавлено до начала выпадения осадка. [Реакция между Ag+ и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.80"
     },
-    "attribution": "Оригинал упр. 15.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

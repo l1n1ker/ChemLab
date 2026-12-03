@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA cylinder of medical oxygen has a volume of 35.4 L, and contains O2 at a pressure of 151 atm and a temperature of 25 °C. What volume of O2 does this correspond to at normal body conditions, that is, 1 atm and 37 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЦилиндр медицинского кислорода имеет объём 35,4 л и содержит O₂ при давлении 151 атм и температуре 25 °C. Какой объём O₂ соответствует этим условиям при нормальных условиях тела, то есть при давлении 1 атм и температуре 37 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex37",
     "topic": "Газы",
-    "prompt": "A cylinder of medical oxygen has a volume of 35.4 L, and contains O2 at a pressure of 151 atm and a temperature of 25 °C. What volume of O2 ",
+    "prompt": "Цилиндр медицинского кислорода имеет объём 35,4 л и содержит O₂ при давлении 151 атм и температуре 25 °C. Какой объём O₂ соответствует этим ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.37"
     },
-    "attribution": "Оригинал упр. 9.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

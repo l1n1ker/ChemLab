@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider a battery made from one half-cell that consists of a copper electrode in 1 M CuSO4 solution and another half-cell that consists of a lead electrode in 1 M Pb(NO3)2 solution.\n(a) What is the standard cell potential for the battery?\n(b) What are the reactions at the anode, cathode, and the overall reaction?\n(c) Most devices designed to use dry-cell batteries can operate between 1.0 and 1.5 V. Could this cell be used to make a battery that could replace a dry-cell battery? Why or why not.\n(d) Suppose sulfuric acid is added to the half-cell with the lead electrode and some PbSO4(s) forms. Would the cell potential increase, decrease, or remain the same?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите гальванический элемент, состоящий из одного полуэлемента с медным электродом в растворе CuSO4 концентрации 1 М и другого полуэлемента с свинцовым электродом в растворе Pb(NO3)2 концентрации 1 М.\n(a) Каков стандартный потенциал элемента?\n(b) Какие реакции протекают на аноде, катоде и общая реакция?\n(c) Большинство устройств, предназначенных для использования сухих батарей, могут работать при напряжении от 1,0 до 1,5 В. Можно ли использовать этот элемент для создания батареи, способной заменить сухую батарею? Почему да или почему нет.\n(d) Предположим, что к полуэлементу со свинцовым электродом добавлена серная кислота и образовалось некоторое количество PbSO4(тв). Увеличится ли потенциал элемента, уменьшится он или останется прежним?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex32",
     "topic": "Электрохимия",
-    "prompt": "Consider a battery made from one half-cell that consists of a copper electrode in 1 M CuSO4 solution and another half-cell that consists of ",
+    "prompt": "Рассмотрите гальванический элемент, состоящий из одного полуэлемента с медным электродом в растворе CuSO4 концентрации 1 М и другого полуэле",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.32"
     },
-    "attribution": "Оригинал упр. 17.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

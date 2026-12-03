@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the decomposition of red mercury(II) oxide under standard state conditions.\n2HgO(s,red)⟶2Hg(l)+O2(g)2HgO(s,red)⟶2Hg(l)+O2(g)\n(a) Is the decomposition spontaneous under standard state conditions?\n(b) Above what temperature does the reaction become spontaneous?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите разложение красного оксида ртути(II) при стандартных условиях.\n2HgO(тв,красный) ⟶ 2Hg(ж) + O2(г)\n(a) Является ли разложение спонтанным при стандартных условиях?\n(b) Выше какой температуры реакция становится спонтанной?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex37",
     "topic": "Термодинамика",
-    "prompt": "Consider the decomposition of red mercury(II) oxide under standard state conditions.",
+    "prompt": "Рассмотрите разложение красного оксида ртути(II) при стандартных условиях.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.37"
     },
-    "attribution": "Оригинал упр. 16.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

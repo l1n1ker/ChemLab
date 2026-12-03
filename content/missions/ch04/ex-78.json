@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of 0.0105-M HBr solution is required to titrate 125 mL of a 0.0100-M Ca(OH)2 solution?\nCa(OH)2(aq)+2HBr(aq)⟶CaBr2(aq)+2H2O(l)Ca(OH)2(aq)+2HBr(aq)⟶CaBr2(aq)+2H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой объем раствора HBr с концентрацией 0,0105 моль/л необходим для титрования 125 мл раствора Ca(OH)₂ с концентрацией 0,0100 моль/л?\nCa(OH)₂(р-р)+2HBr(р-р)⟶CaBr₂(р-р)+2H₂O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex78",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "What volume of 0.0105-M HBr solution is required to titrate 125 mL of a 0.0100-M Ca(OH)2 solution?",
+    "prompt": "Какой объем раствора HBr с концентрацией 0,0105 моль/л необходим для титрования 125 мл раствора Ca(OH)₂ с концентрацией 0,0100 моль/л?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.78"
     },
-    "attribution": "Оригинал упр. 4.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

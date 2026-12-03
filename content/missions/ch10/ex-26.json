@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIt is often recommended that you let your car engine run idle to warm up before driving, especially on cold winter days. While the benefit of prolonged idling is dubious, it is certainly true that a warm engine is more fuel efficient than a cold one. Explain the reason for this.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЧасто рекомендуется держать двигатель автомобиля на холостом ходу для его прогрева перед поездкой, особенно в холодные зимние дни. Хотя польза от длительного холостого хода сомнительна, безусловно верно, что теплый двигатель работает более экономично по сравнению с холодным. Объясните причину этого явления.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex26",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "It is often recommended that you let your car engine run idle to warm up before driving, especially on cold winter days. While the benefit o",
+    "prompt": "Часто рекомендуется держать двигатель автомобиля на холостом ходу для его прогрева перед поездкой, особенно в холодные зимние дни. Хотя поль",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.26"
     },
-    "attribution": "Оригинал упр. 10.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

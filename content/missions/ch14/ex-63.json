@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe ionization constant of lactic acid, CH3CH(OH)CO2H, an acid found in the blood after strenuous exercise, is 1.36 ×× 10−4. If 20.0 g of lactic acid is used to make a solution with a volume of 1.00 L, what is the concentration of hydronium ion in the solution?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКонстанта ионизации молочной кислоты, CH3CH(OH)CO2H — кислоты, обнаруживаемой в крови после интенсивных физических нагрузок, составляет 1,36 ×× 10−4. Если для приготовления раствора объемом 1,00 л используется 20,0 г молочной кислоты, какова концентрация ионов гидроксония в растворе?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex63",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "The ionization constant of lactic acid, CH3CH(OH)CO2H, an acid found in the blood after strenuous exercise, is 1.36 ×× 10−4. If 20.0 g of la",
+    "prompt": "Константа ионизации молочной кислоты, CH3CH(OH)CO2H — кислоты, обнаруживаемой в крови после интенсивных физических нагрузок, составляет 1,36",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.63"
     },
-    "attribution": "Оригинал упр. 14.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

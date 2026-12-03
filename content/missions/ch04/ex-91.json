@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of solid calcium hydroxide, Ca(OH)2, is allowed to stand in water until a saturated solution is formed. A titration of 75.00 mL of this solution with 5.00 ×× 10−2 M HCl requires 36.6 mL of the acid to reach the end point.\nCa(OH)2(aq)+2HCl(aq)⟶CaCl2(aq)+2H2O(l)Ca(OH)2(aq)+2HCl(aq)⟶CaCl2(aq)+2H2O(l)\nWhat is the molarity?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.91, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба твердого гидроксида кальция, Ca(OH)2, оставляют стоять в воде до образования насыщенного раствора. Титрование 75,00 мл этого раствора раствором HCl с концентрацией 5,00 ×× 10−2 моль/л требует 36,6 мл кислоты для достижения точки эквивалентности.\nCa(OH)2(р-р)+2HCl(р-р)⟶CaCl2(р-р)+2H2O(ж)\nКакова молярная концентрация?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.91, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex91",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "A sample of solid calcium hydroxide, Ca(OH)2, is allowed to stand in water until a saturated solution is formed. A titration of 75.00 mL of ",
+    "prompt": "Проба твердого гидроксида кальция, Ca(OH)2, оставляют стоять в воде до образования насыщенного раствора. Титрование 75,00 мл этого раствора ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.91"
     },
-    "attribution": "Оригинал упр. 4.91 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.91 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

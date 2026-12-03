@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe distribution of molecular speeds in a sample of helium is shown in Figure 9.34. If the sample is cooled, will the distribution of speeds look more like that of H2 or of H2O? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.93, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаспределение молекулярных скоростей в образце гелия показано на рисунке 9.34. Если образец охладить, будет ли распределение скоростей больше напоминать распределение для H2 или для H2O? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.93, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex93",
     "topic": "Газы",
-    "prompt": "The distribution of molecular speeds in a sample of helium is shown in Figure 9.34. If the sample is cooled, will the distribution of speeds",
+    "prompt": "Распределение молекулярных скоростей в образце гелия показано на рисунке 9.34. Если образец охладить, будет ли распределение скоростей больш",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.93"
     },
-    "attribution": "Оригинал упр. 9.93 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.93 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

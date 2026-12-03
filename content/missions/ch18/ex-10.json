@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe elements sodium, aluminum, and chlorine are in the same period.\n(a) Which has the greatest electronegativity?\n(b) Which of the atoms is smallest?\n(c) Write the Lewis structure for the simplest covalent compound that can form between aluminum and chlorine.\n(d) Will the oxide of each element be acidic, basic, or amphoteric?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭлементы натрий, алюминий и хлор находятся в одном периоде.\n(a) Какой из них обладает наибольшей электроотрицательностью?\n(b) Какой атом является наименьшим?\n(c) Напишите структурную формулу для простейшего ковалентного соединения, которое может образоваться между алюминием и хлором.\n(d) Будет ли оксид каждого элемента кислотным, основным или амфотерным?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex10",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "The elements sodium, aluminum, and chlorine are in the same period.",
+    "prompt": "Элементы натрий, алюминий и хлор находятся в одном периоде.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.10"
     },
-    "attribution": "Оригинал упр. 18.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

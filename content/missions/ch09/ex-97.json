@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAnswer the following questions:\n(a) Is the pressure of the gas in the hot-air balloon shown at the opening of this chapter greater than, less than, or equal to that of the atmosphere outside the balloon?\n(b) Is the density of the gas in the hot-air balloon shown at the opening of this chapter greater than, less than, or equal to that of the atmosphere outside the balloon?\n(c) At a pressure of 1 atm and a temperature of 20 °C, dry air has a density of 1.2256 g/L. What is the (average) molar mass of dry air?\n(d) The average temperature of the gas in a hot-air balloon is 1.30 ×× 102 °F. Calculate its density, assuming the molar mass equals that of dry air.\n(e) The lifting capacity of a hot-air balloon is equal to the difference in the mass of the cool air displaced by the balloon and the mass of the gas in the balloon. What is the difference in the mass of 1.00 L of the cool air in part (c) and the hot air in part (d)?\n(f) An average balloon has a diameter of 60 feet and a volume of 1.1 ×× 105 ft3. What is the lifting power of such a balloon? If the weight of the balloon and its rigging is 500 pounds, what is its capacity for carrying passengers and cargo?\n(g) A balloon carries 40.0 gallons of liquid propane (density 0.5005 g/L). What volume of CO2 and H2O gas is produced by the combustion of this propane at STP?\n(h) A balloon flight can last about 90 minutes. If all of the fuel is burned during this time, what is the approximate rate of heat loss (in kJ/min) from the hot air in the bag during the flight?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.97, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОтветьте на следующие вопросы:\n(a) Является ли давление газа в воздушном шаре с горячим воздухом, показанном в начале этой главы, больше, меньше или равно давлению атмосферы снаружи шара?\n(b) Является ли плотность газа в воздушном шаре с горячим воздухом, показанном в начале этой главы, больше, меньше или равна плотности атмосферы снаружи шара?\n(c) При давлении 1 атм и температуре 20 °C сухой воздух имеет плотность 1,2256 г/л. Какова (средняя) молярная масса сухого воздуха?\n(d) Средняя температура газа в воздушном шаре составляет 1,30 ×× 102 °F. Рассчитайте его плотность, предположив, что молярная масса равна молярной массе сухого воздуха.\n(e) Подъемная способность воздушного шара равна разности массы вытесненного шаром холодного воздуха и массы газа внутри шара. Какова разность массы 1,00 л холодного воздуха из пункта (c) и горячего воздуха из пункта (d)?\n(f) Средний диаметр шара составляет 60 футов, а его объем равен 1,1 ×× 105 фут³. Какова подъемная сила такого шара? Если вес шара и его оснастки составляет 500 фунтов, какова его грузоподъемность для пассажиров и груза?\n(g) Шар несет 40,0 галлона жидкого пропана (плотность 0,5005 г/л). Какой объем газов CO2 и H2O образуется при сгорании этого пропана при НУТ?\n(h) Полет шара может длиться около 90 минут. Если весь топливо будет сожжено за это время, какова приблизительная скорость потери тепла (в кДж/мин) от горячего воздуха в мешке во время полета?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.97, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex97",
     "topic": "Газы",
-    "prompt": "Answer the following questions:",
+    "prompt": "Ответьте на следующие вопросы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.97"
     },
-    "attribution": "Оригинал упр. 9.97 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.97 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

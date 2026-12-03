@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWe have seen an introductory definition of an acid: An acid is a compound that reacts with water and increases the amount of hydronium ion present. In the chapter on acids and bases, we saw two more definitions of acids: a compound that donates a proton (a hydrogen ion, H+) to another compound is called a Brønsted-Lowry acid, and a Lewis acid is any species that can accept a pair of electrons. Explain why the introductory definition is a macroscopic definition, while the Brønsted-Lowry definition and the Lewis definition are microscopic definitions.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМы рассмотрели вводное определение кислоты: кислота — это соединение, которое реагирует с водой и увеличивает количество гидроксония (иона H3O+). В главе о кислотах и основаниях мы встретили два дополнительных определения кислот: соединение, отдающее протон (водородный ион, H+) другому соединению, называется кислотой Брёнстеда-Лоури, а кислота Льюиса — это любой вид частиц, способный принять пару электронов. Объясните, почему вводное определение является макроскопическим определением, тогда как определения Брёнстеда-Лоури и Льюиса являются микроскопическими определениями.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex75",
     "topic": "Другие виды равновесий",
-    "prompt": "We have seen an introductory definition of an acid: An acid is a compound that reacts with water and increases the amount of hydronium ion p",
+    "prompt": "Мы рассмотрели вводное определение кислоты: кислота — это соединение, которое реагирует с водой и увеличивает количество гидроксония (иона H",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.75"
     },
-    "attribution": "Оригинал упр. 15.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHydrogen sulfide is a pollutant found in natural gas. Following its removal, it is converted to sulfur by the reaction 2H2S(g)+SO2(g)⇌38S8(s,rhombic)+2H2O(l).2H2S(g)+SO2(g)⇌38S8(s,rhombic)+2H2O(l). What is the equilibrium constant for this reaction? Is the reaction endothermic or exothermic?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСероводород является загрязнителем, содержащимся в природном газе. После его удаления он превращается в серу в результате реакции 2H2S(г)+SO2(г)⇌3/8 S8(т, ромбическая)+2H2O(ж). Какова константа равновесия для этой реакции? Является ли реакция эндотермической или экзотермической?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex49",
     "topic": "Термодинамика",
-    "prompt": "Hydrogen sulfide is a pollutant found in natural gas. Following its removal, it is converted to sulfur by the reaction 2H2S(g)+SO2(g)⇌38S8(s",
+    "prompt": "Сероводород является загрязнителем, содержащимся в природном газе. После его удаления он превращается в серу в результате реакции 2H2S(г)+SO",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.49"
     },
-    "attribution": "Оригинал упр. 16.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

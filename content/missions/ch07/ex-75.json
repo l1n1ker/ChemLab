@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse principles of atomic structure to answer each of the following:1\n(a) The radius of the Ca atom is 197 pm; the radius of the Ca2+ ion is 99 pm. Account for the difference.\n(b) The lattice energy of CaO(s) is –3460 kJ/mol; the lattice energy of K2O is –2240 kJ/mol. Account for the difference.\n(c) Given these ionization values, explain the difference between Ca and K with regard to their first and second ionization energies.\nElement\nFirst Ionization Energy (kJ/mol)\nSecond Ionization Energy (kJ/mol)\nK\n419\n3050\nCa\n590\n1140\n(d) The first ionization energy of Mg is 738 kJ/mol and that of Al is 578 kJ/mol. Account for this difference.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте принципы строения атома для ответа на каждый из следующих вопросов:\n(a) Радиус атома Ca составляет 197 пм; радиус иона Ca2+ — 99 пм. Объясните разницу.\n(b) Энергия решётки CaO(тв.) равна –3460 кДж/моль; энергия решётки K2O — 2240 кДж/моль. Объясните разницу.\n(c) Исходя из приведённых значений энергии ионизации, объясните различие между Ca и K в отношении их первой и второй энергий ионизации.\nЭлемент | Первая энергия ионизации (кДж/моль) | Вторая энергия ионизации (кДж/моль)\nK | 419 | 3050\nCa | 590 | 1140\n(d) Первая энергия ионизации Mg составляет 738 кДж/моль, а у Al — 578 кДж/моль. Объясните эту разницу.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex75",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Use principles of atomic structure to answer each of the following:1",
+    "prompt": "Используйте принципы строения атома для ответа на каждый из следующих вопросов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.75"
     },
-    "attribution": "Оригинал упр. 7.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

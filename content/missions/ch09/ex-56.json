@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider this question: What is the molecular formula of a compound that contains 39% C, 45% N, and 16% H if 0.157 g of the compound occupies 125 mL with a pressure of 99.5 kPa at 22 °C?\n(a) Outline the steps necessary to answer the question.\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим этот вопрос: какова молекулярная формула вещества, содержащего 39% C, 45% N и 16% H, если 0,157 г этого вещества занимают объём 125 мл при давлении 99,5 кПа и температуре 22 °C?\n(a) Опишите шаги, необходимые для ответа на этот вопрос.\n(b) Дайте ответ на этот вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex56",
     "topic": "Газы",
-    "prompt": "Consider this question: What is the molecular formula of a compound that contains 39% C, 45% N, and 16% H if 0.157 g of the compound occupie",
+    "prompt": "Рассмотрим этот вопрос: какова молекулярная формула вещества, содержащего 39% C, 45% N и 16% H, если 0,157 г этого вещества занимают объём 1",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.56"
     },
-    "attribution": "Оригинал упр. 9.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

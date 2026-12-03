@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPure iron metal can be produced by the reduction of iron(III) oxide with hydrogen gas.\n(a) Write the expression for the equilibrium constant (Kc) for the reversible reaction\nFe2O3(s)+3H2(g)⇌2Fe(s)+3H2O(g)ΔH=98.7kJFe2O3(s)+3H2(g)⇌2Fe(s)+3H2O(g)ΔH=98.7kJ\n(b) What will happen to the concentration of each reactant and product at equilibrium if more Fe is added?\n(c) What will happen to the concentration of each reactant and product at equilibrium if H2O is removed?\n(d) What will happen to the concentration of each reactant and product at equilibrium if H2 is added?\n(e) What will happen to the concentration of each reactant and product at equilibrium if the volume of the reaction vessel is decreased?\n(f) What will happen to the concentration of each reactant and product at equilibrium if the temperature of the system is increased?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЧистое железо можно получить восстановлением оксида железа(III) водородом.\n(a) Запишите выражение для константы равновесия (Kc) для обратимой реакции:\nFe2O3(s)+3H2(g)⇌2Fe(s)+3H2O(g)ΔH=98,7 кДж\n(b) Что произойдёт с концентрацией каждого реагента и продукта в равновесии, если добавить больше Fe?\n(c) Что произойдёт с концентрацией каждого реагента и продукта в равновесии, если удалить H2O?\n(d) Что произойдёт с концентрацией каждого реагента и продукта в равновесии, если добавить H2?\n(e) Что произойдёт с концентрацией каждого реагента и продукта в равновесии, если уменьшить объём реакционного сосуда?\n(f) Что произойдёт с концентрацией каждого реагента и продукта в равновесии, если повысить температуру системы?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex43",
     "topic": "Химическое равновесие",
-    "prompt": "Pure iron metal can be produced by the reduction of iron(III) oxide with hydrogen gas.",
+    "prompt": "Чистое железо можно получить восстановлением оксида железа(III) водородом.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.43"
     },
-    "attribution": "Оригинал упр. 13.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

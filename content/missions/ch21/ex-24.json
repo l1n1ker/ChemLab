@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain, in terms of Figure 21.2, how unstable heavy nuclides (atomic number > 83) may decompose to form nuclides of greater stability (a) if they are below the band of stability and (b) if they are above the band of stability.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните с точки зрения рисунка 21.2, как нестабильные тяжелые нуклиды (атомный номер > 83) могут распадаться с образованием более стабильных нуклидов: (а) если они находятся ниже полосы стабильности и (б) если они находятся выше полосы стабильности.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex24",
     "topic": "Ядерная химия",
-    "prompt": "Explain, in terms of Figure 21.2, how unstable heavy nuclides (atomic number > 83) may decompose to form nuclides of greater stability (a) i",
+    "prompt": "Объясните с точки зрения рисунка 21.2, как нестабильные тяжелые нуклиды (атомный номер > 83) могут распадаться с образованием более стабильн",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.24"
     },
-    "attribution": "Оригинал упр. 21.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

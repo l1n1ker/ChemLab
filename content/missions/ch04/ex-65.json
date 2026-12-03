@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFreon-12, CCl2F2, is prepared from CCl4 by reaction with HF. The other product of this reaction is HCl. Outline the steps needed to determine the percent yield of a reaction that produces 12.5 g of CCl2F2 from 32.9 g of CCl4. Freon-12 has been banned and is no longer used as a refrigerant because it catalyzes the decomposition of ozone and has a very long lifetime in the atmosphere. Determine the percent yield.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nФреон-12 (CCl2F2) получают из CCl4 в реакции с HF. Другим продуктом этой реакции является HCl. Опишите шаги, необходимые для определения выхода продукта реакции, при которой образуется 12,5 г CCl2F2 из 32,9 г CCl4. Фреон-12 запрещен и больше не используется в качестве хладагента, так как он катализирует разложение озона и имеет очень большой срок жизни в атмосфере. Определите выход продукта.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex65",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Freon-12, CCl2F2, is prepared from CCl4 by reaction with HF. The other product of this reaction is HCl. Outline the steps needed to determin",
+    "prompt": "Фреон-12 (CCl2F2) получают из CCl4 в реакции с HF. Другим продуктом этой реакции является HCl. Опишите шаги, необходимые для определения вых",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.65"
     },
-    "attribution": "Оригинал упр. 4.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

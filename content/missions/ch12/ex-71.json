@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGiven the following reactions and the corresponding rate laws, in which of the reactions might the elementary reaction and the overall reaction be the same?\n(a)\nCl\n2\n+\nCO\n⟶\nCl\n2\nCO\nrate\n=\nk\n[\nCl\n2\n]\n3/2\n[\nCO\n]\n(a)\nCl\n2\n+\nCO\n⟶\nCl\n2\nCO\nrate\n=\nk\n[\nCl\n2\n]\n3/2\n[\nCO\n]\n(b)\nPCl\n3\n+\nCl\n2\n⟶\nPCl\n5\nrate\n=\nk\n[\nPCl\n3\n]\n[\nCl\n2\n]\n(b)\nPCl\n3\n+\nCl\n2\n⟶\nPCl\n5\nrate\n=\nk\n[\nPCl\n3\n]\n[\nCl\n2\n]\n(c)\n2\nNO\n+\nH\n2\n⟶\nN\n2\n+\nH\n2\nO\n2\nrate\n=\nk\n[\nNO\n]\n[\nH\n2\n]\n(c)\n2\nNO\n+\nH\n2\n⟶\nN\n2\n+\nH\n2\nO\n2\nrate\n=\nk\n[\nNO\n]\n[\nH\n2\n]\n(d)\n2\nNO\n+\nO\n2\n⟶\n2\nNO\n2\nrate\n=\nk\n[NO]\n2\n[\nO\n2\n]\n(d)\n2\nNO\n+\nO\n2\n⟶\n2\nNO\n2\nrate\n=\nk\n[NO]\n2\n[\nO\n2\n]\n(e)\nNO\n+\nO\n3\n⟶\nNO\n2\n+\nO\n2\nrate\n=\nk\n[\nNO\n]\n[\nO\n3\n]\n(e)\nNO\n+\nO\n3\n⟶\nNO\n2\n+\nO\n2\nrate\n=\nk\n[\nNO\n]\n[\nO\n3\n]\n\nИсточник: OpenStax Chemistry 2e, упр. 12.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри данных реакциях и соответствующих кинетических уравнениях, в какой из реакций элементарная реакция может совпадать с общей реакцией?\n(a)\nCl₂ + CO ⟶ Cl₂CO\nскорость = k[Cl₂]³/²[CO]\n(b)\nPCl₃ + Cl₂ ⟶ PCl₅\nскорость = k[PCl₃][Cl₂]\n(c)\n2NO + H₂ ⟶ N₂ + H₂O₂\nскорость = k[NO][H₂]\n(d)\n2NO + O₂ ⟶ 2NO₂\nскорость = k[NO]²[O₂]\n(e)\nNO + O₃ ⟶ NO₂ + O₂\nскорость = k[NO][O₃]\n\nИсточник: OpenStax Chemistry 2e, упр. 12.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex71",
     "topic": "Кинетика",
-    "prompt": "Given the following reactions and the corresponding rate laws, in which of the reactions might the elementary reaction and the overall react",
+    "prompt": "При данных реакциях и соответствующих кинетических уравнениях, в какой из реакций элементарная реакция может совпадать с общей реакцией?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.71"
     },
-    "attribution": "Оригинал упр. 12.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

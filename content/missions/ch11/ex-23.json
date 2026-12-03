@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe Henry’s law constant for CO2 is 3.4 ×× 10−2 M/atm at 25 °C. Assuming ideal solution behavior, what pressure of carbon dioxide is needed to maintain a CO2 concentration of 0.10 M in a can of lemon-lime soda?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПостоянная Генри для CO₂ составляет 3,4 × 10⁻² моль/(л·атм) при 25 °C. При условии идеального поведения раствора, какое давление углекислого газа необходимо для поддержания концентрации CO₂ равной 0,10 моль/л в банке лимонадно-лаймовой газировки?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex23",
     "topic": "Растворы и коллоиды",
-    "prompt": "The Henry’s law constant for CO2 is 3.4 ×× 10−2 M/atm at 25 °C. Assuming ideal solution behavior, what pressure of carbon dioxide is needed ",
+    "prompt": "Постоянная Генри для CO₂ составляет 3,4 × 10⁻² моль/(л·атм) при 25 °C. При условии идеального поведения раствора, какое давление углекислого",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.23"
     },
-    "attribution": "Оригинал упр. 11.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

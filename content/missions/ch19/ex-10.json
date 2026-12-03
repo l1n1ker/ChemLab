@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWould you expect an aqueous manganese(VII) oxide solution to have a pH greater or less than 7.0? Justify your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОжидалось бы, что водный раствор оксида марганца(VII) будет иметь pH меньше 7,0. Обоснование: оксид марганца(VII) (Mn2O7) является кислотным оксидом; при его взаимодействии с водой образуется пермангановая кислота (HMnO4), которая является сильной кислотой и диссоциирует в водном растворе, увеличивая концентрацию ионов H+ и тем самым снижая значение pH ниже 7,0.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex10",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Would you expect an aqueous manganese(VII) oxide solution to have a pH greater or less than 7.0? Justify your answer.",
+    "prompt": "Ожидалось бы, что водный раствор оксида марганца(VII) будет иметь pH меньше 7,0. Обоснование: оксид марганца(VII) (Mn2O7) является кислотным",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.10"
     },
-    "attribution": "Оригинал упр. 19.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

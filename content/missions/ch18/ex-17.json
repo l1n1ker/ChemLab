@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive balanced equations for the overall reaction in the electrolysis of molten lithium chloride and for the reactions occurring at the electrodes. You may wish to review the chapter on electrochemistry for relevant examples.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения для общей реакции электролиза расплавленного хлорида лития и реакций, протекающих на электродах. Возможно, вам стоит просмотреть главу по электрохимии для соответствующих примеров.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex17",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Give balanced equations for the overall reaction in the electrolysis of molten lithium chloride and for the reactions occurring at the elect",
+    "prompt": "Напишите уравнения для общей реакции электролиза расплавленного хлорида лития и реакций, протекающих на электродах. Возможно, вам стоит прос",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.17"
     },
-    "attribution": "Оригинал упр. 18.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

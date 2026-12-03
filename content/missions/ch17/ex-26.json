@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the balanced cell reaction for the cell schematic below, calculate the standard cell potential, and note whether the reaction is spontaneous under standard state conditions.\nPt(s)│H2(g)│H+(aq)║Br2(aq),Br−(aq)│Pt(s)Pt(s)│H2(g)│H+(aq)║Br2(aq),Br−(aq)│Pt(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнение сбалансированной реакции для ячейки, схема которой приведена ниже, рассчитайте стандартный потенциал ячейки и укажите, является ли реакция спонтанной при стандартных условиях.\nPt(t)|H2(g)|H+(aq)||Br2(aq), Br−(aq)|Pt(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex26",
     "topic": "Электрохимия",
-    "prompt": "Write the balanced cell reaction for the cell schematic below, calculate the standard cell potential, and note whether the reaction is spont",
+    "prompt": "Напишите уравнение сбалансированной реакции для ячейки, схема которой приведена ниже, рассчитайте стандартный потенциал ячейки и укажите, яв",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.26"
     },
-    "attribution": "Оригинал упр. 17.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

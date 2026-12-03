@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 0.025-g sample of a compound composed of boron and hydrogen, with a molecular mass of ~28 amu, burns spontaneously when exposed to air, producing 0.063 g of B2O3. What are the empirical and molecular formulas of the compound?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба массой 0,025 г соединения, состоящего из бора и водорода с молярной массой ~28 а.е.м., при контакте с воздухом самовоспламеняется, образуя 0,063 г B₂O₃. Каковы эмпирическая и молекулярная формулы этого соединения?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex85",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "A 0.025-g sample of a compound composed of boron and hydrogen, with a molecular mass of ~28 amu, burns spontaneously when exposed to air, pr",
+    "prompt": "Проба массой 0,025 г соединения, состоящего из бора и водорода с молярной массой ~28 а.е.м., при контакте с воздухом самовоспламеняется, обр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.85"
     },
-    "attribution": "Оригинал упр. 4.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

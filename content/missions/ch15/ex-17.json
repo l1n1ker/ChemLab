@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming that no equilibria other than dissolution are involved, calculate the concentration of all solute species in each of the following solutions of salts in contact with a solution containing a common ion. State whether or not it is appropriate to neglect the changes in the initial concentrations of the common ions.\n(a) TlCl(s) in 0.025 M TlNO3\n(b) BaF2(s) in 0.313 M KF\n(c) MgC2O4 in 2.250 L of a solution containing 8.156 g of Mg(NO3)2\n(d) Ca(OH)2(s) in an unbuffered solution initially with a pH of 12.700\n\nИсточник: OpenStax Chemistry 2e, упр. 15.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредполагая, что в растворе происходят только процессы растворения (равновесия других типов не учитываются), рассчитайте концентрации всех ионов растворенного вещества для каждого из следующих растворов солей, находящихся в контакте с раствором, содержащим общий ион. Укажите, можно ли пренебрегать изменения начальных концентраций общих ионов.\n(a) TlCl(тв.) в 0,025 моль/л TlNO3\n(b) BaF2(тв.) в 0,313 моль/л KF\n(c) MgC2O4 в 2,250 л раствора, содержащего 8,156 г Mg(NO3)2\n(d) Ca(OH)2(тв.) в небуферированном растворе с начальной pH = 12,700\n\nИсточник: OpenStax Chemistry 2e, упр. 15.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex17",
     "topic": "Другие виды равновесий",
-    "prompt": "Assuming that no equilibria other than dissolution are involved, calculate the concentration of all solute species in each of the following ",
+    "prompt": "Предполагая, что в растворе происходят только процессы растворения (равновесия других типов не учитываются), рассчитайте концентрации всех и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.17"
     },
-    "attribution": "Оригинал упр. 15.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

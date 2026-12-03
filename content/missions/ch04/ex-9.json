@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAqueous hydrogen fluoride (hydrofluoric acid) is used to etch glass and to analyze minerals for their silicon content. Hydrogen fluoride will also react with sand (silicon dioxide).\n(a) Write an equation for the reaction of solid silicon dioxide with hydrofluoric acid to yield gaseous silicon tetrafluoride and liquid water.\n(b) The mineral fluorite (calcium fluoride) occurs extensively in Illinois. Solid calcium fluoride can also be prepared by the reaction of aqueous solutions of calcium chloride and sodium fluoride, yielding aqueous sodium chloride as the other product. Write complete and net ionic equations for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВодный раствор фтороводорода (плавиковая кислота) используется для травления стекла и анализа минералов на содержание кремния. Фтороводород также реагирует с песком (диоксидом кремния).\n(a) Составьте уравнение реакции между твердым диоксидом кремния и плавиковой кислотой с образованием газообразного тетрафторида кремния и жидкой воды.\n(b) Минерал флюорит (фторид кальция) широко распространен в штате Иллинойс. Твердый фторид кальция также можно получить при реакции водных растворов хлорида кальция и фторида натрия, при этом в качестве другого продукта образуется водный раствор хлорида натрия. Составьте полные и сокращенные ионные уравнения для этой реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex9",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Aqueous hydrogen fluoride (hydrofluoric acid) is used to etch glass and to analyze minerals for their silicon content. Hydrogen fluoride wil",
+    "prompt": "Водный раствор фтороводорода (плавиковая кислота) используется для травления стекла и анализа минералов на содержание кремния. Фтороводород ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.9"
     },
-    "attribution": "Оригинал упр. 4.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

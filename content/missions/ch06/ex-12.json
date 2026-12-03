@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe eyes of certain reptiles pass a single visual signal to the brain when the visual receptors are struck by photons of a wavelength of 850 nm. If a total energy of 3.15 ×× 10−14 J is required to trip the signal, what is the minimum number of photons that must strike the receptor?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nГлаза некоторых рептилий передают единичный визуальный сигнал в мозг при попадании фотонов с длиной волны 850 нм на рецепторы. Если для запуска сигнала требуется полная энергия 3,15 × 10−14 Дж, каково минимальное количество фотонов, которые должны попасть на рецептор?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex12",
     "topic": "Электронное строение и периодичность",
-    "prompt": "The eyes of certain reptiles pass a single visual signal to the brain when the visual receptors are struck by photons of a wavelength of 850",
+    "prompt": "Глаза некоторых рептилий передают единичный визуальный сигнал в мозг при попадании фотонов с длиной волны 850 нм на рецепторы. Если для запу",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.12"
     },
-    "attribution": "Оригинал упр. 6.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

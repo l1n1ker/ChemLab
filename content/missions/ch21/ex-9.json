@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following nuclei lie within the band of stability shown in Figure 21.2?\n(a) chlorine-37\n(b) calcium-40\n(c) 204Bi\n(d) 56Fe\n(e) 206Pb\n(f) 211Pb\n(g) 222Rn\n(h) carbon-14\n\nИсточник: OpenStax Chemistry 2e, упр. 21.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из следующих ядер находятся в области стабильности, показанной на рисунке 21.2?\n(a) хлор-37\n(b) кальций-40\n(c) 204Bi\n(d) 56Fe\n(e) 206Pb\n(f) 211Pb\n(g) 222Rn\n(h) углерод-14\n\nИсточник: OpenStax Chemistry 2e, упр. 21.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex9",
     "topic": "Ядерная химия",
-    "prompt": "Which of the following nuclei lie within the band of stability shown in Figure 21.2?",
+    "prompt": "Какие из следующих ядер находятся в области стабильности, показанной на рисунке 21.2?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.9"
     },
-    "attribution": "Оригинал упр. 21.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

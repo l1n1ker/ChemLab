@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the pH and the pOH of each of the following solutions at 25 °C for which the substances ionize completely:\n(a) 0.200 M HCl\n(b) 0.0143 M NaOH\n(c) 3.0 M HNO3\n(d) 0.0031 M Ca(OH)2\n\nИсточник: OpenStax Chemistry 2e, упр. 14.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите pH и pOH каждого из следующих растворов при 25 °C, для которых вещества полностью диссоциируют:\n(a) 0,200 моль/л HCl\n(b) 0,0143 моль/л NaOH\n(c) 3,0 моль/л HNO3\n(d) 0,0031 моль/л Ca(OH)2\n\nИсточник: OpenStax Chemistry 2e, упр. 14.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex18",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Calculate the pH and the pOH of each of the following solutions at 25 °C for which the substances ionize completely:",
+    "prompt": "Вычислите pH и pOH каждого из следующих растворов при 25 °C, для которых вещества полностью диссоциируют:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.18"
     },
-    "attribution": "Оригинал упр. 14.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

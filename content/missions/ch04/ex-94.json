@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPotassium hydrogen phthalate, KHC8H4O4, or KHP, is used in many laboratories, including general chemistry laboratories, to standardize solutions of base. KHP is one of only a few stable solid acids that can be dried by warming and weighed. A 0.3420-g sample of KHC8H4O4 reacts with 35.73 mL of a NaOH solution in a titration. What is the molar concentration of the NaOH?\nKHC8H4O4(aq)+NaOH(aq)⟶KNaC8H4O4(aq)+H2O(aq)KHC8H4O4(aq)+NaOH(aq)⟶KNaC8H4O4(aq)+H2O(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.94, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКислота калия гидроксифталат, KHC8H4O4 или КГФ, используется во многих лабораториях, включая общие химические лаборатории, для стандартизации растворов оснований. КГФ является одним из немногих стабильных твердых кислот, которые можно высушить путем нагревания и взвесить. Образец массой 0,3420 г KHC8H4O4 реагирует с 35,73 мл раствора NaOH в ходе титрования. Какова молярная концентрация раствора NaOH?\nKHC8H4O4(р-р)+NaOH(р-р)⟶KNaC8H4O4(р-р)+H2O(р-р)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.94, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex94",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Potassium hydrogen phthalate, KHC8H4O4, or KHP, is used in many laboratories, including general chemistry laboratories, to standardize solut",
+    "prompt": "Кислота калия гидроксифталат, KHC8H4O4 или КГФ, используется во многих лабораториях, включая общие химические лаборатории, для стандартизаци",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.94"
     },
-    "attribution": "Оригинал упр. 4.94 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.94 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

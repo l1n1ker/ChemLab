@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine if the following system is at equilibrium. If not, in which direction will the system need to shift to reach equilibrium?\nSO2Cl2(g)⇌SO2(g)+Cl2(g)SO2Cl2(g)⇌SO2(g)+Cl2(g)\n[SO2Cl2] = 0.12 M, [Cl2] = 0.16 M and [SO2] = 0.050 M. Kc for the reaction is 0.078.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите, находится ли следующая система в равновесии. Если нет, в каком направлении она должна сместиться для достижения равновесия?\nSO2Cl2(г) ⇌ SO2(г) + Cl2(г)\n[SO2Cl2] = 0,12 моль/л, [Cl2] = 0,16 моль/л и [SO2] = 0,050 моль/л. Константа равновесия Kc для реакции составляет 0,078.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex20",
     "topic": "Химическое равновесие",
-    "prompt": "Determine if the following system is at equilibrium. If not, in which direction will the system need to shift to reach equilibrium?",
+    "prompt": "Определите, находится ли следующая система в равновесии. Если нет, в каком направлении она должна сместиться для достижения равновесия?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.20"
     },
-    "attribution": "Оригинал упр. 13.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich is the most polar bond?\n(a) C–C\n(b) C–H\n(c) N–H\n(d) O–H\n(e) Se–H\n\nИсточник: OpenStax Chemistry 2e, упр. 7.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакая связь наиболее полярна?\n(a) C–C\n(b) C–H\n(c) N–H\n(d) O–H\n(e) Se–H\n\nИсточник: OpenStax Chemistry 2e, упр. 7.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex20",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Which is the most polar bond?",
+    "prompt": "Какая связь наиболее полярна?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.20"
     },
-    "attribution": "Оригинал упр. 7.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

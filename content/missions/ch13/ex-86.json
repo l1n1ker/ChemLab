@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the equilibrium\n4\nNO\n2\n(\ng\n)\n+\n6\nH\n2\nO\n(\ng\n)\n⇌\n4\nNH\n3\n(\ng\n)\n+\n7\nO\n2\n(\ng\n)\n4\nNO\n2\n(\ng\n)\n+\n6\nH\n2\nO\n(\ng\n)\n⇌\n4\nNH\n3\n(\ng\n)\n+\n7\nO\n2\n(\ng\n)\n(a) What is the expression for the equilibrium constant (Kc) of the reaction?\n(b) How must the concentration of NH3 change to reach equilibrium if the reaction quotient is less than the equilibrium constant?\n(c) If the reaction were at equilibrium, how would an increase in the volume of the reaction vessel affect the pressure of NO2?\n(d) If the change in the pressure of NO2 is 28 torr as a mixture of the four gases reaches equilibrium, how much will the pressure of O2 change?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим равновесие:\n4NO₂(г) + 6H₂O(г) ⇌ 4NH₃(г) + 7O₂(г)\n(a) Какое выражение представляет собой константу равновесия (Kc) для данной реакции?\n(b) Как должна измениться концентрация NH₃, чтобы достичь состояния равновесия, если реакционное отношение меньше константы равновесия?\n(c) Если реакция находилась бы в состоянии равновесия, как увеличение объема сосуда с реакционной смесью повлияло бы на давление NO₂?\n(d) Если изменение давления NO₂ составляет 28 торр при достижении смеси из четырёх газов состояния равновесия, насколько изменится давление O₂?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex86",
     "topic": "Химическое равновесие",
-    "prompt": "Consider the equilibrium",
+    "prompt": "Рассмотрим равновесие:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.86"
     },
-    "attribution": "Оригинал упр. 13.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

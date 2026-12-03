@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy do batteries go dead, but fuel cells do not?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему батареи разряжаются, но топливные элементы этого не делают?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex34",
     "topic": "Электрохимия",
-    "prompt": "Why do batteries go dead, but fuel cells do not?",
+    "prompt": "Почему батареи разряжаются, но топливные элементы этого не делают?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.34"
     },
-    "attribution": "Оригинал упр. 17.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGastric juice, the digestive fluid produced in the stomach, contains hydrochloric acid, HCl. Milk of Magnesia, a suspension of solid Mg(OH)2 in an aqueous medium, is sometimes used to neutralize excess stomach acid. Write a complete balanced equation for the neutralization reaction, and identify the conjugate acid-base pairs.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЖелудочный сок — пищеварительная жидкость, вырабатываемая в желудке — содержит соляную кислоту, HCl. Магния оксид (магнезия), суспензия твердого Mg(OH)2 в водной среде, иногда используется для нейтрализации избыточной желудочной кислоты. Запишите полное уравнение реакции нейтрализации и определите сопряженные пары кислота-основание.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex33",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Gastric juice, the digestive fluid produced in the stomach, contains hydrochloric acid, HCl. Milk of Magnesia, a suspension of solid Mg(OH)2",
+    "prompt": "Желудочный сок — пищеварительная жидкость, вырабатываемая в желудке — содержит соляную кислоту, HCl. Магния оксид (магнезия), суспензия твер",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.33"
     },
-    "attribution": "Оригинал упр. 14.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

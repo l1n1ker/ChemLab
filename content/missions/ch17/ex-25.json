@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the cell reaction and standard cell potential at 25 °C for a cell made from an anode half-cell containing a cadmium electrode in 1 M cadmium nitrate and a cathode half-cell consisting of an aluminum electrode in 1 M aluminum nitrate solution. Is the reaction spontaneous at standard conditions?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите уравнение реакции в гальваническом элементе и стандартный электродный потенциал при 25 °C для элемента, состоящего из анодного полуклетки с кадмиевым электродом в 1 М растворе нитрата кадмия и катодной полуклетки, содержащей алюминиевый электрод в 1 М растворе нитрата алюминия. Является ли реакция спонтанной при стандартных условиях?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex25",
     "topic": "Электрохимия",
-    "prompt": "Determine the cell reaction and standard cell potential at 25 °C for a cell made from an anode half-cell containing a cadmium electrode in 1",
+    "prompt": "Определите уравнение реакции в гальваническом элементе и стандартный электродный потенциал при 25 °C для элемента, состоящего из анодного по",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.25"
     },
-    "attribution": "Оригинал упр. 17.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

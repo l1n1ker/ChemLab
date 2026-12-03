@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the data in Appendix G, calculate the standard enthalpy change for each of the following reactions:\n(a) Si(s)+2F2(g)⟶SiF4(g)Si(s)+2F2(g)⟶SiF4(g)\n(b) 2C(s)+2H2(g)+O2(g)⟶CH3CO2H(l)2C(s)+2H2(g)+O2(g)⟶CH3CO2H(l)\n(c) CH4(g)+N2(g)⟶HCN(g)+NH3(g);CH4(g)+N2(g)⟶HCN(g)+NH3(g);\n(d) CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя данные из Приложения G, рассчитайте стандартное изменение энтальпии для каждой из следующих реакций:\n(a) Si(тв.) + 2F2(г) ⟶ SiF4(г)\n(b) 2C(тв.) + 2H2(г) + O2(г) ⟶ CH3CO2H(ж)\n(c) CH4(г) + N2(г) ⟶ HCN(г) + NH3(г);\n(d) CS2(г) + 3Cl2(г) ⟶ CCl4(г) + S2Cl2(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex69",
     "topic": "Термохимия",
-    "prompt": "Using the data in Appendix G, calculate the standard enthalpy change for each of the following reactions:",
+    "prompt": "Используя данные из Приложения G, рассчитайте стандартное изменение энтальпии для каждой из следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.69"
     },
-    "attribution": "Оригинал упр. 5.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

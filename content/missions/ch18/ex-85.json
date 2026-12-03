@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite balanced chemical equations for the following reactions:\n(a) sodium oxide added to water\n(b) cesium carbonate added to an excess of an aqueous solution of HF\n(c) aluminum oxide added to an aqueous solution of HClO4\n(d) a solution of sodium carbonate added to solution of barium nitrate\n(e) titanium metal produced from the reaction of titanium tetrachloride with elemental sodium\n\nИсточник: OpenStax Chemistry 2e, упр. 18.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения химических реакций для следующих процессов:\n(a) добавление оксида натрия к воде\n(b) добавление карбоната цезия к избытку водного раствора HF\n(c) добавление оксида алюминия к водному раствору HClO4\n(d) добавление раствора карбоната натрия к раствору нитрата бария\n(e) получение металлического титана в результате реакции тетрахлорида титана с элементарным натрием\n\nИсточник: OpenStax Chemistry 2e, упр. 18.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex85",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Write balanced chemical equations for the following reactions:",
+    "prompt": "Напишите уравнения химических реакций для следующих процессов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.85"
     },
-    "attribution": "Оригинал упр. 18.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

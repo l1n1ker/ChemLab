@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the concentration of all solute species in each of the following solutions of acids or bases. Assume that the ionization of water can be neglected, and show that the change in the initial concentrations can be neglected.\n(a) 0.0092 M HClO, a weak acid\n(b) 0.0784 M C6H5NH2, a weak base\n(c) 0.0810 M HCN, a weak acid\n(d) 0.11 M (CH3)3N, a weak base\n(e) 0.120 M Fe\n(H2O)6\n2+Fe\n(H2O)6\n2+ a weak acid, Ka = 1.6 ×× 10−7\n\nИсточник: OpenStax Chemistry 2e, упр. 14.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите концентрации всех растворенных частиц в каждом из следующих растворов кислот или оснований. Предположите, что ионизацию воды можно пренебречь, и покажите, что изменение начальных концентраций также можно пренебречь.\n(a) 0,0092 моль/л HClO — слабая кислота\n(b) 0,0784 моль/л C6H5NH2 — слабое основание\n(c) 0,0810 моль/л HCN — слабая кислота\n(d) 0,11 моль/л (CH3)3N — слабое основание\n(e) 0,120 моль/л [Fe(H2O)6]2+ — слабая кислота, Ka = 1,6 × 10−7\n\nИсточник: OpenStax Chemistry 2e, упр. 14.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex60",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Calculate the concentration of all solute species in each of the following solutions of acids or bases. Assume that the ionization of water ",
+    "prompt": "Вычислите концентрации всех растворенных частиц в каждом из следующих растворов кислот или оснований. Предположите, что ионизацию воды можно",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.60"
     },
-    "attribution": "Оригинал упр. 14.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced equation for the reaction of elemental boron with each of the following (most of these reactions require high temperature):\n(a) F2\n(b) O2\n(c) S\n(d) Se\n(e) Br2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения реакций для взаимодействия элементарного бора с каждым из следующих веществ (большинство этих реакций требуют высоких температур):\n(a) F₂\n(b) O₂\n(c) S\n(d) Se\n(e) Br₂\n\nИсточник: OpenStax Chemistry 2e, упр. 18.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex38",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Write a balanced equation for the reaction of elemental boron with each of the following (most of these reactions require high temperature):",
+    "prompt": "Напишите уравнения реакций для взаимодействия элементарного бора с каждым из следующих веществ (большинство этих реакций требуют высоких тем",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.38"
     },
-    "attribution": "Оригинал упр. 18.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

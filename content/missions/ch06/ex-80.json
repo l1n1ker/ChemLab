@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following atoms and ions is (are) isoelectronic with S2+: Si4+, Cl3+, Ar, As3+, Si, Al3+?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из следующих атомов и ионов являются изоэлектронными с S²⁺: Si⁴⁺, Cl³⁺, Ar, As³⁺, Si, Al³⁺?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex80",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Which of the following atoms and ions is (are) isoelectronic with S2+: Si4+, Cl3+, Ar, As3+, Si, Al3+?",
+    "prompt": "Какие из следующих атомов и ионов являются изоэлектронными с S²⁺: Si⁴⁺, Cl³⁺, Ar, As³⁺, Si, Al³⁺?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.80"
     },
-    "attribution": "Оригинал упр. 6.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

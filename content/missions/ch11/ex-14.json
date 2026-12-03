@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy are most solid ionic compounds electrically nonconductive, whereas aqueous solutions of ionic compounds are good conductors? Would you expect a liquid (molten) ionic compound to be electrically conductive or nonconductive? Explain.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему большинство твёрдых ионных соединений являются электрическими непроводниками, тогда как водные растворы ионных соединений являются хорошими проводниками? Ожидали бы вы, что расплавленное (жидкое) ионное соединение будет проводить электричество или нет? Объясните.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex14",
     "topic": "Растворы и коллоиды",
-    "prompt": "Why are most solid ionic compounds electrically nonconductive, whereas aqueous solutions of ionic compounds are good conductors? Would you e",
+    "prompt": "Почему большинство твёрдых ионных соединений являются электрическими непроводниками, тогда как водные растворы ионных соединений являются хо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.14"
     },
-    "attribution": "Оригинал упр. 11.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the simulation to perform the following exercises for a real molecule. You may need to rotate the molecules in three dimensions to see certain dipoles.\n(a) Sketch the bond dipoles and molecular dipole (if any) for O3. Explain your observations.\n(b) Look at the bond dipoles for NH3. Use these dipoles to predict whether N or H is more electronegative.\n(c) Predict whether there should be a molecular dipole for NH3 and, if so, in which direction it will point. Check the molecular dipole box to test your hypothesis.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.113, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте симуляцию для выполнения следующих упражнений по реальным молекулам. Возможно, вам потребуется вращать молекулы в трех измерениях, чтобы увидеть определенные диполи.\n(a) Нарисуйте векторы диполей связей и молекулярный диполь (если он есть) для O3. Объясните свои наблюдения.\n(b) Рассмотрите векторы диполей связей для NH3. Используйте эти диполи, чтобы предсказать, какой элемент — N или H — обладает большей электроотрицательностью.\n(c) Предскажите, должен ли существовать молекулярный диполь для NH3, и если да, то в каком направлении он будет направлен. Отметьте галочкой поле «молекулярный диполь», чтобы проверить вашу гипотезу.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.113, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex113",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Use the simulation to perform the following exercises for a real molecule. You may need to rotate the molecules in three dimensions to see c",
+    "prompt": "Используйте симуляцию для выполнения следующих упражнений по реальным молекулам. Возможно, вам потребуется вращать молекулы в трех измерения",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.113"
     },
-    "attribution": "Оригинал упр. 7.113 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.113 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

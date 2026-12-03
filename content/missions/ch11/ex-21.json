@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt 0 °C and 1.00 atm, as much as 0.70 g of O2 can dissolve in 1 L of water. At 0 °C and 4.00 atm, how many grams of O2 dissolve in 1 L of water?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри температуре 0 °C и давлении 1,00 атм в 1 л воды может раствориться до 0,70 г кислорода (O₂). При температуре 0 °C и давлении 4,00 атм сколько граммов O₂ растворяется в 1 л воды?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex21",
     "topic": "Растворы и коллоиды",
-    "prompt": "At 0 °C and 1.00 atm, as much as 0.70 g of O2 can dissolve in 1 L of water. At 0 °C and 4.00 atm, how many grams of O2 dissolve in 1 L of wa",
+    "prompt": "При температуре 0 °C и давлении 1,00 атм в 1 л воды может раствориться до 0,70 г кислорода (O₂). При температуре 0 °C и давлении 4,00 атм ск",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.21"
     },
-    "attribution": "Оригинал упр. 11.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

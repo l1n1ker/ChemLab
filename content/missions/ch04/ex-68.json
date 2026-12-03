@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn a laboratory experiment, the reaction of 3.0 mol of H2 with 2.0 mol of I2 produced 1.0 mol of HI. Determine the theoretical yield in grams and the percent yield for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ лабораторном эксперименте реакция 3,0 моль H2 с 2,0 моль I2 дала 1,0 моль HI. Определите теоретический выход в граммах и процентный выход для этой реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex68",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "In a laboratory experiment, the reaction of 3.0 mol of H2 with 2.0 mol of I2 produced 1.0 mol of HI. Determine the theoretical yield in gram",
+    "prompt": "В лабораторном эксперименте реакция 3,0 моль H2 с 2,0 моль I2 дала 1,0 моль HI. Определите теоретический выход в граммах и процентный выход ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.68"
     },
-    "attribution": "Оригинал упр. 4.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFind the potentials of the following electrochemical cell:\nCd | Cd2+, M = 0.10 ‖ Ni2+, M = 0.50 | Ni\n\nИсточник: OpenStax Chemistry 2e, упр. 19.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНайдите потенциалы следующего электрохимического элемента:\nCd | Cd²⁺, M = 0,10 ‖ Ni²⁺, M = 0,50 | Ni\n\nИсточник: OpenStax Chemistry 2e, упр. 19.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex13",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Find the potentials of the following electrochemical cell:",
+    "prompt": "Найдите потенциалы следующего электрохимического элемента:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.13"
     },
-    "attribution": "Оригинал упр. 19.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

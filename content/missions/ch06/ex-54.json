@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing complete subshell notation (1s22s22p6, and so forth), predict the electron configurations of the following ions.\n(a) N3–\n(b) Ca2+\n(c) S–\n(d) Cs2+\n(e) Cr2+\n(f) Gd3+\n\nИсточник: OpenStax Chemistry 2e, упр. 6.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя полную обозначение подуровней (1s²2s²2p⁶ и т.д.), определите электронные конфигурации следующих ионов:\n(a) N³⁻\n(b) Ca²⁺\n(c) S⁻\n(d) Cs²⁺\n(e) Cr²⁺\n(f) Gd³⁺\n\nИсточник: OpenStax Chemistry 2e, упр. 6.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex54",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Using complete subshell notation (1s22s22p6, and so forth), predict the electron configurations of the following ions.",
+    "prompt": "Используя полную обозначение подуровней (1s²2s²2p⁶ и т.д.), определите электронные конфигурации следующих ионов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.54"
     },
-    "attribution": "Оригинал упр. 6.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

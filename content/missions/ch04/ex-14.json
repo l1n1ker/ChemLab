@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate what type, or types, of reaction each of the following represents:\n(a) H2O(g)+C(s)⟶CO(g)+H2(g)H2O(g)+C(s)⟶CO(g)+H2(g)\n(b) 2KClO3(s)⟶2KCl(s)+3O2(g)2KClO3(s)⟶2KCl(s)+3O2(g)\n(c) Al(OH)3(aq)+3HCl(aq)⟶AlCl3(aq)+3H2O(l)Al(OH)3(aq)+3HCl(aq)⟶AlCl3(aq)+3H2O(l)\n(d) Pb(NO3)2(aq)+H2SO4(aq)⟶PbSO4(s)+2HNO3(aq)Pb(NO3)2(aq)+H2SO4(aq)⟶PbSO4(s)+2HNO3(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите тип (или типы) реакции, которую представляет каждая из следующих реакций:\n(a) H2O(г) + C(тв) ⟶ CO(г) + H2(г)\n(b) 2KClO3(тв) ⟶ 2KCl(тв) + 3O2(г)\n(c) Al(OH)3(р-р) + 3HCl(р-р) ⟶ AlCl3(р-р) + 3H2O(ж)\n(d) Pb(NO3)2(р-р) + H2SO4(р-р) ⟶ PbSO4(тв) + 2HNO3(р-р)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex14",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Indicate what type, or types, of reaction each of the following represents:",
+    "prompt": "Укажите тип (или типы) реакции, которую представляет каждая из следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.14"
     },
-    "attribution": "Оригинал упр. 4.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

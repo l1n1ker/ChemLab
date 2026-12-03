@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many milliliters of water at 23 °C with a density of 1.00 g/mL must be mixed with 180 mL (about 6 oz) of coffee at 95 °C so that the resulting combination will have a temperature of 60 °C? Assume that coffee and water have the same density and the same specific heat.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько миллилитров воды при 23 °C с плотностью 1,00 г/мл необходимо смешать с 180 мл (примерно 6 унций) кофе при 95 °C, чтобы полученная смесь имела температуру 60 °C? Предположим, что кофе и вода имеют одинаковую плотность и одинаковую удельную теплоёмкость.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex18",
     "topic": "Термохимия",
-    "prompt": "How many milliliters of water at 23 °C with a density of 1.00 g/mL must be mixed with 180 mL (about 6 oz) of coffee at 95 °C so that the res",
+    "prompt": "Сколько миллилитров воды при 23 °C с плотностью 1,00 г/мл необходимо смешать с 180 мл (примерно 6 унций) кофе при 95 °C, чтобы полученная см",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.18"
     },
-    "attribution": "Оригинал упр. 5.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy are there no changes specified for NH4HS in Exercise 13.61, part (e)? What property of NH4HS does change?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему в упражнении 13.61, часть (e), не указаны изменения для NH4HS? Какое свойство NH4HS изменяется?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex63",
     "topic": "Химическое равновесие",
-    "prompt": "Why are there no changes specified for NH4HS in Exercise 13.61, part (e)? What property of NH4HS does change?",
+    "prompt": "Почему в упражнении 13.61, часть (e), не указаны изменения для NH4HS? Какое свойство NH4HS изменяется?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.63"
     },
-    "attribution": "Оригинал упр. 13.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

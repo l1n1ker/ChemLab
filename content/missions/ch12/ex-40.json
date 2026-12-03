@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe reaction of compound A to give compounds C and D was found to be second-order in A. The rate constant for the reaction was determined to be 2.42 L mol−1 s−1. If the initial concentration is 0.500 mol/L, what is the value of t1/2?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция соединения А с образованием соединений С и D оказалась второго порядка по отношению к А. Константа скорости реакции была определена как 2,42 л·моль⁻¹·с⁻¹. Если начальная концентрация составляет 0,500 моль/л, каково значение t1/2?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex40",
     "topic": "Кинетика",
-    "prompt": "The reaction of compound A to give compounds C and D was found to be second-order in A. The rate constant for the reaction was determined to",
+    "prompt": "Реакция соединения А с образованием соединений С и D оказалась второго порядка по отношению к А. Константа скорости реакции была определена ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.40"
     },
-    "attribution": "Оригинал упр. 12.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

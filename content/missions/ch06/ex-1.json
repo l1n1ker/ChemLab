@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe light produced by a red neon sign is due to the emission of light by excited neon atoms. Qualitatively describe the spectrum produced by passing light from a neon lamp through a prism.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСвет, излучаемый красным неоновым знаком, обусловлен испусканием света возбуждёнными атомами неона. Опишите качественно спектр, получаемый при прохождении света от неоновой лампы через призму.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex1",
     "topic": "Электронное строение и периодичность",
-    "prompt": "The light produced by a red neon sign is due to the emission of light by excited neon atoms. Qualitatively describe the spectrum produced by",
+    "prompt": "Свет, излучаемый красным неоновым знаком, обусловлен испусканием света возбуждёнными атомами неона. Опишите качественно спектр, получаемый п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.1"
     },
-    "attribution": "Оригинал упр. 6.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

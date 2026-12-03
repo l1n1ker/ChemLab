@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow will the rate of reaction change for the process: CO(g)+NO2(g)⟶CO2(g)+NO(g)CO(g)+NO2(g)⟶CO2(g)+NO(g) if the rate law for the reaction is rate=k[NO2]2?rate=k[NO2]2?\n(a) Decreasing the pressure of NO2 from 0.50 atm to 0.250 atm.\n(b) Increasing the concentration of CO from 0.01 M to 0.03 M.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак изменится скорость реакции для процесса: CO(г) + NO₂(г) ⟶ CO₂(г) + NO(г), если закон скорости реакции имеет вид v = k[NO₂]²?\n(a) Уменьшение давления NO₂ с 0,50 атм до 0,250 атм.\n(b) Увеличение концентрации CO с 0,01 моль/л до 0,03 моль/л.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex15",
     "topic": "Кинетика",
-    "prompt": "How will the rate of reaction change for the process: CO(g)+NO2(g)⟶CO2(g)+NO(g)CO(g)+NO2(g)⟶CO2(g)+NO(g) if the rate law for the reaction is",
+    "prompt": "Как изменится скорость реакции для процесса: CO(г) + NO₂(г) ⟶ CO₂(г) + NO(г), если закон скорости реакции имеет вид v = k[NO₂]²?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.15"
     },
-    "attribution": "Оригинал упр. 12.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

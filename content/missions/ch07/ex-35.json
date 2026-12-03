@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMethanol, H3COH, is used as the fuel in some race cars. Ethanol, C2H5OH, is used extensively as motor fuel in Brazil. Both methanol and ethanol produce CO2 and H2O when they burn. Write the chemical equations for these combustion reactions using Lewis structures instead of chemical formulas.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМетанол, H3COH, используется в качестве топлива для некоторых гоночных автомобилей. Этанол, C2H5OH, широко применяется в Бразилии в качестве моторного топлива. При сгорании как метанол, так и этанол образуют CO2 и H2O. Составьте химические уравнения данных реакций горения, используя структурные формулы вместо химических формул.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex35",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Methanol, H3COH, is used as the fuel in some race cars. Ethanol, C2H5OH, is used extensively as motor fuel in Brazil. Both methanol and etha",
+    "prompt": "Метанол, H3COH, используется в качестве топлива для некоторых гоночных автомобилей. Этанол, C2H5OH, широко применяется в Бразилии в качестве",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.35"
     },
-    "attribution": "Оригинал упр. 7.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

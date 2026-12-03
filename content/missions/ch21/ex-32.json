@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 1.00 ×× 10–6-g sample of nobelium,\n102254No\n,\n102254No\n, has a half-life of 55 seconds after it is formed. What is the percentage of\n102254No\n102254No\nremaining at the following times?\n(a) 5.0 min after it forms\n(b) 1.0 h after it forms\n\nИсточник: OpenStax Chemistry 2e, упр. 21.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба массой 1,00 × 10⁻⁶ г нобелия (²⁵⁴₁₀₂No) имеет период полураспада 55 секунд после её образования. Какой процент ²⁵⁴₁₀₂No останется через следующие промежутки времени?\n(a) через 5,0 мин после образования\n(b) через 1,0 ч после образования\n\nИсточник: OpenStax Chemistry 2e, упр. 21.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex32",
     "topic": "Ядерная химия",
-    "prompt": "A 1.00 ×× 10–6-g sample of nobelium,",
+    "prompt": "Проба массой 1,00 × 10⁻⁶ г нобелия (²⁵⁴₁₀₂No) имеет период полураспада 55 секунд после её образования. Какой процент ²⁵⁴₁₀₂No останется чере",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.32"
     },
-    "attribution": "Оригинал упр. 21.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

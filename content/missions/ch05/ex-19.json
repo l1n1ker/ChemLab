@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow much will the temperature of a cup (180 g) of coffee at 95 °C be reduced when a 45 g silver spoon (specific heat 0.24 J/g °C) at 25 °C is placed in the coffee and the two are allowed to reach the same temperature? Assume that the coffee has the same density and specific heat as water.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа сколько градусов уменьшится температура чашки кофе массой 180 г при температуре 95 °C, если в неё поместить серебряную ложку массой 45 г (удельная теплоёмкость 0,24 Дж/(г·°C)) при температуре 25 °C и дождаться установления равновесной температуры? Предположим, что кофе имеет ту же плотность и удельную теплоёмкость, что и вода.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex19",
     "topic": "Термохимия",
-    "prompt": "How much will the temperature of a cup (180 g) of coffee at 95 °C be reduced when a 45 g silver spoon (specific heat 0.24 J/g °C) at 25 °C i",
+    "prompt": "На сколько градусов уменьшится температура чашки кофе массой 180 г при температуре 95 °C, если в неё поместить серебряную ложку массой 45 г ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.19"
     },
-    "attribution": "Оригинал упр. 5.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

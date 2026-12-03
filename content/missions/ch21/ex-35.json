@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf 1.000 g of\n88226Ra\n88226Ra\nproduces 0.0001 mL of the gas\n86222Rn\n86222Rn\nat STP (standard temperature and pressure) in 24 h, what is the half-life of 226Ra in years?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЕсли 1,000 г изотопа $^{226}_{88}\\text{Ra}$ за 24 ч при нормальных условиях (н. у.) выделяет 0,0001 мл газа $^{222}_{86}\\text{Rn}$, то каков период полураспада $^{226}\\text{Ra}$ в годах?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex35",
     "topic": "Ядерная химия",
-    "prompt": "If 1.000 g of",
+    "prompt": "Если 1,000 г изотопа $^{226}_{88}\\text{Ra}$ за 24 ч при нормальных условиях (н. у.) выделяет 0,0001 мл газа $^{222}_{86}\\text{Rn}$, то каков",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.35"
     },
-    "attribution": "Оригинал упр. 21.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

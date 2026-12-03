@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the equilibrium constant at 25 °C for each of the following reactions from the value of ΔG° given.\n(a) O2(g)+2F2(g)⟶2OF2(g)ΔG°=−9.2 kJO2(g)+2F2(g)⟶2OF2(g)ΔG°=−9.2 kJ\n(b) I2(s)+Br2(l)⟶2IBr(g)ΔG°=7.3 kJI2(s)+Br2(l)⟶2IBr(g)ΔG°=7.3 kJ\n(c) 2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)ΔG°=−79 kJ2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)ΔG°=−79 kJ\n(d) N2O3(g)⟶NO(g)+NO2(g)ΔG°=−1.6 kJN2O3(g)⟶NO(g)+NO2(g)ΔG°=−1.6 kJ\n(e) SnCl4(l)⟶SnCl4(l)ΔG°=8.0 kJSnCl4(l)⟶SnCl4(l)ΔG°=8.0 kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 16.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите константу равновесия при 25 °C для каждой из следующих реакций, используя значение ΔG°.\n(a) O₂(г) + 2F₂(г) ⟶ 2OF₂(г), ΔG° = −9,2 кДж\n(b) I₂(тв) + Br₂(ж) ⟶ 2IBr(г), ΔG° = 7,3 кДж\n(c) 2LiOH(тв) + CO₂(г) ⟶ Li₂CO₃(тв) + H₂O(г), ΔG° = −79 кДж\n(d) N₂O₃(г) ⟶ NO(г) + NO₂(г), ΔG° = −1,6 кДж\n(e) SnCl₄(ж) ⟶ SnCl₄(ж), ΔG° = 8,0 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 16.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex41",
     "topic": "Термодинамика",
-    "prompt": "Calculate the equilibrium constant at 25 °C for each of the following reactions from the value of ΔG° given.",
+    "prompt": "Вычислите константу равновесия при 25 °C для каждой из следующих реакций, используя значение ΔG°.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.41"
     },
-    "attribution": "Оригинал упр. 16.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

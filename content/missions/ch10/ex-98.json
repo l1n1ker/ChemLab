@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNaH crystallizes with the same crystal structure as NaCl. The edge length of the cubic unit cell of NaH is 4.880 Å.\n(a) Calculate the ionic radius of H−. (The ionic radius of Li+ is 0.0.95 Å.)\n(b) Calculate the density of NaH.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.98, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nNaH кристаллизуется с той же кристаллической структурой, что и NaCl. Длина ребра кубической элементарной ячейки NaH составляет 4,880 Å.\n(a) Вычислите ионный радиус H−. (Ионный радиус Li+ равен 0,95 Å.)\n(b) Вычислите плотность NaH.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.98, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex98",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "NaH crystallizes with the same crystal structure as NaCl. The edge length of the cubic unit cell of NaH is 4.880 Å.",
+    "prompt": "NaH кристаллизуется с той же кристаллической структурой, что и NaCl. Длина ребра кубической элементарной ячейки NaH составляет 4,880 Å.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.98"
     },
-    "attribution": "Оригинал упр. 10.98 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.98 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

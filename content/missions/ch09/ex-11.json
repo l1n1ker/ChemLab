@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider this scenario and answer the following questions: On a mid-August day in the northeastern United States, the following information appeared in the local newspaper: atmospheric pressure at sea level 29.97 in. Hg, 1013.9 mbar.\n(a) What was the pressure in kPa?\n(b) The pressure near the seacoast in the northeastern United States is usually reported near 30.0 in. Hg. During a hurricane, the pressure may fall to near 28.0 in. Hg. Calculate the drop in pressure in torr.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим следующую ситуацию и ответьте на следующие вопросы: В середине августа в северо-восточной части Соединенных Штатов Америки в местной газете было опубликовано следующее сообщение: атмосферное давление на уровне моря 29,97 дюйма ртутного столба, 1013,9 мбар.\n(a) Какое было давление в кПа?\n(b) Давление у побережья в северо-восточной части Соединенных Штатов обычно составляет около 30,0 дюйма ртутного столба. Во время урагана давление может упасть до около 28,0 дюйма ртутного столба. Рассчитайте падение давления в торрах.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex11",
     "topic": "Газы",
-    "prompt": "Consider this scenario and answer the following questions: On a mid-August day in the northeastern United States, the following information ",
+    "prompt": "Рассмотрим следующую ситуацию и ответьте на следующие вопросы: В середине августа в северо-восточной части Соединенных Штатов Америки в мест",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.11"
     },
-    "attribution": "Оригинал упр. 9.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

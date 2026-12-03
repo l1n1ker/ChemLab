@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarborundum is silicon carbide, SiC, a very hard material used as an abrasive on sandpaper and in other applications. It is prepared by the reaction of pure sand, SiO2, with carbon at high temperature. Carbon monoxide, CO, is the other product of this reaction. Write the balanced equation for the reaction, and calculate how much SiO2 is required to produce 3.00 kg of SiC.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКарборунд — это карбид кремния, SiC, очень твёрдый материал, используемый в качестве абразива наждачной бумаги и в других применениях. Он готовится реакцией чистого песка, SiO2, с углеродом при высокой температуре. Оксид углерода (II), CO, является другим продуктом этой реакции. Запишите уравнение реакции и рассчитайте количество SiO2, необходимое для получения 3,00 кг SiC.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex51",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Carborundum is silicon carbide, SiC, a very hard material used as an abrasive on sandpaper and in other applications. It is prepared by the ",
+    "prompt": "Карборунд — это карбид кремния, SiC, очень твёрдый материал, используемый в качестве абразива наждачной бумаги и в других применениях. Он го",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.51"
     },
-    "attribution": "Оригинал упр. 4.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

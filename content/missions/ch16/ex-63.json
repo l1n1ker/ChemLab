@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWithout doing a numerical calculation, determine which of the following will reduce the free energy change for the reaction, that is, make it less positive or more negative, when the temperature is increased. Explain.\n(a) N2(g)+3H2(g)⟶2NH3(g)N2(g)+3H2(g)⟶2NH3(g)\n(b) HCl(g)+NH3(g)⟶NH4Cl(s)HCl(g)+NH3(g)⟶NH4Cl(s)\n(c) (NH4)2Cr2O7(s)⟶Cr2O3(s)+4H2O(g)+N2(g)(NH4)2Cr2O7(s)⟶Cr2O3(s)+4H2O(g)+N2(g)\n(d) 2Fe(s)+3O2(g)⟶Fe2O3(s)2Fe(s)+3O2(g)⟶Fe2O3(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите без выполнения численных вычислений, какие из следующих реакций будут иметь уменьшение изменения свободной энергии Гиббса при повышении температуры (то есть станут менее положительными или более отрицательными). Объясните.\n(a) N2(g)+3H2(g)⟶2NH3(g)\n(b) HCl(g)+NH3(g)⟶NH4Cl(s)\n(c) (NH4)2Cr2O7(s)⟶Cr2O3(s)+4H2O(g)+N2(g)\n(d) 2Fe(s)+3O2(g)⟶Fe2O3(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex63",
     "topic": "Термодинамика",
-    "prompt": "Without doing a numerical calculation, determine which of the following will reduce the free energy change for the reaction, that is, make i",
+    "prompt": "Определите без выполнения численных вычислений, какие из следующих реакций будут иметь уменьшение изменения свободной энергии Гиббса при пов",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.63"
     },
-    "attribution": "Оригинал упр. 16.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

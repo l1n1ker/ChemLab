@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSuppose that the half-life of steroids taken by an athlete is 42 days. Assuming that the steroids biodegrade by a first-order process, how long would it take for 164164 of the initial dose to remain in the athlete’s body?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредположим, что период полураспада стероидов, принимаемых спортсменом, составляет 42 дня. При условии, что биоразложение стероидов происходит по первому порядку, за какое время в организме спортсмена останется 164/164 от начальной дозы?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex46",
     "topic": "Кинетика",
-    "prompt": "Suppose that the half-life of steroids taken by an athlete is 42 days. Assuming that the steroids biodegrade by a first-order process, how l",
+    "prompt": "Предположим, что период полураспада стероидов, принимаемых спортсменом, составляет 42 дня. При условии, что биоразложение стероидов происход",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.46"
     },
-    "attribution": "Оригинал упр. 12.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nState which of the following species are amphiprotic and write chemical equations illustrating the amphiprotic character of these species.\n(a) NH3NH3\n(b) HPO42−HPO42−\n(c) Br−\n(d) NH4+NH4+\n(e) AsO43−AsO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 14.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите, какие из перечисленных частиц являются амфипротическими, и запишите химические уравнения, иллюстрирующие амфипротический характер этих частиц.\n(a) NH3\n(b) HPO42−\n(c) Br−\n(d) NH4+\n(e) AsO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 14.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex13",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "State which of the following species are amphiprotic and write chemical equations illustrating the amphiprotic character of these species.",
+    "prompt": "Укажите, какие из перечисленных частиц являются амфипротическими, и запишите химические уравнения, иллюстрирующие амфипротический характер э",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.13"
     },
-    "attribution": "Оригинал упр. 14.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the Lewis structures and describe the geometry for the following:\n(a) PF4+PF4+\n(b) PF5\n(c) PF6−PF6−\n(d) POF3\n\nИсточник: OpenStax Chemistry 2e, упр. 18.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте структурные формулы и опишите геометрию для следующих соединений:\n(a) PF₄⁺\n(b) PF₅\n(c) PF₆⁻\n(d) POF₃\n\nИсточник: OpenStax Chemistry 2e, упр. 18.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex75",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Draw the Lewis structures and describe the geometry for the following:",
+    "prompt": "Нарисуйте структурные формулы и опишите геометрию для следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.75"
     },
-    "attribution": "Оригинал упр. 18.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

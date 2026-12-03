@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSolutions of hydrogen in palladium may be formed by exposing Pd metal to H2 gas. The concentration of hydrogen in the palladium depends on the pressure of H2 gas applied, but in a more complex fashion than can be described by Henry’s law. Under certain conditions, 0.94 g of hydrogen gas is dissolved in 215 g of palladium metal (solution density = 10.8 g cm3).\n(a) Determine the molarity of this solution.\n(b) Determine the molality of this solution.\n(c) Determine the percent by mass of hydrogen atoms in this solution.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРастворы водорода в палладии могут быть получены при воздействии на металлический Pd газообразного H2. Концентрация водорода в палладии зависит от давления газообразного H2, но зависимость эта сложнее, чем описывается законом Генри. При определённых условиях 0,94 г газообразного водорода растворяются в 215 г металлического палладия (плотность раствора = 10,8 г·см−3).\n(a) Определите молярность этого раствора.\n(b) Определите моляльность этого раствора.\n(c) Определите массовую долю атомов водорода в этом растворе.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex8",
     "topic": "Растворы и коллоиды",
-    "prompt": "Solutions of hydrogen in palladium may be formed by exposing Pd metal to H2 gas. The concentration of hydrogen in the palladium depends on t",
+    "prompt": "Растворы водорода в палладии могут быть получены при воздействии на металлический Pd газообразного H2. Концентрация водорода в палладии зави",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.8"
     },
-    "attribution": "Оригинал упр. 11.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

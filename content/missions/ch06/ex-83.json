@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOf the five elements Sn, Si, Sb, O, Te, which has the most endothermic reaction? (E represents an atom.) What name is given to the energy for the reaction?\nE(g)⟶E+(g)+e−E(g)⟶E+(g)+e−\n\nИсточник: OpenStax Chemistry 2e, упр. 6.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИз пяти элементов Sn, Si, Sb, O и Te у какого из них наиболее эндотермична реакция (E обозначает атом)? Как называется энергия этой реакции?\nE(г) ⟶ E⁺(г) + e⁻\n\nИсточник: OpenStax Chemistry 2e, упр. 6.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex83",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Of the five elements Sn, Si, Sb, O, Te, which has the most endothermic reaction? (E represents an atom.) What name is given to the energy fo",
+    "prompt": "Из пяти элементов Sn, Si, Sb, O и Te у какого из них наиболее эндотермична реакция (E обозначает атом)? Как называется энергия этой реакции?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.83"
     },
-    "attribution": "Оригинал упр. 6.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

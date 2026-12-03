@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA metal with spacing between planes equal to 0.4164 nm diffracts X-rays with a wavelength of 0.2879 nm. What is the diffraction angle for the first order diffraction peak?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.103, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМеталл с расстоянием между плоскостями, равным 0,4164 нм, дифрагирует рентгеновские лучи с длиной волны 0,2879 нм. Каков угол дифракции для пика первого порядка?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.103, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex103",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "A metal with spacing between planes equal to 0.4164 nm diffracts X-rays with a wavelength of 0.2879 nm. What is the diffraction angle for th",
+    "prompt": "Металл с расстоянием между плоскостями, равным 0,4164 нм, дифрагирует рентгеновские лучи с длиной волны 0,2879 нм. Каков угол дифракции для ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.103"
     },
-    "attribution": "Оригинал упр. 10.103 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.103 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

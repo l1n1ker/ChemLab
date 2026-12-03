@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDefine these terms:\n(a) unimolecular reaction\n(b) bimolecular reaction\n(c) elementary reaction\n(d) overall reaction\n\nИсточник: OpenStax Chemistry 2e, упр. 12.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите следующие термины:\n(a) мономолекулярная реакция\n(b) бимолекулярная реакция\n(c) элементарная реакция\n(d) суммарная реакция\n\nИсточник: OpenStax Chemistry 2e, упр. 12.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex69",
     "topic": "Кинетика",
-    "prompt": "Define these terms:",
+    "prompt": "Определите следующие термины:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.69"
     },
-    "attribution": "Оригинал упр. 12.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

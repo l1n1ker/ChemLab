@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of O2 at STP is required to oxidize 8.0 L of NO at STP to NO2? What volume of NO2 is produced at STP?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой объём O₂ при н. у. необходим для окисления 8,0 л NO до NO₂ при н. у.? Какой объём NO₂ образуется при н. у.?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex72",
     "topic": "Газы",
-    "prompt": "What volume of O2 at STP is required to oxidize 8.0 L of NO at STP to NO2? What volume of NO2 is produced at STP?",
+    "prompt": "Какой объём O₂ при н. у. необходим для окисления 8,0 л NO до NO₂ при н. у.? Какой объём NO₂ образуется при н. у.?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.72"
     },
-    "attribution": "Оригинал упр. 9.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

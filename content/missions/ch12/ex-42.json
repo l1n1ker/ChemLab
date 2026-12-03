@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSome bacteria are resistant to the antibiotic penicillin because they produce penicillinase, an enzyme with a molecular weight of 3 ×× 104 g/mol that converts penicillin into inactive molecules. Although the kinetics of enzyme-catalyzed reactions can be complex, at low concentrations this reaction can be described by a rate law that is first order in the catalyst (penicillinase) and that also involves the concentration of penicillin. From the following data: 1.0 L of a solution containing 0.15 µg (0.15 ×× 10−6 g) of penicillinase, determine the order of the reaction with respect to penicillin and the value of the rate constant.\n[Penicillin] (M)\nRate (mol L−1 min−1)\n2.0 ×× 10−6\n1.0 ×× 10−10\n3.0 ×× 10−6\n1.5 ×× 10−10\n4.0 ×× 10−6\n2.0 ×× 10−10\n\nИсточник: OpenStax Chemistry 2e, упр. 12.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНекоторые бактерии устойчивы к антибиотику пенициллину, так как производят пенициллиназу — фермент с молярной массой 3 ×× 104 г/моль, который превращает пенициллин в неактивные молекулы. Хотя кинетика фермент-катализируемых реакций может быть сложной, при низких концентрациях эту реакцию можно описать законом скорости первого порядка по катализатору (пенициллиназе) и зависящего от концентрации пенициллина. На основании следующих данных: 1,0 л раствора, содержащего 0,15 мкг (0,15 ×× 10−6 г) пенициллиназы, определите порядок реакции по отношению к пенициллину и значение константы скорости.\n[Пенициллин] (М)\nСкорость (моль л−1 мин−1)\n2,0 ×× 10−6\n1,0 ×× 10−10\n3,0 ×× 10−6\n1,5 ×× 10−10\n4,0 ×× 10−6\n2,0 ×× 10−10\n\nИсточник: OpenStax Chemistry 2e, упр. 12.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex42",
     "topic": "Кинетика",
-    "prompt": "Some bacteria are resistant to the antibiotic penicillin because they produce penicillinase, an enzyme with a molecular weight of 3 ×× 104 g",
+    "prompt": "Некоторые бактерии устойчивы к антибиотику пенициллину, так как производят пенициллиназу — фермент с молярной массой 3 ×× 104 г/моль, которы",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.42"
     },
-    "attribution": "Оригинал упр. 12.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA solution is saturated with silver sulfate and contains excess solid silver sulfate:\nAg2SO4(s)⇌2Ag+(aq)+SO42−(aq)Ag2SO4(s)⇌2Ag+(aq)+SO42−(aq)\nA small amount of solid silver sulfate containing a radioactive isotope of silver is added to this solution. Within a few minutes, a portion of the solution phase is sampled and tests positive for radioactive Ag+ ions. Explain this observation.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаствор насыщен сульфатом серебра и содержит избыток твёрдого сульфата серебра:\nAg2SO4(тв) ⇌ 2Ag+(р-р) + SO42−(р-р)\nВ этот раствор добавляют небольшое количество твёрдого сульфата серебра, содержащего радиоактивный изотоп серебра. Через несколько минут пробу раствора берут и обнаруживают наличие радиоактивных ионов Ag+. Объясните это наблюдение.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex48",
     "topic": "Химическое равновесие",
-    "prompt": "A solution is saturated with silver sulfate and contains excess solid silver sulfate:",
+    "prompt": "Раствор насыщен сульфатом серебра и содержит избыток твёрдого сульфата серебра:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.48"
     },
-    "attribution": "Оригинал упр. 13.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

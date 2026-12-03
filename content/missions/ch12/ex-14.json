@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTripling the concentration of a reactant increases the rate of a reaction nine-fold. With this knowledge, answer the following questions:\n(a) What is the order of the reaction with respect to that reactant?\n(b) Increasing the concentration of a reactant by a factor of four increases the rate of a reaction four-fold. What is the order of the reaction with respect to that reactant?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТройное увеличение концентрации реагента увеличивает скорость реакции в девять раз. Используя эти данные, ответьте на следующие вопросы:\n(a) Каков порядок реакции по отношению к этому реагенту?\n(b) Увеличение концентрации реагента в четыре раза увеличивает скорость реакции в четыре раза. Каков порядок реакции по отношению к этому реагенту?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex14",
     "topic": "Кинетика",
-    "prompt": "Tripling the concentration of a reactant increases the rate of a reaction nine-fold. With this knowledge, answer the following questions:",
+    "prompt": "Тройное увеличение концентрации реагента увеличивает скорость реакции в девять раз. Используя эти данные, ответьте на следующие вопросы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.14"
     },
-    "attribution": "Оригинал упр. 12.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

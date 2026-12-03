@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBased on their positions in the periodic table, list the following atoms in order of increasing radius: Sr, Ca, Si, Cl.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа основе их положения в периодической таблице перечислите следующие атомы в порядке возрастания радиуса: Sr, Ca, Si, Cl.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex76",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Based on their positions in the periodic table, list the following atoms in order of increasing radius: Sr, Ca, Si, Cl.",
+    "prompt": "На основе их положения в периодической таблице перечислите следующие атомы в порядке возрастания радиуса: Sr, Ca, Si, Cl.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.76"
     },
-    "attribution": "Оригинал упр. 6.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

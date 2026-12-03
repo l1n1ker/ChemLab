@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat changes occur to the atomic number and mass of a nucleus during each of the following decay scenarios?\n(a) an α particle is emitted\n(b) a β particle is emitted\n(c) γ radiation is emitted\n(d) a positron is emitted\n(e) an electron is captured\n\nИсточник: OpenStax Chemistry 2e, упр. 21.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие изменения происходят с атомным номером и массой ядра при каждом из следующих типов радиоактивного распада?\n(a) испускается α-частица\n(b) испускается β-частица\n(c) испускается γ-излучение\n(d) испускается позитрон\n(e) происходит захват электрона\n\nИсточник: OpenStax Chemistry 2e, упр. 21.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex20",
     "topic": "Ядерная химия",
-    "prompt": "What changes occur to the atomic number and mass of a nucleus during each of the following decay scenarios?",
+    "prompt": "Какие изменения происходят с атомным номером и массой ядра при каждом из следующих типов радиоактивного распада?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.20"
     },
-    "attribution": "Оригинал упр. 21.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

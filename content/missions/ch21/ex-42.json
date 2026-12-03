@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA\n47Be\n47Be atom (mass = 7.0169 amu) decays into a\n37L\ni\n37L\ni atom (mass = 7.0160 amu) by electron capture. How much energy (in millions of electron volts, MeV) is produced by this reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАтом $^{47}\\text{Be}$ (масса = 7,0169 а.е.м.) распадается в атом $^{7}\\text{Li}$ (масса = 7,0160 а.е.м.) путем электронного захвата. Сколько энергии (в миллионах электрон-вольт, МэВ) выделяется при этой реакции?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex42",
     "topic": "Ядерная химия",
-    "prompt": "A",
+    "prompt": "Атом $^{47}\\text{Be}$ (масса = 7,0169 а.е.м.) распадается в атом $^{7}\\text{Li}$ (масса = 7,0160 а.е.м.) путем электронного захвата. Сколько",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.42"
     },
-    "attribution": "Оригинал упр. 21.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

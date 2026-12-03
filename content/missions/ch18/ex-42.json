@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA hydride of silicon prepared by the reaction of Mg2Si with acid exerted a pressure of 306 torr at 26 °C in a bulb with a volume of 57.0 mL. If the mass of the hydride was 0.0861 g, what is its molecular mass? What is the molecular formula for the hydride?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nГидрид кремния, полученный в результате реакции Mg2Si с кислотой, при температуре 26 °C оказывал давление 306 торр в колбе объемом 57,0 мл. Если масса гидрида составила 0,0861 г, какова его молярная масса? Какова молекулярная формула этого гидрида?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex42",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "A hydride of silicon prepared by the reaction of Mg2Si with acid exerted a pressure of 306 torr at 26 °C in a bulb with a volume of 57.0 mL.",
+    "prompt": "Гидрид кремния, полученный в результате реакции Mg2Si с кислотой, при температуре 26 °C оказывал давление 306 торр в колбе объемом 57,0 мл. ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.42"
     },
-    "attribution": "Оригинал упр. 18.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

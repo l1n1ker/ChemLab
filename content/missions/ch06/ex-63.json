@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThallium was used as a poison in the Agatha Christie mystery story “The Pale Horse.” Thallium has two possible cationic forms, +1 and +3. The +1 compounds are the more stable. Write the electron structure of the +1 cation of thallium.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТаллий использовался в качестве яда в детективе Агаты Кристи «Бледный конь». Таллий имеет две возможные катионные формы: +1 и +3. Соединения с зарядом +1 более стабильны. Напишите электронную структуру катиона таллия с зарядом +1.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex63",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Thallium was used as a poison in the Agatha Christie mystery story “The Pale Horse.” Thallium has two possible cationic forms, +1 and +3. Th",
+    "prompt": "Таллий использовался в качестве яда в детективе Агаты Кристи «Бледный конь». Таллий имеет две возможные катионные формы: +1 и +3. Соединения",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.63"
     },
-    "attribution": "Оригинал упр. 6.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

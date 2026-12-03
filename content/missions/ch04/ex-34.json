@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCopper(II) sulfide is oxidized by molecular oxygen to produce gaseous sulfur trioxide and solid copper(II) oxide. The gaseous product then reacts with liquid water to produce liquid dihydrogen sulfate as the only product. Write the two equations which represent these reactions.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСульфид меди(II) окисляется молекулярным кислородом с образованием газообразного триоксида серы и твердого оксида меди(II). Затем газообразный продукт реагирует с жидкой водой, образуя в качестве единственного продукта жидкую диокись серы. Напишите два уравнения, представляющие эти реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex34",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Copper(II) sulfide is oxidized by molecular oxygen to produce gaseous sulfur trioxide and solid copper(II) oxide. The gaseous product then r",
+    "prompt": "Сульфид меди(II) окисляется молекулярным кислородом с образованием газообразного триоксида серы и твердого оксида меди(II). Затем газообразн",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.34"
     },
-    "attribution": "Оригинал упр. 4.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

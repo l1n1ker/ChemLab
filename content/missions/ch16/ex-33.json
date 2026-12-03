@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the standard free energy of formation data in Appendix G to determine the free energy change for each of the following reactions, which are run under standard state conditions and 25 °C. Identify each as either spontaneous or nonspontaneous at these conditions.\n(a) MnO2(s)⟶Mn(s)+O2(g)MnO2(s)⟶Mn(s)+O2(g)\n(b) H2(g)+Br2(l)⟶2HBr(g)H2(g)+Br2(l)⟶2HBr(g)\n(c) Cu(s)+S(g)⟶CuS(s)Cu(s)+S(g)⟶CuS(s)\n(d) 2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)\n(e) CH4(g)+O2(g)⟶C(s,graphite)+2H2O(g)CH4(g)+O2(g)⟶C(s,graphite)+2H2O(g)\n(f) CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте данные о стандартной энергии образования из Приложения G для определения изменения свободной энергии для каждой из следующих реакций, протекающих в условиях стандартного состояния и при 25 °C. Определите каждую реакцию как спонтанную или неспонтанную при данных условиях.\n(a) MnO2(тв.) ⟶ Mn(тв.) + O2(г.)\n(b) H2(г.) + Br2(ж.) ⟶ 2HBr(г.)\n(c) Cu(тв.) + S(г.) ⟶ CuS(тв.)\n(d) 2LiOH(тв.) + CO2(г.) ⟶ Li2CO3(тв.) + H2O(г.)\n(e) CH4(г.) + O2(г.) ⟶ C(тв., графит) + 2H2O(г.)\n(f) CS2(г.) + 3Cl2(г.) ⟶ CCl4(г.) + S2Cl2(г.)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex33",
     "topic": "Термодинамика",
-    "prompt": "Use the standard free energy of formation data in Appendix G to determine the free energy change for each of the following reactions, which ",
+    "prompt": "Используйте данные о стандартной энергии образования из Приложения G для определения изменения свободной энергии для каждой из следующих реа",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.33"
     },
-    "attribution": "Оригинал упр. 16.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

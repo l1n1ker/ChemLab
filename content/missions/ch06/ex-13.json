@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRGB color television and computer displays use cathode ray tubes that produce colors by mixing red, green, and blue light. If we look at the screen with a magnifying glass, we can see individual dots turn on and off as the colors change. Using a spectrum of visible light, determine the approximate wavelength of each of these colors. What is the frequency and energy of a photon of each of these colors?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЦветные телевизоры и компьютерные мониторы используют электронно-лучевые трубки, которые создают цвета путем смешивания красного, зеленого и синего света. Если посмотреть на экран через лупу, можно увидеть отдельные точки, которые включаются и выключаются при изменении цветов. Используя спектр видимого света, определите примерную длину волны для каждого из этих цветов. Какова частота и энергия фотона для каждого из этих цветов?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex13",
     "topic": "Электронное строение и периодичность",
-    "prompt": "RGB color television and computer displays use cathode ray tubes that produce colors by mixing red, green, and blue light. If we look at the",
+    "prompt": "Цветные телевизоры и компьютерные мониторы используют электронно-лучевые трубки, которые создают цвета путем смешивания красного, зеленого и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.13"
     },
-    "attribution": "Оригинал упр. 6.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

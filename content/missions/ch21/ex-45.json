@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced equation for each of the following nuclear reactions:\n(a) bismuth-212 decays into polonium-212\n(b) beryllium-8 and a positron are produced by the decay of an unstable nucleus\n(c) neptunium-239 forms from the reaction of uranium-238 with a neutron and then spontaneously converts into plutonium-239\n(d) strontium-90 decays into yttrium-90\n\nИсточник: OpenStax Chemistry 2e, упр. 21.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения для каждого из следующих ядерных реакций:\n(a) распад висмута-212 в полоний-212;\n(b) образование бериллия-8 и позитрона при распаде нестабильного ядра;\n(c) образование нептуния-239 в результате реакции урана-238 с нейтроном, за которым следует спонтанное превращение его в плутоний-239;\n(d) распад стронция-90 в иттрий-90.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex45",
     "topic": "Ядерная химия",
-    "prompt": "Write a balanced equation for each of the following nuclear reactions:",
+    "prompt": "Напишите уравнения для каждого из следующих ядерных реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.45"
     },
-    "attribution": "Оригинал упр. 21.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

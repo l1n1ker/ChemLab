@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAmong other things, an ideal fuel for the control thrusters of a space vehicle should decompose in a spontaneous exothermic reaction when exposed to the appropriate catalyst. Evaluate the following substances under standard state conditions as suitable candidates for fuels.\n(a) Ammonia: 2NH3(g)⟶N2(g)+3H2(g)2NH3(g)⟶N2(g)+3H2(g)\n(b) Diborane: B2H6(g)⟶2B(g)+3H2(g)B2H6(g)⟶2B(g)+3H2(g)\n(c) Hydrazine: N2H4(g)⟶N2(g)+2H2(g)N2H4(g)⟶N2(g)+2H2(g)\n(d) Hydrogen peroxide: H2O2(l)⟶H2O(g)+12O2(g)H2O2(l)⟶H2O(g)+12O2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКроме того, идеальный топливо для управляющих двигателей космического аппарата должно разлагаться в спонтанной экзотермической реакции при воздействии соответствующего катализатора. Оцените следующие вещества в условиях стандартного состояния как подходящие кандидаты на роль топлива:\n(a) Аммиак: 2NH3(г) ⟶ N2(г) + 3H2(г)\n(b) Диборан: B2H6(г) ⟶ 2B(г) + 3H2(г)\n(c) Гидразин: N2H4(г) ⟶ N2(г) + 2H2(г)\n(d) Водородный пероксид: H2O2(ж) ⟶ H2O(г) + 1/2 O2(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex38",
     "topic": "Термодинамика",
-    "prompt": "Among other things, an ideal fuel for the control thrusters of a space vehicle should decompose in a spontaneous exothermic reaction when ex",
+    "prompt": "Кроме того, идеальный топливо для управляющих двигателей космического аппарата должно разлагаться в спонтанной экзотермической реакции при в",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.38"
     },
-    "attribution": "Оригинал упр. 16.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

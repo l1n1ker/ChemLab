@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe electron volt (eV) is a convenient unit of energy for expressing atomic-scale energies. It is the amount of energy that an electron gains when subjected to a potential of 1 volt; 1 eV = 1.602 ×× 10–19 J. Using the Bohr model, determine the energy, in electron volts, of the photon produced when an electron in a hydrogen atom moves from the orbit with n = 5 to the orbit with n = 2. Show your calculations.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭлектрон-вольт (эВ) — это удобная единица измерения энергии для выражения энергий атомного масштаба. Это количество энергии, которое приобретает электрон при воздействии потенциала в 1 вольт; 1 эВ = 1,602 × 10–19 Дж. Используя модель Бора, определите энергию фотона, излучаемого при переходе электрона в атоме водорода с орбиты n = 5 на орбиту n = 2. Приведите расчёты.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex19",
     "topic": "Электронное строение и периодичность",
-    "prompt": "The electron volt (eV) is a convenient unit of energy for expressing atomic-scale energies. It is the amount of energy that an electron gain",
+    "prompt": "Электрон-вольт (эВ) — это удобная единица измерения энергии для выражения энергий атомного масштаба. Это количество энергии, которое приобре",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.19"
     },
-    "attribution": "Оригинал упр. 6.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

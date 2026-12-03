@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhile resting, the average 70-kg human male consumes 14 L of pure O2 per hour at 25 °C and 100 kPa. How many moles of O2 are consumed by a 70 kg man while resting for 1.0 h?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ состоянии покоя средний мужчина массой 70 кг потребляет 14 л чистого O₂ в час при температуре 25 °C и давлении 100 кПа. Сколько молей O₂ потребляет мужчина массой 70 кг за 1,0 ч в состоянии покоя?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex40",
     "topic": "Газы",
-    "prompt": "While resting, the average 70-kg human male consumes 14 L of pure O2 per hour at 25 °C and 100 kPa. How many moles of O2 are consumed by a 7",
+    "prompt": "В состоянии покоя средний мужчина массой 70 кг потребляет 14 л чистого O₂ в час при температуре 25 °C и давлении 100 кПа. Сколько молей O₂ п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.40"
     },
-    "attribution": "Оригинал упр. 9.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

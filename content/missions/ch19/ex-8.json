@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following reactions all occur in a blast furnace. Which of these are redox reactions?\n(a) 3Fe2O3(s)+CO(g)⟶2Fe3O4(s)+CO2(g)3Fe2O3(s)+CO(g)⟶2Fe3O4(s)+CO2(g)\n(b) Fe3O4(s)+CO(g)⟶3FeO(s)+CO2(g)Fe3O4(s)+CO(g)⟶3FeO(s)+CO2(g)\n(c) FeO(s)+CO(g)⟶Fe(l)+CO2(g)FeO(s)+CO(g)⟶Fe(l)+CO2(g)\n(d) C(s)+O2(g)⟶CO2(g)C(s)+O2(g)⟶CO2(g)\n(e) C(s)+CO2(g)⟶2CO(g)C(s)+CO2(g)⟶2CO(g)\n(f) CaCO3(s)⟶CaO(s)+CO2(g)CaCO3(s)⟶CaO(s)+CO2(g)\n(g) CaO(s)+SiO2(s)⟶CaSiO3(l)CaO(s)+SiO2(s)⟶CaSiO3(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены реакции, протекающие в доменной печи. Какие из них являются окислительно-восстановительными реакциями?\n(a) 3Fe2O3(тв.) + CO(г.) ⟶ 2Fe3O4(тв.) + CO2(г.)\n(b) Fe3O4(тв.) + CO(г.) ⟶ 3FeO(тв.) + CO2(г.)\n(c) FeO(тв.) + CO(г.) ⟶ Fe(ж.) + CO2(г.)\n(d) C(тв.) + O2(г.) ⟶ CO2(г.)\n(e) C(тв.) + CO2(г.) ⟶ 2CO(г.)\n(f) CaCO3(тв.) ⟶ CaO(тв.) + CO2(г.)\n(g) CaO(тв.) + SiO2(тв.) ⟶ CaSiO3(ж.)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex8",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "The following reactions all occur in a blast furnace. Which of these are redox reactions?",
+    "prompt": "Ниже приведены реакции, протекающие в доменной печи. Какие из них являются окислительно-восстановительными реакциями?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.8"
     },
-    "attribution": "Оригинал упр. 19.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

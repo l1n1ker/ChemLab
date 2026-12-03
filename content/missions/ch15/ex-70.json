@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the dissociation constant, Kd = 2.2 ×× 10–34, calculate the equilibrium concentrations of Co3+ and NH3 in a 0.500-M solution of Co(NH3)63+.Co(NH3)63+.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя константу диссоциации Kd = 2,2 × 10–34, рассчитайте равновесные концентрации ионов Co³⁺ и NH₃ в 0,500-мольном растворе [Co(NH₃)₆]³⁺.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex70",
     "topic": "Другие виды равновесий",
-    "prompt": "Using the dissociation constant, Kd = 2.2 ×× 10–34, calculate the equilibrium concentrations of Co3+ and NH3 in a 0.500-M solution of Co(NH3",
+    "prompt": "Используя константу диссоциации Kd = 2,2 × 10–34, рассчитайте равновесные концентрации ионов Co³⁺ и NH₃ в 0,500-мольном растворе [Co(NH₃)₆]³",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.70"
     },
-    "attribution": "Оригинал упр. 15.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

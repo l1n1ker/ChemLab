@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify each half-reaction below as either oxidation or reduction.\n(a) Fe3++3e−⟶FeFe3++3e−⟶Fe\n(b) Cr⟶Cr3++3e−Cr⟶Cr3++3e−\n(c) MnO42−⟶MnO4−+e−MnO42−⟶MnO4−+e−\n(d) Li++e−⟶LiLi++e−⟶Li\n\nИсточник: OpenStax Chemistry 2e, упр. 17.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите, является ли каждая из приведенных ниже полуреакций окислением или восстановлением.\n(a) Fe3+ + 3e− ⟶ Fe\n(b) Cr ⟶ Cr3+ + 3e−\n(c) MnO42− ⟶ MnO4− + e−\n(d) Li+ + e− ⟶ Li\n\nИсточник: OpenStax Chemistry 2e, упр. 17.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex1",
     "topic": "Электрохимия",
-    "prompt": "Identify each half-reaction below as either oxidation or reduction.",
+    "prompt": "Определите, является ли каждая из приведенных ниже полуреакций окислением или восстановлением.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.1"
     },
-    "attribution": "Оригинал упр. 17.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

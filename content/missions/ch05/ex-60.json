@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBoth graphite and diamond burn.\nC(s,diamond)+O2(g)⟶CO2(g)C(s,diamond)+O2(g)⟶CO2(g)\nFor the conversion of graphite to diamond:\nC(s,graphite)⟶C(s,diamond)ΔH°=1.90kJC(s,graphite)⟶C(s,diamond)ΔH°=1.90kJ\nWhich produces more heat, the combustion of graphite or the combustion of diamond?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИ графит, и алмаз горят.\nC(тв.,алмаз)+O2(г.)⟶CO2(г.)\nДля превращения графита в алмаз:\nC(тв.,графит)⟶C(тв.,алмаз)ΔH°=1,90 кДж\nЧто выделяет больше тепла: сгорание графита или сгорание алмаза?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex60",
     "topic": "Термохимия",
-    "prompt": "Both graphite and diamond burn.",
+    "prompt": "И графит, и алмаз горят.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.60"
     },
-    "attribution": "Оригинал упр. 5.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

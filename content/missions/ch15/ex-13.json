@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming that no equilibria other than dissolution are involved, calculate the molar solubility of each of the following from its solubility product:\n(a) KHC4H4O6\n(b) PbI2\n(c) Ag4[Fe(CN)6], a salt containing the Fe(CN)64–Fe(CN)64– ion\n(d) Hg2I2\n\nИсточник: OpenStax Chemistry 2e, упр. 15.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредполагая, что в системе находятся только равновесия растворения, рассчитайте молярную растворимость каждого из следующих веществ по их произведению растворимости:\n(a) KHC4H4O6\n(b) PbI2\n(c) Ag4[Fe(CN)6] — соль, содержащая ион Fe(CN)64–\n(d) Hg2I2\n\nИсточник: OpenStax Chemistry 2e, упр. 15.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex13",
     "topic": "Другие виды равновесий",
-    "prompt": "Assuming that no equilibria other than dissolution are involved, calculate the molar solubility of each of the following from its solubility",
+    "prompt": "Предполагая, что в системе находятся только равновесия растворения, рассчитайте молярную растворимость каждого из следующих веществ по их пр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.13"
     },
-    "attribution": "Оригинал упр. 15.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

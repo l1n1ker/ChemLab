@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe decomposition of hydrogen peroxide, H2O2, has been used to provide thrust in the control jets of various space vehicles. Using the data in Appendix G, determine how much heat is produced by the decomposition of exactly 1 mole of H2O2 under standard conditions.\n2H2O2(l)⟶2H2O(g)+O2(g)2H2O2(l)⟶2H2O(g)+O2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРазложение пероксида водорода, H2O2, использовалось для создания тяги в управляющих соплах различных космических аппаратов. Используя данные из Приложения G, определите количество тепла, выделяющегося при разложении ровно 1 моля H2O2 при стандартных условиях.\n2H2O2(ж) ⟶ 2H2O(г) + O2(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex71",
     "topic": "Термохимия",
-    "prompt": "The decomposition of hydrogen peroxide, H2O2, has been used to provide thrust in the control jets of various space vehicles. Using the data ",
+    "prompt": "Разложение пероксида водорода, H2O2, использовалось для создания тяги в управляющих соплах различных космических аппаратов. Используя данные",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.71"
     },
-    "attribution": "Оригинал упр. 5.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

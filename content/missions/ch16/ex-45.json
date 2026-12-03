@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the following reaction at 298 K:\nN2O4(g)⇌2NO2(g)KP=0.142N2O4(g)⇌2NO2(g)KP=0.142\nWhat is the standard free energy change at this temperature? Describe what happens to the initial system, where the reactants and products are in standard states, as it approaches equilibrium.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим следующую реакцию при 298 К:\nN2O4(г) ⇌ 2NO2(г), Kp = 0,142\nЧему равен стандартный свободный энергетический эффект этой реакции при данной температуре? Опишите, что происходит в начальной системе, где реагенты и продукты находятся в стандартных состояниях, по мере приближения к равновесию.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex45",
     "topic": "Термодинамика",
-    "prompt": "Consider the following reaction at 298 K:",
+    "prompt": "Рассмотрим следующую реакцию при 298 К:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.45"
     },
-    "attribution": "Оригинал упр. 16.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

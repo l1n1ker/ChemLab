@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat additional information do we need to answer the following question: How is the equilibrium of solid silver bromide with a saturated solution of its ions affected when the temperature is raised?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЧтобы ответить на следующий вопрос, какая дополнительная информация необходима: как изменяется равновесие твердого бромида серебра с насыщенным раствором его ионов при повышении температуры?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex5",
     "topic": "Другие виды равновесий",
-    "prompt": "What additional information do we need to answer the following question: How is the equilibrium of solid silver bromide with a saturated sol",
+    "prompt": "Чтобы ответить на следующий вопрос, какая дополнительная информация необходима: как изменяется равновесие твердого бромида серебра с насыщен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.5"
     },
-    "attribution": "Оригинал упр. 15.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

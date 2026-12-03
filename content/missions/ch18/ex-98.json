@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why sulfuric acid, H2SO4, which is a covalent molecule, dissolves in water and produces a solution that contains ions.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.98, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему серная кислота, H2SO4, являющаяся ковалентной молекулой, растворяется в воде и образует раствор, содержащий ионы.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.98, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex98",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Explain why sulfuric acid, H2SO4, which is a covalent molecule, dissolves in water and produces a solution that contains ions.",
+    "prompt": "Объясните, почему серная кислота, H2SO4, являющаяся ковалентной молекулой, растворяется в воде и образует раствор, содержащий ионы.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.98"
     },
-    "attribution": "Оригинал упр. 18.98 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.98 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

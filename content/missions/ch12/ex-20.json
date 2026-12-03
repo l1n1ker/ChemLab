@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe decomposition of acetaldehyde is a second order reaction with a rate constant of 4.71 ×× 10−8 L mol−1 s−1. What is the instantaneous rate of decomposition of acetaldehyde in a solution with a concentration of 5.55 ×× 10−4 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРазложение ацетальдегида является реакцией второго порядка с константой скорости 4,71 × 10−8 л·моль−1·с−1. Какова мгновенная скорость разложения ацетальдегида в растворе с концентрацией 5,55 × 10−4 м?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex20",
     "topic": "Кинетика",
-    "prompt": "The decomposition of acetaldehyde is a second order reaction with a rate constant of 4.71 ×× 10−8 L mol−1 s−1. What is the instantaneous rat",
+    "prompt": "Разложение ацетальдегида является реакцией второго порядка с константой скорости 4,71 × 10−8 л·моль−1·с−1. Какова мгновенная скорость разлож",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.20"
     },
-    "attribution": "Оригинал упр. 12.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

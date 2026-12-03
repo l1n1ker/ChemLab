@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of a 0.3300-M solution of sodium hydroxide would be required to titrate 15.00 mL of 0.1500 M oxalic acid?\nC2O4H2(aq)+2NaOH(aq)⟶Na2C2O4(aq)+2H2O(l)C2O4H2(aq)+2NaOH(aq)⟶Na2C2O4(aq)+2H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.89, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой объём раствора гидроксида натрия с концентрацией 0,3300 моль/л потребуется для титрования 15,00 мл раствора оксаловой кислоты с концентрацией 0,1500 моль/л?\nC2O4H2(р-р) + 2NaOH(р-р) ⟶ Na2C2O4(р-р) + 2H2O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.89, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex89",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "What volume of a 0.3300-M solution of sodium hydroxide would be required to titrate 15.00 mL of 0.1500 M oxalic acid?",
+    "prompt": "Какой объём раствора гидроксида натрия с концентрацией 0,3300 моль/л потребуется для титрования 15,00 мл раствора оксаловой кислоты с концен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.89"
     },
-    "attribution": "Оригинал упр. 4.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

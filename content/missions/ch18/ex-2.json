@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy does the reactivity of the alkali metals decrease from cesium to lithium?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему реакционная способность щелочных металлов уменьшается от цезия к литию?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex2",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Why does the reactivity of the alkali metals decrease from cesium to lithium?",
+    "prompt": "Почему реакционная способность щелочных металлов уменьшается от цезия к литию?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.2"
     },
-    "attribution": "Оригинал упр. 18.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

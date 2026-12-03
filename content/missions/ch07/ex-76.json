@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe lattice energy of LiF is 1023 kJ/mol, and the Li–F distance is 200.8 pm. NaF crystallizes in the same structure as LiF but with a Na–F distance of 231 pm. Which of the following values most closely approximates the lattice energy of NaF: 510, 890, 1023, 1175, or 4090 kJ/mol? Explain your choice.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭнергия решётки LiF составляет 1023 кДж/моль, а расстояние между ионами Li–F равно 200,8 пм. NaF кристаллизуется в ту же структуру, что и LiF, но с расстоянием между ионами Na–F, равным 231 пм. Какое из следующих значений наиболее точно приближает энергию решётки NaF: 510, 890, 1023, 1175 или 4090 кДж/моль? Объясните свой выбор.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex76",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "The lattice energy of LiF is 1023 kJ/mol, and the Li–F distance is 200.8 pm. NaF crystallizes in the same structure as LiF but with a Na–F d",
+    "prompt": "Энергия решётки LiF составляет 1023 кДж/моль, а расстояние между ионами Li–F равно 200,8 пм. NaF кристаллизуется в ту же структуру, что и Li",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.76"
     },
-    "attribution": "Оригинал упр. 7.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

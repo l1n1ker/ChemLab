@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following concentrations are found in mixtures of ions in equilibrium with slightly soluble solids. From the concentrations given, calculate Ksp for each of the slightly soluble solids indicated:\n(a) TlCl: [Tl+] = 1.21 ×× 10–2 M, [Cl–] = 1.2 ×× 10–2 M\n(b) Ce(IO3)4: [Ce4+] = 1.8 ×× 10–4 M, [IO3−][IO3−] = 2.6 ×× 10–13 M\n(c) Gd2(SO4)3: [Gd3+] = 0.132 M, [SO42−][SO42−] = 0.198 M\n(d) Ag2SO4: [Ag+] = 2.40 ×× 10–2 M, [SO42−][SO42−] = 2.05 ×× 10–2 M\n(e) BaSO4: [Ba2+] = 0.500 M, [SO42−][SO42−] = 2.16 ×× 10−10 M\n\nИсточник: OpenStax Chemistry 2e, упр. 15.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены концентрации, обнаруженные в смесях ионов, находящихся в равновесии с малорастворимыми твердыми веществами. На основе указанных концентраций рассчитайте произведение растворимости (Ksp) для каждого из указанных малорастворимых твердых веществ:\n(a) TlCl: [Tl+] = 1,21 × 10–2 М, [Cl–] = 1,2 × 10–2 М\n(b) Ce(IO3)4: [Ce4+] = 1,8 × 10–4 М, [IO3−] = 2,6 × 10–13 М\n(c) Gd2(SO4)3: [Gd3+] = 0,132 М, [SO42−] = 0,198 М\n(d) Ag2SO4: [Ag+] = 2,40 × 10–2 М, [SO42−] = 2,05 × 10–2 М\n(e) BaSO4: [Ba2+] = 0,500 М, [SO42−] = 2,16 × 10–10 М\n\nИсточник: OpenStax Chemistry 2e, упр. 15.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex29",
     "topic": "Другие виды равновесий",
-    "prompt": "The following concentrations are found in mixtures of ions in equilibrium with slightly soluble solids. From the concentrations given, calcu",
+    "prompt": "Ниже приведены концентрации, обнаруженные в смесях ионов, находящихся в равновесии с малорастворимыми твердыми веществами. На основе указанн",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.29"
     },
-    "attribution": "Оригинал упр. 15.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

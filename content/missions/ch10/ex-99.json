@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt temperatures above ~175 °C, thallium(I) iodide crystallizes with the same structure as CsCl. The edge length of the unit cell of TlI is 4.20 Å. Assuming contact between the body-centered Tl+ ion and the cube-corner I− ions of a unit cell, calculate the ionic radius of TI+. (The ionic radius of I− is 2.16 Å.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри температурах выше ~175 °C иодид таллия(I) кристаллизуется с той же структурой, что и хлорид цезия (CsCl). Длина ребра элементарной ячейки TlI составляет 4,20 Å. Предположив контакт между телесноцентрированным ионом Tl+ и ионами I− в углах куба элементарной ячейки, рассчитайте ионный радиус Tl+. (Ионный радиус I− равен 2,16 Å.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex99",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "At temperatures above ~175 °C, thallium(I) iodide crystallizes with the same structure as CsCl. The edge length of the unit cell of TlI is 4",
+    "prompt": "При температурах выше ~175 °C иодид таллия(I) кристаллизуется с той же структурой, что и хлорид цезия (CsCl). Длина ребра элементарной ячейк",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.99"
     },
-    "attribution": "Оригинал упр. 10.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

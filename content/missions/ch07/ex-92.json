@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the electron pair geometry and the molecular structure of each of the following molecules or ions:\n(a) IF6+IF6+\n(b) CF4\n(c) BF3\n(d) SiF5−SiF5−\n(e) BeCl2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.92, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите электронную геометрию и молекулярную структуру для каждого из следующих молекул или ионов:\n(a) IF6+\n(b) CF4\n(c) BF3\n(d) SiF5−\n(e) BeCl2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.92, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex92",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Identify the electron pair geometry and the molecular structure of each of the following molecules or ions:",
+    "prompt": "Определите электронную геометрию и молекулярную структуру для каждого из следующих молекул или ионов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.92"
     },
-    "attribution": "Оригинал упр. 7.92 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.92 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

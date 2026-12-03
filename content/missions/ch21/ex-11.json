@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a brief description or definition of each of the following:\n(a) nucleon\n(b) α particle\n(c) β particle\n(d) positron\n(e) γ ray\n(f) nuclide\n(g) mass number\n(h) atomic number\n\nИсточник: OpenStax Chemistry 2e, упр. 21.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите краткое описание или определение для каждого из следующих понятий:\n(a) нуклон\n(b) α-частица\n(c) β-частица\n(d) позитрон\n(e) γ-излучение\n(f) нуклид\n(g) массовое число\n(h) атомный номер\n\nИсточник: OpenStax Chemistry 2e, упр. 21.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex11",
     "topic": "Ядерная химия",
-    "prompt": "Write a brief description or definition of each of the following:",
+    "prompt": "Напишите краткое описание или определение для каждого из следующих понятий:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.11"
     },
-    "attribution": "Оригинал упр. 21.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

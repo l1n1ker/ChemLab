@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe mass of a hydrogen atom (11H)(11H) is 1.007825 amu; that of a tritium atom (13H)(13H) is 3.01605 amu; and that of an α particle is 4.00150 amu. How much energy in kilojoules per mole of 24He24He produced is released by the following fusion reaction: 11H+13H⟶24He.11H+13H⟶24He.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМасса атома водорода (¹₁H) составляет 1,007825 а.е.м.; масса атома трития (³₁H) — 3,01605 а.е.м., а масса α-частицы — 4,00150 а.е.м. Сколько энергии в килоджоулях на моль образующегося ⁴₂He выделяется при следующей реакции синтеза: ¹₁H + ³₁H ⟶ ⁴₂He.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex54",
     "topic": "Ядерная химия",
-    "prompt": "The mass of a hydrogen atom (11H)(11H) is 1.007825 amu; that of a tritium atom (13H)(13H) is 3.01605 amu; and that of an α particle is 4.001",
+    "prompt": "Масса атома водорода (¹₁H) составляет 1,007825 а.е.м.; масса атома трития (³₁H) — 3,01605 а.е.м., а масса α-частицы — 4,00150 а.е.м. Сколько",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.54"
     },
-    "attribution": "Оригинал упр. 21.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

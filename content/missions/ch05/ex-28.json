@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe reaction of 50 mL of acid and 50 mL of base described in Example 5.5 increased the temperature of the solution by 6.9 ºC. How much would the temperature have increased if 100 mL of acid and 100 mL of base had been used in the same calorimeter starting at the same temperature of 22.0 ºC? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция 50 мл кислоты и 50 мл основания, описанная в примере 5.5, повысила температуру раствора на 6,9 ºС. На сколько бы повысилась температура, если бы использовалось 100 мл кислоты и 100 мл основания в том же калориметре при той же начальной температуре 22,0 ºС? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex28",
     "topic": "Термохимия",
-    "prompt": "The reaction of 50 mL of acid and 50 mL of base described in Example 5.5 increased the temperature of the solution by 6.9 ºC. How much would",
+    "prompt": "Реакция 50 мл кислоты и 50 мл основания, описанная в примере 5.5, повысила температуру раствора на 6,9 ºС. На сколько бы повысилась температ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.28"
     },
-    "attribution": "Оригинал упр. 5.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

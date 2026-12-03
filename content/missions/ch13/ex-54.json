@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 0.72-mol sample of PCl5 is put into a 1.00-L vessel and heated. At equilibrium, the vessel contains 0.40 mol of PCl3(g) and 0.40 mol of Cl2(g). Calculate the value of the equilibrium constant for the decomposition of PCl5 to PCl3 and Cl2 at this temperature.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ сосуд объёмом 1,00 л помещено 0,72 моль PCl5 и нагрето. В состоянии равновесия в сосуде содержится 0,40 моль PCl3(г) и 0,40 моль Cl2(г). Вычислите значение константы равновесия для разложения PCl5 на PCl3 и Cl2 при этой температуре.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex54",
     "topic": "Химическое равновесие",
-    "prompt": "A 0.72-mol sample of PCl5 is put into a 1.00-L vessel and heated. At equilibrium, the vessel contains 0.40 mol of PCl3(g) and 0.40 mol of Cl",
+    "prompt": "В сосуд объёмом 1,00 л помещено 0,72 моль PCl5 и нагрето. В состоянии равновесия в сосуде содержится 0,40 моль PCl3(г) и 0,40 моль Cl2(г). В",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.54"
     },
-    "attribution": "Оригинал упр. 13.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

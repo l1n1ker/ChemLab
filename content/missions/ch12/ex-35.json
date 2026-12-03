@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the given data, use a graphical method to determine the order and rate constant of the following reaction:\n2X⟶Y+Z2X⟶Y+Z\nTime (s)\n5.0\n10.0\n15.0\n20.0\n25.0\n30.0\n35.0\n40.0\n[X] (M)\n0.0990\n0.0497\n0.0332\n0.0249\n0.0200\n0.0166\n0.0143\n0.0125\n\nИсточник: OpenStax Chemistry 2e, упр. 12.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя графический метод, определите порядок реакции и константу скорости для следующей реакции на основе приведённых данных:\n2X ⟶ Y + Z\nВремя (с)\n[X] (М)\n5.0 0.0990\n10.0 0.0497\n15.0 0.0332\n20.0 0.0249\n25.0 0.0200\n30.0 0.0166\n35.0 0.0143\n40.0 0.0125\n\nИсточник: OpenStax Chemistry 2e, упр. 12.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex35",
     "topic": "Кинетика",
-    "prompt": "From the given data, use a graphical method to determine the order and rate constant of the following reaction:",
+    "prompt": "Используя графический метод, определите порядок реакции и константу скорости для следующей реакции на основе приведённых данных:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.35"
     },
-    "attribution": "Оригинал упр. 12.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the enthalpy of combustion of butane, C4H10(g) for the formation of H2O(g) and CO2(g). The enthalpy of formation of butane is −126 kJ/mol.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите энтальпию сгорания бутана, C4H10(г), при образовании H2O(г) и CO2(г). Энтальпия образования бутана составляет −126 кДж/моль.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex73",
     "topic": "Термохимия",
-    "prompt": "Calculate the enthalpy of combustion of butane, C4H10(g) for the formation of H2O(g) and CO2(g). The enthalpy of formation of butane is −126",
+    "prompt": "Вычислите энтальпию сгорания бутана, C4H10(г), при образовании H2O(г) и CO2(г). Энтальпия образования бутана составляет −126 кДж/моль.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.73"
     },
-    "attribution": "Оригинал упр. 5.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

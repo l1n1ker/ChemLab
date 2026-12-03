@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen 1.0 g of fructose, C6H12O6(s), a sugar commonly found in fruits, is burned in oxygen in a bomb calorimeter, the temperature of the calorimeter increases by 1.58 °C. If the heat capacity of the calorimeter and its contents is 9.90 kJ/°C, what is q for this combustion?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри сжигании 1,0 г фруктозы C6H12O6(т), сахара, обычно встречающегося в фруктах, в кислородном бомб-калориметре температура калориметра повышается на 1,58 °C. Если теплоёмкость калориметра и его содержимого составляет 9,90 кДж/°C, какова величина q для этой реакции горения?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex30",
     "topic": "Термохимия",
-    "prompt": "When 1.0 g of fructose, C6H12O6(s), a sugar commonly found in fruits, is burned in oxygen in a bomb calorimeter, the temperature of the calo",
+    "prompt": "При сжигании 1,0 г фруктозы C6H12O6(т), сахара, обычно встречающегося в фруктах, в кислородном бомб-калориметре температура калориметра повы",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.30"
     },
-    "attribution": "Оригинал упр. 5.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

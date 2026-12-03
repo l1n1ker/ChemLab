@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse solubility products and predict which of the following salts is the most soluble, in terms of moles per liter, in pure water: CaF2, Hg2Cl2, PbI2, or Sn(OH)2.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя произведения растворимости, определите, какой из следующих солей наиболее растворим в чистой воде (в молях на литр): CaF2, Hg2Cl2, PbI2 или Sn(OH)2.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex12",
     "topic": "Другие виды равновесий",
-    "prompt": "Use solubility products and predict which of the following salts is the most soluble, in terms of moles per liter, in pure water: CaF2, Hg2C",
+    "prompt": "Используя произведения растворимости, определите, какой из следующих солей наиболее растворим в чистой воде (в молях на литр): CaF2, Hg2Cl2,",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.12"
     },
-    "attribution": "Оригинал упр. 15.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

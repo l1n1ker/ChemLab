@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn addition to the data found in Figure 9.13, what other information do we need to find the mass of the sample of air used to determine the graph?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПомимо данных, представленных на рисунке 9.13, какую ещё информацию необходимо знать для определения массы образца воздуха, использованного при построении графика?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex24",
     "topic": "Газы",
-    "prompt": "In addition to the data found in Figure 9.13, what other information do we need to find the mass of the sample of air used to determine the ",
+    "prompt": "Помимо данных, представленных на рисунке 9.13, какую ещё информацию необходимо знать для определения массы образца воздуха, использованного ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.24"
     },
-    "attribution": "Оригинал упр. 9.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many unpaired electrons are present in each of the following?\n(a) [CoF6]3− (high spin)\n(b) [Mn(CN)6]3− (low spin)\n(c) [Mn(CN)6]4− (low spin)\n(d) [MnCl6]4− (high spin)\n(e) [RhCl6]3− (low spin)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько неспаренных электронов содержится в каждом из следующих комплексов?\n(a) [CoF6]3− (высокий спин)\n(b) [Mn(CN)6]3− (низкий спин)\n(c) [Mn(CN)6]4− (низкий спин)\n(d) [MnCl6]4− (высокий спин)\n(e) [RhCl6]3− (низкий спин)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex41",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "How many unpaired electrons are present in each of the following?",
+    "prompt": "Сколько неспаренных электронов содержится в каждом из следующих комплексов?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.41"
     },
-    "attribution": "Оригинал упр. 19.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

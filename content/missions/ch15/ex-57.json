@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many grams of Milk of Magnesia, Mg(OH)2 (s) (58.3 g/mol), would be soluble in 200 mL of water. Ksp = 7.1 ×× 10–12. Include the ionic reaction and the expression for Ksp in your answer. (Kw = 1 ×× 10–14 = [H3O+][OH–])\n\nИсточник: OpenStax Chemistry 2e, упр. 15.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько граммов магнезии, Mg(OH)₂ (тв.) (M = 58,3 г/моль), растворится в 200 мл воды? Ksp = 7,1 × 10⁻¹². Включите ионное уравнение реакции и выражение для Ksp в ваш ответ. (Kw = 1 × 10⁻¹⁴ = [H₃O⁺][OH⁻])\n\nИсточник: OpenStax Chemistry 2e, упр. 15.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex57",
     "topic": "Другие виды равновесий",
-    "prompt": "How many grams of Milk of Magnesia, Mg(OH)2 (s) (58.3 g/mol), would be soluble in 200 mL of water. Ksp = 7.1 ×× 10–12. Include the ionic rea",
+    "prompt": "Сколько граммов магнезии, Mg(OH)₂ (тв.) (M = 58,3 г/моль), растворится в 200 мл воды? Ksp = 7,1 × 10⁻¹². Включите ионное уравнение реакции и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.57"
     },
-    "attribution": "Оригинал упр. 15.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

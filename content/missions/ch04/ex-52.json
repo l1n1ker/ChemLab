@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAutomotive air bags inflate when a sample of sodium azide, NaN3, is very rapidly decomposed.\n2NaN3(s)⟶2Na(s)+3N2(g)2NaN3(s)⟶2Na(s)+3N2(g)\nWhat mass of sodium azide is required to produce 2.6 ft3 (73.6 L) of nitrogen gas with a density of 1.25 g/L?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВзрывные подушки автомобилей надуваются при очень быстром разложении образца азидата натрия, NaN3:\n2NaN3(тв.) ⟶ 2Na(тв.) + 3N2(г.)\nКакова масса азидата натрия, необходимая для получения 2,6 фут³ (73,6 л) газообразного азота с плотностью 1,25 г/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex52",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Automotive air bags inflate when a sample of sodium azide, NaN3, is very rapidly decomposed.",
+    "prompt": "Взрывные подушки автомобилей надуваются при очень быстром разложении образца азидата натрия, NaN3:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.52"
     },
-    "attribution": "Оригинал упр. 4.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

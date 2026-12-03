@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate [HgCl42−][HgCl42−] in a solution prepared by adding 0.0200 mol of NaCl to 0.250 L of a 0.100-M HgCl2 solution.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите [HgCl42−][HgCl42−] в растворе, приготовленном добавлением 0,0200 моль NaCl к 0,250 л раствора HgCl2 с концентрацией 0,100 М.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex79",
     "topic": "Другие виды равновесий",
-    "prompt": "Calculate [HgCl42−][HgCl42−] in a solution prepared by adding 0.0200 mol of NaCl to 0.250 L of a 0.100-M HgCl2 solution.",
+    "prompt": "Вычислите [HgCl42−][HgCl42−] в растворе, приготовленном добавлением 0,0200 моль NaCl к 0,250 л раствора HgCl2 с концентрацией 0,100 М.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.79"
     },
-    "attribution": "Оригинал упр. 15.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

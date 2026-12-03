@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat mass, in grams, of hydrogen gas forms during the complete reaction of 10.01 g of calcium with water?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакая масса водорода в граммах образуется при полном взаимодействии 10,01 г кальция с водой?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex19",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "What mass, in grams, of hydrogen gas forms during the complete reaction of 10.01 g of calcium with water?",
+    "prompt": "Какая масса водорода в граммах образуется при полном взаимодействии 10,01 г кальция с водой?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.19"
     },
-    "attribution": "Оригинал упр. 18.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

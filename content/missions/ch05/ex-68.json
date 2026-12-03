@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the data in Appendix G, calculate the standard enthalpy change for each of the following reactions:\n(a) N2(g)+O2(g)⟶2NO(g)N2(g)+O2(g)⟶2NO(g)\n(b) Si(s)+2Cl2(g)⟶SiCl4(g)Si(s)+2Cl2(g)⟶SiCl4(g)\n(c) Fe2O3(s)+3H2(g)⟶2Fe(s)+3H2O(l)Fe2O3(s)+3H2(g)⟶2Fe(s)+3H2O(l)\n(d) 2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя данные из Приложения G, рассчитайте стандартное изменение энтальпии для каждой из следующих реакций:\n(a) N2(г) + O2(г) ⟶ 2NO(г)\n(b) Si(тв.) + 2Cl2(г) ⟶ SiCl4(г)\n(c) Fe2O3(тв.) + 3H2(г) ⟶ 2Fe(тв.) + 3H2O(ж)\n(d) 2LiOH(тв.) + CO2(г) ⟶ Li2CO3(тв.) + H2O(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex68",
     "topic": "Термохимия",
-    "prompt": "Using the data in Appendix G, calculate the standard enthalpy change for each of the following reactions:",
+    "prompt": "Используя данные из Приложения G, рассчитайте стандартное изменение энтальпии для каждой из следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.68"
     },
-    "attribution": "Оригинал упр. 5.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the effect on the concentrations of NO2−,NO2−, HNO2, and OH− when the following are added to a solution of KNO2 in water:\n(a) HCl\n(b) HNO2\n(c) NaOH\n(d) NaCl\n(e) KNO2\n\nИсточник: OpenStax Chemistry 2e, упр. 14.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак изменяются концентрации ионов NO₂⁻, молекулы HNO₂ и OH⁻ при добавлении к водному раствору KNO₂ следующих веществ:\n(a) HCl\n(b) HNO₂\n(c) NaOH\n(d) NaCl\n(e) KNO₂\n\nИсточник: OpenStax Chemistry 2e, упр. 14.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex50",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "What is the effect on the concentrations of NO2−,NO2−, HNO2, and OH− when the following are added to a solution of KNO2 in water:",
+    "prompt": "Как изменяются концентрации ионов NO₂⁻, молекулы HNO₂ и OH⁻ при добавлении к водному раствору KNO₂ следующих веществ:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.50"
     },
-    "attribution": "Оригинал упр. 14.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

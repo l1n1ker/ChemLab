@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSodium chloride and strontium chloride are both white solids. How could you distinguish one from the other?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХлорид натрия и хлорид стронция — оба белые твёрдые вещества. Как можно отличить одно от другого?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex5",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Sodium chloride and strontium chloride are both white solids. How could you distinguish one from the other?",
+    "prompt": "Хлорид натрия и хлорид стронция — оба белые твёрдые вещества. Как можно отличить одно от другого?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.5"
     },
-    "attribution": "Оригинал упр. 18.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

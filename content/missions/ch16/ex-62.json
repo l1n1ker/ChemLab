@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOne of the important reactions in the biochemical pathway glycolysis is the reaction of glucose-6-phosphate (G6P) to form fructose-6-phosphate (F6P):\nG6P⇌F6PΔG°=1.7 kJG6P⇌F6PΔG°=1.7 kJ\n(a) Is the reaction spontaneous or nonspontaneous under standard thermodynamic conditions?\n(b) Standard thermodynamic conditions imply the concentrations of G6P and F6P to be 1 M, however, in a typical cell, they are not even close to these values. Calculate ΔG when the concentrations of G6P and F6P are 120 μM and 28 μM respectively, and discuss the spontaneity of the forward reaction under these conditions. Assume the temperature is 37 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОдной из важных реакций в биохимическом пути гликолиза является превращение глюкозо-6-фосфата (G6P) во фруктозо-6-фосфат (F6P):\nG6P ⇌ F6P, ΔG° = 1,7 кДж\n(a) Является ли реакция спонтанной или неспонтанной при стандартных термодинамических условиях?\n(b) Стандартные термодинамические условия подразумевают концентрации G6P и F6P равными 1 М, однако в типичной клетке они далеко не достигают этих значений. Рассчитайте ΔG при концентрациях G6P и F6P соответственно 120 мкМ и 28 мкМ и обсудите спонтанность прямой реакции при таких условиях. Предположите температуру 37 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex62",
     "topic": "Термодинамика",
-    "prompt": "One of the important reactions in the biochemical pathway glycolysis is the reaction of glucose-6-phosphate (G6P) to form fructose-6-phospha",
+    "prompt": "Одной из важных реакций в биохимическом пути гликолиза является превращение глюкозо-6-фосфата (G6P) во фруктозо-6-фосфат (F6P):",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.62"
     },
-    "attribution": "Оригинал упр. 16.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

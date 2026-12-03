@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the hybridization of the metalloid and the molecular geometry for each of the following compounds or ions. You may wish to review the chapters on chemical bonding and advanced covalent bonding for relevant examples.\n(a) GeH4\n(b) SbF3\n(c) Te(OH)6\n(d) H2Te\n(e) GeF2\n(f) TeCl4\n(g) SiF62−SiF62−\n(h) SbCl5\n(i) TeF6\n\nИсточник: OpenStax Chemistry 2e, упр. 18.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите гибридизацию металлоида и молекулярную геометрию для каждого из следующих соединений или ионов. Возможно, вам будет полезно просмотреть главы о химической связи и продвинутой ковалентной связи для соответствующих примеров.\n(a) GeH4\n(b) SbF3\n(c) Te(OH)6\n(d) H2Te\n(e) GeF2\n(f) TeCl4\n(g) SiF62−\n(h) SbCl5\n(i) TeF6\n\nИсточник: OpenStax Chemistry 2e, упр. 18.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex28",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Give the hybridization of the metalloid and the molecular geometry for each of the following compounds or ions. You may wish to review the c",
+    "prompt": "Определите гибридизацию металлоида и молекулярную геометрию для каждого из следующих соединений или ионов. Возможно, вам будет полезно просм",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.28"
     },
-    "attribution": "Оригинал упр. 18.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

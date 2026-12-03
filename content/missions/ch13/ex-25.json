@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConvert the values of Kc to values of KP or the values of KP to values of Kc.\n(a) N2(g)+3H2(g)⇌2NH3(g)Kc=0.50at400°CN2(g)+3H2(g)⇌2NH3(g)Kc=0.50at400°C\n(b) H2(g)+I2(g)⇌2HI(g)Kc=50.2at448°CH2(g)+I2(g)⇌2HI(g)Kc=50.2at448°C\n(c) Na2SO4·10H2O(s)⇌Na2SO4(s)+10H2O(g)KP=4.08×10−25at25°CNa2SO4·10H2O(s)⇌Na2SO4(s)+10H2O(g)KP=4.08×10−25at25°C\n(d) H2O(l)⇌H2O(g)KP=0.122at50°CH2O(l)⇌H2O(g)KP=0.122at50°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПереведите значения константы равновесности Kc в значения константы давления KP или значения константы давления KP в значения константы Kc.\n(a) N2(г)+3H2(г)⇌2NH3(г); Kc=0,50 при 400°C\n(b) H2(г)+I2(г)⇌2HI(г); Kc=50,2 при 448°C\n(c) Na2SO4·10H2O(тв)⇌Na2SO4(тв)+10H2O(г); KP=4,08×10−25 при 25°C\n(d) H2O(ж)⇌H2O(г); KP=0,122 при 50°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex25",
     "topic": "Химическое равновесие",
-    "prompt": "Convert the values of Kc to values of KP or the values of KP to values of Kc.",
+    "prompt": "Переведите значения константы равновесности Kc в значения константы давления KP или значения константы давления KP в значения константы Kc.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.25"
     },
-    "attribution": "Оригинал упр. 13.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

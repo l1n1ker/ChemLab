@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAn FM radio station found at 103.1 on the FM dial broadcasts at a frequency of 1.031 ×× 108 s−1 (103.1 MHz). What is the wavelength of these radio waves in meters?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРадиостанция FM-диапазона, расположенная на отметке 103,1 шкалы FM, излучает электромагнитные волны с частотой 1,031 ×× 108 с−1 (103,1 МГц). Какова длина этих радиоволн в метрах?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex2",
     "topic": "Электронное строение и периодичность",
-    "prompt": "An FM radio station found at 103.1 on the FM dial broadcasts at a frequency of 1.031 ×× 108 s−1 (103.1 MHz). What is the wavelength of these",
+    "prompt": "Радиостанция FM-диапазона, расположенная на отметке 103,1 шкалы FM, излучает электромагнитные волны с частотой 1,031 ×× 108 с−1 (103,1 МГц).",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.2"
     },
-    "attribution": "Оригинал упр. 6.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nYou may have heard someone use the figure of speech “slower than molasses in winter” to describe a process that occurs slowly. Explain why this is an apt idiom, using concepts of molecular size and shape, molecular interactions, and the effect of changing temperature.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВы, возможно, слышали выражение «медленнее, чем патока зимой», которое используется для описания процесса, протекающего медленно. Объясните, почему это уместная идиома, используя понятия размера и формы молекул, межмолекулярных взаимодействий и влияния изменения температуры.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex25",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "You may have heard someone use the figure of speech “slower than molasses in winter” to describe a process that occurs slowly. Explain why t",
+    "prompt": "Вы, возможно, слышали выражение «медленнее, чем патока зимой», которое используется для описания процесса, протекающего медленно. Объясните,",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.25"
     },
-    "attribution": "Оригинал упр. 10.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

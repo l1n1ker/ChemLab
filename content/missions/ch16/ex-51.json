@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn the laboratory, hydrogen chloride (HCl(g)) and ammonia (NH3(g)) often escape from bottles of their solutions and react to form the ammonium chloride (NH4Cl(s)), the white glaze often seen on glassware. Assuming that the number of moles of each gas that escapes into the room is the same, what is the maximum partial pressure of HCl and NH3 in the laboratory at room temperature? (Hint: The partial pressures will be equal and are at their maximum value when at equilibrium.)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ лаборатории хлороводород (HCl(г)) и аммиак (NH3(г)) часто выходят из флаконов с их растворами и реагируют, образуя хлорид аммония (NH4Cl(т)), белый налет, который часто виден на стеклянной посуде. Предположим, что количество молей каждого газа, вышедшего в помещение, одинаково. Какова максимальная парциальное давление HCl и NH3 в лаборатории при комнатной температуре? (Подсказка: парциальные давления равны и достигают своего максимального значения при достижении равновесия.)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex51",
     "topic": "Термодинамика",
-    "prompt": "In the laboratory, hydrogen chloride (HCl(g)) and ammonia (NH3(g)) often escape from bottles of their solutions and react to form the ammoni",
+    "prompt": "В лаборатории хлороводород (HCl(г)) и аммиак (NH3(г)) часто выходят из флаконов с их растворами и реагируют, образуя хлорид аммония (NH4Cl(т",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.51"
     },
-    "attribution": "Оригинал упр. 16.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

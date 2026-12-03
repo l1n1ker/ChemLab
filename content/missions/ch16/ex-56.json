@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine ΔGº for the following reactions.\n(a) Antimony pentachloride decomposes at 448 °C. The reaction is:\nSbCl5(g)⟶SbCl3(g)+Cl2(g)SbCl5(g)⟶SbCl3(g)+Cl2(g)\nAn equilibrium mixture in a 5.00 L flask at 448 °C contains 3.85 g of SbCl5, 9.14 g of SbCl3, and 2.84 g of Cl2.\n(b) Chlorine molecules dissociate according to this reaction:\nCl2(g)⟶2Cl(g)Cl2(g)⟶2Cl(g)\n1.00% of Cl2 molecules dissociate at 975 K and a pressure of 1.00 atm.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите стандартную энергию Гиббса (ΔGº) для следующих реакций:\n(a) Пентахлорид мышьяка разлагается при 448 °C. Реакция:\nSbCl5(г) ⟶ SbCl3(г) + Cl2(г)\nВ равновесной смеси в колбе объёмом 5,00 л при температуре 448 °C содержится 3,85 г SbCl5, 9,14 г SbCl3 и 2,84 г Cl2.\n(b) Молекулы хлора диссоциируют согласно следующей реакции:\nCl2(г) ⟶ 2Cl(г)\nПри температуре 975 К и давлении 1,00 атм диссоциирует 1,00% молекул Cl2.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex56",
     "topic": "Термодинамика",
-    "prompt": "Determine ΔGº for the following reactions.",
+    "prompt": "Определите стандартную энергию Гиббса (ΔGº) для следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.56"
     },
-    "attribution": "Оригинал упр. 16.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite balanced chemical equations for the reaction of the following acid anhydrides with water:\n(a) SO3\n(b) N2O3\n(c) Cl2O7\n(d) P4O10\n(e) NO2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения химических реакций для взаимодействия следующих ангидридов кислот с водой:\n(a) SO3 + H2O → H2SO4\n(b) N2O3 + H2O → 2HNO2\n(c) Cl2O7 + H2O → 2HClO4\n(d) P4O10 + 6H2O → 4H3PO4\n(e) 4NO2 + 2H2O → HNO3 + HNO2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex46",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Write balanced chemical equations for the reaction of the following acid anhydrides with water:",
+    "prompt": "Напишите уравнения химических реакций для взаимодействия следующих ангидридов кислот с водой:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.46"
     },
-    "attribution": "Оригинал упр. 18.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

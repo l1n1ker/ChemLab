@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nJoseph Priestley first prepared pure oxygen by heating mercuric oxide, HgO:\n2HgO(s)⟶2Hg(l)+O2(g)2HgO(s)⟶2Hg(l)+O2(g)\n(a) Outline the steps necessary to answer the following question: What volume of O2 at 23 °C and 0.975 atm is produced by the decomposition of 5.36 g of HgO?\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДжозеф Пристли впервые получил чистый кислород, нагрев оксид ртути, HgO:\n2HgO(тв) ⟶ 2Hg(ж) + O2(г)\n(a) Опишите шаги, необходимые для ответа на следующий вопрос: какой объем O2 при температуре 23 °C и давлении 0,975 атм образуется в результате разложения 5,36 г HgO?\n(b) Ответьте на этот вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex65",
     "topic": "Газы",
-    "prompt": "Joseph Priestley first prepared pure oxygen by heating mercuric oxide, HgO:",
+    "prompt": "Джозеф Пристли впервые получил чистый кислород, нагрев оксид ртути, HgO:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.65"
     },
-    "attribution": "Оригинал упр. 9.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

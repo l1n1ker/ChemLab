@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow will an increase in temperature affect each of the following equilibria? How will a decrease in the volume of the reaction vessel affect each?\n(a) 2H2O(g)⇌2H2(g)+O2(g)ΔH=484kJ2H2O(g)⇌2H2(g)+O2(g)ΔH=484kJ\n(b) N2(g)+3H2(g)⇌2NH3(g)ΔH=−92.2kJN2(g)+3H2(g)⇌2NH3(g)ΔH=−92.2kJ\n(c) 2Br(g)⇌Br2(g)ΔH=−224kJ2Br(g)⇌Br2(g)ΔH=−224kJ\n(d) H2(g)+I2(s)⇌2HI(g)ΔH=53kJH2(g)+I2(s)⇌2HI(g)ΔH=53kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 13.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак повышение температуры повлияет на каждое из следующих равновесий? Как уменьшение объёма реакционного сосуда повлияет на каждое?\n(a) 2H2O(г) ⇌ 2H2(г) + O2(г) ΔH = 484 кДж\n(b) N2(г) + 3H2(г) ⇌ 2NH3(г) ΔH = −92,2 кДж\n(c) 2Br(г) ⇌ Br2(г) ΔH = −224 кДж\n(d) H2(г) + I2(тв) ⇌ 2HI(г) ΔH = 53 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 13.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex39",
     "topic": "Химическое равновесие",
-    "prompt": "How will an increase in temperature affect each of the following equilibria? How will a decrease in the volume of the reaction vessel affect",
+    "prompt": "Как повышение температуры повлияет на каждое из следующих равновесий? Как уменьшение объёма реакционного сосуда повлияет на каждое?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.39"
     },
-    "attribution": "Оригинал упр. 13.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

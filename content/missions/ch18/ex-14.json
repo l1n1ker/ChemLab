@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIs the reaction of rubidium with water more or less vigorous than that of sodium? How does the rate of reaction of magnesium compare?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция рубидия с водой протекает более бурно, чем реакция натрия. Как же сравнивается скорость реакции магния?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex14",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Is the reaction of rubidium with water more or less vigorous than that of sodium? How does the rate of reaction of magnesium compare?",
+    "prompt": "Реакция рубидия с водой протекает более бурно, чем реакция натрия. Как же сравнивается скорость реакции магния?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.14"
     },
-    "attribution": "Оригинал упр. 18.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

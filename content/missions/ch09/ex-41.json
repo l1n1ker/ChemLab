@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor a given amount of gas showing ideal behavior, draw labeled graphs of:\n(a) the variation of P with V\n(b) the variation of V with T\n(c) the variation of P with T\n(d) the variation of 1P1P with V\n\nИсточник: OpenStax Chemistry 2e, упр. 9.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля заданного количества газа, демонстрирующего идеальное поведение, нарисуйте подписанные графики:\n(a) зависимости давления P от объёма V;\n(b) зависимости объёма V от температуры T;\n(c) зависимости давления P от температуры T;\n(d) зависимости 1/P от объёма V.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex41",
     "topic": "Газы",
-    "prompt": "For a given amount of gas showing ideal behavior, draw labeled graphs of:",
+    "prompt": "Для заданного количества газа, демонстрирующего идеальное поведение, нарисуйте подписанные графики:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.41"
     },
-    "attribution": "Оригинал упр. 9.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the relative rate of diffusion of 1H2 (molar mass 2.0 g/mol) compared with 2H2 (molar mass 4.0 g/mol) and the relative rate of diffusion of O2 (molar mass 32 g/mol) compared with O3 (molar mass 48 g/mol).\n\nИсточник: OpenStax Chemistry 2e, упр. 9.87, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите относительную скорость диффузии 1H2 (молярная масса 2,0 г/моль) по сравнению с 2H2 (молярная масса 4,0 г/моль) и относительную скорость диффузии O2 (молярная масса 32 г/моль) по сравнению с O3 (молярная масса 48 г/моль).\n\nИсточник: OpenStax Chemistry 2e, упр. 9.87, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex87",
     "topic": "Газы",
-    "prompt": "Calculate the relative rate of diffusion of 1H2 (molar mass 2.0 g/mol) compared with 2H2 (molar mass 4.0 g/mol) and the relative rate of dif",
+    "prompt": "Вычислите относительную скорость диффузии 1H2 (молярная масса 2,0 г/моль) по сравнению с 2H2 (молярная масса 4,0 г/моль) и относительную ско",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.87"
     },
-    "attribution": "Оригинал упр. 9.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

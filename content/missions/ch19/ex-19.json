@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the products of the following reactions and balance the equations.\n(a) Zn is added to a solution of Cr2(SO4)3 in acid.\n(b) FeCl2 is added to a solution containing an excess of Cr2O72−Cr2O72− in hydrochloric acid.\n(c) Cr2+ is added to Cr2O72−Cr2O72− in acid solution.\n(d) Mn is heated with CrO3.\n(e) CrO is added to 2HNO3 in water.\n(f) FeCl3 is added to an aqueous solution of NaOH.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите продукты следующих реакций и уравняйте уравнения.\n(a) Цинк добавляют в раствор Cr2(SO4)3 в кислой среде.\n(b) FeCl2 добавляют в раствор, содержащий избыток Cr2O72− в соляной кислоте.\n(c) Cr2+ добавляют к Cr2O72− в кислом растворе.\n(d) Хром(III) оксид нагревают с марганцем.\n(e) Оксид хрома(II) добавляют к 2HNO3 в воде.\n(f) FeCl3 добавляют в водный раствор NaOH.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex19",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Predict the products of the following reactions and balance the equations.",
+    "prompt": "Предскажите продукты следующих реакций и уравняйте уравнения.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.19"
     },
-    "attribution": "Оригинал упр. 19.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

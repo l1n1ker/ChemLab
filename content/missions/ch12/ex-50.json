@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nChemical reactions occur when reactants collide. What are two factors that may prevent a collision from producing a chemical reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХимические реакции происходят при столкновении реагентов. Назовите два фактора, которые могут препятствовать тому, чтобы столкновение приводило к химической реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex50",
     "topic": "Кинетика",
-    "prompt": "Chemical reactions occur when reactants collide. What are two factors that may prevent a collision from producing a chemical reaction?",
+    "prompt": "Химические реакции происходят при столкновении реагентов. Назовите два фактора, которые могут препятствовать тому, чтобы столкновение привод",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.50"
     },
-    "attribution": "Оригинал упр. 12.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

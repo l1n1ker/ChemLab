@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete the following partial ICE tables.\n(a)\n2SO3(g)\n⇌\n2SO2(g)+O2(g)\nchange___\n___+x\n2SO3(g)\n⇌\n2SO2(g)+O2(g)\nchange___\n___+x\n(b)\n4NH3(g)+3O2(g)⇌\n2N2(g)+\n6H2O(g)\nchange___+x______\n4NH3(g)+3O2(g)⇌\n2N2(g)+\n6H2O(g)\nchange___+x______\n(c)\n2CH4(g)⇌C2H2(g)+3H2(g)\nchange___+x\n___\n2CH4(g)⇌C2H2(g)+3H2(g)\nchange___+x\n___\n(d)\nCH4(g)+H2O(g)⇌CO(g)+3H2(g)\nchange___+x___\n___\nCH4(g)+H2O(g)⇌CO(g)+3H2(g)\nchange___+x___\n___\n(e)\nNH4Cl(s)⇌NH3(g)+\nHCl(g)\nchange\n+x___\nNH4Cl(s)⇌NH3(g)+\nHCl(g)\nchange\n+x___\n(f)\nNi(s)+4CO(g)\n⇌\nNi(CO)4(g)\nchange+x___\nNi(s)+4CO(g)\n⇌\nNi(CO)4(g)\nchange+x___\n\nИсточник: OpenStax Chemistry 2e, упр. 13.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗаполните следующие неполные таблицы ICE.\n(a)\n2SO3(г) ⇌ 2SO2(г) + O2(г)\nизменение ___\n___ + x\n2SO3(г) ⇌ 2SO2(г) + O2(г)\nизменение ___\n___ + x\n(b)\n4NH3(г) + 3O2(г) ⇌ 2N2(г) + 6H2O(г)\nизменение ___ + x ______\n4NH3(г) + 3O2(г) ⇌ 2N2(г) + 6H2O(г)\nизменение ___ + x ______\n(c)\n2CH4(г) ⇌ C2H2(г) + 3H2(г)\nизменение ___ + x\n___\n2CH4(г) ⇌ C2H2(г) + 3H2(г)\nизменение ___ + x\n___\n(d)\nCH4(г) + H2O(г) ⇌ CO(г) + 3H2(г)\nизменение ___ + x ___\n___\nCH4(г) + H2O(г) ⇌ CO(г) + 3H2(г)\nизменение ___ + x ___\n___\n(e)\nNH4Cl(тв) ⇌ NH3(г) + HCl(г)\nизменение + x ___\nNH4Cl(тв) ⇌ NH3(г) + HCl(г)\nизменение + x ___\n(f)\nNi(тв) + 4CO(г) ⇌ Ni(CO)4(г)\nизменение + x ___\nNi(тв) + 4CO(г) ⇌ Ni(CO)4(г)\nизменение + x ___\n\nИсточник: OpenStax Chemistry 2e, упр. 13.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex60",
     "topic": "Химическое равновесие",
-    "prompt": "Complete the following partial ICE tables.",
+    "prompt": "Заполните следующие неполные таблицы ICE.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.60"
     },
-    "attribution": "Оригинал упр. 13.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

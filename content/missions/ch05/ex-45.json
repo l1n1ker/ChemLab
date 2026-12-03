@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow much heat is produced by burning 4.00 moles of acetylene under standard state conditions?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько тепла выделяется при сжигании 4,00 моль ацетилена в условиях стандартного состояния?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex45",
     "topic": "Термохимия",
-    "prompt": "How much heat is produced by burning 4.00 moles of acetylene under standard state conditions?",
+    "prompt": "Сколько тепла выделяется при сжигании 4,00 моль ацетилена в условиях стандартного состояния?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.45"
     },
-    "attribution": "Оригинал упр. 5.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

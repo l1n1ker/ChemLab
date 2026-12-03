@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the coordination number for the central metal atom in each of the following coordination compounds:\n(a) [Pt(H2O)2Br2]\n(b) [Pt(NH3)(py)(Cl)(Br)] (py = pyridine, C5H5N)\n(c) [Zn(NH3)2Cl2]\n(d) [Zn(NH3)(py)(Cl)(Br)]\n(e) [Ni(H2O)4Cl2]\n(f) [Fe(en)2(CN)2]+ (en = ethylenediamine, C2H8N2)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите координационное число центрального атома металла в каждом из следующих координационных соединений:\n(a) [Pt(H2O)2Br2]\n(b) [Pt(NH3)(py)(Cl)(Br)] (py = пиридин, C5H5N)\n(c) [Zn(NH3)2Cl2]\n(d) [Zn(NH3)(py)(Cl)(Br)]\n(e) [Ni(H2O)4Cl2]\n(f) [Fe(en)2(CN)2]+ (en = этилендиамин, C2H8N2)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex26",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Indicate the coordination number for the central metal atom in each of the following coordination compounds:",
+    "prompt": "Укажите координационное число центрального атома металла в каждом из следующих координационных соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.26"
     },
-    "attribution": "Оригинал упр. 19.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

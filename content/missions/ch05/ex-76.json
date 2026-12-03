@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWater gas, a mixture of H2 and CO, is an important industrial fuel produced by the reaction of steam with red hot coke, essentially pure carbon: C(s)+H2O(g)⟶CO(g)+H2(g).C(s)+H2O(g)⟶CO(g)+H2(g).\n(a) Assuming that coke has the same enthalpy of formation as graphite, calculate ΔH°ΔH°\nfor this reaction.\n(b) Methanol, a liquid fuel that could possibly replace gasoline, can be prepared from water gas and additional hydrogen at high temperature and pressure in the presence of a suitable catalyst: 2H2(g)+CO(g)⟶CH3OH(g).2H2(g)+CO(g)⟶CH3OH(g).\nUnder the conditions of the reaction, methanol forms as a gas. Calculate ΔH°ΔH°\nfor this reaction and for the condensation of gaseous methanol to liquid methanol.\n(c) Calculate the heat of combustion of 1 mole of liquid methanol to H2O(g) and CO2(g).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nГазовый водород (смесь H₂ и CO) является важным промышленным топливом, получаемым в результате реакции водяного пара с раскаленным коксом, представляющим собой практически чистый углерод: C(тв)+H₂O(г)⟶CO(г)+H₂(г).\n(a) Предположив, что энтальпия образования кокса равна энтальпии образования графита, рассчитайте ΔH° для данной реакции.\n(b) Метанол — жидкое топливо, которое теоретически может заменить бензин — можно получить из газового водорода и дополнительного водорода при высокой температуре и давлении в присутствии подходящего катализатора: 2H₂(г)+CO(г)⟶CH₃OH(г).\nПри условиях реакции метанол образуется в виде газа. Рассчитайте ΔH° для данной реакции и для конденсации газообразного метанола в жидкий метанол.\n(c) Рассчитайте теплоту сгорания 1 моля жидкого метанола до H₂O(г) и CO₂(г).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex76",
     "topic": "Термохимия",
-    "prompt": "Water gas, a mixture of H2 and CO, is an important industrial fuel produced by the reaction of steam with red hot coke, essentially pure car",
+    "prompt": "Газовый водород (смесь H₂ и CO) является важным промышленным топливом, получаемым в результате реакции водяного пара с раскаленным коксом, п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.76"
     },
-    "attribution": "Оригинал упр. 5.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

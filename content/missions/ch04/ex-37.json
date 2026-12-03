@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance each of the following half-reactions (steps 2–5 in half-reaction method):\n(a) Sn4+(aq)⟶Sn2+(aq)Sn4+(aq)⟶Sn2+(aq)\n(b) [Ag(NH3)2]+(aq)⟶Ag(s)+NH3(aq)[Ag(NH3)2]+(aq)⟶Ag(s)+NH3(aq)\n(c) Hg2Cl2(s)⟶Hg(l)+Cl−(aq)Hg2Cl2(s)⟶Hg(l)+Cl−(aq)\n(d) H2O(l)⟶O2(g)H2O(l)⟶O2(g) (in acidic solution)\n(e) IO3−(aq)⟶I2(s)IO3−(aq)⟶I2(s) (in basic solution)\n(f) SO32−(aq)⟶SO42−(aq)SO32−(aq)⟶SO42−(aq) (in acidic solution)\n(g) MnO4−(aq)⟶Mn2+(aq)MnO4−(aq)⟶Mn2+(aq) (in acidic solution)\n(h) Cl−(aq)⟶ClO3−(aq)Cl−(aq)⟶ClO3−(aq) (in basic solution)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите и уравняйте каждое из следующих полууравнений (шаги 2–5 метода полуионных уравнений):\n(a) Sn4+(aq) ⟶ Sn2+(aq)\n(b) [Ag(NH3)2]+(aq) ⟶ Ag(s) + NH3(aq)\n(c) Hg2Cl2(s) ⟶ Hg(l) + Cl−(aq)\n(d) H2O(l) ⟶ O2(g) (в кислой среде)\n(e) IO3−(aq) ⟶ I2(s) (в щелочной среде)\n(f) SO32−(aq) ⟶ SO42−(aq) (в кислой среде)\n(g) MnO4−(aq) ⟶ Mn2+(aq) (в кислой среде)\n(h) Cl−(aq) ⟶ ClO3−(aq) (в щелочной среде)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex37",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Complete and balance each of the following half-reactions (steps 2–5 in half-reaction method):",
+    "prompt": "Завершите и уравняйте каждое из следующих полууравнений (шаги 2–5 метода полуионных уравнений):",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.37"
     },
-    "attribution": "Оригинал упр. 4.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

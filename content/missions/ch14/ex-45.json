@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe active ingredient formed by aspirin in the body is salicylic acid, C6H4OH(CO2H). The carboxyl group (−CO2H) acts as a weak acid. The phenol group (an OH group bonded to an aromatic ring) also acts as an acid but a much weaker acid. List, in order of descending concentration, all of the ionic and molecular species present in a 0.001-M aqueous solution of C6H4OH(CO2H).\n\nИсточник: OpenStax Chemistry 2e, упр. 14.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАктивным веществом, образующимся в организме из аспирина, является салициловая кислота, C6H4OH(CO2H). Карбоксильная группа (−CO2H) действует как слабая кислота. Фенольная группа (группа OH, связанная с ароматическим кольцом) также действует как кислота, но гораздо более слабая. Перечислите в порядке убывания концентрации все ионные и молекулярные виды, присутствующие в 0,001-мольной водном растворе C6H4OH(CO2H).\n\nИсточник: OpenStax Chemistry 2e, упр. 14.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex45",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "The active ingredient formed by aspirin in the body is salicylic acid, C6H4OH(CO2H). The carboxyl group (−CO2H) acts as a weak acid. The phe",
+    "prompt": "Активным веществом, образующимся в организме из аспирина, является салициловая кислота, C6H4OH(CO2H). Карбоксильная группа (−CO2H) действует",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.45"
     },
-    "attribution": "Оригинал упр. 14.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

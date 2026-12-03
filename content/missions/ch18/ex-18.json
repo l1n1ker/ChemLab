@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe electrolysis of molten sodium chloride or of aqueous sodium chloride produces chlorine.\nCalculate the mass of chlorine produced from 3.00 kg sodium chloride in each case. You may wish to review the chapter on electrochemistry for relevant examples.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭлектролиз расплава хлорида натрия или водного раствора хлорида натрия приводит к образованию хлора. Рассчитайте массу образующегося хлора из 3,00 кг хлорида натрия в каждом случае. Возможно, вам будет полезно просмотреть главу по электрохимии для ознакомления с соответствующими примерами.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex18",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "The electrolysis of molten sodium chloride or of aqueous sodium chloride produces chlorine.",
+    "prompt": "Электролиз расплава хлорида натрия или водного раствора хлорида натрия приводит к образованию хлора. Рассчитайте массу образующегося хлора и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.18"
     },
-    "attribution": "Оригинал упр. 18.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

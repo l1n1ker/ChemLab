@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor a titration to be effective, the reaction must be rapid and the yield of the reaction must essentially be 100%. Is Kc > 1, < 1, or ≈ 1 for a titration reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля того чтобы титрование было эффективным, реакция должна протекать быстро, а выход продукта реакции должен быть практически равен 100 %. Каково значение константы равновесия Kc для реакции титрования: Kc > 1, Kc < 1 или Kc ≈ 1?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex13",
     "topic": "Химическое равновесие",
-    "prompt": "For a titration to be effective, the reaction must be rapid and the yield of the reaction must essentially be 100%. Is Kc > 1, < 1, or ≈ 1 f",
+    "prompt": "Для того чтобы титрование было эффективным, реакция должна протекать быстро, а выход продукта реакции должен быть практически равен 100 %. К",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.13"
     },
-    "attribution": "Оригинал упр. 13.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

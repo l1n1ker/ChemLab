@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the pressure of BrCl in an equilibrium mixture of Cl2, Br2, and BrCl if the pressure of Cl2 in the mixture is 0.115 atm and the pressure of Br2 in the mixture is 0.450 atm?\nCl\n2\n(\ng\n)\n+\nBr\n2\n(\ng\n)\n⇌\n2\nBrCl\n(\ng\n)\nK\nP\n=\n4.7\n×\n10\n−2\nCl\n2\n(\ng\n)\n+\nBr\n2\n(\ng\n)\n⇌\n2\nBrCl\n(\ng\n)\nK\nP\n=\n4.7\n×\n10\n−2\n\nИсточник: OpenStax Chemistry 2e, упр. 13.66, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакое давление BrCl в равновесной смеси Cl₂, Br₂ и BrCl, если давление Cl₂ в смеси составляет 0,115 атм, а давление Br₂ — 0,450 атм?\nCl₂(г) + Br₂(г) ⇌ 2BrCl(г)\nKp = 4,7 × 10⁻²\n\nИсточник: OpenStax Chemistry 2e, упр. 13.66, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex66",
     "topic": "Химическое равновесие",
-    "prompt": "What is the pressure of BrCl in an equilibrium mixture of Cl2, Br2, and BrCl if the pressure of Cl2 in the mixture is 0.115 atm and the pres",
+    "prompt": "Какое давление BrCl в равновесной смеси Cl₂, Br₂ и BrCl, если давление Cl₂ в смеси составляет 0,115 атм, а давление Br₂ — 0,450 атм?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.66"
     },
-    "attribution": "Оригинал упр. 13.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen equal molar amounts of HCl and HOCl are dissolved separately in equal amounts of water, the solution of HCl freezes at a lower temperature. Which compound has the larger equilibrium constant for acid ionization?\n(a) HCl\n(b) H+ + Cl–\n(c) HOCl\n(d) H+ + OCl–\n\nИсточник: OpenStax Chemistry 2e, упр. 13.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри растворении равных молярных количеств HCl и HOCl в равных количествах воды раствор HCl замерзает при более низкой температуре. У какого соединения больше константа равновесия для ионизации кислоты?\n(a) HCl\n(b) H+ + Cl–\n(c) HOCl\n(d) H+ + OCl–\n\nИсточник: OpenStax Chemistry 2e, упр. 13.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex49",
     "topic": "Химическое равновесие",
-    "prompt": "When equal molar amounts of HCl and HOCl are dissolved separately in equal amounts of water, the solution of HCl freezes at a lower temperat",
+    "prompt": "При растворении равных молярных количеств HCl и HOCl в равных количествах воды раствор HCl замерзает при более низкой температуре. У какого ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.49"
     },
-    "attribution": "Оригинал упр. 13.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

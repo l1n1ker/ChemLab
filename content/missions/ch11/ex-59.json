@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nLysozyme is an enzyme that cleaves cell walls. A 0.100-L sample of a solution of lysozyme that contains 0.0750 g of the enzyme exhibits an osmotic pressure of 1.32 ×× 10−3 atm at 25 °C. Assuming ideal solution behavior, what is the molar mass of lysozyme?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЛизоцим — это фермент, расщепляющий клеточные стенки. Образец раствора лизоцима объемом 0,100 л, содержащий 0,0750 г фермента, проявляет осмотическое давление 1,32 ×× 10−3 атм при температуре 25 °C. При условии идеального поведения раствора определите молярную массу лизоцима.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex59",
     "topic": "Растворы и коллоиды",
-    "prompt": "Lysozyme is an enzyme that cleaves cell walls. A 0.100-L sample of a solution of lysozyme that contains 0.0750 g of the enzyme exhibits an o",
+    "prompt": "Лизоцим — это фермент, расщепляющий клеточные стенки. Образец раствора лизоцима объемом 0,100 л, содержащий 0,0750 г фермента, проявляет осм",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.59"
     },
-    "attribution": "Оригинал упр. 11.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

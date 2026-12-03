@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the system shown in Figure 16.9. What is the change in entropy for the process where the energy is initially associated only with particle A, but in the final state the energy is distributed between two different particles?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите систему, показанную на рисунке 16.9. Каково изменение энтропии для процесса, при котором энергия изначально связана только с частицей А, но в конечном состоянии энергия распределяется между двумя различными частицами?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex10",
     "topic": "Термодинамика",
-    "prompt": "Consider the system shown in Figure 16.9. What is the change in entropy for the process where the energy is initially associated only with p",
+    "prompt": "Рассмотрите систему, показанную на рисунке 16.9. Каково изменение энтропии для процесса, при котором энергия изначально связана только с час",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.10"
     },
-    "attribution": "Оригинал упр. 16.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

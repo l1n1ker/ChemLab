@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSodium sulfate 10−hydrate, Na2SO4·10H2O, dehydrates according to the equation\nNa\n2\nSO\n4\n·\n10\nH\n2\nO\n(\ns\n)\n⇌\nNa\n2\nSO\n4\n(\ns\n)\n+\n10\nH\n2\nO\n(\ng\n)\nK\nP\n=\n4.08\n×\n10\n−25\nat\n25\n°C\nNa\n2\nSO\n4\n·\n10\nH\n2\nO\n(\ns\n)\n⇌\nNa\n2\nSO\n4\n(\ns\n)\n+\n10\nH\n2\nO\n(\ng\n)\nK\nP\n=\n4.08\n×\n10\n−25\nat\n25\n°C\nWhat is the pressure of water vapor at equilibrium with a mixture of Na2SO4·10H2O and NaSO4?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСульфат натрия 10-гидрат, Na₂SO₄·10H₂O, дегидратируется согласно уравнению:\nNa₂SO₄·10H₂O(тв.) ⇌ Na₂SO₄(тв.) + 10H₂O(г)\nKp = 4,08 × 10⁻²⁵ при 25 °C\nСульфат натрия 10-гидрат, Na₂SO₄·10H₂O(тв.) ⇌ Na₂SO₄(тв.) + 10H₂O(г)\nKp = 4,08 × 10⁻²⁵ при 25 °C\nКаково давление водяного пара в равновесии со смесью Na₂SO₄·10H₂O и Na₂SO₄?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex70",
     "topic": "Химическое равновесие",
-    "prompt": "Sodium sulfate 10−hydrate, Na2SO4·10H2O, dehydrates according to the equation",
+    "prompt": "Сульфат натрия 10-гидрат, Na₂SO₄·10H₂O, дегидратируется согласно уравнению:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.70"
     },
-    "attribution": "Оригинал упр. 13.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

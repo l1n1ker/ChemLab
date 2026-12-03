@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarbon reacts with water vapor at elevated temperatures.\nC\n(\ns\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\nCO\n(\ng\n)\n+\nH\n2\n(\ng\n)\nK\nc\n=\n0.2\nat\n1000\n°C\nC\n(\ns\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\nCO\n(\ng\n)\n+\nH\n2\n(\ng\n)\nK\nc\n=\n0.2\nat\n1000\n°C\nAssuming a reaction mixture initially contains only reactants, what is the concentration of CO in an equilibrium mixture with [H2O] = 0.500 M at 1000 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУглерод реагирует с водяным паром при повышенных температурах:\nC(тв.) + H₂O(г.) ⇌ CO(г.) + H₂(г.)\nKc = 0,2 при 1000 °C\n\nЕсли исходная смесь реактивов содержит только реагенты, какова концентрация CO в равновесной смеси при [H₂O] = 0,500 моль/л и температуре 1000 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex69",
     "topic": "Химическое равновесие",
-    "prompt": "Carbon reacts with water vapor at elevated temperatures.",
+    "prompt": "Углерод реагирует с водяным паром при повышенных температурах:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.69"
     },
-    "attribution": "Оригинал упр. 13.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

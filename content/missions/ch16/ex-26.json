@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the following information, determine ΔS°ΔS° for the following:\nN\n(\ng\n)\n+\nO\n(\ng\n)\n⟶\nNO\n(\ng\n)\nΔ\nS\n°\n=\n?\nN\n(\ng\n)\n+\nO\n(\ng\n)\n⟶\nNO\n(\ng\n)\nΔ\nS\n°\n=\n?\nN\n2\n(\ng\n)\n+\nO\n2\n(\ng\n)\n⟶\n2\nNO\n(\ng\n)\nΔ\nS\n°\n=\n24.8 J/K\nN\n2\n(\ng\n)\n+\nO\n2\n(\ng\n)\n⟶\n2\nNO\n(\ng\n)\nΔ\nS\n°\n=\n24.8 J/K\nN\n2\n(\ng\n)\n⟶\n2\nN\n(\ng\n)\nΔ\nS\n°\n=\n115.0 J/K\nN\n2\n(\ng\n)\n⟶\n2\nN\n(\ng\n)\nΔ\nS\n°\n=\n115.0 J/K\nO\n2\n(\ng\n)\n⟶\n2\nO\n(\ng\n)\nΔ\nS\n°\n=\n117.0 J/K\nO\n2\n(\ng\n)\n⟶\n2\nO\n(\ng\n)\nΔ\nS\n°\n=\n117.0 J/K\n\nИсточник: OpenStax Chemistry 2e, упр. 16.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИз приведенных данных определите стандартную энтропию реакции ΔS° для следующих уравнений:\nN(g) + O(g) ⟶ NO(g) ΔS° = ?\nN₂(g) + O₂(g) ⟶ 2NO(g) ΔS° = 24,8 Дж/К\nN₂(g) ⟶ 2N(g) ΔS° = 115,0 Дж/К\nO₂(g) ⟶ 2O(g) ΔS° = 117,0 Дж/К\n\nИсточник: OpenStax Chemistry 2e, упр. 16.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex26",
     "topic": "Термодинамика",
-    "prompt": "From the following information, determine ΔS°ΔS° for the following:",
+    "prompt": "Из приведенных данных определите стандартную энтропию реакции ΔS° для следующих уравнений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.26"
     },
-    "attribution": "Оригинал упр. 16.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

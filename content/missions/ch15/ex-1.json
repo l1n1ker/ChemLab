@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete the changes in concentrations for each of the following reactions:\n(a)\nAgI(s)⟶\nAg+(aq)+\nI−(aq)x_____AgI(s)⟶\nAg+(aq)+\nI−(aq)x_____\n(b)\nCaCO3(s)⟶\nCa2+(aq)+CO3\n2−(aq)____xCaCO3(s)⟶\nCa2+(aq)+CO3\n2−(aq)____x\n(c)\nMg(OH)2(s)⟶\nMg2+(aq)+2\nOH−(aq)x_____Mg(OH)2(s)⟶\nMg2+(aq)+2\nOH−(aq)x_____\n(d)\nMg3(PO4)2(s)⟶\n3Mg2+(aq)+\n2PO43−(aq)\nx\n_____\nMg3(PO4)2(s)⟶\n3Mg2+(aq)+\n2PO43−(aq)\nx\n_____\n(e)\nCa5(PO4)3OH(s)⟶5Ca2+(aq)+3PO43−(aq)+OH−(aq)__________xCa5(PO4)3OH(s)⟶5Ca2+(aq)+3PO43−(aq)+OH−(aq)__________x\n\nИсточник: OpenStax Chemistry 2e, упр. 15.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗаполните изменения концентраций для каждой из следующих реакций:\n(a) AgI(тв.) ⟶ Ag+(р-р) + I−(р-р) x_____ AgI(тв.) ⟶ Ag+(р-р) + I−(р-р) x_____\n(b) CaCO3(тв.) ⟶ Ca2+(р-р) + CO3 2−(р-р) ____xCaCO3(тв.) ⟶ Ca2+(р-р) + CO3 2−(р-р) ____x\n(c) Mg(OH)2(тв.) ⟶ Mg2+(р-р) + 2 OH−(р-р) x_____Mg(OH)2(тв.) ⟶ Mg2+(р-р) + 2 OH−(р-р) x_____\n(d) Mg3(PO4)2(тв.) ⟶ 3Mg2+(р-р) + 2PO4 3−(р-р) x _____ Mg3(PO4)2(тв.) ⟶ 3Mg2+(р-р) + 2PO4 3−(р-р) x _____\n(e) Ca5(PO4)3OH(тв.) ⟶ 5Ca2+(р-р) + 3PO4 3−(р-р) + OH−(р-р) __________xCa5(PO4)3OH(тв.) ⟶ 5Ca2+(р-р) + 3PO4 3−(р-р) + OH−(р-р) __________x\n\nИсточник: OpenStax Chemistry 2e, упр. 15.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex1",
     "topic": "Другие виды равновесий",
-    "prompt": "Complete the changes in concentrations for each of the following reactions:",
+    "prompt": "Заполните изменения концентраций для каждой из следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.1"
     },
-    "attribution": "Оригинал упр. 15.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

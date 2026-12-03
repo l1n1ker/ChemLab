@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the Molecule Shape simulator to build a molecule. Starting with the central atom, click on the double bond to add one double bond. Then add one single bond and one lone pair. Rotate the molecule to observe the complete geometry. Name the electron group geometry and molecular structure and predict the bond angle. Then click the check boxes at the bottom and right of the simulator to check your answers.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.114, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте симулятор «Форма молекулы» для построения молекулы. Начиная с центрального атома, нажмите на двойную связь, чтобы добавить одну двойную связь. Затем добавьте одну одинарную связь и одну неподеленную пару электронов. Вращайте молекулу, чтобы наблюдать её полную геометрию. Назовите геометрию электронных групп и молекулярную структуру и предскажите угол связи. Затем отметьте галочками поля проверки внизу и справа симулятора, чтобы проверить правильность ваших ответов.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.114, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex114",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Use the Molecule Shape simulator to build a molecule. Starting with the central atom, click on the double bond to add one double bond. Then ",
+    "prompt": "Используйте симулятор «Форма молекулы» для построения молекулы. Начиная с центрального атома, нажмите на двойную связь, чтобы добавить одну ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.114"
     },
-    "attribution": "Оригинал упр. 7.114 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.114 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

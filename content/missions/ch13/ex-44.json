@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAmmonia is a weak base that reacts with water according to this equation:\nNH3(aq)+H2O(l)⇌NH4+(aq)+OH−(aq)NH3(aq)+H2O(l)⇌NH4+(aq)+OH−(aq)\nWill any of the following increase the percent of ammonia that is converted to the ammonium ion in water?\n(a) Addition of NaOH\n(b) Addition of HCl\n(c) Addition of NH4Cl\n\nИсточник: OpenStax Chemistry 2e, упр. 13.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАммиак — это слабое основание, которое реагирует с водой согласно этому уравнению:\nNH3(р-р)+H2O(ж)⇌NH4+(р-р)+OH−(р-р)\nУвеличит ли какой-либо из следующих факторов процент аммиака, который превращается в ион аммония в воде?\n(a) Добавление NaOH\n(b) Добавление HCl\n(c) Добавление NH4Cl\n\nИсточник: OpenStax Chemistry 2e, упр. 13.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex44",
     "topic": "Химическое равновесие",
-    "prompt": "Ammonia is a weak base that reacts with water according to this equation:",
+    "prompt": "Аммиак — это слабое основание, которое реагирует с водой согласно этому уравнению:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.44"
     },
-    "attribution": "Оригинал упр. 13.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

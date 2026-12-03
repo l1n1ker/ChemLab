@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSilver is often extracted from ores such as K[Ag(CN)2] and then recovered by the reaction\n2K[Ag(CN)2](aq)+Zn(s)⟶2Ag(s)+Zn(CN)2(aq)+2KCN(aq)2K[Ag(CN)2](aq)+Zn(s)⟶2Ag(s)+Zn(CN)2(aq)+2KCN(aq)\n(a) How many molecules of Zn(CN)2 are produced by the reaction of 35.27 g of K[Ag(CN)2]?\n(b) What mass of Zn(CN)2 is produced?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСеребро часто извлекают из руд, таких как K[Ag(CN)2], а затем восстанавливают в результате реакции:\n2K[Ag(CN)2](aq)+Zn(s)⟶2Ag(s)+Zn(CN)2(aq)+2KCN(aq)\n(a) Сколько молекул Zn(CN)2 образуется при реакции 35,27 г K[Ag(CN)2]?\n(b) Какова масса образующегося Zn(CN)2?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex49",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Silver is often extracted from ores such as K[Ag(CN)2] and then recovered by the reaction",
+    "prompt": "Серебро часто извлекают из руд, таких как K[Ag(CN)2], а затем восстанавливают в результате реакции:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.49"
     },
-    "attribution": "Оригинал упр. 4.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the limiting reactant when 1.50 g of lithium and 1.50 g of nitrogen combine to form lithium nitride, a component of advanced batteries, according to the following unbalanced equation?\nLi+N2⟶Li3NLi+N2⟶Li3N\n\nИсточник: OpenStax Chemistry 2e, упр. 4.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой реагент является лимитирующим, когда 1,50 г лития и 1,50 г азота реагируют с образованием нитрида лития — компонента передовых батарей — согласно следующей неуправляемой реакции?\nLi + N₂ ⟶ Li₃N\n\nИсточник: OpenStax Chemistry 2e, упр. 4.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex72",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "What is the limiting reactant when 1.50 g of lithium and 1.50 g of nitrogen combine to form lithium nitride, a component of advanced batteri",
+    "prompt": "Какой реагент является лимитирующим, когда 1,50 г лития и 1,50 г азота реагируют с образованием нитрида лития — компонента передовых батарей",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.72"
     },
-    "attribution": "Оригинал упр. 4.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

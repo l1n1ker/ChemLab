@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat are all concentrations after a mixture that contains [H2O] = 1.00 M and [Cl2O] = 1.00 M comes to equilibrium at 25 °C?\nH\n2\nO\n(\ng\n)\n+\nCl\n2\nO\n(\ng\n)\n⇌\n2\nHOCl\n(\ng\n)\nK\nc\n=\n0.0900\nH\n2\nO\n(\ng\n)\n+\nCl\n2\nO\n(\ng\n)\n⇌\n2\nHOCl\n(\ng\n)\nK\nc\n=\n0.0900\n\nИсточник: OpenStax Chemistry 2e, упр. 13.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКаковы концентрации всех веществ после того, как смесь, содержащая [H₂O] = 1,00 моль/л и [Cl₂O] = 1,00 моль/л, достигнет равновесия при 25 °C?\nH₂O(г) + Cl₂O(г) ⇌ 2HOCl(г)\nKc = 0,0900\n\nИсточник: OpenStax Chemistry 2e, упр. 13.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex77",
     "topic": "Химическое равновесие",
-    "prompt": "What are all concentrations after a mixture that contains [H2O] = 1.00 M and [Cl2O] = 1.00 M comes to equilibrium at 25 °C?",
+    "prompt": "Каковы концентрации всех веществ после того, как смесь, содержащая [H₂O] = 1,00 моль/л и [Cl₂O] = 1,00 моль/л, достигнет равновесия при 25 °",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.77"
     },
-    "attribution": "Оригинал упр. 13.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

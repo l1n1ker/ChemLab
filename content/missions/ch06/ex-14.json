@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAnswer the following questions about a Blu-ray laser:\n(a) The laser on a Blu-ray player has a wavelength of 405 nm. In what region of the electromagnetic spectrum is this radiation? What is its frequency?\n(b) A Blu-ray laser has a power of 5 milliwatts (1 watt = 1 J s−1). How many photons of light are produced by the laser in 1 hour?\n(c) The ideal resolution of a player using a laser (such as a Blu-ray player), which determines how close together data can be stored on a compact disk, is determined using the following formula: Resolution = 0.60(λ/NA), where λ is the wavelength of the laser and NA is the numerical aperture. Numerical aperture is a measure of the size of the spot of light on the disk; the larger the NA, the smaller the spot. In a typical Blu-ray system, NA = 0.95. If the 405-nm laser is used in a Blu-ray player, what is the closest that information can be stored on a Blu-ray disk?\n(d) The data density of a Blu-ray disk using a 405-nm laser is 1.5 ×× 107 bits mm−2. Disks have an outside diameter of 120 mm and a hole of 15-mm diameter. How many data bits can be contained on the disk? If a Blu-ray disk can hold 9,400,000 pages of text, how many data bits are needed for a typed page? (Hint: Determine the area of the disk that is available to hold data. The area inside a circle is given by A = πr2, where the radius r is one-half of the diameter.)\n\nИсточник: OpenStax Chemistry 2e, упр. 6.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОтветьте на следующие вопросы о лазере Blu-ray:\n(a) Лазер в проигрывателе Blu-ray имеет длину волны 405 нм. В какой области электромагнитного спектра находится это излучение? Какова его частота?\n(b) Лазер Blu-ray имеет мощность 5 милливатт (1 Вт = 1 Дж с−1). Сколько фотонов света производит лазер за 1 час?\n(c) Идеальное разрешение проигрывателя, использующего лазер (например, проигрыватель Blu-ray), которое определяет, насколько близко друг к другу можно хранить данные на компакт-диске, рассчитывается по следующей формуле: Разрешение = 0,60(λ/NA), где λ — длина волны лазера, а NA — числовая апертура. Числовая апертура характеризует размер пятна света на диске; чем больше NA, тем меньше пятно. В типичной системе Blu-ray NA = 0,95. Если в проигрывателе Blu-ray используется лазер с длиной волны 405 нм, каково минимальное расстояние между данными на диске Blu-ray?\n(d) Плотность данных диска Blu-ray, использующего лазер с длиной волны 405 нм, составляет 1,5 ×× 107 бит мм−2. Диски имеют внешний диаметр 120 мм и отверстие диаметром 15 мм. Сколько бит данных может содержаться на диске? Если диск Blu-ray может вмещать 9 400 000 страниц текста, сколько бит данных требуется для одной печатной страницы? (Подсказка: определите площадь диска, доступную для хранения данных. Площадь внутри круга вычисляется по формуле A = πr², где радиус r равен половине диаметра.)\n\nИсточник: OpenStax Chemistry 2e, упр. 6.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex14",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Answer the following questions about a Blu-ray laser:",
+    "prompt": "Ответьте на следующие вопросы о лазере Blu-ray:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.14"
     },
-    "attribution": "Оригинал упр. 6.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

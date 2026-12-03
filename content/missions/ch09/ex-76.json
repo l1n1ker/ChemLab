@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 2.50-L sample of a colorless gas at STP decomposed to give 2.50 L of N2 and 1.25 L of O2 at STP. What is the colorless gas?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба объемом 2,50 л бесцветного газа при НУР разложилась с образованием 2,50 л N₂ и 1,25 л O₂ при НУР. Какой это бесцветный газ?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex76",
     "topic": "Газы",
-    "prompt": "A 2.50-L sample of a colorless gas at STP decomposed to give 2.50 L of N2 and 1.25 L of O2 at STP. What is the colorless gas?",
+    "prompt": "Проба объемом 2,50 л бесцветного газа при НУР разложилась с образованием 2,50 л N₂ и 1,25 л O₂ при НУР. Какой это бесцветный газ?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.76"
     },
-    "attribution": "Оригинал упр. 9.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA chemist dissolves a 1.497-g sample of a type of metal (an alloy of Sn, Pb, Sb, and Cu) in nitric acid, and metastannic acid, H2SnO3, is precipitated. She heats the precipitate to drive off the water, which leaves 0.4909 g of tin(IV) oxide. What was the percentage of tin in the original sample?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХимик растворяет образец массой 1,497 г одного из видов металла (сплава Sn, Pb, Sb и Cu) в азотной кислоте, при этом выпадает осадок метастанновой кислоты H2SnO3. Она нагревает осадок для удаления воды, что приводит к образованию 0,4909 г оксида олова(IV). Каков процентное содержание олова в исходном образце?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex25",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "A chemist dissolves a 1.497-g sample of a type of metal (an alloy of Sn, Pb, Sb, and Cu) in nitric acid, and metastannic acid, H2SnO3, is pr",
+    "prompt": "Химик растворяет образец массой 1,497 г одного из видов металла (сплава Sn, Pb, Sb и Cu) в азотной кислоте, при этом выпадает осадок метаста",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.25"
     },
-    "attribution": "Оригинал упр. 18.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

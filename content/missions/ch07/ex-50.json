@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nToothpastes containing sodium hydrogen carbonate (sodium bicarbonate) and hydrogen peroxide are widely used. Write Lewis structures for the hydrogen carbonate ion and hydrogen peroxide molecule, with resonance forms where appropriate.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗубные пасты, содержащие гидрокарбонат натрия (бикарбонат натрия) и пероксид водорода, широко используются. Напишите структурные формулы для иона гидрокарбоната и молекулы пероксида водорода, включая резонансные структуры там, где это необходимо.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex50",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Toothpastes containing sodium hydrogen carbonate (sodium bicarbonate) and hydrogen peroxide are widely used. Write Lewis structures for the ",
+    "prompt": "Зубные пасты, содержащие гидрокарбонат натрия (бикарбонат натрия) и пероксид водорода, широко используются. Напишите структурные формулы для",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.50"
     },
-    "attribution": "Оригинал упр. 7.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

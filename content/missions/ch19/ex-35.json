@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the geometric, linkage, and ionization isomers for [CoCl5CN][CN].\n\nИсточник: OpenStax Chemistry 2e, упр. 19.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте геометрические, координационные и ионизационные изомеры для [CoCl₅(CN)][CN].\n\nИсточник: OpenStax Chemistry 2e, упр. 19.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex35",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Draw the geometric, linkage, and ionization isomers for [CoCl5CN][CN].",
+    "prompt": "Нарисуйте геометрические, координационные и ионизационные изомеры для [CoCl₅(CN)][CN].",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.35"
     },
-    "attribution": "Оригинал упр. 19.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

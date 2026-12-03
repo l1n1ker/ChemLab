@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nEvaporation of sweat requires energy and thus take excess heat away from the body. Some of the water that you drink may eventually be converted into sweat and evaporate. If you drink a 20-ounce bottle of water that had been in the refrigerator at 3.8 °C, how much heat is needed to convert all of that water into sweat and then to vapor? (Note: Your body temperature is 36.6 °C. For the purpose of solving this problem, assume that the thermal properties of sweat are the same as for water.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспарение пота требует энергии и таким образом отводит избыточное тепло от тела. Часть воды, которую вы пьете, в конечном итоге может превратиться в пот и испариться. Если вы выпьете бутылку воды объемом 20 унций, которая находилась в холодильнике при температуре 3,8 °C, сколько тепла потребуется для превращения всей этой воды в пот, а затем в пар? (Примечание: температура вашего тела составляет 36,6 °C. Для решения данной задачи примите, что тепловые свойства пота такие же, как у воды.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex52",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Evaporation of sweat requires energy and thus take excess heat away from the body. Some of the water that you drink may eventually be conver",
+    "prompt": "Испарение пота требует энергии и таким образом отводит избыточное тепло от тела. Часть воды, которую вы пьете, в конечном итоге может превра",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.52"
     },
-    "attribution": "Оригинал упр. 10.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

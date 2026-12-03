@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe reaction of calcium hydride, CaH2, with water can be characterized as a Lewis acid-base reaction:\nCaH2(s)+2H2O(l)⟶Ca(OH)2(aq)+2H2(g)CaH2(s)+2H2O(l)⟶Ca(OH)2(aq)+2H2(g)\nIdentify the Lewis acid and the Lewis base among the reactants. The reaction is also an oxidation-reduction reaction. Identify the oxidizing agent, the reducing agent, and the changes in oxidation number that occur in the reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция гидрида кальция, CaH2, с водой может быть охарактеризована как реакция по типу «кислота-основание» Льюиса:\nCaH2(тв.) + 2H2O(ж) ⟶ Ca(OH)2(р-р) + 2H2(г)\nОпределите, какие из реагентов являются кислотой и основанием по Льюису. Реакция также является окислительно-восстановительной реакцией. Определите окислитель, восстановитель и изменения степеней окисления, происходящие в реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex52",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "The reaction of calcium hydride, CaH2, with water can be characterized as a Lewis acid-base reaction:",
+    "prompt": "Реакция гидрида кальция, CaH2, с водой может быть охарактеризована как реакция по типу «кислота-основание» Льюиса:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.52"
     },
-    "attribution": "Оригинал упр. 18.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the equilibrium constant at the temperature given.\n(a) O2(g)+2F2(g)⟶2F2O(g)(T=100°C)O2(g)+2F2(g)⟶2F2O(g)(T=100°C)\n(b) I2(s)+Br2(l)⟶2IBr(g)(T=0.0°C)I2(s)+Br2(l)⟶2IBr(g)(T=0.0°C)\n(c) 2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)(T=575°C)2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)(T=575°C)\n(d) N2O3(g)⟶NO(g)+NO2(g)(T=−10.0°C)N2O3(g)⟶NO(g)+NO2(g)(T=−10.0°C)\n(e) SnCl4(l)⟶SnCl4(g)(T=200°C)SnCl4(l)⟶SnCl4(g)(T=200°C)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите константу равновесия при заданной температуре.\n(a) O2(г) + 2F2(г) ⟶ 2F2O(г) (T = 100 °C)\n(b) I2(тв) + Br2(ж) ⟶ 2IBr(г) (T = 0,0 °C)\n(c) 2LiOH(тв) + CO2(г) ⟶ Li2CO3(тв) + H2O(г) (T = 575 °C)\n(d) N2O3(г) ⟶ NO(г) + NO2(г) (T = −10,0 °C)\n(e) SnCl4(ж) ⟶ SnCl4(г) (T = 200 °C)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex43",
     "topic": "Термодинамика",
-    "prompt": "Calculate the equilibrium constant at the temperature given.",
+    "prompt": "Вычислите константу равновесия при заданной температуре.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.43"
     },
-    "attribution": "Оригинал упр. 16.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

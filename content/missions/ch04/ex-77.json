@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWould you agree to buy 1 trillion (1,000,000,000,000) gold atoms for $5? Explain why or why not. Find the current price of gold at http://money.cnn.com/data/commodities/ (1 troy ounce=31.1 g)(1 troy ounce=31.1 g)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСогласитесь ли вы купить 1 триллион (1 000 000 000 000) атомов золота за $5? Объясните, почему да или нет. Найдите текущую цену золота по адресу http://money.cnn.com/data/commodities/ (1 тройская унция = 31,1 г).\n\nИсточник: OpenStax Chemistry 2e, упр. 4.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex77",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Would you agree to buy 1 trillion (1,000,000,000,000) gold atoms for $5? Explain why or why not. Find the current price of gold at http://mo",
+    "prompt": "Согласитесь ли вы купить 1 триллион (1 000 000 000 000) атомов золота за $5? Объясните, почему да или нет. Найдите текущую цену золота по ад",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.77"
     },
-    "attribution": "Оригинал упр. 4.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich contains the compounds listed correctly in order of increasing boiling points?\n(a) N2 < CS2 < H2O < KCl\n(b) H2O < N2 < CS2 < KCl\n(c) N2 < KCl < CS2 < H2O\n(d) CS2 < N2 < KCl < H2O\n(e) KCl < H2O < CS2 < N2\n\nИсточник: OpenStax Chemistry 2e, упр. 10.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из вариантов содержит перечисленные соединения в правильном порядке по возрастанию температур кипения?\n(a) N2 < CS2 < H2O < KCl\n(b) H2O < N2 < CS2 < KCl\n(c) N2 < KCl < CS2 < H2O\n(d) CS2 < N2 < KCl < H2O\n(e) KCl < H2O < CS2 < N2\n\nИсточник: OpenStax Chemistry 2e, упр. 10.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex50",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Which contains the compounds listed correctly in order of increasing boiling points?",
+    "prompt": "Какой из вариантов содержит перечисленные соединения в правильном порядке по возрастанию температур кипения?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.50"
     },
-    "attribution": "Оригинал упр. 10.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

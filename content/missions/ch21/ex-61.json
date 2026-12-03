@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA scientist is studying a 2.234 g sample of thorium-229 (t1/2 = 7340 y) in a laboratory.\n(a) What is its activity in Bq?\n(b) What is its activity in Ci?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУчёный изучает в лаборатории образец тория-229 массой 2,234 г (t1/2 = 7340 лет).\n(a) Какова его активность в Бк?\n(b) Какова его активность в Ки?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex61",
     "topic": "Ядерная химия",
-    "prompt": "A scientist is studying a 2.234 g sample of thorium-229 (t1/2 = 7340 y) in a laboratory.",
+    "prompt": "Учёный изучает в лаборатории образец тория-229 массой 2,234 г (t1/2 = 7340 лет).",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.61"
     },
-    "attribution": "Оригинал упр. 21.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

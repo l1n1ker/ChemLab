@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA solution containing 5.00 g of a compound dissolved in 25.00 g of carbon tetrachloride (bp 76.8 °C; Kb = 5.02 °C/m) exhibits a normal boiling point of 81.5 °C. Assuming ideal solution behavior, what is the molar mass of the compound?\n(a) Outline the steps necessary to answer the question.\n(b) Solve the problem.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаствор, содержащий 5,00 г вещества, растворённого в 25,00 г тетрахлорметана (температура кипения 76,8 °C; Kb = 5,02 °C/м), имеет нормальную температуру кипения 81,5 °C. При условии идеального поведения раствора определите молярную массу вещества.\n(a) Опишите шаги, необходимые для решения задачи.\n(b) Решите задачу.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex49",
     "topic": "Растворы и коллоиды",
-    "prompt": "A solution containing 5.00 g of a compound dissolved in 25.00 g of carbon tetrachloride (bp 76.8 °C; Kb = 5.02 °C/m) exhibits a normal boili",
+    "prompt": "Раствор, содержащий 5,00 г вещества, растворённого в 25,00 г тетрахлорметана (температура кипения 76,8 °C; Kb = 5,02 °C/м), имеет нормальную",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.49"
     },
-    "attribution": "Оригинал упр. 11.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

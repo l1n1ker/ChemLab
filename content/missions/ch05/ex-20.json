@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 45-g aluminum spoon (specific heat 0.88 J/g °C) at 24 °C is placed in 180 mL (180 g) of coffee at 85 °C and the temperature of the two become equal.\n(a) What is the final temperature when the two become equal? Assume that coffee has the same specific heat as water.\n(b) The first time a student solved this problem she got an answer of 88 °C. Explain why this is clearly an incorrect answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАлюминиевая ложка массой 45 г (удельная теплоёмкость 0,88 Дж/(г·°C)) при температуре 24 °C помещается в 180 мл (180 г) кофе при температуре 85 °C, и температуры обоих тел выравниваются.\n(a) Какова конечная температура, когда температуры двух тел становятся равными? Предположите, что удельная теплоёмкость кофе такая же, как у воды.\n(b) В первый раз студентка решила эту задачу и получила ответ 88 °C. Объясните, почему это явно неверный ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex20",
     "topic": "Термохимия",
-    "prompt": "A 45-g aluminum spoon (specific heat 0.88 J/g °C) at 24 °C is placed in 180 mL (180 g) of coffee at 85 °C and the temperature of the two bec",
+    "prompt": "Алюминиевая ложка массой 45 г (удельная теплоёмкость 0,88 Дж/(г·°C)) при температуре 24 °C помещается в 180 мл (180 г) кофе при температуре ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.20"
     },
-    "attribution": "Оригинал упр. 5.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

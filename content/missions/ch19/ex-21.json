@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the products of each of the following reactions and then balance the chemical equations.\n(a) Fe is heated in an atmosphere of steam.\n(b) NaOH is added to a solution of Fe(NO3)3.\n(c) FeSO4 is added to an acidic solution of KMnO4.\n(d) Fe is added to a dilute solution of H2SO4.\n(e) A solution of Fe(NO3)2 and HNO3 is allowed to stand in air.\n(f) FeCO3 is added to a solution of HClO4.\n(g) Fe is heated in air.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите продукты каждой из следующих реакций и затем уравняйте химические уравнения.\n(a) Железо нагревают в атмосфере водяного пара.\n(b) К раствору нитрата железа(III) добавляют гидроксид натрия.\n(c) Сульфат железа(II) добавляют к кислой среде перманганата калия.\n(d) Железо добавляют к разбавленному раствору серной кислоты.\n(e) Раствор, содержащий хлорид железа(II) и азотную кислоту, оставляют стоять на воздухе.\n(f) Карбонат железа(II) добавляют к раствору перхлорной кислоты.\n(g) Железо нагревают на воздухе.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex21",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Predict the products of each of the following reactions and then balance the chemical equations.",
+    "prompt": "Предскажите продукты каждой из следующих реакций и затем уравняйте химические уравнения.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.21"
     },
-    "attribution": "Оригинал упр. 19.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

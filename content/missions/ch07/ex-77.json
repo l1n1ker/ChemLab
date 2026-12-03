@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor which of the following substances is the least energy required to convert one mole of the solid into separate ions?\n(a) MgO\n(b) SrO\n(c) KF\n(d) CsF\n(e) MgF2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля какого из следующих веществ требуется наименьшая энергия для превращения одного моля твердого вещества в отдельные ионы?\n(a) MgO\n(b) SrO\n(c) KF\n(d) CsF\n(e) MgF2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex77",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "For which of the following substances is the least energy required to convert one mole of the solid into separate ions?",
+    "prompt": "Для какого из следующих веществ требуется наименьшая энергия для превращения одного моля твердого вещества в отдельные ионы?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.77"
     },
-    "attribution": "Оригинал упр. 7.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance each of the following chemical equations. (In some cases, there may be more than one correct answer.)\n(a) P4+Al⟶P4+Al⟶\n(b) P4+Na⟶P4+Na⟶\n(c) P4+F2⟶P4+F2⟶\n(d) P4+Cl2⟶P4+Cl2⟶\n(e) P4+O2⟶P4+O2⟶\n(f) P4O6+O2⟶P4O6+O2⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 18.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите и уравните каждое из следующих химических уравнений. (В некоторых случаях может быть несколько правильных ответов.)\n(a) P4 + Al ⟶\n(b) P4 + Na ⟶\n(c) P4 + F2 ⟶\n(d) P4 + Cl2 ⟶\n(e) P4 + O2 ⟶\n(f) P4O6 + O2 ⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 18.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex69",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Complete and balance each of the following chemical equations. (In some cases, there may be more than one correct answer.)",
+    "prompt": "Завершите и уравните каждое из следующих химических уравнений. (В некоторых случаях может быть несколько правильных ответов.)",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.69"
     },
-    "attribution": "Оригинал упр. 18.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

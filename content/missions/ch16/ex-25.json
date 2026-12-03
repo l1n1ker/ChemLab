@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the relevant S°S° values listed in Appendix G, calculate ΔS°298ΔS°298\nfor the following changes:\n(a) N2(g)+3H2(g)⟶2NH3(g)N2(g)+3H2(g)⟶2NH3(g)\n(b) N2(g)+52O2(g)⟶N2O5(g)N2(g)+52O2(g)⟶N2O5(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя соответствующие значения стандартной энтропии S° из Приложения G, рассчитайте изменение стандартной энтропии ΔS°298 для следующих реакций:\n(a) N2(г) + 3H2(г) ⟶ 2NH3(г)\n(b) N2(г) + 5/2O2(г) ⟶ N2O5(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex25",
     "topic": "Термодинамика",
-    "prompt": "Using the relevant S°S° values listed in Appendix G, calculate ΔS°298ΔS°298",
+    "prompt": "Используя соответствующие значения стандартной энтропии S° из Приложения G, рассчитайте изменение стандартной энтропии ΔS°298 для следующих ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.25"
     },
-    "attribution": "Оригинал упр. 16.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

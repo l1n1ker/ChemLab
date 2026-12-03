@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following has two unpaired electrons?\n(a) Mg\n(b) Si\n(c) S\n(d) Both Mg and S\n(e) Both Si and S.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из следующих элементов имеет два неспаренных электрона?\n(a) Mg\n(b) Si\n(c) S\n(d) Как Mg, так и S\n(e) Как Si, так и S.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex59",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Which of the following has two unpaired electrons?",
+    "prompt": "Какой из следующих элементов имеет два неспаренных электрона?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.59"
     },
-    "attribution": "Оригинал упр. 6.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

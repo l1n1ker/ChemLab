@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe free space in a metal may be found by subtracting the volume of the atoms in a unit cell from the volume of the cell. Calculate the percentage of free space in each of the three cubic lattices if all atoms in each are of equal size and touch their nearest neighbors. Which of these structures represents the most efficient packing? That is, which packs with the least amount of unused space?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСвободное пространство в металле можно найти, вычитая объём атомов в элементарной ячейке из объёма самой ячейки. Рассчитайте процентное содержание свободного пространства для каждой из трёх кубических решёток, если все атомы в каждой из них имеют одинаковый размер и касаются ближайших соседей. Какая из этих структур представляет собой наиболее плотную упаковку? То есть какая упаковка имеет наименьшее количество неиспользованного пространства?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex86",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "The free space in a metal may be found by subtracting the volume of the atoms in a unit cell from the volume of the cell. Calculate the perc",
+    "prompt": "Свободное пространство в металле можно найти, вычитая объём атомов в элементарной ячейке из объёма самой ячейки. Рассчитайте процентное соде",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.86"
     },
-    "attribution": "Оригинал упр. 10.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

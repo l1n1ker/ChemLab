@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the concentration of Sr2+ when SrCrO4 starts to precipitate from a solution that is 0.0025 M in CrO42–.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите концентрацию ионов Sr²⁺, при которой начинается выпадение осадка SrCrO₄ из раствора, содержащего 0,0025 моль/л ионов CrO₄²⁻.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex34",
     "topic": "Другие виды равновесий",
-    "prompt": "Calculate the concentration of Sr2+ when SrCrO4 starts to precipitate from a solution that is 0.0025 M in CrO42–.",
+    "prompt": "Вычислите концентрацию ионов Sr²⁺, при которой начинается выпадение осадка SrCrO₄ из раствора, содержащего 0,0025 моль/л ионов CrO₄²⁻.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.34"
     },
-    "attribution": "Оригинал упр. 15.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

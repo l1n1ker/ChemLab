@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA study of the rate of dimerization of C4H6 gave the data shown in the table:\n2C4H6⟶C8H122C4H6⟶C8H12\nTime (s)\n0\n1600\n3200\n4800\n6200\n[C4H6] (M)\n1.00 ×× 10−2\n5.04 ×× 10−3\n3.37 ×× 10−3\n2.53 ×× 10−3\n2.08 ×× 10−3\n(a) Determine the average rate of dimerization between 0 s and 1600 s, and between 1600 s and 3200 s.\n(b) Estimate the instantaneous rate of dimerization at 3200 s from a graph of time versus [C4H6]. What are the units of this rate?\n(c) Determine the average rate of formation of C8H12 at 1600 s and the instantaneous rate of formation at 3200 s from the rates found in parts (a) and (b).\n\nИсточник: OpenStax Chemistry 2e, упр. 12.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИзучение скорости димеризации C4H6 дало данные, представленные в таблице:\n2C4H6 ⟶ C8H12\nВремя (с)\n0\n1600\n3200\n4800\n6200\n[C4H6] (М)\n1.00 × 10−2\n5.04 × 10−3\n3.37 × 10−3\n2.53 × 10−3\n2.08 × 10−3\n(a) Определите среднюю скорость димеризации между 0 с и 1600 с, а также между 1600 с и 3200 с.\n(b) Оцените мгновенную скорость димеризации в момент времени 3200 с по графику зависимости времени от [C4H6]. Каковы единицы измерения этой скорости?\n(c) Определите среднюю скорость образования C8H12 в момент времени 1600 с и мгновенную скорость образования в момент времени 3200 с, используя данные, полученные в пунктах (a) и (b).\n\nИсточник: OpenStax Chemistry 2e, упр. 12.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex4",
     "topic": "Кинетика",
-    "prompt": "A study of the rate of dimerization of C4H6 gave the data shown in the table:",
+    "prompt": "Изучение скорости димеризации C4H6 дало данные, представленные в таблице:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.4"
     },
-    "attribution": "Оригинал упр. 12.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

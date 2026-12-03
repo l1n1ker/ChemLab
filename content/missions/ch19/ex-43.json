@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor complexes of the same metal ion with no change in oxidation number, the stability increases as the number of electrons in the t2g orbitals increases. Which complex in each of the following pairs of complexes is more stable?\n(a) [Fe(H2O)6]2+ or [Fe(CN)6]4−\n(b) [Co(NH3)6]3+ or [CoF6]3−\n(c) [Mn(CN)6]4− or [MnCl6]4−\n\nИсточник: OpenStax Chemistry 2e, упр. 19.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля комплексов одного и того же иона металла без изменения степени окисления стабильность возрастает с увеличением числа электронов на t2g-орбиталях. Какой комплекс в каждой из следующих пар более стабилен?\n(a) [Fe(H2O)6]2+ или [Fe(CN)6]4−\n(b) [Co(NH3)6]3+ или [CoF6]3−\n(c) [Mn(CN)6]4− или [MnCl6]4−\n\nИсточник: OpenStax Chemistry 2e, упр. 19.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex43",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "For complexes of the same metal ion with no change in oxidation number, the stability increases as the number of electrons in the t2g orbita",
+    "prompt": "Для комплексов одного и того же иона металла без изменения степени окисления стабильность возрастает с увеличением числа электронов на t2g-о",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.43"
     },
-    "attribution": "Оригинал упр. 19.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

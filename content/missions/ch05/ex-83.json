@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nEthylene, C2H4, a byproduct from the fractional distillation of petroleum, is fourth among the 50 chemical compounds produced commercially in the largest quantities. About 80% of synthetic ethanol is manufactured from ethylene by its reaction with water in the presence of a suitable catalyst. C2H4(g)+H2O(g)⟶C2H5OH(l)C2H4(g)+H2O(g)⟶C2H5OH(l)\nUsing the data in the table in Appendix G, calculate ΔH° for the reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭтилен, C2H4, являющийся побочным продуктом фракционной перегонки нефти, занимает четвертое место среди 50 химических соединений, производимых в промышленных масштабах в наибольших количествах. Около 80% синтетического этанола получают из этилена путем его реакции с водой в присутствии подходящего катализатора: C2H4(г)+H2O(г)⟶C2H5OH(ж). Используя данные из таблицы в Приложении G, рассчитайте ΔH° для данной реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex83",
     "topic": "Термохимия",
-    "prompt": "Ethylene, C2H4, a byproduct from the fractional distillation of petroleum, is fourth among the 50 chemical compounds produced commercially i",
+    "prompt": "Этилен, C2H4, являющийся побочным продуктом фракционной перегонки нефти, занимает четвертое место среди 50 химических соединений, производим",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.83"
     },
-    "attribution": "Оригинал упр. 5.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

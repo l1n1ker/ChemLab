@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify and label the Brønsted-Lowry acid, its conjugate base, the Brønsted-Lowry base, and its conjugate acid in each of the following equations:\n(a) NO2−+H2O⟶HNO2+OH−NO2−+H2O⟶HNO2+OH−\n(b) HBr+H2O⟶H3O++Br−HBr+H2O⟶H3O++Br−\n(c) HS−+H2O⟶H2S+OH−HS−+H2O⟶H2S+OH−\n(d) H2PO4−+OH−⟶HPO42−+H2OH2PO4−+OH−⟶HPO42−+H2O\n(e) H2PO4−+HCl⟶H3PO4+Cl−H2PO4−+HCl⟶H3PO4+Cl−\n(f) [Fe(H2O)5(OH)]2++[Al(H2O)6]3+⟶[Fe(H2O)6]3++[Al(H2O)5(OH)]2+[Fe(H2O)5(OH)]2++[Al(H2O)6]3+⟶[Fe(H2O)6]3++[Al(H2O)5(OH)]2+\n(g) CH3OH+H−⟶CH3O−+H2CH3OH+H−⟶CH3O−+H2\n\nИсточник: OpenStax Chemistry 2e, упр. 14.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите и обозначьте брønsted-лоури кислоту, её сопряженное основание, брønsted-лоури основание и его сопряженную кислоту в каждом из следующих уравнений:\n(a) $\\text{NO}_2^- + \\text{H}_2\\text{O} \\longrightarrow \\text{HNO}_2 + \\text{OH}^-$\n(b) $\\text{HBr} + \\text{H}_2\\text{O} \\longrightarrow \\text{H}_3\\text{O}^+ + \\text{Br}^-$\n(c) $\\text{HS}^- + \\text{H}_2\\text{O} \\longrightarrow \\text{H}_2\\text{S} + \\text{OH}^-$\n(d) $\\text{H}_2\\text{PO}_4^- + \\text{OH}^- \\longrightarrow \\text{HPO}_4^{2-} + \\text{H}_2\\text{O}$\n(e) $\\text{H}_2\\text{PO}_4^- + \\text{HCl} \\longrightarrow \\text{H}_3\\text{PO}_4 + \\text{Cl}^-$\n(f) $[\\text{Fe}(\\text{H}_2\\text{O})_5(\\text{OH})]^{2+} + [\\text{Al}(\\text{H}_2\\text{O})_6]^{3+} \\longrightarrow [\\text{Fe}(\\text{H}_2\\text{O})_6]^{3+} + [\\text{Al}(\\text{H}_2\\text{O})_5(\\text{OH})]^{2+}$\n(g) $\\text{CH}_3\\text{OH} + \\text{H}^- \\longrightarrow \\text{CH}_3\\text{O}^- + \\text{H}_2$\n\nИсточник: OpenStax Chemistry 2e, упр. 14.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex10",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Identify and label the Brønsted-Lowry acid, its conjugate base, the Brønsted-Lowry base, and its conjugate acid in each of the following equ",
+    "prompt": "Определите и обозначьте брønsted-лоури кислоту, её сопряженное основание, брønsted-лоури основание и его сопряженную кислоту в каждом из сле",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.10"
     },
-    "attribution": "Оригинал упр. 14.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

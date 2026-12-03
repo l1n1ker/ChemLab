@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNovocaine, C13H21O2N2Cl, is the salt of the base procaine and hydrochloric acid. The ionization constant for procaine is 7 ×× 10−6. Is a solution of novocaine acidic or basic? What are [H3O+], [OH−], and pH of a 2.0% solution by mass of novocaine, assuming that the density of the solution is 1.0 g/mL.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНовокаин, C13H21O2N2Cl, является солью основания прокаина и соляной кислоты. Постоянная диссоциации для прокаина составляет 7 ×× 10−6. Является ли раствор новокаина кислым или основным? Каковы значения [H3O+], [OH−] и pH 2,0%-ного раствора новокаина по массе при условии, что плотность раствора равна 1,0 г/мл.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex71",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Novocaine, C13H21O2N2Cl, is the salt of the base procaine and hydrochloric acid. The ionization constant for procaine is 7 ×× 10−6. Is a sol",
+    "prompt": "Новокаин, C13H21O2N2Cl, является солью основания прокаина и соляной кислоты. Постоянная диссоциации для прокаина составляет 7 ×× 10−6. Являе",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.71"
     },
-    "attribution": "Оригинал упр. 14.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

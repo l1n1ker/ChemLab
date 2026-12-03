@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUnder what conditions is N2O3(g)⟶NO(g)+NO2(g)N2O3(g)⟶NO(g)+NO2(g) spontaneous?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри каких условиях реакция N2O3(г) ⟶ NO(г) + NO2(г) протекает самопроизвольно?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex47",
     "topic": "Термодинамика",
-    "prompt": "Under what conditions is N2O3(g)⟶NO(g)+NO2(g)N2O3(g)⟶NO(g)+NO2(g) spontaneous?",
+    "prompt": "При каких условиях реакция N2O3(г) ⟶ NO(г) + NO2(г) протекает самопроизвольно?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.47"
     },
-    "attribution": "Оригинал упр. 16.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the subshell in which electrons with the following quantum numbers are found:\n(a) n = 2, l = 1\n(b) n = 4, l = 2\n(c) n = 6, l = 0\n\nИсточник: OpenStax Chemistry 2e, упр. 6.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите подуровень, в котором находятся электроны с следующими квантовыми числами:\n(a) n = 2, l = 1\n(b) n = 4, l = 2\n(c) n = 6, l = 0\n\nИсточник: OpenStax Chemistry 2e, упр. 6.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex35",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Identify the subshell in which electrons with the following quantum numbers are found:",
+    "prompt": "Определите подуровень, в котором находятся электроны с следующими квантовыми числами:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.35"
     },
-    "attribution": "Оригинал упр. 6.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

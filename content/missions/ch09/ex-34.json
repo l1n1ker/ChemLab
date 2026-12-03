@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIodine, I2, is a solid at room temperature but sublimes (converts from a solid into a gas) when warmed. What is the temperature in a 73.3-mL bulb that contains 0.292 g of I2 vapor at a pressure of 0.462 atm?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЙод, I₂, является твердым веществом при комнатной температуре, но сублимирует (переходит из твердого состояния в газообразное) при нагревании. Какова температура в колбе объемом 73,3 мл, содержащей 0,292 г паров йода I₂ при давлении 0,462 атм?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex34",
     "topic": "Газы",
-    "prompt": "Iodine, I2, is a solid at room temperature but sublimes (converts from a solid into a gas) when warmed. What is the temperature in a 73.3-mL",
+    "prompt": "Йод, I₂, является твердым веществом при комнатной температуре, но сублимирует (переходит из твердого состояния в газообразное) при нагревани",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.34"
     },
-    "attribution": "Оригинал упр. 9.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

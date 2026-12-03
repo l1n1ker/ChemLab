@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCorrect the following statement: “The bonds in solid PbCl2 are ionic; the bond in a HCl molecule is covalent. Thus, all of the valence electrons in PbCl2 are located on the Cl– ions, and all of the valence electrons in a HCl molecule are shared between the H and Cl atoms.”\n\nИсточник: OpenStax Chemistry 2e, упр. 7.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИсправьте следующее утверждение: «Связи в твёрдом PbCl2 ионные; связь в молекуле HCl ковалентная. Следовательно, все валентные электроны в PbCl2 находятся на ионах Cl–, а все валентные электроны в молекуле HCl распределены между атомами H и Cl».\n\nИсточник: OpenStax Chemistry 2e, упр. 7.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex33",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Correct the following statement: “The bonds in solid PbCl2 are ionic; the bond in a HCl molecule is covalent. Thus, all of the valence elect",
+    "prompt": "Исправьте следующее утверждение: «Связи в твёрдом PbCl2 ионные; связь в молекуле HCl ковалентная. Следовательно, все валентные электроны в P",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.33"
     },
-    "attribution": "Оригинал упр. 7.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

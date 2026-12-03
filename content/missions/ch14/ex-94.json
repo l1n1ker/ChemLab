@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the pH at the following points in a titration of 40 mL (0.040 L) of 0.100 M barbituric acid (Ka = 9.8 ×× 10−5) with 0.100 M KOH.\n(a) no KOH added\n(b) 20 mL of KOH solution added\n(c) 39 mL of KOH solution added\n(d) 40 mL of KOH solution added\n(e) 41 mL of KOH solution added\n\nИсточник: OpenStax Chemistry 2e, упр. 14.94, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите pH в следующих точках титрования 40 мл (0,040 л) 0,100 М барбитуровой кислоты (Ka = 9,8 × 10−5) раствором KOH концентрации 0,100 М:\n(a) без добавления KOH\n(b) при добавлении 20 мл раствора KOH\n(c) при добавлении 39 мл раствора KOH\n(d) при добавлении 40 мл раствора KOH\n(e) при добавлении 41 мл раствора KOH\n\nИсточник: OpenStax Chemistry 2e, упр. 14.94, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex94",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Calculate the pH at the following points in a titration of 40 mL (0.040 L) of 0.100 M barbituric acid (Ka = 9.8 ×× 10−5) with 0.100 M KOH.",
+    "prompt": "Вычислите pH в следующих точках титрования 40 мл (0,040 л) 0,100 М барбитуровой кислоты (Ka = 9,8 × 10−5) раствором KOH концентрации 0,100 М",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.94"
     },
-    "attribution": "Оригинал упр. 14.94 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.94 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

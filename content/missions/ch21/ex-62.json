@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGiven specimens neon-24 (t1/2 = 3.38 min) and bismuth-211 (t1/2 = 2.14 min) of equal mass, which one would have greater activity and why?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДаны образцы неона-24 (t1/2 = 3,38 мин) и висмута-211 (t1/2 = 2,14 мин) одинаковой массы. Какой из них будет иметь большую активность и почему?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex62",
     "topic": "Ядерная химия",
-    "prompt": "Given specimens neon-24 (t1/2 = 3.38 min) and bismuth-211 (t1/2 = 2.14 min) of equal mass, which one would have greater activity and why?",
+    "prompt": "Даны образцы неона-24 (t1/2 = 3,38 мин) и висмута-211 (t1/2 = 2,14 мин) одинаковой массы. Какой из них будет иметь большую активность и поче",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.62"
     },
-    "attribution": "Оригинал упр. 21.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

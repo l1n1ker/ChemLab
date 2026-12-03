@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following, draw the Lewis structure, predict the ONO bond angle, and give the hybridization of the nitrogen. You may wish to review the chapters on chemical bonding and advanced theories of covalent bonding for relevant examples.\n(a) NO2\n(b) NO2−NO2−\n(c) NO2+NO2+\n\nИсточник: OpenStax Chemistry 2e, упр. 18.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждого из следующих соединений нарисуйте структурную формулу, предскажите угол связи O–N–O и укажите гибридизацию азота. Возможно, вам будет полезно просмотреть главы о химической связи и продвинутых теориях ковалентной связи для соответствующих примеров.\n(a) NO2\n(b) NO2−\n(c) NO2+\n\nИсточник: OpenStax Chemistry 2e, упр. 18.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex63",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "For each of the following, draw the Lewis structure, predict the ONO bond angle, and give the hybridization of the nitrogen. You may wish to",
+    "prompt": "Для каждого из следующих соединений нарисуйте структурную формулу, предскажите угол связи O–N–O и укажите гибридизацию азота. Возможно, вам ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.63"
     },
-    "attribution": "Оригинал упр. 18.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

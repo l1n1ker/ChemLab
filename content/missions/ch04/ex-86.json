@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSodium bicarbonate (baking soda), NaHCO3, can be purified by dissolving it in hot water (60 °C), filtering to remove insoluble impurities, cooling to 0 °C to precipitate solid NaHCO3, and then filtering to remove the solid, leaving soluble impurities in solution. Any NaHCO3 that remains in solution is not recovered. The solubility of NaHCO3 in hot water of 60 °C is 164 g/L. Its solubility in cold water of 0 °C is 69 g/L. What is the percent yield of NaHCO3 when it is purified by this method?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБикарбонат натрия (пищевая сода), NaHCO3, можно очистить путем растворения его в горячей воде (60 °C), фильтрации для удаления нерастворимых примесей, охлаждения до 0 °C для осаждения твердого NaHCO3 и последующей фильтрации для отделения осадка, оставляя растворимые примеси в растворе. Любое оставшееся в растворе NaHCO3 не восстанавливается. Растворимость NaHCO3 в горячей воде при 60 °C составляет 164 г/л. Его растворимость в холодной воде при 0 °C составляет 69 г/л. Каков процентный выход NaHCO3 при очистке этим методом?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex86",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Sodium bicarbonate (baking soda), NaHCO3, can be purified by dissolving it in hot water (60 °C), filtering to remove insoluble impurities, c",
+    "prompt": "Бикарбонат натрия (пищевая сода), NaHCO3, можно очистить путем растворения его в горячей воде (60 °C), фильтрации для удаления нерастворимых",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.86"
     },
-    "attribution": "Оригинал упр. 4.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

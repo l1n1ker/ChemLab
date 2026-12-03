@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWater gas, a mixture of H2 and CO, is an important industrial fuel produced by the reaction of steam with red hot coke, essentially pure carbon.\n(a) Write the expression for the equilibrium constant for the reversible reaction\nC(s)+H2O(g)⇌CO(g)+H2(g)ΔH=131.30kJC(s)+H2O(g)⇌CO(g)+H2(g)ΔH=131.30kJ\n(b) What will happen to the concentration of each reactant and product at equilibrium if more C is added?\n(c) What will happen to the concentration of each reactant and product at equilibrium if H2O is removed?\n(d) What will happen to the concentration of each reactant and product at equilibrium if CO is added?\n(e) What will happen to the concentration of each reactant and product at equilibrium if the temperature of the system is increased?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВодородный газ, смесь H2 и CO, является важным промышленным топливом, получаемым в результате реакции водяного пара с раскаленным коксом, представляющим собой практически чистый углерод.\n(a) Запишите выражение для константы равновесия обратимой реакции:\nC(s)+H2O(g)⇌CO(g)+H2(g)ΔH=131,30 кДж\n(b) Что произойдет с концентрацией каждого реагента и продукта в состоянии равновесия, если добавить больше C?\n(c) Что произойдет с концентрацией каждого реагента и продукта в состоянии равновесия, если удалить H2O?\n(d) Что произойдет с концентрацией каждого реагента и продукта в состоянии равновесия, если добавить CO?\n(e) Что произойдет с концентрацией каждого реагента и продукта в состоянии равновесия, если повысить температуру системы?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex42",
     "topic": "Химическое равновесие",
-    "prompt": "Water gas, a mixture of H2 and CO, is an important industrial fuel produced by the reaction of steam with red hot coke, essentially pure car",
+    "prompt": "Водородный газ, смесь H2 и CO, является важным промышленным топливом, получаемым в результате реакции водяного пара с раскаленным коксом, пр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.42"
     },
-    "attribution": "Оригинал упр. 13.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following compounds precipitates from a solution that has the concentrations indicated? (See Appendix J for Ksp values.)\n(a) KClO4: [K+] = 0.01 M, [ClO4−][ClO4−] = 0.01 M\n(b) K2PtCl6: [K+] = 0.01 M, [PtCl62−][PtCl62−] = 0.01 M\n(c) PbI2: [Pb2+] = 0.003 M, [I–] = 1.3 ×× 10–3 M\n(d) Ag2S: [Ag+] = 1 ×× 10–10 M, [S2–] = 1 ×× 10–13 M\n\nИсточник: OpenStax Chemistry 2e, упр. 15.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из следующих соединений выпадет в осадок из раствора с указанными концентрациями? (См. Приложение J для значений Ksp.)\n(a) KClO4: [K+] = 0,01 моль/л, [ClO4−] = 0,01 моль/л\n(b) K2PtCl6: [K+] = 0,01 моль/л, [PtCl62−] = 0,01 моль/л\n(c) PbI2: [Pb2+] = 0,003 моль/л, [I–] = 1,3 × 10–3 моль/л\n(d) Ag2S: [Ag+] = 1 × 10–10 моль/л, [S2–] = 1 × 10–13 моль/л\n\nИсточник: OpenStax Chemistry 2e, упр. 15.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex30",
     "topic": "Другие виды равновесий",
-    "prompt": "Which of the following compounds precipitates from a solution that has the concentrations indicated? (See Appendix J for Ksp values.)",
+    "prompt": "Какой из следующих соединений выпадет в осадок из раствора с указанными концентрациями? (См. Приложение J для значений Ksp.)",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.30"
     },
-    "attribution": "Оригинал упр. 15.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

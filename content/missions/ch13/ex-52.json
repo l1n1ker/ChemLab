@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the value of the equilibrium constant at 500 °C for the formation of NH3 according to the following equation?\nN\n2\n(\ng\n)\n+\n3\nH\n2\n(\ng\n)\n⇌\n2\nNH\n3\n(\ng\n)\nN\n2\n(\ng\n)\n+\n3\nH\n2\n(\ng\n)\n⇌\n2\nNH\n3\n(\ng\n)\nAn equilibrium mixture of NH3(g), H2(g), and N2(g) at 500 °C was found to contain 1.35 M H2, 1.15 M N2, and 4.12 ×× 10−1 M NH3.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакое значение константы равновесия при 500 °C соответствует реакции образования NH3 согласно следующему уравнению?\nN2(г) + 3H2(г) ⇌ 2NH3(г)\nРавновесная смесь NH3(г), H2(г) и N2(г) при 500 °C была обнаружена содержащей 1,35 моль/л H2, 1,15 моль/л N2 и 4,12 ×× 10−1 моль/л NH3.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex52",
     "topic": "Химическое равновесие",
-    "prompt": "What is the value of the equilibrium constant at 500 °C for the formation of NH3 according to the following equation?",
+    "prompt": "Какое значение константы равновесия при 500 °C соответствует реакции образования NH3 согласно следующему уравнению?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.52"
     },
-    "attribution": "Оригинал упр. 13.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

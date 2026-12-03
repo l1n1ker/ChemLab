@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the bond energies in Table 7.2, determine the approximate enthalpy change for each of the following reactions:\n(a) H2(g)+Br2(g)⟶2HBr(g)H2(g)+Br2(g)⟶2HBr(g)\n(b) CH4(g)+I2(g)⟶CH3I(g)+HI(g)CH4(g)+I2(g)⟶CH3I(g)+HI(g)\n(c) C2H4(g)+3O2(g)⟶2CO2(g)+2H2O(g)C2H4(g)+3O2(g)⟶2CO2(g)+2H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя энергии связей из таблицы 7.2, определите примерное изменение энтальпии для каждой из следующих реакций:\n(a) H2(г) + Br2(г) ⟶ 2HBr(г)\n(b) CH4(г) + I2(г) ⟶ CH3I(г) + HI(г)\n(c) C2H4(г) + 3O2(г) ⟶ 2CO2(г) + 2H2O(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex65",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Using the bond energies in Table 7.2, determine the approximate enthalpy change for each of the following reactions:",
+    "prompt": "Используя энергии связей из таблицы 7.2, определите примерное изменение энтальпии для каждой из следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.65"
     },
-    "attribution": "Оригинал упр. 7.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

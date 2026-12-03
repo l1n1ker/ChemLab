@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔG° for each of the following reactions from the equilibrium constant at the temperature given.\n(a) Cl2(g)+Br2(g)⟶2BrCl(g)T=25°CKp=4.7×10−2Cl2(g)+Br2(g)⟶2BrCl(g)T=25°CKp=4.7×10−2\n(b) 2SO2(g)+O2(g)⇌2SO3(g)T=500°CKp=48.22SO2(g)+O2(g)⇌2SO3(g)T=500°CKp=48.2\n(c) H2O(l)⇌H2O(g)T=60°CKp=0.196H2O(l)⇌H2O(g)T=60°CKp=0.196\n(d) CoO(s)+CO(g)⇌Co(s)+CO2(g)T=550°CKp=4.90×102CoO(s)+CO(g)⇌Co(s)+CO2(g)T=550°CKp=4.90×102\n(e) CH3NH2(aq)+H2O(l)⟶CH3NH3+(aq)+OH−(aq)T=25°CKb=4.4×10−4CH3NH2(aq)+H2O(l)⟶CH3NH3+(aq)+OH−(aq)T=25°CKb=4.4×10−4\n(f) PbI2(s)⟶Pb2+(aq)+2I−(aq)T=25°CKsp=8.7×10−9PbI2(s)⟶Pb2+(aq)+2I−(aq)T=25°CKsp=8.7×10−9\n\nИсточник: OpenStax Chemistry 2e, упр. 16.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите стандартную энергию Гиббса (ΔG°) для каждой из следующих реакций, используя константу равновесия при указанной температуре:\n(a) Cl₂(г) + Br₂(г) ⟶ 2BrCl(г), T = 25°C, Kp = 4,7 × 10⁻²\n(b) 2SO₂(г) + O₂(г) ⇌ 2SO₃(г), T = 500°C, Kp = 48,2\n(c) H₂O(ж) ⇌ H₂O(г), T = 60°C, Kp = 0,196\n(d) CoO(тв) + CO(г) ⇌ Co(тв) + CO₂(г), T = 550°C, Kp = 4,90 × 10²\n(e) CH₃NH₂(р-р) + H₂O(ж) ⟶ CH₃NH₃⁺(р-р) + OH⁻(р-р), T = 25°C, Kb = 4,4 × 10⁻⁴\n(f) PbI₂(тв) ⟶ Pb²⁺(р-р) + 2I⁻(р-р), T = 25°C, Ksp = 8,7 × 10⁻⁹\n\nИсточник: OpenStax Chemistry 2e, упр. 16.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex40",
     "topic": "Термодинамика",
-    "prompt": "Calculate ΔG° for each of the following reactions from the equilibrium constant at the temperature given.",
+    "prompt": "Вычислите стандартную энергию Гиббса (ΔG°) для каждой из следующих реакций, используя константу равновесия при указанной температуре:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.40"
     },
-    "attribution": "Оригинал упр. 16.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

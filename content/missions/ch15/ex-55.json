@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many grams of Pb(OH)2 will dissolve in 500 mL of a 0.050-M PbCl2 solution (Ksp = 1.2 ×× 10–15)?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько граммов Pb(OH)₂ растворится в 500 мл раствора PbCl₂ с концентрацией 0,050 моль/л (Ksp = 1,2 × 10⁻¹⁵)?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex55",
     "topic": "Другие виды равновесий",
-    "prompt": "How many grams of Pb(OH)2 will dissolve in 500 mL of a 0.050-M PbCl2 solution (Ksp = 1.2 ×× 10–15)?",
+    "prompt": "Сколько граммов Pb(OH)₂ растворится в 500 мл раствора PbCl₂ с концентрацией 0,050 моль/л (Ksp = 1,2 × 10⁻¹⁵)?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.55"
     },
-    "attribution": "Оригинал упр. 15.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

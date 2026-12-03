@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the molecular geometries and draw Lewis structures for each of the following. You may wish to review the chapter on chemical bonding and molecular geometry.\n(a) IF5\n(b) I3−I3−\n(c) PCl5\n(d) SeF4\n(e) ClF3\n\nИсточник: OpenStax Chemistry 2e, упр. 18.105, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите молекулярную геометрию и нарисуйте структурные формулы для каждого из следующих соединений. Возможно, вам стоит просмотреть главу о химической связи и молекулярной геометрии.\n(a) IF5\n(b) I3−\n(c) PCl5\n(d) SeF4\n(e) ClF3\n\nИсточник: OpenStax Chemistry 2e, упр. 18.105, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex105",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Predict the molecular geometries and draw Lewis structures for each of the following. You may wish to review the chapter on chemical bonding",
+    "prompt": "Предскажите молекулярную геометрию и нарисуйте структурные формулы для каждого из следующих соединений. Возможно, вам стоит просмотреть глав",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.105"
     },
-    "attribution": "Оригинал упр. 18.105 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.105 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

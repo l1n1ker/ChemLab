@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a formula for each of the following compounds:\n(a) silicon dioxide\n(b) silicon tetraiodide\n(c) silane\n(d) silicon carbide\n(e) magnesium silicide\n\nИсточник: OpenStax Chemistry 2e, упр. 18.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите формулы для каждого из следующих соединений:\n(a) диоксид кремния\n(b) тетраиодид кремния\n(c) силан\n(d) карбид кремния\n(e) силицид магния\n\nИсточник: OpenStax Chemistry 2e, упр. 18.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex40",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Write a formula for each of the following compounds:",
+    "prompt": "Напишите формулы для каждого из следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.40"
     },
-    "attribution": "Оригинал упр. 18.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

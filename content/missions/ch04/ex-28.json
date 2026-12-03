@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the molecular, total ionic, and net ionic equations for the following reactions:\n(a) Ca(OH)2(aq)+HC2H3O2(aq)⟶Ca(OH)2(aq)+HC2H3O2(aq)⟶\n(b) H3PO4(aq)+CaCl2(aq)⟶H3PO4(aq)+CaCl2(aq)⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 4.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите молекулярные, полные ионные и сокращённые ионные уравнения для следующих реакций:\n(a) Ca(OH)₂(р-р) + HC₂H₃O₂(р-р) ⟶\n(b) H₃PO₄(р-р) + CaCl₂(р-р) ⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 4.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex28",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Write the molecular, total ionic, and net ionic equations for the following reactions:",
+    "prompt": "Напишите молекулярные, полные ионные и сокращённые ионные уравнения для следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.28"
     },
-    "attribution": "Оригинал упр. 4.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

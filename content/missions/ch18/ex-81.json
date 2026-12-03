@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite balanced chemical equations for the following reactions:\n(a) zinc metal heated in a stream of oxygen gas\n(b) zinc carbonate heated until loss of mass stops\n(c) zinc carbonate added to a solution of acetic acid, CH3CO2H\n(d) zinc added to a solution of hydrobromic acid\n\nИсточник: OpenStax Chemistry 2e, упр. 18.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения химических реакций для следующих процессов:\n(a) нагретый в потоке кислорода металлический цинк\n(b) прокаленный до прекращения потери массы карбонат цинка\n(c) добавление карбоната цинка к раствору уксусной кислоты, CH3CO2H\n(d) добавление цинка к раствору гидробромной кислоты\n\nИсточник: OpenStax Chemistry 2e, упр. 18.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex81",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Write balanced chemical equations for the following reactions:",
+    "prompt": "Напишите уравнения химических реакций для следующих процессов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.81"
     },
-    "attribution": "Оригинал упр. 18.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

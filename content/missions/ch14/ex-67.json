@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe pH of a 0.10-M solution of caffeine is 11.70. Determine Kb for caffeine from these data:\nC8H10N4O2(aq)+H2O(l)⇌C8H10N4O2H+(aq)+OH−(aq)C8H10N4O2(aq)+H2O(l)⇌C8H10N4O2H+(aq)+OH−(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\npH 0,10-мольного раствора кофеина составляет 11,70. Определите константу диссоциации основания Kb для кофеина на основе этих данных:\nC8H10N4O2(р-р)+H2O(ж)⇌C8H10N4O2H+(р-р)+OH−(р-р)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex67",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "The pH of a 0.10-M solution of caffeine is 11.70. Determine Kb for caffeine from these data:",
+    "prompt": "pH 0,10-мольного раствора кофеина составляет 11,70. Определите константу диссоциации основания Kb для кофеина на основе этих данных:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.67"
     },
-    "attribution": "Оригинал упр. 14.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

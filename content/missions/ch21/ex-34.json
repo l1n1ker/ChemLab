@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe isotope 208Tl undergoes β decay with a half-life of 3.1 min.\n(a) What isotope is produced by the decay?\n(b) How long will it take for 99.0% of a sample of pure 208Tl to decay?\n(c) What percentage of a sample of pure 208Tl remains un-decayed after 1.0 h?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИзотоп 208Tl подвергается β-распаду с периодом полураспада 3,1 мин.\n(a) Какой изотоп образуется в результате распада?\n(b) За какое время распадется 99,0% образца чистого 208Tl?\n(c) Какой процент образца чистого 208Tl останется нераспавшимся через 1,0 ч?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex34",
     "topic": "Ядерная химия",
-    "prompt": "The isotope 208Tl undergoes β decay with a half-life of 3.1 min.",
+    "prompt": "Изотоп 208Tl подвергается β-распаду с периодом полураспада 3,1 мин.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.34"
     },
-    "attribution": "Оригинал упр. 21.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

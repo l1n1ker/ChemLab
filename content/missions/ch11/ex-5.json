@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the most important types of intermolecular attractions in each of the following solutions:\n(a) The solution in Figure 11.2.\n(b) NO(l) in CO(l)\n(c) Cl2(g) in Br2(l)\n(d) HCl(g) in benzene C6H6(l)\n(e) Methanol CH3OH(l) in H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 11.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите наиболее важные типы межмолекулярных взаимодействий в каждом из следующих растворов:\n(a) Раствор на рисунке 11.2.\n(b) NO(ж) в CO(ж)\n(c) Cl2(г) в Br2(ж)\n(d) HCl(г) в бензоле C6H6(ж)\n(e) Метанол CH3OH(ж) в H2O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 11.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex5",
     "topic": "Растворы и коллоиды",
-    "prompt": "Indicate the most important types of intermolecular attractions in each of the following solutions:",
+    "prompt": "Укажите наиболее важные типы межмолекулярных взаимодействий в каждом из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.5"
     },
-    "attribution": "Оригинал упр. 11.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

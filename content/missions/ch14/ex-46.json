@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAre the concentrations of hydronium ion and hydroxide ion in a solution of an acid or a base in water directly proportional or inversely proportional? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПрямая пропорциональность между концентрациями ионов гидроксония (H₃O⁺) и гидроксид-ионов (OH⁻) в водном растворе кислоты или основания не существует; эти концентрации обратно пропорциональны. Это объясняется константой автопротолиза воды, которая при 25 °C равна Kw = [H₃O⁺][OH⁻] = 1,0 × 10⁻¹⁴. Следовательно, увеличение концентрации ионов гидроксония приводит к уменьшению концентрации гидроксид-ионов и наоборот, что обеспечивает обратную пропорциональность между ними.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex46",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Are the concentrations of hydronium ion and hydroxide ion in a solution of an acid or a base in water directly proportional or inversely pro",
+    "prompt": "Прямая пропорциональность между концентрациями ионов гидроксония (H₃O⁺) и гидроксид-ионов (OH⁻) в водном растворе кислоты или основания не с",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.46"
     },
-    "attribution": "Оригинал упр. 14.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

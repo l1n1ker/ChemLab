@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nClassify each substance in the table as either a metallic, ionic, molecular, or covalent network solid:\nSubstance\nAppearance\nMelting Point\nElectrical Conductivity\nSolubility in Water\nX\nbrittle, white\n800 °C\nonly if melted/dissolved\nsoluble\nY\nshiny, malleable\n1100 °C\nhigh\ninsoluble\nZ\nhard, colorless\n3550 °C\nnone\ninsoluble\n\nИсточник: OpenStax Chemistry 2e, упр. 10.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКлассифицируйте каждое вещество в таблице как металлическое, ионное, молекулярное или ковалентное сетчатое твердое тело:\nВещество\nВнешний вид\nТемпература плавления\nЭлектропроводность\nРастворимость в воде\nX\nхрупкий, белый\n800 °C\nтолько если расплавлено/растворено\nрастворим\nY\nблестящий, ковкий\n1100 °C\nвысокая\nнерастворим\nZ\nтвердый, бесцветный\n3550 °C\nнет\nнерастворим\n\nИсточник: OpenStax Chemistry 2e, упр. 10.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex71",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Classify each substance in the table as either a metallic, ionic, molecular, or covalent network solid:",
+    "prompt": "Классифицируйте каждое вещество в таблице как металлическое, ионное, молекулярное или ковалентное сетчатое твердое тело:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.71"
     },
-    "attribution": "Оригинал упр. 10.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

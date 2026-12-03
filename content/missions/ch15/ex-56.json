@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the simulation from the earlier Link to Learning to complete the following exercise. Using 0.01 g CaF2, give the Ksp values found in a 0.2-M solution of each of the salts. Discuss why the values change as you change soluble salts.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте симуляцию из предыдущего раздела «Ссылки для обучения» для выполнения следующего задания. Используя 0,01 г CaF₂, определите значения Ksp, полученные в 0,2-мольном растворе каждого из солей. Обсудите причины изменения этих значений при замене растворимых солей.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex56",
     "topic": "Другие виды равновесий",
-    "prompt": "Use the simulation from the earlier Link to Learning to complete the following exercise. Using 0.01 g CaF2, give the Ksp values found in a 0",
+    "prompt": "Используйте симуляцию из предыдущего раздела «Ссылки для обучения» для выполнения следующего задания. Используя 0,01 г CaF₂, определите знач",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.56"
     },
-    "attribution": "Оригинал упр. 15.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the atoms that are oxidized and reduced, the change in oxidation state for each, and the oxidizing and reducing agents in each of the following equations:\n(a) Mg(s)+NiCl2(aq)⟶MgCl2(aq)+Ni(s)Mg(s)+NiCl2(aq)⟶MgCl2(aq)+Ni(s)\n(b) PCl3(l)+Cl2(g)⟶PCl5(s)PCl3(l)+Cl2(g)⟶PCl5(s)\n(c) C2H4(g)+3O2(g)⟶2CO2(g)+2H2O(g)C2H4(g)+3O2(g)⟶2CO2(g)+2H2O(g)\n(d) Zn(s)+H2SO4(aq)⟶ZnSO4(aq)+H2(g)Zn(s)+H2SO4(aq)⟶ZnSO4(aq)+H2(g)\n(e) 2K2S2O3(s)+I2(s)⟶K2S4O6(s)+2KI(s)2K2S2O3(s)+I2(s)⟶K2S4O6(s)+2KI(s)\n(f) 3Cu(s)+8HNO3(aq)⟶3Cu(NO3)2(aq)+2NO(g)+4H2O(l)3Cu(s)+8HNO3(aq)⟶3Cu(NO3)2(aq)+2NO(g)+4H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите атомы, которые окисляются и восстанавливаются, изменение степени окисления для каждого из них, а также окислитель и восстановитель в следующих уравнениях:\n(a) Mg(s) + NiCl₂(aq) ⟶ MgCl₂(aq) + Ni(s)\n(b) PCl₃(l) + Cl₂(g) ⟶ PCl₅(s)\n(c) C₂H₄(g) + 3O₂(g) ⟶ 2CO₂(g) + 2H₂O(g)\n(d) Zn(s) + H₂SO₄(aq) ⟶ ZnSO₄(aq) + H₂(g)\n(e) 2K₂S₂O₃(s) + I₂(s) ⟶ K₂S₄O₆(s) + 2KI(s)\n(f) 3Cu(s) + 8HNO₃(aq) ⟶ 3Cu(NO₃)₂(aq) + 2NO(g) + 4H₂O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex20",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Identify the atoms that are oxidized and reduced, the change in oxidation state for each, and the oxidizing and reducing agents in each of t",
+    "prompt": "Определите атомы, которые окисляются и восстанавливаются, изменение степени окисления для каждого из них, а также окислитель и восстановител",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.20"
     },
-    "attribution": "Оригинал упр. 4.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

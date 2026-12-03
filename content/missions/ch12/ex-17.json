@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRegular flights of supersonic aircraft in the stratosphere are of concern because such aircraft produce nitric oxide, NO, as a byproduct in the exhaust of their engines. Nitric oxide reacts with ozone, and it has been suggested that this could contribute to depletion of the ozone layer. The reaction NO+O3⟶NO2+O2NO+O3⟶NO2+O2 is first order with respect to both NO and O3 with a rate constant of 2.20 ×× 107 L/mol/s. What is the instantaneous rate of disappearance of NO when [NO] = 3.3 ×× 10−6 M and [O3] = 5.9 ×× 10−7 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРегулярные полеты сверхзвуковых самолетов в стратосфере вызывают беспокойство, так как такие самолеты образуют оксид азота (NO) как побочный продукт в выхлопе своих двигателей. Оксид азота реагирует с озоном, и предполагается, что это может способствовать истощению озонового слоя. Реакция NO + O3 ⟶ NO2 + O2 является первого порядка по отношению к обоим реагентам (NO и O3) с константой скорости 2,20 × 10^7 л/(моль·с). Какова мгновенная скорость исчезновения NO при [NO] = 3,3 × 10^-6 моль/л и [O3] = 5,9 × 10^-7 моль/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex17",
     "topic": "Кинетика",
-    "prompt": "Regular flights of supersonic aircraft in the stratosphere are of concern because such aircraft produce nitric oxide, NO, as a byproduct in ",
+    "prompt": "Регулярные полеты сверхзвуковых самолетов в стратосфере вызывают беспокойство, так как такие самолеты образуют оксид азота (NO) как побочный",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.17"
     },
-    "attribution": "Оригинал упр. 12.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

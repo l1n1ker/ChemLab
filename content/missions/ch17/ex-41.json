@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSuppose you have three different metals, A, B, and C. When metals A and B come into contact, B corrodes and A does not corrode. When metals A and C come into contact, A corrodes and C does not corrode. Based on this information, which metal corrodes and which metal does not corrode when B and C come into contact?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредположим, что у вас есть три различных металла: А, В и С. Когда металлы А и В соприкасаются, металл В корродирует, а металл А — нет. Когда металлы А и С соприкасаются, металл А корродирует, а металл С — нет. Исходя из этой информации, какой металл будет корродировать, а какой не будет корродировать при контакте металлов В и С?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex41",
     "topic": "Электрохимия",
-    "prompt": "Suppose you have three different metals, A, B, and C. When metals A and B come into contact, B corrodes and A does not corrode. When metals ",
+    "prompt": "Предположим, что у вас есть три различных металла: А, В и С. Когда металлы А и В соприкасаются, металл В корродирует, а металл А — нет. Когд",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.41"
     },
-    "attribution": "Оригинал упр. 17.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

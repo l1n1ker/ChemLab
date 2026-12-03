@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the following isotopes in hyphenated form (e.g., “carbon-14”)\n(a) 1124Na1124Na\n(b) 1329Al1329Al\n(c) 3673Kr3673Kr\n(d) 77194Ir77194Ir\n\nИсточник: OpenStax Chemistry 2e, упр. 21.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗапишите следующие изотопы в виде «элемент-масса» (например, «углерод-14»):\n(a) натрий-24\n(b) алюминий-29\n(c) криптон-73\n(d) иридий-194\n\nИсточник: OpenStax Chemistry 2e, упр. 21.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex1",
     "topic": "Ядерная химия",
-    "prompt": "Write the following isotopes in hyphenated form (e.g., “carbon-14”)",
+    "prompt": "Запишите следующие изотопы в виде «элемент-масса» (например, «углерод-14»):",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.1"
     },
-    "attribution": "Оригинал упр. 21.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.1 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

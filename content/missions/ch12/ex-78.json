@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider this scenario and answer the following questions: Chlorine atoms resulting from decomposition of chlorofluoromethanes, such as CCl2F2, catalyze the decomposition of ozone in the atmosphere. One simplified mechanism for the decomposition is:\nO3→sunlightO2+OO3+Cl⟶O2+ClOClO+O⟶Cl+O2O3→sunlightO2+OO3+Cl⟶O2+ClOClO+O⟶Cl+O2\n(a) Explain why chlorine atoms are catalysts in the gas-phase transformation:\n2O3⟶3O22O3⟶3O2\n(b) Nitric oxide is also involved in the decomposition of ozone by the mechanism:\nO3→sunlightO2+OO3+NO⟶NO2+O2NO2+O⟶NO+O2O3→sunlightO2+OO3+NO⟶NO2+O2NO2+O⟶NO+O2\nIs NO a catalyst for the decomposition? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим следующую ситуацию и ответьте на следующие вопросы: Атомы хлора, образующиеся в результате разложения хлорфторметанов, таких как CCl2F2, катализируют разложение озона в атмосфере. Упрощенный механизм этого процесса выглядит следующим образом:\nO3 →(солнечный свет) O2 + O\nO3 + Cl ⟶ O2 + ClO\nClO + O ⟶ Cl + O2\n(a) Объясните, почему атомы хлора являются катализаторами газофазной реакции:\n2O3 ⟶ 3O2\n(b) Оксид азота также участвует в разложении озона по следующему механизму:\nO3 →(солнечный свет) O2 + O\nO3 + NO ⟶ NO2 + O2\nNO2 + O ⟶ NO + O2\nЯвляется ли NO катализатором разложения? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex78",
     "topic": "Кинетика",
-    "prompt": "Consider this scenario and answer the following questions: Chlorine atoms resulting from decomposition of chlorofluoromethanes, such as CCl2",
+    "prompt": "Рассмотрим следующую ситуацию и ответьте на следующие вопросы: Атомы хлора, образующиеся в результате разложения хлорфторметанов, таких как ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.78"
     },
-    "attribution": "Оригинал упр. 12.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGo to the PhET Reactions & Rates interactive. Use the Single Collision tab to represent how the collision between monatomic oxygen (O) and carbon monoxide (CO) results in the breaking of one bond and the formation of another. Pull back on the red plunger to release the atom and observe the results. Then, click on “Reload Launcher” and change to “Angled shot” to see the difference.\n(a) What happens when the angle of the collision is changed?\n(b) Explain how this is relevant to rate of reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПерейдите к интерактивному модулю PhET «Реакции и скорости». Используйте вкладку «Одиночное столкновение», чтобы продемонстрировать, как столкновение между атомарным кислородом (O) и оксидом углерода (CO) приводит к разрыву одной связи и образованию другой. Оттяните красный поршень назад, чтобы выпустить атом, и наблюдайте за результатами. Затем нажмите «Перезагрузить пусковую установку» и переключитесь на «Угол выстрела», чтобы увидеть разницу.\n(a) Что происходит при изменении угла столкновения?\n(b) Объясните, как это связано со скоростью реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex9",
     "topic": "Кинетика",
-    "prompt": "Go to the PhET Reactions & Rates interactive. Use the Single Collision tab to represent how the collision between monatomic oxygen (O) and c",
+    "prompt": "Перейдите к интерактивному модулю PhET «Реакции и скорости». Используйте вкладку «Одиночное столкновение», чтобы продемонстрировать, как сто",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.9"
     },
-    "attribution": "Оригинал упр. 12.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

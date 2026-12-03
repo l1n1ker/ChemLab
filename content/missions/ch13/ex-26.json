@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConvert the values of Kc to values of KP or the values of KP to values of Kc.\n(a) Cl2(g)+Br2(g)⇌2BrCl(g)Kc=4.7×10−2at25°CCl2(g)+Br2(g)⇌2BrCl(g)Kc=4.7×10−2at25°C\n(b) 2SO2(g)+O2(g)⇌2SO3(g)KP=48.2at500°C2SO2(g)+O2(g)⇌2SO3(g)KP=48.2at500°C\n(c) CaCl2·6H2O(s)⇌CaCl2(s)+6H2O(g)KP=5.09×10−44at25°CCaCl2·6H2O(s)⇌CaCl2(s)+6H2O(g)KP=5.09×10−44at25°C\n(d) H2O(l)⇌H2O(g)KP=0.196at60°CH2O(l)⇌H2O(g)KP=0.196at60°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПереведите значения константы равновесия Kc в значения KP или значения KP в значения Kc.\n(a) Cl2(г) + Br2(г) ⇌ 2BrCl(г); Kc = 4,7 × 10⁻² при 25 °C\n(b) 2SO2(г) + O2(г) ⇌ 2SO3(г); KP = 48,2 при 500 °C\n(c) CaCl2·6H2O(тв.) ⇌ CaCl2(тв.) + 6H2O(г); KP = 5,09 × 10⁻⁴⁴ при 25 °C\n(d) H2O(ж) ⇌ H2O(г); KP = 0,196 при 60 °C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex26",
     "topic": "Химическое равновесие",
-    "prompt": "Convert the values of Kc to values of KP or the values of KP to values of Kc.",
+    "prompt": "Переведите значения константы равновесия Kc в значения KP или значения KP в значения Kc.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.26"
     },
-    "attribution": "Оригинал упр. 13.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

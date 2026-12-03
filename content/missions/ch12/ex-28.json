@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the reaction Q⟶W+X,Q⟶W+X, the following data were obtained at 30 °C:\n[Q]initial (M)\n0.170\n0.212\n0.357\nRate (mol L−1 s−1)\n6.68 ×× 10−3\n1.04 ×× 10−2\n2.94 ×× 10−2\n(a) What is the order of the reaction with respect to [Q], and what is the rate law?\n(b) What is the rate constant?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля реакции Q ⟶ W + X при 30 °C были получены следующие данные:\n[Q]initial (M)\n0,170\n0,212\n0,357\nСкорость (моль·л−1·с−1)\n6,68 ×× 10−3\n1,04 ×× 10−2\n2,94 ×× 10−2\n(a) Каков порядок реакции по отношению к [Q] и каково уравнение скорости?\n(b) Какова константа скорости?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex28",
     "topic": "Кинетика",
-    "prompt": "For the reaction Q⟶W+X,Q⟶W+X, the following data were obtained at 30 °C:",
+    "prompt": "Для реакции Q ⟶ W + X при 30 °C были получены следующие данные:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.28"
     },
-    "attribution": "Оригинал упр. 12.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

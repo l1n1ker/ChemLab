@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance the following acid-base equations:\n(a) A solution of HClO4 is added to a solution of LiOH.\n(b) Aqueous H2SO4 reacts with NaOH.\n(c) Ba(OH)2 reacts with HF gas.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите и уравняйте следующие реакции кислотно-основного характера:\n(a) К раствору HClO4 добавляют раствор LiOH.\n(b) Растворный H2SO4 реагирует с NaOH.\n(c) Ba(OH)2 реагирует с газообразным HF.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex22",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Complete and balance the following acid-base equations:",
+    "prompt": "Завершите и уравняйте следующие реакции кислотно-основного характера:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.22"
     },
-    "attribution": "Оригинал упр. 4.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe initial concentrations or pressures of reactants and products are given for each of the following systems. Calculate the reaction quotient and determine the direction in which each system will proceed to reach equilibrium.\n(a) 2NH3(g)⇌N2(g)+3H2(g)Kc=17;2NH3(g)⇌N2(g)+3H2(g)Kc=17; [NH3] = 0.50 M, [N2] = 0.15 M, [H2] = 0.12 M\n(b) 2NH3(g)⇌N2(g)+3H2(g)KP=6.8×104;2NH3(g)⇌N2(g)+3H2(g)KP=6.8×104; NH3 = 2.00 atm, N2 = 10.00 atm, H2 = 10.00 atm\n(c) 2SO3(g)⇌2SO2(g)+O2(g)Kc=0.230;2SO3(g)⇌2SO2(g)+O2(g)Kc=0.230; [SO3] = 2.00 M, [SO2] = 2.00 M, [O2] = 2.00 M\n(d) 2SO3(g)⇌2SO2(g)+O2(g)KP=6.5atm;2SO3(g)⇌2SO2(g)+O2(g)KP=6.5atm; SO2 = 1.00 atm, O2 = 1.130 atm, SO3 = 0 atm\n(e) 2NO(g)+Cl2(g)⇌2NOCl(g)KP=2.5×103;2NO(g)+Cl2(g)⇌2NOCl(g)KP=2.5×103; NO = 1.00 atm, Cl2 = 1.00 atm, NOCl = 0 atm\n(f) N2(g)+O2(g)⇌2NO(g)Kc=0.050;N2(g)+O2(g)⇌2NO(g)Kc=0.050; [N2] = 0.100 M, [O2] = 0.200 M, [NO] = 1.00 M\n\nИсточник: OpenStax Chemistry 2e, упр. 13.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждой из следующих систем заданы начальные концентрации или давления реагентов и продуктов. Вычислите реакционный коэффициент (коэффициент реакции) и определите направление, в котором каждая система будет протекать для достижения равновесия.\n(a) 2NH3(g)⇌N2(g)+3H2(g), Kc=17; [NH3] = 0,50 моль/л, [N2] = 0,15 моль/л, [H2] = 0,12 моль/л\n(b) 2NH3(g)⇌N2(g)+3H2(g), KP=6,8×104; P(NH3) = 2,00 атм, P(N2) = 10,00 атм, P(H2) = 10,00 атм\n(c) 2SO3(g)⇌2SO2(g)+O2(g), Kc=0,230; [SO3] = 2,00 моль/л, [SO2] = 2,00 моль/л, [O2] = 2,00 моль/л\n(d) 2SO3(g)⇌2SO2(g)+O2(g), KP=6,5 атм; P(SO2) = 1,00 атм, P(O2) = 1,130 атм, P(SO3) = 0 атм\n(e) 2NO(g)+Cl2(g)⇌2NOCl(g), KP=2,5×103; P(NO) = 1,00 атм, P(Cl2) = 1,00 атм, P(NOCl) = 0 атм\n(f) N2(g)+O2(g)⇌2NO(g), Kc=0,050; [N2] = 0,100 моль/л, [O2] = 0,200 моль/л, [NO] = 1,00 моль/л\n\nИсточник: OpenStax Chemistry 2e, упр. 13.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex18",
     "topic": "Химическое равновесие",
-    "prompt": "The initial concentrations or pressures of reactants and products are given for each of the following systems. Calculate the reaction quotie",
+    "prompt": "Для каждой из следующих систем заданы начальные концентрации или давления реагентов и продуктов. Вычислите реакционный коэффициент (коэффици",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.18"
     },
-    "attribution": "Оригинал упр. 13.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

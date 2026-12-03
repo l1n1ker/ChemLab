@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance each of the following half-reactions (steps 2–5 in half-reaction method):\n(a) Cr2+(aq)⟶Cr3+(aq)Cr2+(aq)⟶Cr3+(aq)\n(b) Hg(l)+Br−(aq)⟶HgBr42−(aq)Hg(l)+Br−(aq)⟶HgBr42−(aq)\n(c) ZnS(s)⟶Zn(s)+S2−(aq)ZnS(s)⟶Zn(s)+S2−(aq)\n(d) H2(g)⟶H2O(l)H2(g)⟶H2O(l) (in basic solution)\n(e) H2(g)⟶H3O+(aq)H2(g)⟶H3O+(aq) (in acidic solution)\n(f) NO3−(aq)⟶HNO2(aq)NO3−(aq)⟶HNO2(aq) (in acidic solution)\n(g) MnO2(s)⟶MnO4−(aq)MnO2(s)⟶MnO4−(aq) (in basic solution)\n(h) Cl−(aq)⟶ClO3−(aq)Cl−(aq)⟶ClO3−(aq) (in acidic solution)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите и уравняйте каждое из следующих полуравнений (шаги 2–5 метода полуионных реакций):\n(a) Cr²⁺(р-р) ⟶ Cr³⁺(р-р)\n(b) Hg(ж) + Br⁻(р-р) ⟶ HgBr₄²⁻(р-р)\n(c) ZnS(тв) ⟶ Zn(тв) + S²⁻(р-р)\n(d) H₂(г) ⟶ H₂O(ж) (в щелочной среде)\n(e) H₂(г) ⟶ H₃O⁺(р-р) (в кислой среде)\n(f) NO₃⁻(р-р) ⟶ HNO₂(р-р) (в кислой среде)\n(g) MnO₂(тв) ⟶ MnO₄⁻(р-р) (в щелочной среде)\n(h) Cl⁻(р-р) ⟶ ClO₃⁻(р-р) (в кислой среде)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex38",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Complete and balance each of the following half-reactions (steps 2–5 in half-reaction method):",
+    "prompt": "Завершите и уравняйте каждое из следующих полуравнений (шаги 2–5 метода полуионных реакций):",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.38"
     },
-    "attribution": "Оригинал упр. 4.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

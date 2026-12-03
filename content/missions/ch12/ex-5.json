@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA study of the rate of the reaction represented as 2A⟶B2A⟶B gave the following data:\nTime (s)\n0.0\n5.0\n10.0\n15.0\n20.0\n25.0\n35.0\n[A] (M)\n1.00\n0.775\n0.625\n0.465\n0.360\n0.285\n0.230\n(a) Determine the average rate of disappearance of A between 0.0 s and 10.0 s, and between 10.0 s and 20.0 s.\n(b) Estimate the instantaneous rate of disappearance of A at 15.0 s from a graph of time versus [A]. What are the units of this rate?\n(c) Use the rates found in parts (a) and (b) to determine the average rate of formation of B between 0.00 s and 10.0 s, and the instantaneous rate of formation of B at 15.0 s.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИзучение скорости реакции, представленной уравнением 2A ⟶ B, дало следующие данные:\n\n| Время (с) | [A] (М) |\n| :--- | :--- |\n| 0.0 | 1.00 |\n| 5.0 | 0.775 |\n| 10.0 | 0.625 |\n| 15.0 | 0.465 |\n| 20.0 | 0.360 |\n| 25.0 | 0.285 |\n| 35.0 | 0.230 |\n\n(a) Определите среднюю скорость исчезновения A между 0,0 с и 10,0 с, а также между 10,0 с и 20,0 с.  \n(b) Оцените мгновенную скорость исчезновения A в момент времени 15,0 с по графику зависимости времени от [A]. Каковы единицы измерения этой скорости?  \n(c) Используя скорости, найденные в пунктах (a) и (b), определите среднюю скорость образования B между 0,00 с и 10,0 с, а также мгновенную скорость образования B в момент времени 15,0 с.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex5",
     "topic": "Кинетика",
-    "prompt": "A study of the rate of the reaction represented as 2A⟶B2A⟶B gave the following data:",
+    "prompt": "Изучение скорости реакции, представленной уравнением 2A ⟶ B, дало следующие данные:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.5"
     },
-    "attribution": "Оригинал упр. 12.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

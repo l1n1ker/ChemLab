@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the isotopes in Exercise 21.1, determine the numbers of protons, neutrons, and electrons in a neutral atom of the isotope.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждого из изотопов в упражнении 21.1 определите количество протонов, нейтронов и электронов в нейтральном атоме этого изотопа.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex4",
     "topic": "Ядерная химия",
-    "prompt": "For each of the isotopes in Exercise 21.1, determine the numbers of protons, neutrons, and electrons in a neutral atom of the isotope.",
+    "prompt": "Для каждого из изотопов в упражнении 21.1 определите количество протонов, нейтронов и электронов в нейтральном атоме этого изотопа.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.4"
     },
-    "attribution": "Оригинал упр. 21.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

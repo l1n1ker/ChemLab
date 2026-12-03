@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the standard molar enthalpy of formation of NO(g) from the following data:\nN2(g)+2O2(g)⟶2NO2(g)ΔH°=66.4kJ2NO(g)+O2(g)⟶2NO2(g)ΔH°=−114.1kJN2(g)+2O2(g)⟶2NO2(g)ΔH°=66.4kJ2NO(g)+O2(g)⟶2NO2(g)ΔH°=−114.1kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите стандартную молярную энтальпию образования NO(г) по следующим данным:\nN₂(г) + 2O₂(г) ⟶ 2NO₂(г) ΔH° = 66,4 кДж\n2NO(г) + O₂(г) ⟶ 2NO₂(г) ΔH° = −114,1 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 5.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex67",
     "topic": "Термохимия",
-    "prompt": "Calculate the standard molar enthalpy of formation of NO(g) from the following data:",
+    "prompt": "Вычислите стандартную молярную энтальпию образования NO(г) по следующим данным:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.67"
     },
-    "attribution": "Оригинал упр. 5.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

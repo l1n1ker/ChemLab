@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH°ΔH°\nfor the process Zn(s)+S(s)+2O2(g)⟶ZnSO4(s)Zn(s)+S(s)+2O2(g)⟶ZnSO4(s)\nfrom the following information:\nZn(s)+S(s)⟶ZnS(s)ΔH°=−206.0kJZnS(s)+2O2(g)⟶ZnSO4(s)ΔH°=−776.8kJZn(s)+S(s)⟶ZnS(s)ΔH°=−206.0kJZnS(s)+2O2(g)⟶ZnSO4(s)ΔH°=−776.8kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите ΔH° для процесса Zn(s) + S(s) + 2O₂(g) ⟶ ZnSO₄(s), используя следующую информацию:\nZn(s) + S(s) ⟶ ZnS(s) ΔH° = −206,0 кДж\nZnS(s) + 2O₂(g) ⟶ ZnSO₄(s) ΔH° = −776,8 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 5.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex64",
     "topic": "Термохимия",
-    "prompt": "Calculate ΔH°ΔH°",
+    "prompt": "Вычислите ΔH° для процесса Zn(s) + S(s) + 2O₂(g) ⟶ ZnSO₄(s), используя следующую информацию:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.64"
     },
-    "attribution": "Оригинал упр. 5.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich compound in each of the following pairs has the larger lattice energy? Note: Ba2+ and\nK+ have similar radii; S2– and Cl– have similar radii. Explain your choices.\n(a) K2O or Na2O\n(b) K2S or BaS\n(c) KCl or BaS\n(d) BaS or BaCl2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из соединений в каждой из следующих пар обладает большей энергией решётки? Примечание: ионы Ba²⁺ и K⁺ имеют радиусы, близкие друг к другу; ионы S²⁻ и Cl⁻ имеют радиусы, близкие друг к другу. Объясните свой выбор.\n(a) K₂O или Na₂O\n(b) K₂S или BaS\n(c) KCl или BaS\n(d) BaS или BaCl₂\n\nИсточник: OpenStax Chemistry 2e, упр. 7.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex81",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Which compound in each of the following pairs has the larger lattice energy? Note: Ba2+ and",
+    "prompt": "Какой из соединений в каждой из следующих пар обладает большей энергией решётки? Примечание: ионы Ba²⁺ и K⁺ имеют радиусы, близкие друг к др",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.81"
     },
-    "attribution": "Оригинал упр. 7.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

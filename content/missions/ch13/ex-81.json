@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the minimum mass of CaCO3 required to establish equilibrium at a certain temperature in a 6.50-L container if the equilibrium constant (Kc) is 0.50 for the decomposition reaction of CaCO3 at that temperature?\nCaCO\n3\n(\ns\n)\n⇌\nCaO\n(\ns\n)\n+\nCO\n2\n(\ng\n)\nCaCO\n3\n(\ns\n)\n⇌\nCaO\n(\ns\n)\n+\nCO\n2\n(\ng\n)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова минимальная масса CaCO₃, необходимая для установления равновесия при определённой температуре в сосуде объёмом 6,50 л, если константа равновесия (Kc) для реакции разложения CaCO₃ при этой температуре составляет 0,50?\nCaCO₃(тв.) ⇌ CaO(тв.) + CO₂(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex81",
     "topic": "Химическое равновесие",
-    "prompt": "What is the minimum mass of CaCO3 required to establish equilibrium at a certain temperature in a 6.50-L container if the equilibrium consta",
+    "prompt": "Какова минимальная масса CaCO₃, необходимая для установления равновесия при определённой температуре в сосуде объёмом 6,50 л, если константа",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.81"
     },
-    "attribution": "Оригинал упр. 13.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

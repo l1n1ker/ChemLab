@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn an accident, a solution containing 2.5 kg of nitric acid was spilled. Two kilograms of Na2CO3 was quickly spread on the area and CO2 was released by the reaction. Was sufficient Na2CO3 used to neutralize all of the acid?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри аварии на площадь разлива кислоты, содержащей 2,5 кг азотной кислоты, быстро насыпали 2 кг карбоната натрия (Na₂CO₃), в результате реакции выделился CO₂. Достаточно ли использованного Na₂CO₃ для нейтрализации всей кислоты?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex54",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "In an accident, a solution containing 2.5 kg of nitric acid was spilled. Two kilograms of Na2CO3 was quickly spread on the area and CO2 was ",
+    "prompt": "При аварии на площадь разлива кислоты, содержащей 2,5 кг азотной кислоты, быстро насыпали 2 кг карбоната натрия (Na₂CO₃), в результате реакц",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.54"
     },
-    "attribution": "Оригинал упр. 4.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

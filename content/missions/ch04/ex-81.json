@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn a common medical laboratory determination of the concentration of free chloride ion in blood serum, a serum sample is titrated with a Hg(NO3)2 solution.\n2Cl−(aq)+Hg(NO3)2(aq)⟶2NO3−(aq)+HgCl2(s)2Cl−(aq)+Hg(NO3)2(aq)⟶2NO3−(aq)+HgCl2(s)\nWhat is the Cl− concentration in a 0.25-mL sample of normal serum that requires 1.46 mL of 8.25 ×× 10−4 M Hg(NO3)2(aq) to reach the end point?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ обычной медицинской лабораторной методике определения концентрации ионов свободного хлорида в сыворотке крови образец сыворотки титруют раствором Hg(NO3)2.\n2Cl−(aq)+Hg(NO3)2(aq)⟶2NO3−(aq)+HgCl2(s)\nКакова концентрация Cl− в 0,25-мЛ образце нормальной сыворотки, для достижения точки эквивалентности которого требуется 1,46 мЛ раствора Hg(NO3)2(aq) концентрации 8,25 ×× 10−4 М?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex81",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "In a common medical laboratory determination of the concentration of free chloride ion in blood serum, a serum sample is titrated with a Hg(",
+    "prompt": "В обычной медицинской лабораторной методике определения концентрации ионов свободного хлорида в сыворотке крови образец сыворотки титруют ра",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.81"
     },
-    "attribution": "Оригинал упр. 4.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

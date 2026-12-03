@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat reagent might be used to separate the ions in each of the following mixtures, which are 0.1 M with respect to each ion? In some cases it may be necessary to control the pH. (Hint: Consider the Ksp values given in Appendix J.)\n(a) Hg22+Hg22+ and Cu2+\n(b) SO42−SO42− and Cl–\n(c) Hg2+ and Co2+\n(d) Zn2+ and Sr2+\n(e) Ba2+ and Mg2+\n(f) CO32−CO32− and OH–\n\nИсточник: OpenStax Chemistry 2e, упр. 15.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой реагент можно использовать для разделения ионов в каждой из следующих смесей, концентрация каждого из которых составляет 0,1 моль/л? В некоторых случаях может потребоваться контроль pH. (Подсказка: рассмотрите значения Ksp, приведенные в Приложении J.)\n(a) Hg2²⁺ и Cu²⁺\n(b) SO4²⁻ и Cl⁻\n(c) Hg²⁺ и Co²⁺\n(d) Zn²⁺ и Sr²⁺\n(e) Ba²⁺ и Mg²⁺\n(f) CO3²⁻ и OH⁻\n\nИсточник: OpenStax Chemistry 2e, упр. 15.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex45",
     "topic": "Другие виды равновесий",
-    "prompt": "What reagent might be used to separate the ions in each of the following mixtures, which are 0.1 M with respect to each ion? In some cases i",
+    "prompt": "Какой реагент можно использовать для разделения ионов в каждой из следующих смесей, концентрация каждого из которых составляет 0,1 моль/л? В",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.45"
     },
-    "attribution": "Оригинал упр. 15.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

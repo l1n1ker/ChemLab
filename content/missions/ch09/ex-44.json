@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAs 1 g of the radioactive element radium decays over 1 year, it produces 1.16 ×× 1018 alpha particles (helium nuclei). Each alpha particle becomes an atom of helium gas. What is the pressure in pascal of the helium gas produced if it occupies a volume of 125 mL at a temperature of 25 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри распаде 1 г радиоактивного элемента радия за 1 год образуется 1,16 × 10¹⁸ альфа-частиц (ядер гелия). Каждая альфа-частица превращается в атом газообразного гелия. Каково давление в паскалях образовавшегося газообразного гелия, если он занимает объём 125 мл при температуре 25 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex44",
     "topic": "Газы",
-    "prompt": "As 1 g of the radioactive element radium decays over 1 year, it produces 1.16 ×× 1018 alpha particles (helium nuclei). Each alpha particle b",
+    "prompt": "При распаде 1 г радиоактивного элемента радия за 1 год образуется 1,16 × 10¹⁸ альфа-частиц (ядер гелия). Каждая альфа-частица превращается в",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.44"
     },
-    "attribution": "Оригинал упр. 9.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

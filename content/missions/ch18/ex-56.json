@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarbon forms the CO32−CO32− ion, yet silicon does not form an analogous SiO32−SiO32− ion. Why?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУглерод образует ион CO₃²⁻, однако кремний не образует аналогичный ион SiO₃²⁻. Почему?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex56",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Carbon forms the CO32−CO32− ion, yet silicon does not form an analogous SiO32−SiO32− ion. Why?",
+    "prompt": "Углерод образует ион CO₃²⁻, однако кремний не образует аналогичный ион SiO₃²⁻. Почему?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.56"
     },
-    "attribution": "Оригинал упр. 18.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

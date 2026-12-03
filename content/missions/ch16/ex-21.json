@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔS°ΔS° for the following changes.\n(a) SnCl4(l)⟶SnCl4(g)SnCl4(l)⟶SnCl4(g)\n(b) CS2(g)⟶CS2(l)CS2(g)⟶CS2(l)\n(c) Cu(s)⟶Cu(g)Cu(s)⟶Cu(g)\n(d) H2O(l)⟶H2O(g)H2O(l)⟶H2O(g)\n(e) 2H2(g)+O2(g)⟶2H2O(l)2H2(g)+O2(g)⟶2H2O(l)\n(f) 2HCl(g)+Pb(s)⟶PbCl2(s)+H2(g)2HCl(g)+Pb(s)⟶PbCl2(s)+H2(g)\n(g) Zn(s)+CuSO4(s)⟶Cu(s)+ZnSO4(s)Zn(s)+CuSO4(s)⟶Cu(s)+ZnSO4(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите стандартное изменение энтропии ΔS° для следующих процессов:\n(a) SnCl4(ж) ⟶ SnCl4(г)\n(b) CS2(г) ⟶ CS2(ж)\n(c) Cu(тв) ⟶ Cu(г)\n(d) H2O(ж) ⟶ H2O(г)\n(e) 2H2(г) + O2(г) ⟶ 2H2O(ж)\n(f) 2HCl(г) + Pb(тв) ⟶ PbCl2(тв) + H2(г)\n(g) Zn(тв) + CuSO4(тв) ⟶ Cu(тв) + ZnSO4(тв)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex21",
     "topic": "Термодинамика",
-    "prompt": "Calculate ΔS°ΔS° for the following changes.",
+    "prompt": "Вычислите стандартное изменение энтропии ΔS° для следующих процессов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.21"
     },
-    "attribution": "Оригинал упр. 16.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

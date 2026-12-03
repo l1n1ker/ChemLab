@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following concentrations would be practically equal in a calculation of the equilibrium concentrations in a 0.134-M solution of H2CO3, a diprotic acid: [H3O+],[H3O+], [OH−], [H2CO3], [HCO3−],[HCO3−], [CO32−]?[CO32−]? No calculations are needed to answer this question.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из следующих концентраций будут практически равны при расчете равновесных концентраций в 0,134-м растворе H2CO3, двухосновной кислоты: [H3O+], [OH−], [H2CO3], [HCO3−], [CO32−]? Не требуется выполнять вычисления для ответа на этот вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex72",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Which of the following concentrations would be practically equal in a calculation of the equilibrium concentrations in a 0.134-M solution of",
+    "prompt": "Какие из следующих концентраций будут практически равны при расчете равновесных концентраций в 0,134-м растворе H2CO3, двухосновной кислоты:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.72"
     },
-    "attribution": "Оригинал упр. 14.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

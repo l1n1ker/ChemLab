@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nShow by suitable net ionic equations that each of the following species can act as a Brønsted-Lowry acid:\n(a) HNO3\n(b) PH4+PH4+\n(c) H2S\n(d) CH3CH2COOH\n(e) H2PO4−H2PO4−\n(f) HS−\n\nИсточник: OpenStax Chemistry 2e, упр. 14.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПокажите с помощью подходящих ионных уравнений, что каждое из следующих веществ может действовать как кислота Брёнстеда-Лоури:\n(a) HNO3\n(b) PH4+\n(c) H2S\n(d) CH3CH2COOH\n(e) H2PO4−\n(f) HS−\n\nИсточник: OpenStax Chemistry 2e, упр. 14.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex4",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Show by suitable net ionic equations that each of the following species can act as a Brønsted-Lowry acid:",
+    "prompt": "Покажите с помощью подходящих ионных уравнений, что каждое из следующих веществ может действовать как кислота Брёнстеда-Лоури:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.4"
     },
-    "attribution": "Оригинал упр. 14.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

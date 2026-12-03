@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why the neutralization reaction of a weak acid and a strong base gives a weakly basic solution.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему реакция нейтрализации слабой кислоты и сильного основания даёт слабо щелочной раствор.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex27",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Explain why the neutralization reaction of a weak acid and a strong base gives a weakly basic solution.",
+    "prompt": "Объясните, почему реакция нейтрализации слабой кислоты и сильного основания даёт слабо щелочной раствор.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.27"
     },
-    "attribution": "Оригинал упр. 14.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

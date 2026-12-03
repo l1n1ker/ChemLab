@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the number of grams of HI that are at equilibrium with 1.25 mol of H2 and 63.5 g of iodine at 448 °C.\nH\n2\n+\nI\n2\n⇌\n2\nHI\nK\nc\n=\n50.2\nat\n448\n°C\nH\n2\n+\nI\n2\n⇌\n2\nHI\nK\nc\n=\n50.2\nat\n448\n°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите количество граммов HI, находящегося в равновесии с 1,25 моль H₂ и 63,5 г йода при 448 °C.\nH₂ + I₂ ⇌ 2HI\nKc = 50,2 при 448 °C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex79",
     "topic": "Химическое равновесие",
-    "prompt": "Calculate the number of grams of HI that are at equilibrium with 1.25 mol of H2 and 63.5 g of iodine at 448 °C.",
+    "prompt": "Вычислите количество граммов HI, находящегося в равновесии с 1,25 моль H₂ и 63,5 г йода при 448 °C.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.79"
     },
-    "attribution": "Оригинал упр. 13.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance the equations for the following acid-base neutralization reactions. If water is used as a solvent, write the reactants and products as aqueous ions. In some cases, there may be more than one correct answer, depending on the amounts of reactants used.\n(a) Mg(OH)2(s)+HClO4(aq)⟶Mg(OH)2(s)+HClO4(aq)⟶\n(b) SO3(g)+H2O(l)⟶(assume an excess of water and that the product dissolves)SO3(g)+H2O(l)⟶(assume an excess of water and that the product dissolves)\n(c) SrO(s)+H2SO4(l)⟶SrO(s)+H2SO4(l)⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 4.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите и уравняйте уравнения для следующих реакций нейтрализации кислотно-основного типа. Если в качестве растворителя используется вода, запишите реагенты и продукты в виде ионов в водном растворе. В некоторых случаях может существовать более одного правильного ответа в зависимости от количества использованных реагентов.\n(a) Mg(OH)2(тв.) + HClO4(водн.) ⟶\n(b) SO3(г) + H2O(ж) ⟶ (предполагается избыток воды и растворение продукта)\n(c) SrO(тв.) + H2SO4(ж) ⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 4.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex25",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Complete and balance the equations for the following acid-base neutralization reactions. If water is used as a solvent, write the reactants ",
+    "prompt": "Завершите и уравняйте уравнения для следующих реакций нейтрализации кислотно-основного типа. Если в качестве растворителя используется вода,",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.25"
     },
-    "attribution": "Оригинал упр. 4.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

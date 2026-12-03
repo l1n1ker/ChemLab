@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nName each of the following compounds:\n(a) TeO2\n(b) Sb2S3\n(c) GeF4\n(d) SiH4\n(e) GeH4\n\nИсточник: OpenStax Chemistry 2e, упр. 18.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНазовите каждое из следующих соединений:\n(a) TeO2 — диоксид теллура\n(b) Sb2S3 — сульфид сурьмы(III)\n(c) GeF4 — тетрафторид германия\n(d) SiH4 — силан\n(e) GeH4 — герман\n\nИсточник: OpenStax Chemistry 2e, упр. 18.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex37",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Name each of the following compounds:",
+    "prompt": "Назовите каждое из следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.37"
     },
-    "attribution": "Оригинал упр. 18.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

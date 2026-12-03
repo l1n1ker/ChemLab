@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of a compound of xenon and fluorine was confined in a bulb with a pressure of 18 torr. Hydrogen was added to the bulb until the pressure was 72 torr. Passage of an electric spark through the mixture produced Xe and HF. After the HF was removed by reaction with solid KOH, the final pressure of xenon and unreacted hydrogen in the bulb was 36 torr. What is the empirical formula of the xenon fluoride in the original sample? (Note: Xenon fluorides contain only one xenon atom per molecule.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба соединения ксенона и фтора была помещена в колбу с давлением 18 торр. В колбу добавляли водород до тех пор, пока давление не достигло 72 торр. Пропускание электрической искры через смесь приводило к образованию Xe и HF. После удаления HF реакцией с твердым KOH конечное давление ксенона и непрореагировавшего водорода в колбе составило 36 торр. Какова эмпирическая формула фторида ксенона в исходной пробе? (Примечание: фториды ксенона содержат только один атом ксенона на молекулу.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex79",
     "topic": "Газы",
-    "prompt": "A sample of a compound of xenon and fluorine was confined in a bulb with a pressure of 18 torr. Hydrogen was added to the bulb until the pre",
+    "prompt": "Проба соединения ксенона и фтора была помещена в колбу с давлением 18 торр. В колбу добавляли водород до тех пор, пока давление не достигло ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.79"
     },
-    "attribution": "Оригинал упр. 9.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

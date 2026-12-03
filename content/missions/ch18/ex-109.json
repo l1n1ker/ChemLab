@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the oxidation state of the halogen in each of the following?\n(a) H5IO6\n(b) IO4−IO4−\n(c) ClO2\n(d) ICl3\n(e) F2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.109, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова степень окисления галогена в каждом из следующих соединений?\n(a) H5IO6\n(b) IO4−\n(c) ClO2\n(d) ICl3\n(e) F2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.109, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex109",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "What is the oxidation state of the halogen in each of the following?",
+    "prompt": "Какова степень окисления галогена в каждом из следующих соединений?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.109"
     },
-    "attribution": "Оригинал упр. 18.109 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.109 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

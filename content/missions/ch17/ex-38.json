@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the following metals: Ag, Au, Mg, Ni, and Zn. Which of these metals could be used as a sacrificial anode in the cathodic protection of an underground steel storage tank? Steel is an alloy composed mostly of iron, so use −0.447 V as the standard reduction potential for steel.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим следующие металлы: Ag, Au, Mg, Ni и Zn. Какой из этих металлов может быть использован в качестве жертвенного анода при катодной защите подземной стальной резервуарной емкости? Сталь — это сплав, состоящий преимущественно из железа, поэтому используйте −0,447 В как стандартный потенциал восстановления для стали.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex38",
     "topic": "Электрохимия",
-    "prompt": "Consider the following metals: Ag, Au, Mg, Ni, and Zn. Which of these metals could be used as a sacrificial anode in the cathodic protection",
+    "prompt": "Рассмотрим следующие металлы: Ag, Au, Mg, Ni и Zn. Какой из этих металлов может быть использован в качестве жертвенного анода при катодной з",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.38"
     },
-    "attribution": "Оригинал упр. 17.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

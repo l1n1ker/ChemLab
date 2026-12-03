@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAs minerals were formed from the molten magma, different ions occupied the same cites in the crystals. Lithium often occurs along with magnesium in minerals despite the difference in the charge on their ions. Suggest an explanation.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри образовании минералов из расплавленной магмы различные ионы занимали одни и те же позиции в кристаллической решётке. Литий часто встречается вместе с магнием в минералах, несмотря на различие в зарядах их ионов. Предложите объяснение этого явления.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex95",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "As minerals were formed from the molten magma, different ions occupied the same cites in the crystals. Lithium often occurs along with magne",
+    "prompt": "При образовании минералов из расплавленной магмы различные ионы занимали одни и те же позиции в кристаллической решётке. Литий часто встреча",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.95"
     },
-    "attribution": "Оригинал упр. 10.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

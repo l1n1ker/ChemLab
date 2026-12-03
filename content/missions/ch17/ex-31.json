@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the data in Appendix L to calculate equilibrium constants for the following reactions. Assume 298.15 K if no temperature is given.\n(a) AgCl(s)⇌Ag+(aq)+Cl−(aq)AgCl(s)⇌Ag+(aq)+Cl−(aq)\n(b) CdS(s)⇌Cd2+(aq)+S2−(aq)at 377 KCdS(s)⇌Cd2+(aq)+S2−(aq)at 377 K\n(c) Hg2+(aq)+4Br−(aq)⇌[HgBr4]2−(aq)Hg2+(aq)+4Br−(aq)⇌[HgBr4]2−(aq)\n(d) H2O(l)⇌H+(aq)+OH−(aq)at 25°CH2O(l)⇌H+(aq)+OH−(aq)at 25°C\n\nИсточник: OpenStax Chemistry 2e, упр. 17.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте данные из Приложения L для расчета констант равновесия для следующих реакций. Если температура не указана, принимайте её равной 298,15 К.\n(a) AgCl(тв.) ⇌ Ag+(р-р) + Cl−(р-р)\n(b) CdS(тв.) ⇌ Cd2+(р-р) + S2−(р-р) при 377 К\n(c) Hg2+(р-р) + 4Br−(р-р) ⇌ [HgBr4]2−(р-р)\n(d) H2O(ж) ⇌ H+(р-р) + OH−(р-р) при 25 °C\n\nИсточник: OpenStax Chemistry 2e, упр. 17.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex31",
     "topic": "Электрохимия",
-    "prompt": "Use the data in Appendix L to calculate equilibrium constants for the following reactions. Assume 298.15 K if no temperature is given.",
+    "prompt": "Используйте данные из Приложения L для расчета констант равновесия для следующих реакций. Если температура не указана, принимайте её равной ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.31"
     },
-    "attribution": "Оригинал упр. 17.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

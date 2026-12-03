@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSketch the boundary surface of a dx2−y2dx2−y2 and a py orbital. Be sure to show and label the axes.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте граничную поверхность орбитали d_{x^2-y^2} и p_y-орбитали. Обязательно покажите и обозначьте оси координат.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex39",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Sketch the boundary surface of a dx2−y2dx2−y2 and a py orbital. Be sure to show and label the axes.",
+    "prompt": "Нарисуйте граничную поверхность орбитали d_{x^2-y^2} и p_y-орбитали. Обязательно покажите и обозначьте оси координат.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.39"
     },
-    "attribution": "Оригинал упр. 6.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

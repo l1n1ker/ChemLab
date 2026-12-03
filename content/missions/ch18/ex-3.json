@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the formulas for the nine compounds that may form when each species in column 1 of the table reacts with each species in column 2.\n1\n2\nNa\nI\nSr\nSe\nAl\nO\n\nИсточник: OpenStax Chemistry 2e, упр. 18.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите формулы девяти соединений, которые могут образоваться при реакции каждого вещества из столбца 1 таблицы с каждым веществом из столбца 2.\n1\n2\nNa\nI\nSr\nSe\nAl\nO\n\nИсточник: OpenStax Chemistry 2e, упр. 18.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex3",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Predict the formulas for the nine compounds that may form when each species in column 1 of the table reacts with each species in column 2.",
+    "prompt": "Предскажите формулы девяти соединений, которые могут образоваться при реакции каждого вещества из столбца 1 таблицы с каждым веществом из ст",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.3"
     },
-    "attribution": "Оригинал упр. 18.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

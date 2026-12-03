@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor a precipitation reaction to be useful in a gravimetric analysis, the product of the reaction must be insoluble. Is Kc > 1, < 1, or ≈ 1 for a useful precipitation reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля того чтобы реакция осаждения была полезна в гравиметрическом анализе, продукт реакции должен быть нерастворимым. Каково значение константы равновесия Kc для полезной реакции осаждения: Kc > 1, < 1 или ≈ 1?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex14",
     "topic": "Химическое равновесие",
-    "prompt": "For a precipitation reaction to be useful in a gravimetric analysis, the product of the reaction must be insoluble. Is Kc > 1, < 1, or ≈ 1 f",
+    "prompt": "Для того чтобы реакция осаждения была полезна в гравиметрическом анализе, продукт реакции должен быть нерастворимым. Каково значение констан",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.14"
     },
-    "attribution": "Оригинал упр. 13.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

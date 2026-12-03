@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the coordination number of an aluminum atom in the face-centered cubic structure of aluminum?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова координационное число атома алюминия в гранецентрированной кубической решетке алюминия?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex78",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "What is the coordination number of an aluminum atom in the face-centered cubic structure of aluminum?",
+    "prompt": "Какова координационное число атома алюминия в гранецентрированной кубической решетке алюминия?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.78"
     },
-    "attribution": "Оригинал упр. 10.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

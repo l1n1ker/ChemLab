@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHydrogen reacts with nitrogen monoxide to form dinitrogen monoxide (laughing gas) according to the equation: H2(g)+2NO(g)⟶N2O(g)+H2O(g)H2(g)+2NO(g)⟶N2O(g)+H2O(g)\nDetermine the rate law, the rate constant, and the orders with respect to each reactant from the following data:\n[NO] (M)\n0.30\n0.60\n0.60\n[H2] (M)\n0.35\n0.35\n0.70\nRate (mol L−1 s−1)\n2.835 ×× 10−3\n1.134 ×× 10−2\n2.268 ×× 10−2\n\nИсточник: OpenStax Chemistry 2e, упр. 12.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВодород реагирует с оксидом азота (II), образуя оксид диазота (веселящий газ) согласно уравнению: H₂(г) + 2NO(г) ⟶ N₂O(г) + H₂O(г).\nОпределите закон скорости, константу скорости и порядки реакции по каждому реагенту на основе следующих данных:\n\n[NO] (М) | [H₂] (М) | Скорость (моль·л⁻¹·с⁻¹)\n---|---|---\n0.30 | 0.35 | 2.835 × 10⁻³\n0.60 | 0.35 | 1.134 × 10⁻²\n0.60 | 0.70 | 2.268 × 10⁻²\n\nИсточник: OpenStax Chemistry 2e, упр. 12.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex26",
     "topic": "Кинетика",
-    "prompt": "Hydrogen reacts with nitrogen monoxide to form dinitrogen monoxide (laughing gas) according to the equation: H2(g)+2NO(g)⟶N2O(g)+H2O(g)H2(g)",
+    "prompt": "Водород реагирует с оксидом азота (II), образуя оксид диазота (веселящий газ) согласно уравнению: H₂(г) + 2NO(г) ⟶ N₂O(г) + H₂O(г).",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.26"
     },
-    "attribution": "Оригинал упр. 12.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

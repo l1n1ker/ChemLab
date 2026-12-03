@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf a reaction is reversible, when can it be said to have reached equilibrium?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЕсли реакция обратима, то считается, что она достигла равновесия, когда скорости прямой и обратной реакций становятся равными, а концентрации всех веществ в системе остаются постоянными.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex3",
     "topic": "Химическое равновесие",
-    "prompt": "If a reaction is reversible, when can it be said to have reached equilibrium?",
+    "prompt": "Если реакция обратима, то считается, что она достигла равновесия, когда скорости прямой и обратной реакций становятся равными, а концентраци",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.3"
     },
-    "attribution": "Оригинал упр. 13.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

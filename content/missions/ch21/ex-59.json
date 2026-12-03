@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBased on what is known about Radon-222’s primary decay method, why is inhalation so dangerous?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОсновываясь на известных данных о первичном способе распада радона-222, почему вдыхание его воздуха является столь опасным?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex59",
     "topic": "Ядерная химия",
-    "prompt": "Based on what is known about Radon-222’s primary decay method, why is inhalation so dangerous?",
+    "prompt": "Основываясь на известных данных о первичном способе распада радона-222, почему вдыхание его воздуха является столь опасным?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.59"
     },
-    "attribution": "Оригинал упр. 21.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

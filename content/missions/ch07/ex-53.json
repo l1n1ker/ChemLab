@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the formal charge of chlorine in the molecules Cl2, BeCl2, and ClF5.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите формальный заряд хлора в молекулах Cl₂, BeCl₂ и ClF₅.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex53",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Calculate the formal charge of chlorine in the molecules Cl2, BeCl2, and ClF5.",
+    "prompt": "Вычислите формальный заряд хлора в молекулах Cl₂, BeCl₂ и ClF₅.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.53"
     },
-    "attribution": "Оригинал упр. 7.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

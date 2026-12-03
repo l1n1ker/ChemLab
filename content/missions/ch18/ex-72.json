@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow much POCl3 can form from 25.0 g of PCl5 and the appropriate amount of H2O?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько POCl₃ может образоваться из 25,0 г PCl₅ и соответствующего количества H₂O?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex72",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "How much POCl3 can form from 25.0 g of PCl5 and the appropriate amount of H2O?",
+    "prompt": "Сколько POCl₃ может образоваться из 25,0 г PCl₅ и соответствующего количества H₂O?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.72"
     },
-    "attribution": "Оригинал упр. 18.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

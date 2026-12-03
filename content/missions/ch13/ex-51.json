@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA reaction is represented by this equation: 2W(aq)⇌X(aq)+2Y(aq)Kc=5×10−42W(aq)⇌X(aq)+2Y(aq)Kc=5×10−4\n(a) Write the mathematical expression for the equilibrium constant.\n(b) Using concentrations of ≤1 M, identify two sets of concentrations that describe a mixture of W, X, and Y at equilibrium.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция представлена следующим уравнением: 2W(р-р) ⇌ X(р-р) + 2Y(р-р), Kc = 5 × 10⁻⁴.\n(a) Запишите математическое выражение для константы равновесия.\n(b) Используя концентрации ≤ 1 М, определите два набора концентраций, описывающих смесь W, X и Y в состоянии равновесия.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex51",
     "topic": "Химическое равновесие",
-    "prompt": "A reaction is represented by this equation: 2W(aq)⇌X(aq)+2Y(aq)Kc=5×10−42W(aq)⇌X(aq)+2Y(aq)Kc=5×10−4",
+    "prompt": "Реакция представлена следующим уравнением: 2W(р-р) ⇌ X(р-р) + 2Y(р-р), Kc = 5 × 10⁻⁴.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.51"
     },
-    "attribution": "Оригинал упр. 13.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

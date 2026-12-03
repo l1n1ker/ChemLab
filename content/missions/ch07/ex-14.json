@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain the difference between a nonpolar covalent bond, a polar covalent bond, and an ionic bond.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните разницу между неполярной ковалентной связью, полярной ковалентной связью и ионной связью.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex14",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Explain the difference between a nonpolar covalent bond, a polar covalent bond, and an ionic bond.",
+    "prompt": "Объясните разницу между неполярной ковалентной связью, полярной ковалентной связью и ионной связью.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.14"
     },
-    "attribution": "Оригинал упр. 7.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

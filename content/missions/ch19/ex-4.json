@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy are the lanthanoid elements not found in nature in their elemental forms?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему лантаноиды не встречаются в природе в виде простых веществ?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex4",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Why are the lanthanoid elements not found in nature in their elemental forms?",
+    "prompt": "Почему лантаноиды не встречаются в природе в виде простых веществ?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.4"
     },
-    "attribution": "Оригинал упр. 19.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

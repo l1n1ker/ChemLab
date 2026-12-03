@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow will an increase in temperature affect each of the following equilibria? How will a decrease in the volume of the reaction vessel affect each?\n(a) 2NH3(g)⇌N2(g)+3H2(g)ΔH=92kJ2NH3(g)⇌N2(g)+3H2(g)ΔH=92kJ\n(b) N2(g)+O2(g)⇌2NO(g)ΔH=181kJN2(g)+O2(g)⇌2NO(g)ΔH=181kJ\n(c) 2O3(g)⇌3O2(g)ΔH=−285kJ2O3(g)⇌3O2(g)ΔH=−285kJ\n(d) CaO(s)+CO2(g)⇌CaCO3(s)ΔH=−176kJCaO(s)+CO2(g)⇌CaCO3(s)ΔH=−176kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 13.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак повышение температуры повлияет на каждое из следующих равновесий? Как уменьшение объёма реакционного сосуда повлияет на каждое?\n(a) 2NH₃(г) ⇌ N₂(г) + 3H₂(г) ΔH = 92 кДж\n(b) N₂(г) + O₂(г) ⇌ 2NO(г) ΔH = 181 кДж\n(c) 2O₃(г) ⇌ 3O₂(г) ΔH = −285 кДж\n(d) CaO(тв.) + CO₂(г) ⇌ CaCO₃(тв.) ΔH = −176 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 13.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex38",
     "topic": "Химическое равновесие",
-    "prompt": "How will an increase in temperature affect each of the following equilibria? How will a decrease in the volume of the reaction vessel affect",
+    "prompt": "Как повышение температуры повлияет на каждое из следующих равновесий? Как уменьшение объёма реакционного сосуда повлияет на каждое?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.38"
     },
-    "attribution": "Оригинал упр. 13.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

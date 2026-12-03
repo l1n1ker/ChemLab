@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssume that the change in pressure of H2S is small enough to be neglected in the following problem.\n(a) Calculate the equilibrium pressures of all species in an equilibrium mixture that results from the decomposition of H2S with an initial pressure of 0.824 atm.\n2\nH\n2\nS\n(\ng\n)\n⇌\n2\nH\n2\n(\ng\n)\n+\nS\n2\n(\ng\n)\nK\nP\n=\n2.2\n×\n10\n−6\n2\nH\n2\nS\n(\ng\n)\n⇌\n2\nH\n2\n(\ng\n)\n+\nS\n2\n(\ng\n)\nK\nP\n=\n2.2\n×\n10\n−6\n(b) Confirm that the change is small enough to be neglected.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредположим, что изменение давления H₂S достаточно мало и его можно пренебречь в следующей задаче.\n(a) Вычислите равновесные давления всех веществ в смеси, находящейся в равновесии, которая образуется при разложении H₂S с начальным давлением 0,824 атм.\n2H₂S(г) ⇌ 2H₂(г) + S₂(г)\nKₚ = 2,2 × 10⁻⁶\n(b) Подтвердите, что изменение действительно достаточно мало для пренебрежения им.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex76",
     "topic": "Химическое равновесие",
-    "prompt": "Assume that the change in pressure of H2S is small enough to be neglected in the following problem.",
+    "prompt": "Предположим, что изменение давления H₂S достаточно мало и его можно пренебречь в следующей задаче.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.76"
     },
-    "attribution": "Оригинал упр. 13.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the Lewis structures of the reactants and product of each of the following equations, and identify the Lewis acid and the Lewis base in each:\n(a) CS2+SH−⟶HCS3−CS2+SH−⟶HCS3−\n(b) BF3+F−⟶BF4−BF3+F−⟶BF4−\n(c) I−+SnI2⟶SnI3−I−+SnI2⟶SnI3−\n(d) Al(OH)3+OH−⟶Al(OH)4−Al(OH)3+OH−⟶Al(OH)4−\n(e) F−+SO3⟶SFO3−F−+SO3⟶SFO3−\n\nИсточник: OpenStax Chemistry 2e, упр. 15.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы реагентов и продуктов для каждого из следующих уравнений и определите, какой из них является кислотой Льюиса, а какой — основанием Льюиса:\n(a) CS2 + SH− ⟶ HCS3−\n(b) BF3 + F− ⟶ BF4−\n(c) I− + SnI2 ⟶ SnI3−\n(d) Al(OH)3 + OH− ⟶ Al(OH)4−\n(e) F− + SO3 ⟶ SFO3−\n\nИсточник: OpenStax Chemistry 2e, упр. 15.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex77",
     "topic": "Другие виды равновесий",
-    "prompt": "Write the Lewis structures of the reactants and product of each of the following equations, and identify the Lewis acid and the Lewis base i",
+    "prompt": "Напишите структурные формулы реагентов и продуктов для каждого из следующих уравнений и определите, какой из них является кислотой Льюиса, а",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.77"
     },
-    "attribution": "Оригинал упр. 15.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

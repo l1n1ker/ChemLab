@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn Figure 16.8 all possible distributions and microstates are shown for four different particles shared between two boxes. Determine the entropy change, ΔS, if the particles are initially evenly distributed between the two boxes, but upon redistribution all end up in Box (b).\n\nИсточник: OpenStax Chemistry 2e, упр. 16.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа рисунке 16.8 показаны все возможные распределения и микросостояния для четырёх различных частиц, разделённых между двумя коробками. Определите изменение энтропии ΔS, если частицы изначально равномерно распределены между двумя коробками, но после перераспределения все оказываются в коробке (b).\n\nИсточник: OpenStax Chemistry 2e, упр. 16.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex6",
     "topic": "Термодинамика",
-    "prompt": "In Figure 16.8 all possible distributions and microstates are shown for four different particles shared between two boxes. Determine the ent",
+    "prompt": "На рисунке 16.8 показаны все возможные распределения и микросостояния для четырёх различных частиц, разделённых между двумя коробками. Опред",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.6"
     },
-    "attribution": "Оригинал упр. 16.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

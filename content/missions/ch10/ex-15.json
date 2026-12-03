@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe melting point of H2O(s) is 0 °C. Would you expect the melting point of H2S(s) to be −85 °C, 0 °C, or 185 °C? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТемпература плавления льда (H₂O(тв)) составляет 0 °C. Ожидали бы вы, что температура плавления твердого H₂S составит −85 °C, 0 °C или 185 °C? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex15",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "The melting point of H2O(s) is 0 °C. Would you expect the melting point of H2S(s) to be −85 °C, 0 °C, or 185 °C? Explain your answer.",
+    "prompt": "Температура плавления льда (H₂O(тв)) составляет 0 °C. Ожидали бы вы, что температура плавления твердого H₂S составит −85 °C, 0 °C или 185 °C",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.15"
     },
-    "attribution": "Оригинал упр. 10.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

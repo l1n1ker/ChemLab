@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why hydrogen sulfide is a gas at room temperature, whereas water, which has a lower molecular mass, is a liquid.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.90, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему сероводород является газом при комнатной температуре, в то время как вода, имеющая меньшую молярную массу, представляет собой жидкость.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.90, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex90",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Explain why hydrogen sulfide is a gas at room temperature, whereas water, which has a lower molecular mass, is a liquid.",
+    "prompt": "Объясните, почему сероводород является газом при комнатной температуре, в то время как вода, имеющая меньшую молярную массу, представляет со",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.90"
     },
-    "attribution": "Оригинал упр. 18.90 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.90 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

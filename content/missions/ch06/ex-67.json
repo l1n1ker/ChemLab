@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBased on their positions in the periodic table, predict which has the smallest atomic radius: Mg, Sr, Si, Cl, I.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа основе их положения в периодической таблице определите, какой из элементов имеет наименьший атомный радиус: Mg, Sr, Si, Cl, I.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex67",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Based on their positions in the periodic table, predict which has the smallest atomic radius: Mg, Sr, Si, Cl, I.",
+    "prompt": "На основе их положения в периодической таблице определите, какой из элементов имеет наименьший атомный радиус: Mg, Sr, Si, Cl, I.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.67"
     },
-    "attribution": "Оригинал упр. 6.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhy don’t hydrogen ions appear in equations for half-reactions occurring in basic solution?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПочему ионы водорода не появляются в уравнениях полу реакций, протекающих в щелочной среде?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex9",
     "topic": "Электрохимия",
-    "prompt": "Why don’t hydrogen ions appear in equations for half-reactions occurring in basic solution?",
+    "prompt": "Почему ионы водорода не появляются в уравнениях полу реакций, протекающих в щелочной среде?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.9"
     },
-    "attribution": "Оригинал упр. 17.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

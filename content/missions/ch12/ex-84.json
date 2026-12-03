@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the similarities and differences in the two reaction diagrams shown in Exercise 12.82. Do these diagrams represent two different overall reactions, or do they represent the same overall reaction taking place by two different mechanisms? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите сходства и различия в двух схемах реакций, показанных в упражнении 12.82. Представляют ли эти схемы две различные общие реакции или одну и ту же общую реакцию, протекающую по двум разным механизмам? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex84",
     "topic": "Кинетика",
-    "prompt": "Consider the similarities and differences in the two reaction diagrams shown in Exercise 12.82. Do these diagrams represent two different ov",
+    "prompt": "Рассмотрите сходства и различия в двух схемах реакций, показанных в упражнении 12.82. Представляют ли эти схемы две различные общие реакции ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.84"
     },
-    "attribution": "Оригинал упр. 12.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

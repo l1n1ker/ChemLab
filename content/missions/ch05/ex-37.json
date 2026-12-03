@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA serving of a breakfast cereal contains 3 g of protein, 18 g of carbohydrates, and 6 g of fat. What is the Calorie content of a serving of this cereal if the average number of Calories for fat is 9.1 Calories/g, for carbohydrates is 4.1 Calories/g, and for protein is 4.1 Calories/g?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПорция завтрашнего хлопьев содержит 3 г белка, 18 г углеводов и 6 г жира. Какова калорийность порции этих хлопьев, если среднее количество калорий на грамм для жиров составляет 9,1 ккал/г, для углеводов — 4,1 ккал/г, а для белка — 4,1 ккал/г?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex37",
     "topic": "Термохимия",
-    "prompt": "A serving of a breakfast cereal contains 3 g of protein, 18 g of carbohydrates, and 6 g of fat. What is the Calorie content of a serving of ",
+    "prompt": "Порция завтрашнего хлопьев содержит 3 г белка, 18 г углеводов и 6 г жира. Какова калорийность порции этих хлопьев, если среднее количество к",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.37"
     },
-    "attribution": "Оригинал упр. 5.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

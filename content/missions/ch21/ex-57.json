@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIodine that enters the body is stored in the thyroid gland from which it is released to control growth and metabolism. The thyroid can be imaged if iodine-131 is injected into the body. In larger doses, I-133 is also used as a means of treating cancer of the thyroid. I-131 has a half-life of 8.70 days and decays by β− emission.\n(a) Write an equation for the decay.\n(b) How long will it take for 95.0% of a dose of I-131 to decay?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЙод, попадающий в организм, накапливается в щитовидной железе, откуда высвобождается для регуляции роста и метаболизма. Щитовидную железу можно визуализировать при введении йода-131 в организм. В больших дозах I-133 также используется как средство лечения рака щитовидной железы. I-131 имеет период полураспада 8,70 дня и распадается с испусканием β−-частиц.\n(a) Составьте уравнение распада.\n(b) За какое время распадется 95,0% дозы I-131?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex57",
     "topic": "Ядерная химия",
-    "prompt": "Iodine that enters the body is stored in the thyroid gland from which it is released to control growth and metabolism. The thyroid can be im",
+    "prompt": "Йод, попадающий в организм, накапливается в щитовидной железе, откуда высвобождается для регуляции роста и метаболизма. Щитовидную железу мо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.57"
     },
-    "attribution": "Оригинал упр. 21.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

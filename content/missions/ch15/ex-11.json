@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe Handbook of Chemistry and Physics gives solubilities of the following compounds in grams per 100 mL of water. Because these compounds are only slightly soluble, assume that the volume does not change on dissolution and calculate the solubility product for each.\n(a) BaSeO4, 0.0118 g/100 mL\n(b) Ba(BrO3)2·H2O, 0.30 g/100 mL\n(c) NH4MgAsO4·6H2O, 0.038 g/100 mL\n(d) La2(MoO4)3, 0.00179 g/100 mL\n\nИсточник: OpenStax Chemistry 2e, упр. 15.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСправочник по химии и физике приводит растворимости следующих соединений в граммах на 100 мл воды. Поскольку эти соединения лишь слегка растворимы, предположим, что объём не изменяется при растворении, и рассчитайте произведение растворимости для каждого из них:\n(a) BaSeO4, 0,0118 г/100 мл\n(b) Ba(BrO3)2·H2O, 0,30 г/100 мл\n(c) NH4MgAsO4·6H2O, 0,038 г/100 мл\n(d) La2(MoO4)3, 0,00179 г/100 мл\n\nИсточник: OpenStax Chemistry 2e, упр. 15.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex11",
     "topic": "Другие виды равновесий",
-    "prompt": "The Handbook of Chemistry and Physics gives solubilities of the following compounds in grams per 100 mL of water. Because these compounds ar",
+    "prompt": "Справочник по химии и физике приводит растворимости следующих соединений в граммах на 100 мл воды. Поскольку эти соединения лишь слегка раст",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.11"
     },
-    "attribution": "Оригинал упр. 15.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

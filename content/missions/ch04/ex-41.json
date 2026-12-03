@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance each of the following equations according to the half-reaction method:\n(a) MnO4−(aq)+NO2−(aq)⟶MnO2(s)+NO3−(aq)(in base)MnO4−(aq)+NO2−(aq)⟶MnO2(s)+NO3−(aq)(in base)\n(b) MnO42−(aq)⟶MnO4−(aq)+MnO2(s)(in base)MnO42−(aq)⟶MnO4−(aq)+MnO2(s)(in base)\n(c) Br2(l)+SO2(g)⟶Br−(aq)+SO42−(aq)(in acid)Br2(l)+SO2(g)⟶Br−(aq)+SO42−(aq)(in acid)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСбалансируйте каждое из следующих уравнений методом полуреакций:\n(a) MnO4−(водн.) + NO2−(водн.) ⟶ MnO2(тв.) + NO3−(водн.) (в щелочной среде)\n(b) MnO42−(водн.) ⟶ MnO4−(водн.) + MnO2(тв.) (в щелочной среде)\n(c) Br2(ж.) + SO2(г.) ⟶ Br−(водн.) + SO42−(водн.) (в кислой среде)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex41",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Balance each of the following equations according to the half-reaction method:",
+    "prompt": "Сбалансируйте каждое из следующих уравнений методом полуреакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.41"
     },
-    "attribution": "Оригинал упр. 4.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

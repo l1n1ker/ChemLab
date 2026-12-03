@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many molecules of C2H4Cl2 can be prepared from 15 C2H4 molecules and 8 Cl2 molecules?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько молекул C₂H₄Cl₂ можно получить из 15 молекул C₂H₄ и 8 молекул Cl₂?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex74",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "How many molecules of C2H4Cl2 can be prepared from 15 C2H4 molecules and 8 Cl2 molecules?",
+    "prompt": "Сколько молекул C₂H₄Cl₂ можно получить из 15 молекул C₂H₄ и 8 молекул Cl₂?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.74"
     },
-    "attribution": "Оригинал упр. 4.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

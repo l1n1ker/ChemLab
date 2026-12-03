@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIsotopes such as 26Al (half-life: 7.2 ×× 105 years) are believed to have been present in our solar system as it formed, but have since decayed and are now called extinct nuclides.\n(a) 26Al decays by β+ emission or electron capture. Write the equations for these two nuclear transformations.\n(b) The earth was formed about 4.7 ×× 109 (4.7 billion) years ago. How old was the earth when 99.999999% of the 26Al originally present had decayed?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИзотопы, такие как ²⁶Al (период полураспада: 7,2 ×× 10⁵ лет), полагается, что присутствовали в нашей Солнечной системе при её образовании, но со временем распались и теперь называются вымершими нуклидами.\n(a) ²⁶Al распадается путём β+-излучения или электронного захвата. Напишите уравнения для этих двух ядерных превращений.\n(b) Земля образовалась около 4,7 ×× 10⁹ (4,7 миллиарда) лет назад. Сколько лет было Земле, когда распалось 99,999999% исходного количества ²⁶Al?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex44",
     "topic": "Ядерная химия",
-    "prompt": "Isotopes such as 26Al (half-life: 7.2 ×× 105 years) are believed to have been present in our solar system as it formed, but have since decay",
+    "prompt": "Изотопы, такие как ²⁶Al (период полураспада: 7,2 ×× 10⁵ лет), полагается, что присутствовали в нашей Солнечной системе при её образовании, н",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.44"
     },
-    "attribution": "Оригинал упр. 21.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

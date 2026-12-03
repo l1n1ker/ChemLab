@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich is denser at the same temperature and pressure, dry air or air saturated with water vapor? Explain.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСухой воздух плотнее воздуха, насыщенного водяным паром при той же температуре и давлении. Объяснение: молярная масса сухого воздуха (смеси азота, кислорода и других газов) составляет примерно 29 г/моль, тогда как молярная масса водяного пара (H₂O) равна 18 г/моль. При одинаковых температуре и давлении объём одного моля любого газа постоянен (закон Авогадро). Следовательно, замена более тяжёлых молекул воздуха на более лёгкие молекулы H₂O уменьшает общую массу единицы объёма, то есть плотность.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex50",
     "topic": "Газы",
-    "prompt": "Which is denser at the same temperature and pressure, dry air or air saturated with water vapor? Explain.",
+    "prompt": "Сухой воздух плотнее воздуха, насыщенного водяным паром при той же температуре и давлении. Объяснение: молярная масса сухого воздуха (смеси ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.50"
     },
-    "attribution": "Оригинал упр. 9.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

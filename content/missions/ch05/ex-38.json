@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich is the least expensive source of energy in kilojoules per dollar: a box of breakfast cereal that weighs 32 ounces and costs $4.23, or a liter of isooctane (density, 0.6919 g/mL) that costs $0.45? Compare the nutritional value of the cereal with the heat produced by combustion of the isooctane under standard conditions. A 1.0-ounce serving of the cereal provides 130 Calories.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой источник энергии является наименее дорогим в килоджоулях на доллар: коробка завтрашнего овсяных хлопьев весом 32 унции и стоимостью $4,23 или литр изооктана (плотность 0,6919 г/мл) за $0,45? Сравните питательную ценность хлопьев с теплотой, выделяющейся при сгорании изооктана в стандартных условиях. Порция хлопьев весом 1,0 унции содержит 130 ккал.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex38",
     "topic": "Термохимия",
-    "prompt": "Which is the least expensive source of energy in kilojoules per dollar: a box of breakfast cereal that weighs 32 ounces and costs $4.23, or ",
+    "prompt": "Какой источник энергии является наименее дорогим в килоджоулях на доллар: коробка завтрашнего овсяных хлопьев весом 32 унции и стоимостью $4",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.38"
     },
-    "attribution": "Оригинал упр. 5.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

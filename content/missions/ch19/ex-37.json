@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the crystal field diagrams for [Fe(NO2)6]4− and [FeF6]3−. State whether each complex is high spin or low spin, paramagnetic or diamagnetic, and compare Δoct to P for each complex.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте диаграммы кристаллического поля для комплексов [Fe(NO2)6]4− и [FeF6]3−. Укажите, является ли каждый комплекс высокоспиновым или низкоспиновым, парамагнитным или диамагнитным, и сравните Δокт с P для каждого комплекса.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex37",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Draw the crystal field diagrams for [Fe(NO2)6]4− and [FeF6]3−. State whether each complex is high spin or low spin, paramagnetic or diamagne",
+    "prompt": "Нарисуйте диаграммы кристаллического поля для комплексов [Fe(NO2)6]4− и [FeF6]3−. Укажите, является ли каждый комплекс высокоспиновым или ни",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.37"
     },
-    "attribution": "Оригинал упр. 19.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

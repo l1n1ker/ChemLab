@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPropane, C3H8, is a hydrocarbon that is commonly used as a fuel.\n(a) Write a balanced equation for the complete combustion of propane gas.\n(b) Calculate the volume of air at 25 °C and 1.00 atmosphere that is needed to completely combust 25.0 grams of propane. Assume that air is 21.0 percent O2 by volume. (Hint: We will see how to do this calculation in a later chapter on gases—for now use the information that 1.00 L of air at 25 °C and 1.00 atm contains 0.275 g of O2.)\n(c) The heat of combustion of propane is −2,219.2 kJ/mol. Calculate the heat of formation, ΔHf°ΔHf° of propane given that ΔHf°ΔHf° of H2O(l) = −285.8 kJ/mol and ΔHf°ΔHf° of CO2(g) = −393.5 kJ/mol.\n(d) Assuming that all of the heat released in burning 25.0 grams of propane is transferred to 4.00 kilograms of water, calculate the increase in temperature of the water.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПропан, C3H8, — это углеводород, который широко используется в качестве топлива.\n(a) Составьте уравнение полного сгорания газообразного пропана.\n(b) Рассчитайте объем воздуха при 25 °C и давлении 1,00 атм, необходимый для полного сгорания 25,0 г пропана. Предположим, что воздух содержит 21,0 % O2 по объему. (Подсказка: мы рассмотрим, как выполнить этот расчет в следующей главе о газах; пока используйте информацию о том, что 1,00 л воздуха при 25 °C и 1,00 атм содержит 0,275 г O2.)\n(c) Теплота сгорания пропана составляет −2219,2 кДж/моль. Рассчитайте теплоту образования ΔHf° пропана, если ΔHf° H2O(ж) = −285,8 кДж/моль и ΔHf° CO2(г) = −393,5 кДж/моль.\n(d) Предположим, что вся теплота, выделяющаяся при сжигании 25,0 г пропана, передается 4,00 кг воды; рассчитайте повышение температуры воды.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex85",
     "topic": "Термохимия",
-    "prompt": "Propane, C3H8, is a hydrocarbon that is commonly used as a fuel.",
+    "prompt": "Пропан, C3H8, — это углеводород, который широко используется в качестве топлива.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.85"
     },
-    "attribution": "Оригинал упр. 5.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

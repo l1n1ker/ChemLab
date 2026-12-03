@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA necessary step in the manufacture of sulfuric acid is the formation of sulfur trioxide, SO3, from sulfur dioxide, SO2, and oxygen, O2, shown here. At high temperatures, the rate of formation of SO3 is higher, but the equilibrium amount (concentration or partial pressure) of SO3 is lower than it would be at lower temperatures.\n2SO2(g)+O2(g)⇌2SO3(g)2SO2(g)+O2(g)⇌2SO3(g)\n(a) Does the equilibrium constant for the reaction increase, decrease, or remain about the same as the temperature increases?\n(b) Is the reaction endothermic or exothermic?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНеобходимым этапом производства серной кислоты является образование триоксида серы SO3 из диоксида серы SO2 и кислорода O2, что показано ниже. При высоких температурах скорость образования SO3 выше, однако равновесное количество (концентрация или парциальное давление) SO3 ниже, чем при более низких температурах.\n2SO2(г)+O2(г)⇌2SO3(г)\n(a) Увеличивается ли, уменьшается ли или остается примерно неизменной константа равновесия реакции по мере повышения температуры?\n(b) Является ли реакция эндотермической или экзотермической?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex35",
     "topic": "Химическое равновесие",
-    "prompt": "A necessary step in the manufacture of sulfuric acid is the formation of sulfur trioxide, SO3, from sulfur dioxide, SO2, and oxygen, O2, sho",
+    "prompt": "Необходимым этапом производства серной кислоты является образование триоксида серы SO3 из диоксида серы SO2 и кислорода O2, что показано ниж",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.35"
     },
-    "attribution": "Оригинал упр. 13.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

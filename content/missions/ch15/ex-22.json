@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMost barium compounds are very poisonous; however, barium sulfate is often administered internally as an aid in the X-ray examination of the lower intestinal tract (Figure 15.4). This use of BaSO4 is possible because of its low solubility. Calculate the molar solubility of BaSO4 and the mass of barium present in 1.00 L of water saturated with BaSO4.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБольшинство соединений бария очень токсичны; однако сульфат бария часто вводится внутрь как вспомогательное средство при рентгеновском исследовании нижних отделов кишечника (рис. 15.4). Это применение BaSO4 возможно благодаря его низкой растворимости. Рассчитайте молярную растворимость BaSO4 и массу бария, содержащегося в 1,00 л воды, насыщенного BaSO4.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex22",
     "topic": "Другие виды равновесий",
-    "prompt": "Most barium compounds are very poisonous; however, barium sulfate is often administered internally as an aid in the X-ray examination of the",
+    "prompt": "Большинство соединений бария очень токсичны; однако сульфат бария часто вводится внутрь как вспомогательное средство при рентгеновском иссле",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.22"
     },
-    "attribution": "Оригинал упр. 15.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

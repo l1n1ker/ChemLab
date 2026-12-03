@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the cadmium ion concentration, [Cd2+], in a solution prepared by mixing 0.100 L of 0.0100 M Cd(NO3)2 with 0.150 L of 0.100 NH3(aq).\n\nИсточник: OpenStax Chemistry 2e, упр. 15.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассчитайте концентрацию ионов кадмия [Cd2+] в растворе, приготовленном путем смешивания 0,100 л раствора Cd(NO3)2 с молярной концентрацией 0,0100 моль/л и 0,150 л раствора NH3(aq) с молярной концентрацией 0,100 моль/л.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex64",
     "topic": "Другие виды равновесий",
-    "prompt": "Calculate the cadmium ion concentration, [Cd2+], in a solution prepared by mixing 0.100 L of 0.0100 M Cd(NO3)2 with 0.150 L of 0.100 NH3(aq)",
+    "prompt": "Рассчитайте концентрацию ионов кадмия [Cd2+] в растворе, приготовленном путем смешивания 0,100 л раствора Cd(NO3)2 с молярной концентрацией ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.64"
     },
-    "attribution": "Оригинал упр. 15.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

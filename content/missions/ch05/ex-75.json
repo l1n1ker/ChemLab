@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe white pigment TiO2 is prepared by the reaction of titanium tetrachloride, TiCl4, with water vapor in the gas phase: TiCl4(g)+2H2O(g)⟶TiO2(s)+4HCl(g).TiCl4(g)+2H2O(g)⟶TiO2(s)+4HCl(g).\nHow much heat is evolved in the production of exactly 1 mole of TiO2(s) under standard state conditions?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБелый пигмент TiO2 получают в результате реакции тетрахлорида титана, TiCl4, с водяным паром в газовой фазе: TiCl4(г)+2H2O(г)⟶TiO2(тв)+4HCl(г). Сколько тепла выделяется при производстве ровно 1 моля TiO2(тв) в условиях стандартного состояния?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex75",
     "topic": "Термохимия",
-    "prompt": "The white pigment TiO2 is prepared by the reaction of titanium tetrachloride, TiCl4, with water vapor in the gas phase: TiCl4(g)+2H2O(g)⟶TiO",
+    "prompt": "Белый пигмент TiO2 получают в результате реакции тетрахлорида титана, TiCl4, с водяным паром в газовой фазе: TiCl4(г)+2H2O(г)⟶TiO2(тв)+4HCl(",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.75"
     },
-    "attribution": "Оригинал упр. 5.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

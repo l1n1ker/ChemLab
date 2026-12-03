@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the enthalpy of solution (ΔH for the dissolution) per mole of CaCl2 (refer to Exercise 5.25).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите энтальпию растворения (ΔH для процесса растворения) на моль CaCl₂ (см. упражнение 5.25).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex43",
     "topic": "Термохимия",
-    "prompt": "Calculate the enthalpy of solution (ΔH for the dissolution) per mole of CaCl2 (refer to Exercise 5.25).",
+    "prompt": "Вычислите энтальпию растворения (ΔH для процесса растворения) на моль CaCl₂ (см. упражнение 5.25).",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.43"
     },
-    "attribution": "Оригинал упр. 5.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

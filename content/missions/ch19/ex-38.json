@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the oxidation state of the metal, number of d electrons, and the number of unpaired electrons predicted for [Co(NH3)6]Cl3.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите степень окисления металла, количество d-электронов и число неспаренных электронов для комплекса [Co(NH3)6]Cl3.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex38",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Give the oxidation state of the metal, number of d electrons, and the number of unpaired electrons predicted for [Co(NH3)6]Cl3.",
+    "prompt": "Определите степень окисления металла, количество d-электронов и число неспаренных электронов для комплекса [Co(NH3)6]Cl3.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.38"
     },
-    "attribution": "Оригинал упр. 19.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

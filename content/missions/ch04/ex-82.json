@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPotatoes can be peeled commercially by soaking them in a 3-M to 6-M solution of sodium hydroxide, then removing the loosened skins by spraying them with water. Does a sodium hydroxide solution have a suitable concentration if titration of 12.00 mL of the solution requires 30.6 mL of 1.65 M HCl to reach the end point?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.82, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКартофель можно очищать промышленным способом, замачивая его в растворе гидроксида натрия концентрации от 3 до 6 моль/л, а затем смывая водой ослабленные кожуры. Имеет ли раствор гидроксида натрия подходящую концентрацию, если для титрования 12,00 мл этого раствора требуется 30,6 мл 1,65 моль/л HCl до достижения точки эквивалентности?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.82, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex82",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Potatoes can be peeled commercially by soaking them in a 3-M to 6-M solution of sodium hydroxide, then removing the loosened skins by sprayi",
+    "prompt": "Картофель можно очищать промышленным способом, замачивая его в растворе гидроксида натрия концентрации от 3 до 6 моль/л, а затем смывая водо",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.82"
     },
-    "attribution": "Оригинал упр. 4.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHydrogen is prepared commercially by the reaction of methane and water vapor at elevated temperatures.\nCH\n4\n(\ng\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\n3\nH\n2\n(\ng\n)\n+\nCO\n(\ng\n)\nCH\n4\n(\ng\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\n3\nH\n2\n(\ng\n)\n+\nCO\n(\ng\n)\nWhat is the equilibrium constant for the reaction if a mixture at equilibrium contains gases with the following concentrations: CH4, 0.126 M; H2O, 0.242 M; CO, 0.126 M; H2 1.15 M, at a temperature of 760 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВодород получают промышленно в результате реакции метана и водяного пара при повышенных температурах:\nCH₄(г) + H₂O(г) ⇌ 3H₂(г) + CO(г)\nКакова константа равновесия для данной реакции, если смесь в состоянии равновесия содержит газы с концентрациями: CH₄ — 0,126 моль/л; H₂O — 0,242 моль/л; CO — 0,126 моль/л; H₂ — 1,15 моль/л при температуре 760 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex53",
     "topic": "Химическое равновесие",
-    "prompt": "Hydrogen is prepared commercially by the reaction of methane and water vapor at elevated temperatures.",
+    "prompt": "Водород получают промышленно в результате реакции метана и водяного пара при повышенных температурах:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.53"
     },
-    "attribution": "Оригинал упр. 13.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

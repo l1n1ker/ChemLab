@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich compound in each of the following pairs has the larger lattice energy? Note: Mg2+ and Li+ have similar radii; O2– and F– have similar radii. Explain your choices.\n(a) MgO or MgSe\n(b) LiF or MgO\n(c) Li2O or LiCl\n(d) Li2Se or MgO\n\nИсточник: OpenStax Chemistry 2e, упр. 7.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из соединений в каждой из следующих пар обладает большей энергией решётки? Примечание: ионы Mg²⁺ и Li⁺ имеют радиусы, близкие друг к другу; ионы O²⁻ и F⁻ имеют радиусы, близкие друг к другу. Объясните свой выбор.\n(a) MgO или MgSe\n(b) LiF или MgO\n(c) Li₂O или LiCl\n(d) Li₂Se или MgO\n\nИсточник: OpenStax Chemistry 2e, упр. 7.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex80",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Which compound in each of the following pairs has the larger lattice energy? Note: Mg2+ and Li+ have similar radii; O2– and F– have similar ",
+    "prompt": "Какой из соединений в каждой из следующих пар обладает большей энергией решётки? Примечание: ионы Mg²⁺ и Li⁺ имеют радиусы, близкие друг к д",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.80"
     },
-    "attribution": "Оригинал упр. 7.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

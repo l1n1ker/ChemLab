@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe the molecular structure of each of the following molecules or ions listed. You may wish to review the chapter on chemical bonding and molecular geometry.\n(a) PH3\n(b) PH4+PH4+\n(c) P2H4\n(d) PO43−PO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 18.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпишите молекулярную структуру каждого из следующих молекул или ионов, перечисленных ниже. Возможно, вам потребуется просмотреть главу о химической связи и молекулярной геометрии.\n(a) PH3\n(b) PH4+\n(c) P2H4\n(d) PO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 18.68, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex68",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Describe the molecular structure of each of the following molecules or ions listed. You may wish to review the chapter on chemical bonding a",
+    "prompt": "Опишите молекулярную структуру каждого из следующих молекул или ионов, перечисленных ниже. Возможно, вам потребуется просмотреть главу о хим",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.68"
     },
-    "attribution": "Оригинал упр. 18.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

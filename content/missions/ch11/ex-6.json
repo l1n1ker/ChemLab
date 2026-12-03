@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict whether each of the following substances would be more soluble in water (polar solvent) or in a hydrocarbon such as heptane (C7H16, nonpolar solvent):\n(a) vegetable oil (nonpolar)\n(b) isopropyl alcohol (polar)\n(c) potassium bromide (ionic)\n\nИсточник: OpenStax Chemistry 2e, упр. 11.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите, в каком из следующих растворителей каждое из перечисленных веществ будет растворяться лучше: в воде (полярный растворитель) или в углеводороде, таком как гептан (C7H16, неполярный растворитель):\n(a) растительное масло (неполярное)\n(b) изопропиловый спирт (полярный)\n(c) бромид калия (ионный)\n\nИсточник: OpenStax Chemistry 2e, упр. 11.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex6",
     "topic": "Растворы и коллоиды",
-    "prompt": "Predict whether each of the following substances would be more soluble in water (polar solvent) or in a hydrocarbon such as heptane (C7H16, ",
+    "prompt": "Предскажите, в каком из следующих растворителей каждое из перечисленных веществ будет растворяться лучше: в воде (полярный растворитель) или",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.6"
     },
-    "attribution": "Оригинал упр. 11.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of 0.600 M HCl is required to react completely with 2.50 g of sodium hydrogen carbonate?\nNaHCO3(aq)+HCl(aq)⟶NaCl(aq)+CO2(g)+H2O(l)NaHCO3(aq)+HCl(aq)⟶NaCl(aq)+CO2(g)+H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.87, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой объем 0,600 М раствора HCl необходим для полного реагирования с 2,50 г гидрокарбоната натрия?\nNaHCO₃(р-р) + HCl(р-р) ⟶ NaCl(р-р) + CO₂(г) + H₂O(ж)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.87, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex87",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "What volume of 0.600 M HCl is required to react completely with 2.50 g of sodium hydrogen carbonate?",
+    "prompt": "Какой объем 0,600 М раствора HCl необходим для полного реагирования с 2,50 г гидрокарбоната натрия?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.87"
     },
-    "attribution": "Оригинал упр. 4.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

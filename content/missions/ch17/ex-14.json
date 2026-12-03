@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance each reaction below, and write a cell schematic representing the reaction as it would occur in a galvanic cell.\n(a) Al(s)+Zr4+(aq)⟶Al3+(aq)+Zr(s)Al(s)+Zr4+(aq)⟶Al3+(aq)+Zr(s)\n(b) Ag+(aq)+NO(g)⟶Ag(s)+NO3−(aq)(acidic solution)Ag+(aq)+NO(g)⟶Ag(s)+NO3−(aq)(acidic solution)\n(c) SiO32−(aq)+Mg(s)⟶Si(s)+Mg(OH)2(s)(basic solution)SiO32−(aq)+Mg(s)⟶Si(s)+Mg(OH)2(s)(basic solution)\n(d) ClO3−(aq)+MnO2(s)⟶Cl−(aq)+MnO4−(aq)(basic solution)ClO3−(aq)+MnO2(s)⟶Cl−(aq)+MnO4−(aq)(basic solution)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСбалансируйте каждое из приведенных ниже уравнений реакций и составьте схему гальванического элемента, в котором протекают эти реакции:\n(a) Al(тв.) + Zr4+(р-р) ⟶ Al3+(р-р) + Zr(тв.)\n(b) Ag+(р-р) + NO(г.) ⟶ Ag(тв.) + NO3−(р-р) (кислая среда)\n(c) SiO32−(р-р) + Mg(тв.) ⟶ Si(тв.) + Mg(OH)2(тв.) (щелочная среда)\n(d) ClO3−(р-р) + MnO2(тв.) ⟶ Cl−(р-р) + MnO4−(р-р) (щелочная среда)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex14",
     "topic": "Электрохимия",
-    "prompt": "Balance each reaction below, and write a cell schematic representing the reaction as it would occur in a galvanic cell.",
+    "prompt": "Сбалансируйте каждое из приведенных ниже уравнений реакций и составьте схему гальванического элемента, в котором протекают эти реакции:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.14"
     },
-    "attribution": "Оригинал упр. 17.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

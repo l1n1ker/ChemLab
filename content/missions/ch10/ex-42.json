@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA syringe at a temperature of 20 °C is filled with liquid ether in such a way that there is no space for any vapor. If the temperature is kept constant and the plunger is withdrawn to create a volume that can be occupied by vapor, what would be the approximate pressure of the vapor produced?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nШприц при температуре 20 °C заполнен жидким эфиром таким образом, что не остаётся места для пара. Если температуру поддерживать постоянной и выдвинуть поршень, чтобы создать объём, который может быть занят паром, каково будет приблизительное давление образующегося пара?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex42",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "A syringe at a temperature of 20 °C is filled with liquid ether in such a way that there is no space for any vapor. If the temperature is ke",
+    "prompt": "Шприц при температуре 20 °C заполнен жидким эфиром таким образом, что не остаётся места для пара. Если температуру поддерживать постоянной и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.42"
     },
-    "attribution": "Оригинал упр. 10.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

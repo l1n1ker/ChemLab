@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the products of each of the following reactions. (Note: In addition to using the information in this chapter, also use the knowledge you have accumulated at this stage of your study, including information on the prediction of reaction products.)\n(a) MnCO3(s)+HI(aq)⟶MnCO3(s)+HI(aq)⟶\n(b) CoO(s)+O2(g)⟶CoO(s)+O2(g)⟶\n(c) La(s)+O2(g)⟶La(s)+O2(g)⟶\n(d) V(s)+VCl4(s)⟶V(s)+VCl4(s)⟶\n(e) Co(s)+xsF2(g)⟶Co(s)+xsF2(g)⟶\n(f) CrO3(s)+CsOH(aq)⟶CrO3(s)+CsOH(aq)⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 19.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите продукты каждой из следующих реакций. (Примечание: кроме информации, содержащейся в этой главе, используйте также знания, полученные на данном этапе вашего обучения, включая информацию о предсказании продуктов реакций.)\n(a) MnCO3(тв)+HI(водн)⟶\n(b) CoO(тв)+O2(газ)⟶\n(c) La(тв)+O2(газ)⟶\n(d) V(тв)+VCl4(тв)⟶\n(e) Co(тв)+xsF2(газ)⟶\n(f) CrO3(тв)+CsOH(водн)⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 19.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex16",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Predict the products of each of the following reactions. (Note: In addition to using the information in this chapter, also use the knowledge",
+    "prompt": "Предскажите продукты каждой из следующих реакций. (Примечание: кроме информации, содержащейся в этой главе, используйте также знания, получе",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.16"
     },
-    "attribution": "Оригинал упр. 19.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

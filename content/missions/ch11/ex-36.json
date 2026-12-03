@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the molality of phosphoric acid, H3PO4, in a solution of 14.5 g of H3PO4 in 125 g of water?\n(a) Outline the steps necessary to answer the question.\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова моляльность фосфорной кислоты H3PO4 в растворе, содержащем 14,5 г H3PO4 и 125 г воды?\n(a) Опишите шаги, необходимые для ответа на этот вопрос.\n(b) Дайте ответ на вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex36",
     "topic": "Растворы и коллоиды",
-    "prompt": "What is the molality of phosphoric acid, H3PO4, in a solution of 14.5 g of H3PO4 in 125 g of water?",
+    "prompt": "Какова моляльность фосфорной кислоты H3PO4 в растворе, содержащем 14,5 г H3PO4 и 125 г воды?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.36"
     },
-    "attribution": "Оригинал упр. 11.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

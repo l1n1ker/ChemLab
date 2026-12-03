@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen writing an equation, how is a reversible reaction distinguished from a nonreversible reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак в уравнении реакции обозначают обратимую реакцию и необратимую?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex2",
     "topic": "Химическое равновесие",
-    "prompt": "When writing an equation, how is a reversible reaction distinguished from a nonreversible reaction?",
+    "prompt": "Как в уравнении реакции обозначают обратимую реакцию и необратимую?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.2"
     },
-    "attribution": "Оригинал упр. 13.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

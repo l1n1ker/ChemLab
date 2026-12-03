@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nArrange the following solutions in order by their decreasing freezing points: 0.1 m Na3PO4, 0.1 m C2H5OH, 0.01 m CO2, 0.15 m NaCl, and 0.2 m CaCl2.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРасположите следующие растворы в порядке убывания их точек замерзания: 0,1 м Na3PO4, 0,1 м C2H5OH, 0,01 м CO2, 0,15 м NaCl и 0,2 м CaCl2.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex54",
     "topic": "Растворы и коллоиды",
-    "prompt": "Arrange the following solutions in order by their decreasing freezing points: 0.1 m Na3PO4, 0.1 m C2H5OH, 0.01 m CO2, 0.15 m NaCl, and 0.2 m",
+    "prompt": "Расположите следующие растворы в порядке убывания их точек замерзания: 0,1 м Na3PO4, 0,1 м C2H5OH, 0,01 м CO2, 0,15 м NaCl и 0,2 м CaCl2.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.54"
     },
-    "attribution": "Оригинал упр. 11.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

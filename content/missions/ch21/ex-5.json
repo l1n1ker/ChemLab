@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the nuclide notation, including charge if applicable, for atoms with the following characteristics:\n(a) 25 protons, 20 neutrons, 24 electrons\n(b) 45 protons, 24 neutrons, 43 electrons\n(c) 53 protons, 89 neutrons, 54 electrons\n(d) 97 protons, 146 neutrons, 97 electrons\n\nИсточник: OpenStax Chemistry 2e, упр. 21.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗапишите обозначение изотопа (включая заряд при необходимости) для атомов со следующими характеристиками:\n(a) 25 протонов, 20 нейтронов, 24 электрона\n(b) 45 протонов, 24 нейтрона, 43 электрона\n(c) 53 протона, 89 нейтронов, 54 электрона\n(d) 97 протонов, 146 нейтронов, 97 электронов\n\nИсточник: OpenStax Chemistry 2e, упр. 21.5, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex5",
     "topic": "Ядерная химия",
-    "prompt": "Write the nuclide notation, including charge if applicable, for atoms with the following characteristics:",
+    "prompt": "Запишите обозначение изотопа (включая заряд при необходимости) для атомов со следующими характеристиками:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.5"
     },
-    "attribution": "Оригинал упр. 21.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBasic solutions of Na4XeO6 are powerful oxidants. What mass of Mn(NO3)2•6H2O reacts with 125.0 mL of a 0.1717 M basic solution of Na4XeO6 that contains an excess of sodium hydroxide if the products include Xe and solution of sodium permanganate?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.116, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОсновные растворы Na4XeO6 являются сильными окислителями. Какую массу Mn(NO3)2•6H2O реагирует с 125,0 мл основного раствора Na4XeO6 концентрации 0,1717 моль/дм³, содержащего избыток гидроксида натрия, если среди продуктов реакции выделяется Xe и образуется раствор перманганата натрия?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.116, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex116",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Basic solutions of Na4XeO6 are powerful oxidants. What mass of Mn(NO3)2•6H2O reacts with 125.0 mL of a 0.1717 M basic solution of Na4XeO6 th",
+    "prompt": "Основные растворы Na4XeO6 являются сильными окислителями. Какую массу Mn(NO3)2•6H2O реагирует с 125,0 мл основного раствора Na4XeO6 концентр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.116"
     },
-    "attribution": "Оригинал упр. 18.116 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.116 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

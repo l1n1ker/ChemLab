@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider a cylinder containing a mixture of liquid carbon dioxide in equilibrium with gaseous carbon dioxide at an initial pressure of 65 atm and a temperature of 20 °C. Sketch a plot depicting the change in the cylinder pressure with time as gaseous carbon dioxide is released at constant temperature.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим цилиндр, содержащий смесь жидкого углекислого газа, находящегося в равновесии с газообразным углекислым газом при начальном давлении 65 атм и температуре 20 °C. Нарисуйте график, показывающий изменение давления в цилиндре во времени по мере выпуска газообразного углекислого газа при постоянной температуре.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex59",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Consider a cylinder containing a mixture of liquid carbon dioxide in equilibrium with gaseous carbon dioxide at an initial pressure of 65 at",
+    "prompt": "Рассмотрим цилиндр, содержащий смесь жидкого углекислого газа, находящегося в равновесии с газообразным углекислым газом при начальном давле",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.59"
     },
-    "attribution": "Оригинал упр. 10.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

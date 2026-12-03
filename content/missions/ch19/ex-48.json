@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\n[CuCl4]2− is green. [Cu(H2O)6]2+is blue. Which absorbs higher-energy photons? Which is predicted to have a larger crystal field splitting?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\n[СuCl4]2− имеет зелёный цвет, а [Cu(H2O)6]2+ — синий. Что поглощает фотоны с более высокой энергией? Какой из них, как ожидается, будет иметь большее расщепление кристаллического поля?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex48",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "[CuCl4]2− is green. [Cu(H2O)6]2+is blue. Which absorbs higher-energy photons? Which is predicted to have a larger crystal field splitting?",
+    "prompt": "[СuCl4]2− имеет зелёный цвет, а [Cu(H2O)6]2+ — синий. Что поглощает фотоны с более высокой энергией? Какой из них, как ожидается, будет имет",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.48"
     },
-    "attribution": "Оригинал упр. 19.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

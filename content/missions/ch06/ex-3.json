@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFM-95, an FM radio station, broadcasts at a frequency of 9.51 ×× 107 s−1 (95.1 MHz). What is the wavelength of these radio waves in meters?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nFM-95 — радиостанция на частоте 9,51 × 10⁷ с⁻¹ (95,1 МГц). Какова длина волны этих радиоволн в метрах?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex3",
     "topic": "Электронное строение и периодичность",
-    "prompt": "FM-95, an FM radio station, broadcasts at a frequency of 9.51 ×× 107 s−1 (95.1 MHz). What is the wavelength of these radio waves in meters?",
+    "prompt": "FM-95 — радиостанция на частоте 9,51 × 10⁷ с⁻¹ (95,1 МГц). Какова длина волны этих радиоволн в метрах?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.3"
     },
-    "attribution": "Оригинал упр. 6.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

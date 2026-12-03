@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe chlorofluorocarbon CCl2F2 can be recycled into a different compound by reaction with hydrogen to produce CH2F2(g), a compound useful in chemical manufacturing:\nCCl2F2(g)+4H2(g)⟶CH2F2(g)+2HCl(g)CCl2F2(g)+4H2(g)⟶CH2F2(g)+2HCl(g)\n(a) Outline the steps necessary to answer the following question: What volume of hydrogen at 225 atm and 35.5 °C would be required to react with 1 ton (1.000 ×× 103 kg) of CCl2F2?\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХлорфторуглерод CCl2F2 можно переработать в другое соединение, реагируя с водородом для получения CH2F2(g), вещества, полезного в химическом производстве:\nCCl2F2(г) + 4H2(г) ⟶ CH2F2(г) + 2HCl(г)\n(a) Опишите шаги, необходимые для ответа на следующий вопрос: какой объем водорода при давлении 225 атм и температуре 35,5 °C потребуется для реакции с 1 тонной (1,000 ×× 10³ кг) CCl2F2?\n(b) Ответьте на этот вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex67",
     "topic": "Газы",
-    "prompt": "The chlorofluorocarbon CCl2F2 can be recycled into a different compound by reaction with hydrogen to produce CH2F2(g), a compound useful in ",
+    "prompt": "Хлорфторуглерод CCl2F2 можно переработать в другое соединение, реагируя с водородом для получения CH2F2(g), вещества, полезного в химическом",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.67"
     },
-    "attribution": "Оригинал упр. 9.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

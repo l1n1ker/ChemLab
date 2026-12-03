@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIllustrate the amphoteric nature of aluminum hydroxide by citing suitable equations.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроявите амфотерные свойства гидроксида алюминия, приведя соответствующие уравнения реакций:\n(a) Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O\n(b) Al(OH)₃ + NaOH → Na[Al(OH)₄]\n\nИсточник: OpenStax Chemistry 2e, упр. 18.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex83",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Illustrate the amphoteric nature of aluminum hydroxide by citing suitable equations.",
+    "prompt": "Проявите амфотерные свойства гидроксида алюминия, приведя соответствующие уравнения реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.83"
     },
-    "attribution": "Оригинал упр. 18.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

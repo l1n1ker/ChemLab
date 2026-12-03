@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the following equations to answer the next four questions:\ni. H2O(s)⟶H2O(l)H2O(s)⟶H2O(l)\nii. Na+(aq)+Cl−(aq)+Ag+(aq)+NO3−(aq)⟶AgCl(s)+Na+(aq)+NO3−(aq)Na+(aq)+Cl−(aq)+Ag+(aq)+NO3−(aq)⟶AgCl(s)+Na+(aq)+NO3−(aq)\niii. CH3OH(g)+O2(g)⟶CO2(g)+H2O(g)CH3OH(g)+O2(g)⟶CO2(g)+H2O(g)\niv. 2H2O(l)⟶2H2(g)+O2(g)2H2O(l)⟶2H2(g)+O2(g)\nv. H+(aq)+OH−(aq)⟶H2O(l)H+(aq)+OH−(aq)⟶H2O(l)\n(a) Which equation describes a physical change?\n(b) Which equation identifies the reactants and products of a combustion reaction?\n(c) Which equation is not balanced?\n(d) Which is a net ionic equation?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте следующие уравнения для ответа на следующие четыре вопроса:\ni. H2O(тв.) ⟶ H2O(ж.)\nii. Na+(р-р) + Cl−(р-р) + Ag+(р-р) + NO3−(р-р) ⟶ AgCl(тв.) + Na+(р-р) + NO3−(р-р)\niii. CH3OH(г.) + O2(г.) ⟶ CO2(г.) + H2O(г.)\niv. 2H2O(ж.) ⟶ 2H2(г.) + O2(г.)\nv. H+(р-р) + OH−(р-р) ⟶ H2O(ж.)\n(a) Какое уравнение описывает физическое изменение?\n(b) Какое уравнение идентифицирует реагенты и продукты реакции горения?\n(c) Какое уравнение не сбалансировано?\n(d) Что является молекулярно-ионным уравнением?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex12",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Use the following equations to answer the next four questions:",
+    "prompt": "Используйте следующие уравнения для ответа на следующие четыре вопроса:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.12"
     },
-    "attribution": "Оригинал упр. 4.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

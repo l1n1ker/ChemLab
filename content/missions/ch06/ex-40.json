@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSketch the px and dxz orbitals. Be sure to show and label the coordinates.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНарисуйте орбитали p_x и d_{xz}. Обязательно покажите и обозначьте координаты.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex40",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Sketch the px and dxz orbitals. Be sure to show and label the coordinates.",
+    "prompt": "Нарисуйте орбитали p_x и d_{xz}. Обязательно покажите и обозначьте координаты.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.40"
     },
-    "attribution": "Оригинал упр. 6.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

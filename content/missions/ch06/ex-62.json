@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn one area of Australia, the cattle did not thrive despite the presence of suitable forage. An investigation showed the cause to be the absence of sufficient cobalt in the soil. Cobalt forms cations in two oxidation states, Co2+ and Co3+. Write the electron structure of the two cations.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ одном районе Австралии скот не получал достаточного развития, несмотря на наличие подходящего корма. Расследование показало, что причиной является отсутствие достаточного количества кобальта в почве. Кобальт образует катионы в двух степенях окисления: Co²⁺ и Co³⁺. Напишите электронную структуру обоих катионов.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex62",
     "topic": "Электронное строение и периодичность",
-    "prompt": "In one area of Australia, the cattle did not thrive despite the presence of suitable forage. An investigation showed the cause to be the abs",
+    "prompt": "В одном районе Австралии скот не получал достаточного развития, несмотря на наличие подходящего корма. Расследование показало, что причиной ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.62"
     },
-    "attribution": "Оригинал упр. 6.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

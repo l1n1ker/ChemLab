@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow much solid NaCH3CO2•3H2O must be added to 0.300 L of a 0.50-M acetic acid solution to give a buffer with a pH of 5.00? (Hint: Assume a negligible change in volume as the solid is added.)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.88, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько твердого NaCH3CO2•3H2O необходимо добавить к 0,300 л раствора уксусной кислоты с концентрацией 0,50 моль/л для получения буферного раствора с pH 5,00? (Подсказка: предположить, что изменение объема пренебрежимо мало при добавлении твердого вещества.)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.88, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex88",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "How much solid NaCH3CO2•3H2O must be added to 0.300 L of a 0.50-M acetic acid solution to give a buffer with a pH of 5.00? (Hint: Assume a n",
+    "prompt": "Сколько твердого NaCH3CO2•3H2O необходимо добавить к 0,300 л раствора уксусной кислоты с концентрацией 0,50 моль/л для получения буферного р",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.88"
     },
-    "attribution": "Оригинал упр. 14.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

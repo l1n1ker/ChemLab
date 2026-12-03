@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPhosphoric acid, one of the acids used in some cola drinks, is produced by the reaction of phosphorus(V) oxide, an acidic oxide, with water. Phosphorus(V) oxide is prepared by the combustion of phosphorus.\n(a) Write the empirical formula of phosphorus(V) oxide.\n(b) What is the molecular formula of phosphorus(V) oxide if the molar mass is about 280.\n(c) Write balanced equations for the production of phosphorus(V) oxide and phosphoric acid.\n(d) Determine the mass of phosphorus required to make 1.00 ×× 104 kg of phosphoric acid, assuming a yield of 98.85%.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nФосфорная кислота, одна из кислот, используемых в некоторых кола-напитках, производится реакцией оксида фосфора(V), кислотного оксида, с водой. Оксид фосфора(V) получают сжиганием фосфора.\n(a) Запишите эмпирическую формулу оксида фосфора(V).\n(b) Какова молекулярная формула оксида фосфора(V), если молярная масса составляет около 280?\n(c) Запишите уравнения реакций получения оксида фосфора(V) и фосфорной кислоты.\n(d) Определите массу фосфора, необходимую для получения 1,00 ×× 104 кг фосфорной кислоты при выходе продукта 98,85%.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex78",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Phosphoric acid, one of the acids used in some cola drinks, is produced by the reaction of phosphorus(V) oxide, an acidic oxide, with water.",
+    "prompt": "Фосфорная кислота, одна из кислот, используемых в некоторых кола-напитках, производится реакцией оксида фосфора(V), кислотного оксида, с вод",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.78"
     },
-    "attribution": "Оригинал упр. 18.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOne method of generating electricity is by burning coal to heat water, which produces steam that drives an electric generator. To determine the rate at which coal is to be fed into the burner in this type of plant, the heat of combustion per ton of coal must be determined using a bomb calorimeter. When 1.00 g of coal is burned in a bomb calorimeter (Figure 5.17), the temperature increases by 1.48 °C. If the heat capacity of the calorimeter is 21.6 kJ/°C, determine the heat produced by combustion of a ton of coal (2.000 ×× 103 pounds).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОдним из методов генерации электроэнергии является сжигание угля для нагрева воды, что приводит к образованию пара, вращающего электрический генератор. Для определения скорости подачи угля в горелку на таком типе электростанции необходимо определить теплоту сгорания на тонну угля с помощью бомбиметра. При сжигании 1,00 г угля в бомбиметре (рис. 5.17) температура повышается на 1,48 °C. Если теплоемкость калориметра составляет 21,6 кДж/°C, определите количество тепла, выделяемого при сгорании тонны угля (2,000 ×× 103 фунтов).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex32",
     "topic": "Термохимия",
-    "prompt": "One method of generating electricity is by burning coal to heat water, which produces steam that drives an electric generator. To determine ",
+    "prompt": "Одним из методов генерации электроэнергии является сжигание угля для нагрева воды, что приводит к образованию пара, вращающего электрический",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.32"
     },
-    "attribution": "Оригинал упр. 5.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

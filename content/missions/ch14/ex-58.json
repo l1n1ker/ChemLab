@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the ionization constant for each of the following acids or bases from the ionization constant of its conjugate base or conjugate acid:\n(a) HTe− (as a base)\n(b) (CH3)3NH+(CH3)3NH+\n(c) HAsO42–HAsO42– (as a base)\n(d) HO2−HO2− (as a base)\n(e) C6H5NH3+C6H5NH3+\n(f) HSO3−HSO3− (as a base)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите константу ионизации для каждой из следующих кислот или оснований, используя константу ионизации их сопряженного основания или сопряженной кислоты:\n(a) HTe− (как основание)\n(b) (CH3)3NH+\n(c) HAsO42– (как основание)\n(d) HO2− (как основание)\n(e) C6H5NH3+\n(f) HSO3− (как основание)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex58",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Calculate the ionization constant for each of the following acids or bases from the ionization constant of its conjugate base or conjugate a",
+    "prompt": "Вычислите константу ионизации для каждой из следующих кислот или оснований, используя константу ионизации их сопряженного основания или сопр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.58"
     },
-    "attribution": "Оригинал упр. 14.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

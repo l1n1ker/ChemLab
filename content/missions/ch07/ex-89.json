@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain how a molecule that contains polar bonds can be nonpolar.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.89, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМолекула, содержащая полярные связи, может быть неполярной, если её геометрическая форма симметрична. В таких случаях векторы дипольных моментов отдельных связей компенсируют друг друга, в результате чего суммарный дипольный момент молекулы равен нулю.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.89, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex89",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Explain how a molecule that contains polar bonds can be nonpolar.",
+    "prompt": "Молекула, содержащая полярные связи, может быть неполярной, если её геометрическая форма симметрична. В таких случаях векторы дипольных моме",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.89"
     },
-    "attribution": "Оригинал упр. 7.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nClassify each of the following molecules as polar or nonpolar. You may wish to review the chapter on chemical bonding.\n(a) SiH4\n(b) Si2H6\n(c) SiCl3H\n(d) SiF4\n(e) SiCl2F2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКлассифицируйте каждое из следующих молекул как полярную или неполярную. Возможно, вам стоит повторить главу о химической связи.\n(a) SiH4\n(b) Si2H6\n(c) SiCl3H\n(d) SiF4\n(e) SiCl2F2\n\nИсточник: OpenStax Chemistry 2e, упр. 18.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex35",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Classify each of the following molecules as polar or nonpolar. You may wish to review the chapter on chemical bonding.",
+    "prompt": "Классифицируйте каждое из следующих молекул как полярную или неполярную. Возможно, вам стоит повторить главу о химической связи.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.35"
     },
-    "attribution": "Оригинал упр. 18.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

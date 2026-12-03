@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen ammonium chloride is added to water and stirred, it dissolves spontaneously and the resulting solution feels cold. Without doing any calculations, deduce the signs of ΔG, ΔH, and ΔS for this process, and justify your choices.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри добавлении хлорида аммония в воду и перемешивании он растворяется спонтанно, и полученный раствор ощущается холодным. Без выполнения каких-либо вычислений определите знаки ΔG, ΔH и ΔS для этого процесса и обоснуйте свой выбор.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex64",
     "topic": "Термодинамика",
-    "prompt": "When ammonium chloride is added to water and stirred, it dissolves spontaneously and the resulting solution feels cold. Without doing any ca",
+    "prompt": "При добавлении хлорида аммония в воду и перемешивании он растворяется спонтанно, и полученный раствор ощущается холодным. Без выполнения как",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.64"
     },
-    "attribution": "Оригинал упр. 16.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

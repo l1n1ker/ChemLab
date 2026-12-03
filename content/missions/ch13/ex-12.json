@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nShow that the complete chemical equation, the total ionic equation, and the net ionic equation for the reaction represented by the equation KI(aq)+I2(aq)⇌KI3(aq)KI(aq)+I2(aq)⇌KI3(aq) give the same expression for the reaction quotient. KI3 is composed of the ions K+ and I3−.I3−.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПокажите, что полное химическое уравнение, полное ионное уравнение и сокращённое ионное уравнение для реакции, представленной уравнением KI(р-р) + I2(р-р) ⇌ KI3(р-р), дают одинаковое выражение для константы равновесия. KI3 состоит из ионов K+ и I3−.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex12",
     "topic": "Химическое равновесие",
-    "prompt": "Show that the complete chemical equation, the total ionic equation, and the net ionic equation for the reaction represented by the equation ",
+    "prompt": "Покажите, что полное химическое уравнение, полное ионное уравнение и сокращённое ионное уравнение для реакции, представленной уравнением KI(",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.12"
     },
-    "attribution": "Оригинал упр. 13.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

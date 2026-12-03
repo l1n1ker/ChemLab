@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of HgCl2 weighing 9.41 g is dissolved in 32.75 g of ethanol, C2H5OH (Kb = 1.20 °C/m). The boiling point elevation of the solution is 1.27 °C. Is HgCl2 an electrolyte in ethanol? Show your calculations.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба массой 9,41 г HgCl2 была растворена в 32,75 г этанола, C2H5OH (Kb = 1,20 °C/м). Повышение температуры кипения раствора составило 1,27 °C. Является ли HgCl2 электролитом в этаноле? Приведите расчёты.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex69",
     "topic": "Растворы и коллоиды",
-    "prompt": "A sample of HgCl2 weighing 9.41 g is dissolved in 32.75 g of ethanol, C2H5OH (Kb = 1.20 °C/m). The boiling point elevation of the solution i",
+    "prompt": "Проба массой 9,41 г HgCl2 была растворена в 32,75 г этанола, C2H5OH (Kb = 1,20 °C/м). Повышение температуры кипения раствора составило 1,27 ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.69"
     },
-    "attribution": "Оригинал упр. 11.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

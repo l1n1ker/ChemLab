@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHeavy water, D2O (molar mass = 20.03 g mol–1), can be separated from ordinary water, H2O (molar mass = 18.01), as a result of the difference in the relative rates of diffusion of the molecules in the gas phase. Calculate the relative rates of diffusion of H2O and D2O.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТяжёлая вода, D2O (молярная масса = 20,03 г·моль–1), можно разделить от обычной воды, H2O (молярная масса = 18,01), в результате различия относительных скоростей диффузии молекул в газовой фазе. Рассчитайте относительные скорости диффузии H2O и D2O.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex84",
     "topic": "Газы",
-    "prompt": "Heavy water, D2O (molar mass = 20.03 g mol–1), can be separated from ordinary water, H2O (molar mass = 18.01), as a result of the difference",
+    "prompt": "Тяжёлая вода, D2O (молярная масса = 20,03 г·моль–1), можно разделить от обычной воды, H2O (молярная масса = 18,01), в результате различия от",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.84"
     },
-    "attribution": "Оригинал упр. 9.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAlcohol is removed from the bloodstream by a series of metabolic reactions. The first reaction produces acetaldehyde; then other products are formed. The following data have been determined for the rate at which alcohol is removed from the blood of an average male, although individual rates can vary by 25–30%. Women metabolize alcohol a little more slowly than men:\n[C2H5OH] (M)\n4.4 ×× 10−2\n3.3 ×× 10−2\n2.2 ×× 10−2\nRate (mol L−1 h−1)\n2.0 ×× 10−2\n2.0 ×× 10−2\n2.0 ×× 10−2\nDetermine the rate law, the rate constant, and the overall order for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАлкоголь удаляется из кровотока в результате серии метаболических реакций. Первая реакция приводит к образованию ацетальдегида; затем образуются другие продукты. Ниже приведены данные, полученные для скорости удаления алкоголя из крови среднего мужчины, хотя индивидуальные показатели могут варьироваться на 25–30%. Женщины метаболизируют алкоголь немного медленнее мужчин:\n\n[C2H5OH] (М)\n4.4 ×× 10−2\n3.3 ×× 10−2\n2.2 ×× 10−2\nСкорость (моль Л−1 ч−1)\n2.0 ×× 10−2\n2.0 ×× 10−2\n2.0 ×× 10−2\n\nОпределите закон скорости, константу скорости и общий порядок реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex21",
     "topic": "Кинетика",
-    "prompt": "Alcohol is removed from the bloodstream by a series of metabolic reactions. The first reaction produces acetaldehyde; then other products ar",
+    "prompt": "Алкоголь удаляется из кровотока в результате серии метаболических реакций. Первая реакция приводит к образованию ацетальдегида; затем образу",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.21"
     },
-    "attribution": "Оригинал упр. 12.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

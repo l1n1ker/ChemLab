@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse this list of important industrial compounds (and Figure 14.8) to answer the following questions regarding: Ca(OH)2, CH3CO2H, HCl, H2CO3, HF, HNO2, HNO3, H3PO4, H2SO4, NH3, NaOH, Na2CO3.\n(a) Identify the strong Brønsted-Lowry acids and strong Brønsted-Lowry bases.\n(b) Identify the compounds that can behave as Brønsted-Lowry acids with strengths lying between those of H3O+ and H2O.\n(c) Identify the compounds that can behave as Brønsted-Lowry bases with strengths lying between those of H2O and OH−.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте приведенный ниже список важных промышленных соединений (и рисунок 14.8) для ответов на следующие вопросы относительно: Ca(OH)2, CH3CO2H, HCl, H2CO3, HF, HNO2, HNO3, H3PO4, H2SO4, NH3, NaOH, Na2CO3.\n(a) Определите сильные брønстед-лоуриевские кислоты и сильные брønстед-лоуриевские основания.\n(b) Определите соединения, которые могут вести себя как брønстед-лоуриевские кислоты со степенью силы между H3O+ и H2O.\n(c) Определите соединения, которые могут вести себя как брønстед-лоуриевские основания со степенью силы между H2O и OH−.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex28",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Use this list of important industrial compounds (and Figure 14.8) to answer the following questions regarding: Ca(OH)2, CH3CO2H, HCl, H2CO3,",
+    "prompt": "Используйте приведенный ниже список важных промышленных соединений (и рисунок 14.8) для ответов на следующие вопросы относительно: Ca(OH)2, ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.28"
     },
-    "attribution": "Оригинал упр. 14.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

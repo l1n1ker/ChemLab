@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the concentration of Ag+ required to begin precipitation of Ag2CO3 in a solution that is 2.50 ×× 10–6 M in CO32−.CO32−.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите концентрацию ионов Ag+, необходимую для начала выпадения осадка Ag2CO3 в растворе, содержащем 2,50 × 10⁻⁶ моль/л ионов CO3²⁻.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex37",
     "topic": "Другие виды равновесий",
-    "prompt": "Calculate the concentration of Ag+ required to begin precipitation of Ag2CO3 in a solution that is 2.50 ×× 10–6 M in CO32−.CO32−.",
+    "prompt": "Вычислите концентрацию ионов Ag+, необходимую для начала выпадения осадка Ag2CO3 в растворе, содержащем 2,50 × 10⁻⁶ моль/л ионов CO3²⁻.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.37"
     },
-    "attribution": "Оригинал упр. 15.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

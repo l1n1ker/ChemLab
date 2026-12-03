@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen rubidium ions are heated to a high temperature, two lines are observed in its line spectrum at wavelengths (a) 7.9 ×× 10−7 m and (b) 4.2 ×× 10−7 m. What are the frequencies of the two lines? What color do we see when we heat a rubidium compound?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри нагревании ионов рубидия до высокой температуры в его линейном спектре наблюдаются две линии с длинами волн (a) 7,9 ×× 10−7 м и (b) 4,2 ×× 10−7 м. Каковы частоты этих двух линий? Какой цвет мы видим при нагревании соединения рубидия?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex8",
     "topic": "Электронное строение и периодичность",
-    "prompt": "When rubidium ions are heated to a high temperature, two lines are observed in its line spectrum at wavelengths (a) 7.9 ×× 10−7 m and (b) 4.",
+    "prompt": "При нагревании ионов рубидия до высокой температуры в его линейном спектре наблюдаются две линии с длинами волн (a) 7,9 ×× 10−7 м и (b) 4,2 ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.8"
     },
-    "attribution": "Оригинал упр. 6.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following molecules have dipole moments?\n(a) CS2\n(b) SeS2\n(c) CCl2F2\n(d) PCl3 (P is the central atom)\n(e) ClNO (N is the central atom)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из следующих молекул обладают дипольными моментами?\n(a) CS2\n(b) SeS2\n(c) CCl2F2\n(d) PCl3 (P — центральный атом)\n(e) ClNO (N — центральный атом)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex99",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Which of the following molecules have dipole moments?",
+    "prompt": "Какие из следующих молекул обладают дипольными моментами?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.99"
     },
-    "attribution": "Оригинал упр. 7.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

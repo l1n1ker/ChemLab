@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhite vinegar is a 5.0% by mass solution of acetic acid in water. If the density of white vinegar is 1.007 g/cm3, what is the pH?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБелый уксус представляет собой раствор уксусной кислоты в воде с массовой долей 5,0 %. Если плотность белого уксуса составляет 1,007 г/см³, каков его pH?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex62",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "White vinegar is a 5.0% by mass solution of acetic acid in water. If the density of white vinegar is 1.007 g/cm3, what is the pH?",
+    "prompt": "Белый уксус представляет собой раствор уксусной кислоты в воде с массовой долей 5,0 %. Если плотность белого уксуса составляет 1,007 г/см³, ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.62"
     },
-    "attribution": "Оригинал упр. 14.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

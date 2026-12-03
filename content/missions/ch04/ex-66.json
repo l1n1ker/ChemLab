@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCitric acid, C6H8O7, a component of jams, jellies, and fruity soft drinks, is prepared industrially via fermentation of sucrose by the mold Aspergillus niger. The equation representing this reaction is\nC12H22O11+H2O+3O2⟶2C6H8O7+4H2OC12H22O11+H2O+3O2⟶2C6H8O7+4H2O\nWhat mass of citric acid is produced from exactly 1 metric ton (1.000 ×× 103 kg) of sucrose if the yield is 92.30%?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.66, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЛимонная кислота, C6H8O7, компонент джемов, желе и фруктовых безалкогольных напитков, производится промышленным путем путем ферментации сахарозы плесенью Aspergillus niger. Уравнение, описывающее эту реакцию:\nC12H22O11+H2O+3O2⟶2C6H8O7+4H2OC12H22O11+H2O+3O2⟶2C6H8O7+4H2O\nКакова масса лимонной кислоты, получаемой из ровно 1 метрической тонны (1.000 ×× 103 кг) сахарозы при выходе продукта 92,30%?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.66, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex66",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Citric acid, C6H8O7, a component of jams, jellies, and fruity soft drinks, is prepared industrially via fermentation of sucrose by the mold ",
+    "prompt": "Лимонная кислота, C6H8O7, компонент джемов, желе и фруктовых безалкогольных напитков, производится промышленным путем путем ферментации саха",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.66"
     },
-    "attribution": "Оригинал упр. 4.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

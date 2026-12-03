@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDilute sodium cyanide solution is slowly dripped into a slowly stirred silver nitrate solution. A white precipitate forms temporarily but dissolves as the addition of sodium cyanide continues. Use chemical equations to explain this observation. Silver cyanide is similar to silver chloride in its solubility.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ разбавленный раствор нитрата серебра медленно добавляют с перемешиванием раствор цианида натрия. Сначала образуется белый осадок, который затем растворяется при продолжении добавления цианида натрия. Объясните это наблюдение с помощью химических уравнений. Растворимость цианида серебра аналогична растворимости хлорида серебра.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex23",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Dilute sodium cyanide solution is slowly dripped into a slowly stirred silver nitrate solution. A white precipitate forms temporarily but di",
+    "prompt": "В разбавленный раствор нитрата серебра медленно добавляют с перемешиванием раствор цианида натрия. Сначала образуется белый осадок, который ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.23"
     },
-    "attribution": "Оригинал упр. 19.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

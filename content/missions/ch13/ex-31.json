@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following equation represents a reversible decomposition:\nCaCO3(s)⇌CaO(s)+CO2(g)CaCO3(s)⇌CaO(s)+CO2(g)\nUnder what conditions will decomposition in a closed container proceed to completion so that no CaCO3 remains?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведено уравнение обратимого разложения:\nCaCO₃(тв.) ⇌ CaO(тв.) + CO₂(г)\nПри каких условиях разложение в закрытом сосуде пойдет до конца так, что не останется CaCO₃?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex31",
     "topic": "Химическое равновесие",
-    "prompt": "The following equation represents a reversible decomposition:",
+    "prompt": "Ниже приведено уравнение обратимого разложения:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.31"
     },
-    "attribution": "Оригинал упр. 13.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

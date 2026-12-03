@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the pressure of CO2 in a mixture at equilibrium that contains 0.50 atm H2, 2.0 atm of H2O, and 1.0 atm of CO at 990 °C?\nH\n2\n(\ng\n)\n+\nCO\n2\n(\ng\n)\n⇌\nH\n2\nO\n(\ng\n)\n+\nCO\n(\ng\n)\nK\nP\n=\n1.6\nat\n990\n°C\nH\n2\n(\ng\n)\n+\nCO\n2\n(\ng\n)\n⇌\nH\n2\nO\n(\ng\n)\n+\nCO\n(\ng\n)\nK\nP\n=\n1.6\nat\n990\n°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакое давление CO₂ в смеси при равновесии, содержащей 0,50 атм H₂, 2,0 атм H₂O и 1,0 атм CO при 990 °C?\nH₂(г) + CO₂(г) ⇌ H₂O(г) + CO(г)\nKp = 1,6 при 990 °C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex67",
     "topic": "Химическое равновесие",
-    "prompt": "What is the pressure of CO2 in a mixture at equilibrium that contains 0.50 atm H2, 2.0 atm of H2O, and 1.0 atm of CO at 990 °C?",
+    "prompt": "Какое давление CO₂ в смеси при равновесии, содержащей 0,50 атм H₂, 2,0 атм H₂O и 1,0 атм CO при 990 °C?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.67"
     },
-    "attribution": "Оригинал упр. 13.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

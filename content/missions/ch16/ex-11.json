@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the system shown in Figure 16.9. What is the change in entropy for the process where the energy is initially associated with particles A and B, and the energy is distributed between two particles in different boxes (one in A-B, the other in C-D)?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите систему, показанную на рисунке 16.9. Каково изменение энтропии для процесса, при котором энергия изначально связана с частицами A и B, а затем распределяется между двумя частицами в разных коробках (одна в A-B, другая в C-D)?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex11",
     "topic": "Термодинамика",
-    "prompt": "Consider the system shown in Figure 16.9. What is the change in entropy for the process where the energy is initially associated with partic",
+    "prompt": "Рассмотрите систему, показанную на рисунке 16.9. Каково изменение энтропии для процесса, при котором энергия изначально связана с частицами ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.11"
     },
-    "attribution": "Оригинал упр. 16.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

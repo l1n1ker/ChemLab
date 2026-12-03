@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSubstance A is shiny, conducts electricity well, and melts at 975 °C. Substance A is likely a(n):\n(a) ionic solid\n(b) metallic solid\n(c) molecular solid\n(d) covalent network solid\n\nИсточник: OpenStax Chemistry 2e, упр. 10.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВещество А блестит, хорошо проводит электричество и плавится при 975 °C. Вещество А, вероятно, является:\n(a) ионным твердым телом\n(b) металлическим твердым телом\n(c) молекулярным твердым телом\n(d) ковалентной сетчатой структурой\n\nИсточник: OpenStax Chemistry 2e, упр. 10.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex73",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Substance A is shiny, conducts electricity well, and melts at 975 °C. Substance A is likely a(n):",
+    "prompt": "Вещество А блестит, хорошо проводит электричество и плавится при 975 °C. Вещество А, вероятно, является:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.73"
     },
-    "attribution": "Оригинал упр. 10.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom their positions in the periodic table, arrange the atoms in each of the following series in order of increasing electronegativity:\n(a) C, F, H, N, O\n(b) Br, Cl, F, H, I\n(c) F, H, O, P, S\n(d) Al, H, Na, O, P\n(e) Ba, H, N, O, As\n\nИсточник: OpenStax Chemistry 2e, упр. 7.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРасположите атомы в каждой из следующих серий в порядке возрастания электроотрицательности согласно их положению в периодической таблице:\n(a) C, F, H, N, O\n(b) Br, Cl, F, H, I\n(c) F, H, O, P, S\n(d) Al, H, Na, O, P\n(e) Ba, H, N, O, As\n\nИсточник: OpenStax Chemistry 2e, упр. 7.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex17",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "From their positions in the periodic table, arrange the atoms in each of the following series in order of increasing electronegativity:",
+    "prompt": "Расположите атомы в каждой из следующих серий в порядке возрастания электроотрицательности согласно их положению в периодической таблице:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.17"
     },
-    "attribution": "Оригинал упр. 7.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

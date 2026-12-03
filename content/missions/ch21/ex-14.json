@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete each of the following equations:\n(a) 37Li+?⟶224He37Li+?⟶224He\n(b) 614C⟶714N+?614C⟶714N+?\n(c) 1327Al+24He⟶?+01n1327Al+24He⟶?+01n\n(d) 96250Cm⟶?+3898Sr+401n96250Cm⟶?+3898Sr+401n\n\nИсточник: OpenStax Chemistry 2e, упр. 21.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите каждое из следующих уравнений:\n(a) $^{7}_{3}\\text{Li} + ? \\longrightarrow ^{4}_{2}\\text{He} + ^{7}_{3}\\text{Li} + ?$\n(b) $^{14}_{6}\\text{C} \\longrightarrow ^{14}_{7}\\text{N} + ?$\n(c) $^{27}_{13}\\text{Al} + ^{4}_{2}\\text{He} \\longrightarrow ? + ^{1}_{0}\\text{n}$\n(d) $^{250}_{96}\\text{Cm} \\longrightarrow ? + ^{98}_{38}\\text{Sr} + 4^{1}_{0}\\text{n}$\n\nИсточник: OpenStax Chemistry 2e, упр. 21.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex14",
     "topic": "Ядерная химия",
-    "prompt": "Complete each of the following equations:",
+    "prompt": "Завершите каждое из следующих уравнений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.14"
     },
-    "attribution": "Оригинал упр. 21.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

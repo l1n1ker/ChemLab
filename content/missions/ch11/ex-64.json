@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe sugar fructose contains 40.0% C, 6.7% H, and 53.3% O by mass. A solution of 11.7 g of fructose in 325 g of ethanol has a boiling point of 78.59 °C. The boiling point of ethanol is 78.35 °C, and Kb for ethanol is 1.20 °C/m. Assuming ideal solution behavior, what is the molecular formula of fructose?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСахар фруктоза содержит по массе 40,0% углерода (C), 6,7% водорода (H) и 53,3% кислорода (O). Раствор массой 11,7 г фруктозы в 325 г этанола имеет температуру кипения 78,59 °C. Температура кипения этанола составляет 78,35 °C, а константа эбуллиоскопии для этанола (Kb) равна 1,20 °C/м. При условии идеального поведения раствора определите молекулярную формулу фруктозы.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex64",
     "topic": "Растворы и коллоиды",
-    "prompt": "The sugar fructose contains 40.0% C, 6.7% H, and 53.3% O by mass. A solution of 11.7 g of fructose in 325 g of ethanol has a boiling point o",
+    "prompt": "Сахар фруктоза содержит по массе 40,0% углерода (C), 6,7% водорода (H) и 53,3% кислорода (O). Раствор массой 11,7 г фруктозы в 325 г этанола",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.64"
     },
-    "attribution": "Оригинал упр. 11.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA balloon with a volume of 100.21 L at 21 °C and 0.981 atm is released and just barely clears the top of Mount Crumpit in British Columbia. If the final volume of the balloon is 144.53 L at a temperature of 5.24 °C, what is the pressure experienced by the balloon as it clears Mount Crumpit?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВоздушный шар объёмом 100,21 л при температуре 21 °C и давлении 0,981 атм выпускают, и он едва проходит верхнюю точку горы Кранпит в Британской Колумбии. Если конечный объём шара составляет 144,53 л при температуре 5,24 °C, каково давление, испытываемое шаром при прохождении вершины горы Кранпит?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex45",
     "topic": "Газы",
-    "prompt": "A balloon with a volume of 100.21 L at 21 °C and 0.981 atm is released and just barely clears the top of Mount Crumpit in British Columbia. ",
+    "prompt": "Воздушный шар объёмом 100,21 л при температуре 21 °C и давлении 0,981 атм выпускают, и он едва проходит верхнюю точку горы Кранпит в Британс",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.45"
     },
-    "attribution": "Оригинал упр. 9.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the balanced chemical equation for the combustion of methane, CH4(g), to give carbon dioxide and water vapor. Explain why it is difficult to predict whether ΔS is positive or negative for this chemical reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнение химической реакции горения метана, CH₄(г), с образованием углекислого газа и водяного пара: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g). Объясните, почему трудно предсказать знак изменения энтропии (ΔS) для этой химической реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex18",
     "topic": "Термодинамика",
-    "prompt": "Write the balanced chemical equation for the combustion of methane, CH4(g), to give carbon dioxide and water vapor. Explain why it is diffic",
+    "prompt": "Напишите уравнение химической реакции горения метана, CH₄(г), с образованием углекислого газа и водяного пара: CH₄(g) + 2O₂(g) → CO₂(g) + 2H",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.18"
     },
-    "attribution": "Оригинал упр. 16.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

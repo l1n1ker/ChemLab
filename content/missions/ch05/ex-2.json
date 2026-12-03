@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPrepare a table identifying several energy transitions that take place during the typical operation of an automobile.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСоставьте таблицу, идентифицирующую несколько энергетических переходов, происходящих при типичной работе автомобиля.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex2",
     "topic": "Термохимия",
-    "prompt": "Prepare a table identifying several energy transitions that take place during the typical operation of an automobile.",
+    "prompt": "Составьте таблицу, идентифицирующую несколько энергетических переходов, происходящих при типичной работе автомобиля.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.2"
     },
-    "attribution": "Оригинал упр. 5.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

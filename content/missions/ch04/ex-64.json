@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of 0.53 g of carbon dioxide was obtained by heating 1.31 g of calcium carbonate. What is the percent yield for this reaction?\nCaCO\n3\n(\ns\n)\n⟶\nCaO\n(\ns\n)\n+\nCO\n2\n(\ns\n)\nCaCO\n3\n(\ns\n)\n⟶\nCaO\n(\ns\n)\n+\nCO\n2\n(\ns\n)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроблема. При нагревании 1,31 г карбоната кальция было получено 0,53 г углекислого газа. Вычислите выход продукта для этой реакции:\nCaCO₃(тв.) ⟶ CaO(тв.) + CO₂(г.)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex64",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "A sample of 0.53 g of carbon dioxide was obtained by heating 1.31 g of calcium carbonate. What is the percent yield for this reaction?",
+    "prompt": "Проблема. При нагревании 1,31 г карбоната кальция было получено 0,53 г углекислого газа. Вычислите выход продукта для этой реакции:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.64"
     },
-    "attribution": "Оригинал упр. 4.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

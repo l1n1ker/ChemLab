@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGallium chloride is formed by the reaction of 2.6 L of a 1.44 M solution of HCl according to the following equation: 2Ga+6HCl⟶2GaCl3+3H2.2Ga+6HCl⟶2GaCl3+3H2.\n(a) Outline the steps necessary to determine the number of moles and mass of gallium chloride.\n(b) Perform the calculations outlined.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХлорид галлия образуется в результате реакции 2,6 л раствора HCl с молярной концентрацией 1,44 моль/л согласно следующему уравнению: 2Ga + 6HCl ⟶ 2GaCl3 + 3H2.\n(a) Опишите шаги, необходимые для определения количества вещества и массы хлорида галлия.\n(b) Выполните указанные расчеты.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex47",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Gallium chloride is formed by the reaction of 2.6 L of a 1.44 M solution of HCl according to the following equation: 2Ga+6HCl⟶2GaCl3+3H2.2Ga",
+    "prompt": "Хлорид галлия образуется в результате реакции 2,6 л раствора HCl с молярной концентрацией 1,44 моль/л согласно следующему уравнению: 2Ga + 6",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.47"
     },
-    "attribution": "Оригинал упр. 4.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTechnetium-99 is prepared from 98Mo. Molybdenum-98 combines with a neutron to give molybdenum-99, an unstable isotope that emits a β particle to yield an excited form of technetium-99, represented as 99Tc*. This excited nucleus relaxes to the ground state, represented as 99Tc, by emitting a γ ray. The ground state of 99Tc then emits a β particle. Write the equations for each of these nuclear reactions.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТехнеций-99 получают из 98Mo. Молибден-98 соединяется с нейтроном, образуя молибден-99 — нестабильный изотоп, который испускает β-частицу и превращается в возбуждённое состояние технеция-99, обозначаемое как 99Tc*. Это возбуждённое ядро переходит в основное состояние, обозначаемое как 99Tc, испуская γ-квант. Основное состояние 99Tc затем испускает β-частицу. Запишите уравнения для каждого из этих ядерных реакций.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex16",
     "topic": "Ядерная химия",
-    "prompt": "Technetium-99 is prepared from 98Mo. Molybdenum-98 combines with a neutron to give molybdenum-99, an unstable isotope that emits a β particl",
+    "prompt": "Технеций-99 получают из 98Mo. Молибден-98 соединяется с нейтроном, образуя молибден-99 — нестабильный изотоп, который испускает β-частицу и ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.16"
     },
-    "attribution": "Оригинал упр. 21.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

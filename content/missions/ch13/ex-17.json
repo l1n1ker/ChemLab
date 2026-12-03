@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe initial concentrations or pressures of reactants and products are given for each of the following systems. Calculate the reaction quotient and determine the direction in which each system will proceed to reach equilibrium.\n(a) 2NH3(g)⇌N2(g)+3H2(g)Kc=17;2NH3(g)⇌N2(g)+3H2(g)Kc=17; [NH3] = 0.20 M, [N2] = 1.00 M, [H2] = 1.00 M\n(b) 2NH3(g)⇌N2(g)+3H2(g)KP=6.8×104;2NH3(g)⇌N2(g)+3H2(g)KP=6.8×104; NH3 = 3.0 atm, N2 = 2.0 atm, H2 = 1.0 atm\n(c) 2SO3(g)⇌2SO2(g)+O2(g)Kc=0.230;2SO3(g)⇌2SO2(g)+O2(g)Kc=0.230; [SO3] = 0.00 M, [SO2] = 1.00 M, [O2] = 1.00 M\n(d) 2SO3(g)⇌2SO2(g)+O2(g)KP=16.5;2SO3(g)⇌2SO2(g)+O2(g)KP=16.5; SO3 = 1.00 atm, SO2 = 1.00 atm, O2 = 1.00 atm\n(e) 2NO(g)+Cl2(g)⇌2NOCl(g)Kc=4.6×104;2NO(g)+Cl2(g)⇌2NOCl(g)Kc=4.6×104; [NO] = 1.00 M, [Cl2] = 1.00 M, [NOCl] = 0 M\n(f) N2(g)+O2(g)⇌2NO(g)KP=0.050;N2(g)+O2(g)⇌2NO(g)KP=0.050; NO = 10.0 atm, N2 = O2 = 5 atm\n\nИсточник: OpenStax Chemistry 2e, упр. 13.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждой из следующих систем заданы начальные концентрации или давления реагентов и продуктов. Вычислите реакционный коэффициент (коэффициент реакции) и определите направление, в котором каждая система будет протекать для достижения равновесия.\n(a) 2NH3(г) ⇌ N2(г) + 3H2(г), Kc = 17; [NH3] = 0,20 моль/л, [N2] = 1,00 моль/л, [H2] = 1,00 моль/л\n(b) 2NH3(г) ⇌ N2(г) + 3H2(г), KP = 6,8 × 104; P(NH3) = 3,0 атм, P(N2) = 2,0 атм, P(H2) = 1,0 атм\n(c) 2SO3(г) ⇌ 2SO2(г) + O2(г), Kc = 0,230; [SO3] = 0,00 моль/л, [SO2] = 1,00 моль/л, [O2] = 1,00 моль/л\n(d) 2SO3(г) ⇌ 2SO2(г) + O2(г), KP = 16,5; P(SO3) = 1,00 атм, P(SO2) = 1,00 атм, P(O2) = 1,00 атм\n(e) 2NO(г) + Cl2(г) ⇌ 2NOCl(г), Kc = 4,6 × 104; [NO] = 1,00 моль/л, [Cl2] = 1,00 моль/л, [NOCl] = 0 моль/л\n(f) N2(г) + O2(г) ⇌ 2NO(г), KP = 0,050; P(NO) = 10,0 атм, P(N2) = P(O2) = 5 атм\n\nИсточник: OpenStax Chemistry 2e, упр. 13.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex17",
     "topic": "Химическое равновесие",
-    "prompt": "The initial concentrations or pressures of reactants and products are given for each of the following systems. Calculate the reaction quotie",
+    "prompt": "Для каждой из следующих систем заданы начальные концентрации или давления реагентов и продуктов. Вычислите реакционный коэффициент (коэффици",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.17"
     },
-    "attribution": "Оригинал упр. 13.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

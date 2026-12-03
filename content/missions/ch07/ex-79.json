@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe lattice energy of LiF is 1023 kJ/mol, and the Li–F distance is 201 pm. MgO crystallizes in the same structure as LiF but with a Mg–O distance of 205 pm. Which of the following values most closely approximates the lattice energy of MgO: 256 kJ/mol, 512 kJ/mol, 1023 kJ/mol, 2046 kJ/mol, or 4008 kJ/mol? Explain your choice.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭнергия решётки LiF составляет 1023 кДж/моль, а расстояние между ионами Li–F равно 201 пм. MgO кристаллизуется в ту же структуру, что и LiF, но расстояние между ионами Mg–O составляет 205 пм. Какое из следующих значений наиболее точно приближает энергию решётки MgO: 256 кДж/моль, 512 кДж/моль, 1023 кДж/моль, 2046 кДж/моль или 4008 кДж/моль? Объясните свой выбор.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex79",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "The lattice energy of LiF is 1023 kJ/mol, and the Li–F distance is 201 pm. MgO crystallizes in the same structure as LiF but with a Mg–O dis",
+    "prompt": "Энергия решётки LiF составляет 1023 кДж/моль, а расстояние между ионами Li–F равно 201 пм. MgO кристаллизуется в ту же структуру, что и LiF,",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.79"
     },
-    "attribution": "Оригинал упр. 7.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

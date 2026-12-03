@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming that no equilibria other than dissolution are involved, calculate the concentrations of ions in a saturated solution of each of the following (see Appendix J for solubility products).\n(a) TlCl\n(b) BaF2\n(c) Ag2CrO4\n(d) CaC2O4·H2O\n(e) the mineral anglesite, PbSO4\n\nИсточник: OpenStax Chemistry 2e, упр. 15.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредполагая, что в растворе устанавливаются только равновесия растворения, рассчитайте концентрации ионов в насыщенном растворе каждого из следующих веществ (см. Приложение J для произведений растворимости):\n(a) TlCl\n(b) BaF2\n(c) Ag2CrO4\n(d) CaC2O4·H2O\n(e) минерал ангелит, PbSO4\n\nИсточник: OpenStax Chemistry 2e, упр. 15.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex26",
     "topic": "Другие виды равновесий",
-    "prompt": "Assuming that no equilibria other than dissolution are involved, calculate the concentrations of ions in a saturated solution of each of the",
+    "prompt": "Предполагая, что в растворе устанавливаются только равновесия растворения, рассчитайте концентрации ионов в насыщенном растворе каждого из с",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.26"
     },
-    "attribution": "Оригинал упр. 15.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

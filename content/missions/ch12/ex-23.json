@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNitrosyl chloride, NOCl, decomposes to NO and Cl2.\n2NOCl(g)⟶2NO(g)+Cl2(g)2NOCl(g)⟶2NO(g)+Cl2(g)\nDetermine the rate law, the rate constant, and the overall order for this reaction from the following data:\n[NOCl] (M)\n0.10\n0.20\n0.30\nRate (mol L−1 h−1)\n8.0 ×× 10−10\n3.2 ×× 10−9\n7.2 ×× 10−9\n\nИсточник: OpenStax Chemistry 2e, упр. 12.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНитрозилхлорид, NOCl, разлагается на NO и Cl₂:\n2NOCl(г) ⟶ 2NO(г) + Cl₂(г)\nОпределите закон скорости, константу скорости и общий порядок реакции для этого процесса по следующим данным:\n\n[NOCl] (М)\n0,10\n0,20\n0,30\n\nСкорость (моль·л⁻¹·ч⁻¹)\n8,0 × 10⁻¹⁰\n3,2 × 10⁻⁹\n7,2 × 10⁻⁹\n\nИсточник: OpenStax Chemistry 2e, упр. 12.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex23",
     "topic": "Кинетика",
-    "prompt": "Nitrosyl chloride, NOCl, decomposes to NO and Cl2.",
+    "prompt": "Нитрозилхлорид, NOCl, разлагается на NO и Cl₂:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.23"
     },
-    "attribution": "Оригинал упр. 12.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

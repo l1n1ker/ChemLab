@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a nuclear reaction for each step in the formation of\n82208Pb\n82208Pb\nfrom\n90228T\nh,\n90228T\nh, which proceeds by a series of decay reactions involving the step-wise emission of α, α, α, α, β, β, α particles, in that order.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите ядерные реакции для каждого этапа образования ²⁰⁸₈₂Pb из ²²⁸₉₀Th, который происходит в виде серии реакций распада с пошаговым выделением частиц α, α, α, α, β, β, α в указанном порядке.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex30",
     "topic": "Ядерная химия",
-    "prompt": "Write a nuclear reaction for each step in the formation of",
+    "prompt": "Напишите ядерные реакции для каждого этапа образования ²⁰⁸₈₂Pb из ²²⁸₉₀Th, который происходит в виде серии реакций распада с пошаговым выдел",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.30"
     },
-    "attribution": "Оригинал упр. 21.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 1-L sample of CO initially at STP is heated to 546 K, and its volume is increased to 2 L.\n(a) What effect do these changes have on the pressure exerted by the gas?\n(b) What is the effect on the average kinetic energy of the molecules?\n(c) What is the effect on the root mean square speed of the molecules?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба объемом 1 л CO, изначально находившаяся при нормальных условиях (НУ), нагревается до 546 К, и её объём увеличивается до 2 л.\n(a) Какое влияние оказывают эти изменения на давление газа?\n(b) Какое влияние оказывает это на среднюю кинетическую энергию молекул?\n(c) Какое влияние оказывает это на среднеквадратичную скорость молекул?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex95",
     "topic": "Газы",
-    "prompt": "A 1-L sample of CO initially at STP is heated to 546 K, and its volume is increased to 2 L.",
+    "prompt": "Проба объемом 1 л CO, изначально находившаяся при нормальных условиях (НУ), нагревается до 546 К, и её объём увеличивается до 2 л.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.95"
     },
-    "attribution": "Оригинал упр. 9.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMethanol can be prepared from carbon monoxide and hydrogen at high temperature and pressure in the presence of a suitable catalyst.\n(a) Write the expression for the equilibrium constant (Kc) for the reversible reaction\n2H2(g)+CO(g)⇌CH3OH(g)ΔH=−90.2kJ2H2(g)+CO(g)⇌CH3OH(g)ΔH=−90.2kJ\n(b) What will happen to the concentrations of H2, CO, and CH3OH at equilibrium if more H2 is added?\n(c) What will happen to the concentrations of H2, CO, and CH3OH at equilibrium if CO is removed?\n(d) What will happen to the concentrations of H2, CO, and CH3OH at equilibrium if CH3OH is added?\n(e) What will happen to the concentrations of H2, CO, and CH3OH at equilibrium if the temperature of the system is increased?\n(f) What will happen to the concentrations of H2, CO, and CH3OH at equilibrium if more catalyst is added?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМетанол можно получить из оксида углерода и водорода при высокой температуре и давлении в присутствии подходящего катализатора.\n(a) Запишите выражение для константы равновесия (Kc) для обратимой реакции:\n2H₂(г) + CO(г) ⇌ CH₃OH(г) ΔH = −90,2 кДж\n(b) Что произойдет с концентрациями H₂, CO и CH₃OH в состоянии равновесия, если добавить больше H₂?\n(c) Что произойдет с концентрациями H₂, CO и CH₃OH в состоянии равновесия, если удалить CO?\n(d) Что произойдет с концентрациями H₂, CO и CH₃OH в состоянии равновесия, если добавить CH₃OH?\n(e) Что произойдет с концентрациями H₂, CO и CH₃OH в состоянии равновесия, если повысить температуру системы?\n(f) Что произойдет с концентрациями H₂, CO и CH₃OH в состоянии равновесия, если добавить больше катализатора?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex40",
     "topic": "Химическое равновесие",
-    "prompt": "Methanol can be prepared from carbon monoxide and hydrogen at high temperature and pressure in the presence of a suitable catalyst.",
+    "prompt": "Метанол можно получить из оксида углерода и водорода при высокой температуре и давлении в присутствии подходящего катализатора.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.40"
     },
-    "attribution": "Оригинал упр. 13.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

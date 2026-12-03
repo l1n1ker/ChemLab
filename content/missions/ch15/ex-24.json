@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPerform the following calculations:\n(a) Calculate [Ag+] in a saturated aqueous solution of AgBr.\n(b) What will [Ag+] be when enough KBr has been added to make [Br–] = 0.050 M?\n(c) What will [Br–] be when enough AgNO3 has been added to make [Ag+] = 0.020 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыполните следующие вычисления:\n(a) Рассчитайте [Ag+] в насыщенном водном растворе AgBr.\n(b) Какова будет концентрация [Ag+], если добавить достаточно KBr, чтобы [Br–] = 0,050 моль/л?\n(c) Какова будет концентрация [Br–], если добавить достаточно AgNO3, чтобы [Ag+] = 0,020 моль/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex24",
     "topic": "Другие виды равновесий",
-    "prompt": "Perform the following calculations:",
+    "prompt": "Выполните следующие вычисления:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.24"
     },
-    "attribution": "Оригинал упр. 15.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

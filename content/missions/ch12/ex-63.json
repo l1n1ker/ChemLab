@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe element Co exists in two oxidation states, Co(II) and Co(III), and the ions form many complexes. The rate at which one of the complexes of Co(III) was reduced by Fe(II) in water was measured. Determine the activation energy of the reaction from the following data:\nT (K)\nk (s−1)\n293\n0.054\n298\n0.100\n\nИсточник: OpenStax Chemistry 2e, упр. 12.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭлемент Co существует в двух степенях окисления — Co(II) и Co(III), и его ионы образуют множество комплексов. Измерена скорость восстановления одного из комплексов Co(III) Fe(II) в воде. Определите энергию активации реакции по следующим данным:\nT (К)\nk (с−1)\n293\n0,054\n298\n0,100\n\nИсточник: OpenStax Chemistry 2e, упр. 12.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex63",
     "topic": "Кинетика",
-    "prompt": "The element Co exists in two oxidation states, Co(II) and Co(III), and the ions form many complexes. The rate at which one of the complexes ",
+    "prompt": "Элемент Co существует в двух степенях окисления — Co(II) и Co(III), и его ионы образуют множество комплексов. Измерена скорость восстановлен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.63"
     },
-    "attribution": "Оригинал упр. 12.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

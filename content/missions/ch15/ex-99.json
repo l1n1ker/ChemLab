@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 0.125-M solution of Mn(NO3)2 is saturated with H2S ([H2S] = 0.10 M). At what pH does MnS begin to precipitate?\nMnS(s)⇌Mn2+(aq)+S2−(aq)\nKsp=2.3×10−13MnS(s)⇌Mn2+(aq)+S2−(aq)\nKsp=2.3×10−13\nH\n2\nS\n(\na\nq\n)\n+\n2\nH\n2\nO\n(\nl\n)\n⇌\n2\nH\n3\nO\n+\n(\na\nq\n)\n+\nS\n2−\n(\na\nq\n)\nK\n=\n1.0\n×\n10\n−26\nH\n2\nS\n(\na\nq\n)\n+\n2\nH\n2\nO\n(\nl\n)\n⇌\n2\nH\n3\nO\n+\n(\na\nq\n)\n+\nS\n2−\n(\na\nq\n)\nK\n=\n1.0\n×\n10\n−26\n\nИсточник: OpenStax Chemistry 2e, упр. 15.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРаствор концентрации 0,125 моль/л Mn(NO3)2 насыщен H2S ([H2S] = 0,10 моль/л). При каком pH начинается выпадение осадка MnS?\nMnS(тв.) ⇌ Mn2+(водн.) + S2−(водн.)\nKsp = 2,3 × 10−13\nH2S(водн.) + 2H2O(ж.) ⇌ 2H3O+(водн.) + S2−(водн.)\nK = 1,0 × 10−26\n\nИсточник: OpenStax Chemistry 2e, упр. 15.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex99",
     "topic": "Другие виды равновесий",
-    "prompt": "A 0.125-M solution of Mn(NO3)2 is saturated with H2S ([H2S] = 0.10 M). At what pH does MnS begin to precipitate?",
+    "prompt": "Раствор концентрации 0,125 моль/л Mn(NO3)2 насыщен H2S ([H2S] = 0,10 моль/л). При каком pH начинается выпадение осадка MnS?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.99"
     },
-    "attribution": "Оригинал упр. 15.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

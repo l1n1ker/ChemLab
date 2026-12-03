@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe military has experimented with lasers that produce very intense light when fluorine combines explosively with hydrogen. What is the balanced equation for this reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВоенные ведомства проводили эксперименты с лазерами, которые генерируют очень интенсивный свет при взрывном соединении фтора с водородом. Каково уравнение этой реакции?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex27",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "The military has experimented with lasers that produce very intense light when fluorine combines explosively with hydrogen. What is the bala",
+    "prompt": "Военные ведомства проводили эксперименты с лазерами, которые генерируют очень интенсивный свет при взрывном соединении фтора с водородом. Ка",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.27"
     },
-    "attribution": "Оригинал упр. 4.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

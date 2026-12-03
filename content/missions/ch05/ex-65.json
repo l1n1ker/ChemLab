@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH for the process Hg2Cl2(s)⟶2Hg(l)+Cl2(g)Hg2Cl2(s)⟶2Hg(l)+Cl2(g)\nfrom the following information:\nHg(l)+Cl2(g)⟶HgCl2(s)ΔH=−224kJHg(l)+HgCl2(s)⟶Hg2Cl2(s)ΔH=−41.2kJHg(l)+Cl2(g)⟶HgCl2(s)ΔH=−224kJHg(l)+HgCl2(s)⟶Hg2Cl2(s)ΔH=−41.2kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите ΔH для процесса Hg₂Cl₂(тв.) ⟶ 2Hg(ж) + Cl₂(г), используя следующие данные:\nHg(ж) + Cl₂(г) ⟶ HgCl₂(тв.) ΔH = −224 кДж\nHg(ж) + HgCl₂(тв.) ⟶ Hg₂Cl₂(тв.) ΔH = −41,2 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 5.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex65",
     "topic": "Термохимия",
-    "prompt": "Calculate ΔH for the process Hg2Cl2(s)⟶2Hg(l)+Cl2(g)Hg2Cl2(s)⟶2Hg(l)+Cl2(g)",
+    "prompt": "Вычислите ΔH для процесса Hg₂Cl₂(тв.) ⟶ 2Hg(ж) + Cl₂(г), используя следующие данные:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.65"
     },
-    "attribution": "Оригинал упр. 5.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

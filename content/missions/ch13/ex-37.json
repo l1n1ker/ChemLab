@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSuggest four ways in which the concentration of PH3 could be increased in an equilibrium described by the following equation:\nP4(g)+6H2(g)⇌4PH3(g)ΔH=110.5kJP4(g)+6H2(g)⇌4PH3(g)ΔH=110.5kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 13.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредложите четыре способа увеличения концентрации PH3 в равновесии, описываемом следующим уравнением:\nP4(г) + 6H2(г) ⇌ 4PH3(г) ΔH = 110,5 кДж\n\nИсточник: OpenStax Chemistry 2e, упр. 13.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex37",
     "topic": "Химическое равновесие",
-    "prompt": "Suggest four ways in which the concentration of PH3 could be increased in an equilibrium described by the following equation:",
+    "prompt": "Предложите четыре способа увеличения концентрации PH3 в равновесии, описываемом следующим уравнением:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.37"
     },
-    "attribution": "Оригинал упр. 13.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

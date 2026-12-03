@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the entropy change for the combustion of gaseous propane, C3H8, under the standard conditions to give gaseous carbon dioxide and water.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите изменение энтропии для сгорания газообразного пропана, C3H8, при стандартных условиях с образованием газообразного углекислого газа и воды.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex23",
     "topic": "Термодинамика",
-    "prompt": "Determine the entropy change for the combustion of gaseous propane, C3H8, under the standard conditions to give gaseous carbon dioxide and w",
+    "prompt": "Определите изменение энтропии для сгорания газообразного пропана, C3H8, при стандартных условиях с образованием газообразного углекислого га",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.23"
     },
-    "attribution": "Оригинал упр. 16.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

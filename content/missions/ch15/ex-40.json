@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA volume of 0.800 L of a 2 ×× 10–4-M Ba(NO3)2 solution is added to 0.200 L of 5 ×× 10–4 M Li2SO4. Does BaSO4 precipitate? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nК объёму 0,800 л раствора Ba(NO3)2 с концентрацией 2 ×× 10–4 моль/л добавляют 0,200 л раствора Li2SO4 с концентрацией 5 ×× 10–4 моль/л. Выпадет ли осадок BaSO4? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex40",
     "topic": "Другие виды равновесий",
-    "prompt": "A volume of 0.800 L of a 2 ×× 10–4-M Ba(NO3)2 solution is added to 0.200 L of 5 ×× 10–4 M Li2SO4. Does BaSO4 precipitate? Explain your answe",
+    "prompt": "К объёму 0,800 л раствора Ba(NO3)2 с концентрацией 2 ×× 10–4 моль/л добавляют 0,200 л раствора Li2SO4 с концентрацией 5 ×× 10–4 моль/л. Выпа",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.40"
     },
-    "attribution": "Оригинал упр. 15.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

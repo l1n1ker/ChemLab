@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRead the labels of several commercial products and identify monatomic ions of at least six main group elements contained in the products. Write the complete electron configurations of these cations and anions.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПрочитайте надписи на нескольких коммерческих продуктах и определите одноатомные ионы как минимум шести элементов главных подгрупп, содержащихся в этих продуктах. Запишите полные электронные конфигурации этих катионов и анионов.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex47",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Read the labels of several commercial products and identify monatomic ions of at least six main group elements contained in the products. Wr",
+    "prompt": "Прочитайте надписи на нескольких коммерческих продуктах и определите одноатомные ионы как минимум шести элементов главных подгрупп, содержащ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.47"
     },
-    "attribution": "Оригинал упр. 6.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

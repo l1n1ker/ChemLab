@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nArrange the following sets of systems in order of increasing entropy. Assume one mole of each substance and the same temperature for each member of a set.\n(a) H2(g), HBrO4(g), HBr(g)\n(b) H2O(l), H2O(g), H2O(s)\n(c) He(g), Cl2(g), P4(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРасположите следующие наборы систем в порядке возрастания энтропии. Предположим, что у каждого вещества имеется по одному молю и одинаковая температура для каждого члена набора:\n(a) H2(g), HBrO4(g), HBr(g)\n(b) H2O(l), H2O(g), H2O(s)\n(c) He(g), Cl2(g), P4(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex12",
     "topic": "Термодинамика",
-    "prompt": "Arrange the following sets of systems in order of increasing entropy. Assume one mole of each substance and the same temperature for each me",
+    "prompt": "Расположите следующие наборы систем в порядке возрастания энтропии. Предположим, что у каждого вещества имеется по одному молю и одинаковая ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.12"
     },
-    "attribution": "Оригинал упр. 16.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the normal boiling point (in kelvin) of dichloromethane, CH2Cl2. Find the actual boiling point using the Internet or some other source, and calculate the percent error in the temperature. Explain the differences, if any, between the two values.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите нормальную температуру кипения (в кельвинах) дихлорметана, CH2Cl2. Найдите фактическую температуру кипения с помощью интернета или другого источника и рассчитайте процентную ошибку по температуре. Объясните различия между этими двумя значениями, если они есть.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex46",
     "topic": "Термодинамика",
-    "prompt": "Determine the normal boiling point (in kelvin) of dichloromethane, CH2Cl2. Find the actual boiling point using the Internet or some other so",
+    "prompt": "Определите нормальную температуру кипения (в кельвинах) дихлорметана, CH2Cl2. Найдите фактическую температуру кипения с помощью интернета ил",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.46"
     },
-    "attribution": "Оригинал упр. 16.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHousehold ammonia is a solution of the weak base NH3 in water. List, in order of descending concentration, all of the ionic and molecular species present in a 1-M aqueous solution of this base.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДомашний аммиак представляет собой раствор слабого основания NH3 в воде. Перечислите все ионные и молекулярные виды, присутствующие в 1-м растворе этого основания, в порядке убывания их концентрации.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex30",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Household ammonia is a solution of the weak base NH3 in water. List, in order of descending concentration, all of the ionic and molecular sp",
+    "prompt": "Домашний аммиак представляет собой раствор слабого основания NH3 в воде. Перечислите все ионные и молекулярные виды, присутствующие в 1-м ра",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.30"
     },
-    "attribution": "Оригинал упр. 14.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

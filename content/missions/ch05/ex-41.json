@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the enthalpy of solution (ΔH for the dissolution) per mole of NH4NO3 under the conditions described in Example 5.6.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассчитайте энтальпию растворения (ΔH для процесса растворения) на моль NH4NO3 при условиях, описанных в примере 5.6.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex41",
     "topic": "Термохимия",
-    "prompt": "Calculate the enthalpy of solution (ΔH for the dissolution) per mole of NH4NO3 under the conditions described in Example 5.6.",
+    "prompt": "Рассчитайте энтальпию растворения (ΔH для процесса растворения) на моль NH4NO3 при условиях, описанных в примере 5.6.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.41"
     },
-    "attribution": "Оригинал упр. 5.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe reaction of quicklime, CaO, with water produces slaked lime, Ca(OH)2, which is widely used in the construction industry to make mortar and plaster. The reaction of quicklime and water is highly exothermic:\nCaO(s)+H2O(l)⟶Ca(OH)2(s)ΔH=−350 kJmol−1CaO(s)+H2O(l)⟶Ca(OH)2(s)ΔH=−350 kJmol−1\n(a) What is the enthalpy of reaction per gram of quicklime that reacts?\n(b) How much heat, in kilojoules, is associated with the production of 1 ton of slaked lime?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция негашеной извести CaO с водой приводит к образованию гашеной извести Ca(OH)2, которая широко используется в строительной промышленности для приготовления раствора и штукатурки. Реакция негашеной извести с водой является сильно экзотермической:\nCaO(тв)+H2O(ж)⟶Ca(OH)2(тв) ΔH=−350 кДж·моль−1\n(a) Какова энтальпия реакции на грамм реагирующей негашеной извести?\n(b) Сколько теплоты, в килоджоулях, выделяется при производстве 1 тонны гашеной извести?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex6",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "The reaction of quicklime, CaO, with water produces slaked lime, Ca(OH)2, which is widely used in the construction industry to make mortar a",
+    "prompt": "Реакция негашеной извести CaO с водой приводит к образованию гашеной извести Ca(OH)2, которая широко используется в строительной промышленно",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.6"
     },
-    "attribution": "Оригинал упр. 18.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain how the volume of the bubbles exhausted by a scuba diver (Figure 9.16) change as they rise to the surface, assuming that they remain intact.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, как изменяется объем пузырьков, выдыхаемых дайвером с аквалангом (рис. 9.16), по мере их подъема к поверхности, при условии, что они остаются целыми.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex19",
     "topic": "Газы",
-    "prompt": "Explain how the volume of the bubbles exhausted by a scuba diver (Figure 9.16) change as they rise to the surface, assuming that they remain",
+    "prompt": "Объясните, как изменяется объем пузырьков, выдыхаемых дайвером с аквалангом (рис. 9.16), по мере их подъема к поверхности, при условии, что ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.19"
     },
-    "attribution": "Оригинал упр. 9.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

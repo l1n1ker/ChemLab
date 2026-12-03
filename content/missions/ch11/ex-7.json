@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHeat is released when some solutions form; heat is absorbed when other solutions form. Provide a molecular explanation for the difference between these two types of spontaneous processes.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри образовании некоторых растворов выделяется тепло, тогда как при образовании других растворов поглощается тепло. Дайте молекулярное объяснение различия между этими двумя типами спонтанных процессов.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex7",
     "topic": "Растворы и коллоиды",
-    "prompt": "Heat is released when some solutions form; heat is absorbed when other solutions form. Provide a molecular explanation for the difference be",
+    "prompt": "При образовании некоторых растворов выделяется тепло, тогда как при образовании других растворов поглощается тепло. Дайте молекулярное объяс",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.7"
     },
-    "attribution": "Оригинал упр. 11.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

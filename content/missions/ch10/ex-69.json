@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the type of crystalline solid (metallic, network covalent, ionic, or molecular) formed by each of the following substances:\n(a) CaCl2\n(b) SiC\n(c) N2\n(d) Fe\n(e) C (graphite)\n(f) CH3CH2CH2CH3\n(g) HCl\n(h) NH4NO3\n(i) K3PO4\n\nИсточник: OpenStax Chemistry 2e, упр. 10.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите тип кристаллического твердого вещества (металлическое, ковалентная сеть, ионное или молекулярное), образующееся каждым из следующих веществ:\n(a) CaCl2\n(b) SiC\n(c) N2\n(d) Fe\n(e) C (графит)\n(f) CH3CH2CH2CH3\n(g) HCl\n(h) NH4NO3\n(i) K3PO4\n\nИсточник: OpenStax Chemistry 2e, упр. 10.69, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex69",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Identify the type of crystalline solid (metallic, network covalent, ionic, or molecular) formed by each of the following substances:",
+    "prompt": "Определите тип кристаллического твердого вещества (металлическое, ковалентная сеть, ионное или молекулярное), образующееся каждым из следующ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.69"
     },
-    "attribution": "Оригинал упр. 10.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

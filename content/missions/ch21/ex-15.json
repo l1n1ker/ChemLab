@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced equation for each of the following nuclear reactions:\n(a) the production of 17O from 14N by α particle bombardment\n(b) the production of 14C from 14N by neutron bombardment\n(c) the production of 233Th from 232Th by neutron bombardment\n(d) the production of 239U from 238U by 12H12H bombardment\n\nИсточник: OpenStax Chemistry 2e, упр. 21.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнение для каждого из следующих ядерных реакций:\n(a) получение 17O из 14N при бомбардировке α-частицей\n(b) получение 14C из 14N при нейтронной бомбардировке\n(c) получение 233Th из 232Th при нейтронной бомбардировке\n(d) получение 239U из 238U при бомбардировке 12H\n\nИсточник: OpenStax Chemistry 2e, упр. 21.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex15",
     "topic": "Ядерная химия",
-    "prompt": "Write a balanced equation for each of the following nuclear reactions:",
+    "prompt": "Напишите уравнение для каждого из следующих ядерных реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.15"
     },
-    "attribution": "Оригинал упр. 21.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

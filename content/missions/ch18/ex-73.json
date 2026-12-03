@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many tons of Ca3(PO4)2 are necessary to prepare 5.0 tons of phosphorus if the yield is 90%?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько тонн Ca3(PO4)2 необходимо для получения 5,0 тонн фосфора при выходе продукта 90%?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex73",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "How many tons of Ca3(PO4)2 are necessary to prepare 5.0 tons of phosphorus if the yield is 90%?",
+    "prompt": "Сколько тонн Ca3(PO4)2 необходимо для получения 5,0 тонн фосфора при выходе продукта 90%?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.73"
     },
-    "attribution": "Оригинал упр. 18.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

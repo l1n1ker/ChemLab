@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict which will be more stable, [CrO4]2− or [WO4]2−, and explain.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредскажите, какой из ионов будет более устойчивым: [CrO4]2− или [WO4]2−, и объясните причину.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex24",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Predict which will be more stable, [CrO4]2− or [WO4]2−, and explain.",
+    "prompt": "Предскажите, какой из ионов будет более устойчивым: [CrO4]2− или [WO4]2−, и объясните причину.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.24"
     },
-    "attribution": "Оригинал упр. 19.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

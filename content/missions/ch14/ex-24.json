@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe hydronium ion concentration in a sample of rainwater is found to be 1.7 ×× 10−6 M at 25 °C. What is the concentration of hydroxide ions in the rainwater?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКонцентрация ионов гидроксония в образце дождевой воды составляет 1,7 × 10⁻⁶ моль/л при 25 °C. Какова концентрация ионов гидроксида в дождевой воде?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex24",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "The hydronium ion concentration in a sample of rainwater is found to be 1.7 ×× 10−6 M at 25 °C. What is the concentration of hydroxide ions ",
+    "prompt": "Концентрация ионов гидроксония в образце дождевой воды составляет 1,7 × 10⁻⁶ моль/л при 25 °C. Какова концентрация ионов гидроксида в дождев",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.24"
     },
-    "attribution": "Оригинал упр. 14.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

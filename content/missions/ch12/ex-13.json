@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDoubling the concentration of a reactant increases the rate of a reaction four times. With this knowledge, answer the following questions:\n(a) What is the order of the reaction with respect to that reactant?\n(b) Tripling the concentration of a different reactant increases the rate of a reaction three times. What is the order of the reaction with respect to that reactant?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУдвоение концентрации реагента увеличивает скорость реакции в четыре раза. Используя эти знания, ответьте на следующие вопросы:\n(a) Каков порядок реакции по отношению к этому реагенту?\n(b) Утроение концентрации другого реагента увеличивает скорость реакции в три раза. Каков порядок реакции по отношению к этому реагенту?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex13",
     "topic": "Кинетика",
-    "prompt": "Doubling the concentration of a reactant increases the rate of a reaction four times. With this knowledge, answer the following questions:",
+    "prompt": "Удвоение концентрации реагента увеличивает скорость реакции в четыре раза. Используя эти знания, ответьте на следующие вопросы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.13"
     },
-    "attribution": "Оригинал упр. 12.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

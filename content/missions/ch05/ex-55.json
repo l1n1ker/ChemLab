@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDoes the standard enthalpy of formation of H2O(g) differ from ΔH° for the reaction 2H2(g)+O2(g)⟶2H2O(g)?2H2(g)+O2(g)⟶2H2O(g)?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОтличается ли стандартная энтальпия образования H2O(г) от ΔH° для реакции 2H2(г) + O2(г) ⟶ 2H2O(г)?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex55",
     "topic": "Термохимия",
-    "prompt": "Does the standard enthalpy of formation of H2O(g) differ from ΔH° for the reaction 2H2(g)+O2(g)⟶2H2O(g)?2H2(g)+O2(g)⟶2H2O(g)?",
+    "prompt": "Отличается ли стандартная энтальпия образования H2O(г) от ΔH° для реакции 2H2(г) + O2(г) ⟶ 2H2O(г)?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.55"
     },
-    "attribution": "Оригинал упр. 5.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

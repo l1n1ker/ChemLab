@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAnswer the following questions:\n(a) Without using quantum numbers, describe the differences between the shells, subshells, and orbitals of an atom.\n(b) How do the quantum numbers of the shells, subshells, and orbitals of an atom differ?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОтветьте на следующие вопросы:\n(a) Опишите различия между электронными оболочками, подуровнями и орбиталями атома без использования квантовых чисел.\n(b) Чем отличаются квантовые числа электронных оболочек, подуровней и орбиталей атома?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.34, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex34",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Answer the following questions:",
+    "prompt": "Ответьте на следующие вопросы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.34"
     },
-    "attribution": "Оригинал упр. 6.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

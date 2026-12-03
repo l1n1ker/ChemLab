@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the following data, determine the rate law, the rate constant, and the order with respect to A for the reaction A⟶2C.A⟶2C.\n[A] (M)\n1.33 ×× 10−2\n2.66 ×× 10−2\n3.99 ×× 10−2\nRate (mol L−1 h−1)\n3.80 ×× 10−7\n1.52 ×× 10−6\n3.42 ×× 10−6\n\nИсточник: OpenStax Chemistry 2e, упр. 12.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа основе приведенных данных определите закон скорости, константу скорости и порядок реакции по веществу A для реакции A ⟶ 2C.\n\n[A] (моль/л)\n1,33 × 10⁻²\n2,66 × 10⁻²\n3,99 × 10⁻²\n\nСкорость (моль·л⁻¹·ч⁻¹)\n3,80 × 10⁻⁷\n1,52 × 10⁻⁶\n3,42 × 10⁻⁶\n\nИсточник: OpenStax Chemistry 2e, упр. 12.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex24",
     "topic": "Кинетика",
-    "prompt": "From the following data, determine the rate law, the rate constant, and the order with respect to A for the reaction A⟶2C.A⟶2C.",
+    "prompt": "На основе приведенных данных определите закон скорости, константу скорости и порядок реакции по веществу A для реакции A ⟶ 2C.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.24"
     },
-    "attribution": "Оригинал упр. 12.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

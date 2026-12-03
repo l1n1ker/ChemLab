@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBefore small batteries were available, carbide lamps were used for bicycle lights. Acetylene gas, C2H2, and solid calcium hydroxide were formed by the reaction of calcium carbide, CaC2, with water. The ignition of the acetylene gas provided the light. Currently, the same lamps are used by some cavers, and calcium carbide is used to produce acetylene for carbide cannons.\n(a) Outline the steps necessary to answer the following question: What volume of C2H2 at 1.005 atm and 12.2 °C is formed by the reaction of 15.48 g of CaC2 with water?\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДо появления небольших батарей карбидные лампы использовались для освещения велосипедов. Ацетиленовый газ, C2H2, и твердый гидроксид кальция образуются в результате реакции карбида кальция, CaC2, с водой. Зажигание ацетиленового газа обеспечивало освещение. В настоящее время такие же лампы используются некоторыми спелеологами, а карбид кальция применяется для производства ацетилена для карбидных пушек.\n(a) Опишите этапы, необходимые для ответа на следующий вопрос: какой объем C2H2 при 1,005 атм и 12,2 °C образуется в результате реакции 15,48 г CaC2 с водой?\n(b) Ответьте на этот вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex70",
     "topic": "Газы",
-    "prompt": "Before small batteries were available, carbide lamps were used for bicycle lights. Acetylene gas, C2H2, and solid calcium hydroxide were for",
+    "prompt": "До появления небольших батарей карбидные лампы использовались для освещения велосипедов. Ацетиленовый газ, C2H2, и твердый гидроксид кальция",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.70"
     },
-    "attribution": "Оригинал упр. 9.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

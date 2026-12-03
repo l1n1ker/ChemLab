@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nH2 is produced by the reaction of 118.5 mL of a 0.8775-M solution of H3PO4 according to the following equation: 2Cr+2H3PO4⟶3H2+2CrPO4.2Cr+2H3PO4⟶3H2+2CrPO4.\n(a) Outline the steps necessary to determine the number of moles and mass of H2.\n(b) Perform the calculations outlined.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nH₂ образуется в результате реакции 118,5 мл 0,8775-мольного раствора H₃PO₄ согласно следующему уравнению: 2Cr + 2H₃PO₄ ⟶ 3H₂ + 2CrPO₄.\n(a) Опишите шаги, необходимые для определения количества вещества и массы H₂.\n(b) Выполните указанные расчёты.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex46",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "H2 is produced by the reaction of 118.5 mL of a 0.8775-M solution of H3PO4 according to the following equation: 2Cr+2H3PO4⟶3H2+2CrPO4.2Cr+2H",
+    "prompt": "H₂ образуется в результате реакции 118,5 мл 0,8775-мольного раствора H₃PO₄ согласно следующему уравнению: 2Cr + 2H₃PO₄ ⟶ 3H₂ + 2CrPO₄.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.46"
     },
-    "attribution": "Оригинал упр. 4.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

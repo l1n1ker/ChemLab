@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the PhET Reactions & Rates interactive simulation to simulate a system. On the “Single collision” tab of the simulation applet, enable the “Energy view” by clicking the “+” icon. Select the first A+BC⟶AB+CA+BC⟶AB+C reaction (A is yellow, B is purple, and C is navy blue). Using the “straight shot” default option, try launching the A atom with varying amounts of energy. What changes when the Total Energy line at launch is below the transition state of the Potential Energy line? Why? What happens when it is above the transition state? Why?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте интерактивную симуляцию PhET «Реакции и скорости» для моделирования системы. На вкладке «Одиночное столкновение» в приложении симуляции включите режим «Энергия», нажав на значок «+». Выберите первую реакцию A + BC ⟶ AB + C (A — желтый, B — фиолетовый, C — темно-синий). Используя параметр по умолчанию «прямой выстрел», попробуйте запустить атом A с различными значениями энергии. Что происходит, когда линия полной энергии при запуске находится ниже линии переходного состояния на графике потенциальной энергии? Почему? Что происходит, когда она выше переходного состояния? Почему?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex65",
     "topic": "Кинетика",
-    "prompt": "Use the PhET Reactions & Rates interactive simulation to simulate a system. On the “Single collision” tab of the simulation applet, enable t",
+    "prompt": "Используйте интерактивную симуляцию PhET «Реакции и скорости» для моделирования системы. На вкладке «Одиночное столкновение» в приложении си",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.65"
     },
-    "attribution": "Оригинал упр. 12.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

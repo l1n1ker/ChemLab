@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why a sample of pure water at 40 °C is neutral even though [H3O+] = 1.7 ×× 10−7 M. Kw is 2.9 ×× 10−14 at 40 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему образец чистой воды при 40 °C является нейтральным, несмотря на то, что [H3O+] = 1,7 × 10−7 моль/л. Константа ионного произведения воды Kw составляет 2,9 × 10−14 при 40 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex15",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Explain why a sample of pure water at 40 °C is neutral even though [H3O+] = 1.7 ×× 10−7 M. Kw is 2.9 ×× 10−14 at 40 °C.",
+    "prompt": "Объясните, почему образец чистой воды при 40 °C является нейтральным, несмотря на то, что [H3O+] = 1,7 × 10−7 моль/л. Константа ионного прои",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.15"
     },
-    "attribution": "Оригинал упр. 14.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

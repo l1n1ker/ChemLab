@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the reaction quotient expression for the ionization of NH3 in water.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыразите выражение для константы равновесия (константы диссоциации) для ионизации NH₃ в воде.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex29",
     "topic": "Химическое равновесие",
-    "prompt": "Write the reaction quotient expression for the ionization of NH3 in water.",
+    "prompt": "Выразите выражение для константы равновесия (константы диссоциации) для ионизации NH₃ в воде.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.29"
     },
-    "attribution": "Оригинал упр. 13.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

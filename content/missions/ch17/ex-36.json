@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAutomobile batteries are often rated with regard to “cold-cranking amps,” a measure of the ability of the battery to perform in low-temperature weather. Suggest a reason to explain why a battery’s ability to deliver current is diminished at low temperatures. (Hint: Consider the kinetics of chemical reactions.)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАвтомобильные аккумуляторы часто оценивают по показателю «холодного пускового тока» (CCA), который характеризует способность аккумулятора работать в условиях низких температур. Предложите объяснение того, почему способность аккумулятора отдавать ток снижается при низких температурах. (Подсказка: рассмотрите кинетику химических реакций.)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex36",
     "topic": "Электрохимия",
-    "prompt": "Automobile batteries are often rated with regard to “cold-cranking amps,” a measure of the ability of the battery to perform in low-temperat",
+    "prompt": "Автомобильные аккумуляторы часто оценивают по показателю «холодного пускового тока» (CCA), который характеризует способность аккумулятора ра",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.36"
     },
-    "attribution": "Оригинал упр. 17.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

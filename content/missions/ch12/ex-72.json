@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the rate law for each of the following elementary reactions:\n(a) O3→sunlightO2+OO3→sunlightO2+O\n(b) O3+Cl⟶O2+ClOO3+Cl⟶O2+ClO\n(c) ClO+O⟶Cl+O2ClO+O⟶Cl+O2\n(d) O3+NO⟶NO2+O2O3+NO⟶NO2+O2\n(e) NO2+O⟶NO+O2NO2+O⟶NO+O2\n\nИсточник: OpenStax Chemistry 2e, упр. 12.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗапишите закон скорости для каждой из следующих элементарных реакций:\n(a) O3 →[свет] O2 + O\n(b) O3 + Cl ⟶ O2 + ClO\n(c) ClO + O ⟶ Cl + O2\n(d) O3 + NO ⟶ NO2 + O2\n(e) NO2 + O ⟶ NO + O2\n\nИсточник: OpenStax Chemistry 2e, упр. 12.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex72",
     "topic": "Кинетика",
-    "prompt": "Write the rate law for each of the following elementary reactions:",
+    "prompt": "Запишите закон скорости для каждой из следующих элементарных реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.72"
     },
-    "attribution": "Оригинал упр. 12.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

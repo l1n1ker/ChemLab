@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe masses of three electrodes (A, B, and C), each from three different galvanic cells, were measured before and after the cells were allowed to pass current for a while. The mass of electrode A increased, that of electrode B was unchanged, and that of electrode C decreased. Identify each electrode as active or inert, and note (if possible) whether it functioned as anode or cathode.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМассы трёх электродов (A, B и C), взятых из трёх различных гальванических элементов, были измерены до и после пропускания тока через элементы в течение некоторого времени. Масса электрода A увеличилась, масса электрода B осталась неизменной, а масса электрода C уменьшилась. Определите каждый электрод как активный или инертный и укажите (если возможно), выполнял ли он функцию анода или катода.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex20",
     "topic": "Электрохимия",
-    "prompt": "The masses of three electrodes (A, B, and C), each from three different galvanic cells, were measured before and after the cells were allowe",
+    "prompt": "Массы трёх электродов (A, B и C), взятых из трёх различных гальванических элементов, были измерены до и после пропускания тока через элемент",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.20"
     },
-    "attribution": "Оригинал упр. 17.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

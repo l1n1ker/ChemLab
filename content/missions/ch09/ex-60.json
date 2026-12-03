@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA mixture of 0.200 g of H2, 1.00 g of N2, and 0.820 g of Ar is stored in a closed container at STP. Find the volume of the container, assuming that the gases exhibit ideal behavior.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСмесь массой 0,200 г H₂, 1,00 г N₂ и 0,820 г Ar хранится в закрытом сосуде при нормальных условиях. Определите объём сосуда, предполагая, что газы ведут себя как идеальные.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex60",
     "topic": "Газы",
-    "prompt": "A mixture of 0.200 g of H2, 1.00 g of N2, and 0.820 g of Ar is stored in a closed container at STP. Find the volume of the container, assumi",
+    "prompt": "Смесь массой 0,200 г H₂, 1,00 г N₂ и 0,820 г Ar хранится в закрытом сосуде при нормальных условиях. Определите объём сосуда, предполагая, чт",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.60"
     },
-    "attribution": "Оригинал упр. 9.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

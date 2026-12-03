@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt 25 °C, how high will water rise in a glass capillary tube with an inner diameter of 0.63 mm? Refer to Example 10.4 for the required information.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри температуре 25 °C на какую высоту поднимется вода в стеклянной капиллярной трубке с внутренним диаметром 0,63 мм? См. пример 10.4 для необходимых данных.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex28",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "At 25 °C, how high will water rise in a glass capillary tube with an inner diameter of 0.63 mm? Refer to Example 10.4 for the required infor",
+    "prompt": "При температуре 25 °C на какую высоту поднимется вода в стеклянной капиллярной трубке с внутренним диаметром 0,63 мм? См. пример 10.4 для не",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.28"
     },
-    "attribution": "Оригинал упр. 10.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

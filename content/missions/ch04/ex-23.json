@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance the following oxidation-reduction reactions, which give the highest possible oxidation state for the oxidized atoms.\n(a) Al(s)+F2(g)⟶Al(s)+F2(g)⟶\n(b) Al(s)+CuBr2(aq)⟶Al(s)+CuBr2(aq)⟶ (single displacement)\n(c) P4(s)+O2(g)⟶P4(s)+O2(g)⟶\n(d) Ca(s)+H2O(l)⟶Ca(s)+H2O(l)⟶ (products are a strong base and a diatomic gas)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите и уравняйте следующие реакции окисления-восстановления, в которых атомы достигают максимально возможного положительного степени окисления.\n(a) Al(s) + F2(g) ⟶\n(b) Al(s) + CuBr2(aq) ⟶ (замещение одного элемента)\n(c) P4(s) + O2(g) ⟶\n(d) Ca(s) + H2O(l) ⟶ (продукты — сильное основание и двухатомный газ)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex23",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Complete and balance the following oxidation-reduction reactions, which give the highest possible oxidation state for the oxidized atoms.",
+    "prompt": "Завершите и уравняйте следующие реакции окисления-восстановления, в которых атомы достигают максимально возможного положительного степени ок",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.23"
     },
-    "attribution": "Оригинал упр. 4.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

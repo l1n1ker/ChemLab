@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe pH of normal urine is 6.30, and the total phosphate concentration ([PO43−]([PO43−] + [HPO42−][HPO42−] + [H2PO4−][H2PO4−] + [H3PO4]) is 0.020 M. What is the minimum concentration of Ca2+ necessary to induce kidney stone formation? (See Exercise 15.49 for additional information.)\n\nИсточник: OpenStax Chemistry 2e, упр. 15.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\npH нормальной мочи составляет 6,30, а суммарная концентрация фосфатов ([PO4³⁻] + [HPO4²⁻] + [H2PO4⁻] + [H3PO4]) равна 0,020 М. Какова минимальная концентрация Ca²⁺, необходимая для образования камней в почках? (См. упражнение 15.49 для дополнительной информации.)\n\nИсточник: OpenStax Chemistry 2e, упр. 15.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex50",
     "topic": "Другие виды равновесий",
-    "prompt": "The pH of normal urine is 6.30, and the total phosphate concentration ([PO43−]([PO43−] + [HPO42−][HPO42−] + [H2PO4−][H2PO4−] + [H3PO4]) is 0",
+    "prompt": "pH нормальной мочи составляет 6,30, а суммарная концентрация фосфатов ([PO4³⁻] + [HPO4²⁻] + [H2PO4⁻] + [H3PO4]) равна 0,020 М. Какова минима",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.50"
     },
-    "attribution": "Оригинал упр. 15.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

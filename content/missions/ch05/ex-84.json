@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe oxidation of the sugar glucose, C6H12O6, is described by the following equation:\nC6H12O6(s)+6O2(g)⟶6CO2(g)+6H2O(l)ΔH=−2816kJC6H12O6(s)+6O2(g)⟶6CO2(g)+6H2O(l)ΔH=−2816kJ\nThe metabolism of glucose gives the same products, although the glucose reacts with oxygen in a series of steps in the body.\n(a) How much heat in kilojoules can be produced by the metabolism of 1.0 g of glucose?\n(b) How many Calories can be produced by the metabolism of 1.0 g of glucose?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОкисление сахара глюкозы, C6H12O6, описывается следующим уравнением:\nC6H12O6(тв.) + 6O2(г) ⟶ 6CO2(г) + 6H2O(ж) ΔH = −2816 кДж\nМетаболизм глюкозы дает те же продукты, хотя в организме глюкоза реагирует с кислородом в серии последовательных стадий.\n(a) Сколько тепла в килоджоулях может быть выделено при метаболизме 1,0 г глюкозы?\n(b) Сколько калорий может быть выделено при метаболизме 1,0 г глюкозы?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex84",
     "topic": "Термохимия",
-    "prompt": "The oxidation of the sugar glucose, C6H12O6, is described by the following equation:",
+    "prompt": "Окисление сахара глюкозы, C6H12O6, описывается следующим уравнением:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.84"
     },
-    "attribution": "Оригинал упр. 5.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

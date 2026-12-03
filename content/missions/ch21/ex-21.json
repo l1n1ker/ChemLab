@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the change in the nucleus that results from the following decay scenarios?\n(a) emission of a β particle\n(b) emission of a β+ particle\n(c) capture of an electron\n\nИсточник: OpenStax Chemistry 2e, упр. 21.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие изменения происходят в ядре при следующих типах радиоактивного распада:\n(a) испусшение бета-частицы (β);\n(b) испусшение позитрона (β+);\n(c) захват электрона.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.21, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex21",
     "topic": "Ядерная химия",
-    "prompt": "What is the change in the nucleus that results from the following decay scenarios?",
+    "prompt": "Какие изменения происходят в ядре при следующих типах радиоактивного распада:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.21"
     },
-    "attribution": "Оригинал упр. 21.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

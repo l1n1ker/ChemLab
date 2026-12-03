@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDissolving 3.0 g of CaCl2(s) in 150.0 g of water in a calorimeter (Figure 5.12) at 22.4 °C causes the temperature to rise to 25.8 °C. What is the approximate amount of heat involved in the dissolution, assuming the specific heat of the resulting solution is 4.18 J/g °C? Is the reaction exothermic or endothermic?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРастворение 3,0 г CaCl2(тв.) в 150,0 г воды в калориметре (рис. 5.12) при температуре 22,4 °C приводит к повышению температуры до 25,8 °C. Какова приблизительная величина теплоты, выделившейся при растворении, если удельную теплоемкость полученного раствора принять равной 4,18 Дж/(г·°C)? Является ли реакция экзотермической или эндотермической?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex25",
     "topic": "Термохимия",
-    "prompt": "Dissolving 3.0 g of CaCl2(s) in 150.0 g of water in a calorimeter (Figure 5.12) at 22.4 °C causes the temperature to rise to 25.8 °C. What i",
+    "prompt": "Растворение 3,0 г CaCl2(тв.) в 150,0 г воды в калориметре (рис. 5.12) при температуре 22,4 °C приводит к повышению температуры до 25,8 °C. К",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.25"
     },
-    "attribution": "Оригинал упр. 5.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

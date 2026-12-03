@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the dissociation constant, Kd = 1 ×× 10–44, calculate the equilibrium concentrations of Fe3+ and CN– in a 0.333 M solution of Fe(CN)63−.Fe(CN)63−.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя константу диссоциации Kd = 1 ×× 10–44, рассчитайте равновесные концентрации ионов Fe³⁺ и CN⁻ в 0,333 М растворе [Fe(CN)₆]³⁻.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.71, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex71",
     "topic": "Другие виды равновесий",
-    "prompt": "Using the dissociation constant, Kd = 1 ×× 10–44, calculate the equilibrium concentrations of Fe3+ and CN– in a 0.333 M solution of Fe(CN)63",
+    "prompt": "Используя константу диссоциации Kd = 1 ×× 10–44, рассчитайте равновесные концентрации ионов Fe³⁺ и CN⁻ в 0,333 М растворе [Fe(CN)₆]³⁻.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.71"
     },
-    "attribution": "Оригинал упр. 15.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

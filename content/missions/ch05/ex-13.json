@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMost people find waterbeds uncomfortable unless the water temperature is maintained at about 85 °F. Unless it is heated, a waterbed that contains 892 L of water cools from 85 °F to 72 °F in 24 hours. Estimate the amount of electrical energy required over 24 hours, in kWh, to keep the bed from cooling. Note that 1 kilowatt-hour (kWh) = 3.6 ×× 106 J, and assume that the density of water is 1.0 g/mL (independent of temperature). What other assumptions did you make? How did they affect your calculated result (i.e., were they likely to yield “positive” or “negative” errors)?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБольшинство людей находят водяные матрасы неудобными, если температура воды не поддерживается на уровне около 85 °F. Если водяной матрас объемом 892 л не нагревается, то его температура падает с 85 °F до 72 °F за 24 часа. Оцените количество электрической энергии, необходимое в течение 24 часов для предотвращения охлаждения матраса, в кВт·ч. Обратите внимание, что 1 киловатт-час (кВт·ч) = 3,6 × 10⁶ Дж, и предположите, что плотность воды составляет 1,0 г/мл (независимо от температуры). Какие еще допущения вы сделали? Как они повлияли на ваш расчетный результат (т. е. вероятно ли, что они приведут к «положительным» или «отрицательным» ошибкам)?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex13",
     "topic": "Термохимия",
-    "prompt": "Most people find waterbeds uncomfortable unless the water temperature is maintained at about 85 °F. Unless it is heated, a waterbed that con",
+    "prompt": "Большинство людей находят водяные матрасы неудобными, если температура воды не поддерживается на уровне около 85 °F. Если водяной матрас объ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.13"
     },
-    "attribution": "Оригинал упр. 5.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

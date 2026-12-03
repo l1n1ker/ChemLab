@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRefer to Figure 11.10.\n(a) How did the concentration of dissolved CO2 in the beverage change when the bottle was opened?\n(b) What caused this change?\n(c) Is the beverage unsaturated, saturated, or supersaturated with CO2?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСм. рис. 11.10.\n(a) Как изменилась концентрация растворённого CO₂ в напитке после открытия бутылки?\n(b) Что вызвало это изменение?\n(c) Является ли напиток ненасыщенным, насыщенным или перенасыщенным по отношению к CO₂?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex22",
     "topic": "Растворы и коллоиды",
-    "prompt": "Refer to Figure 11.10.",
+    "prompt": "См. рис. 11.10.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.22"
     },
-    "attribution": "Оригинал упр. 11.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

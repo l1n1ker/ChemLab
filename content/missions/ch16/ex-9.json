@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider a system similar to the one in Figure 16.8, except that it contains six particles instead of four. What is the probability of having all the particles in only one of the two boxes in the case? Compare this with the similar probability for the system of four particles that we have derived to be equal to 18.18. What does this comparison tell us about even larger systems?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим систему, аналогичную той, что изображена на рисунке 16.8, за исключением того, что она содержит шесть частиц вместо четырех. Какова вероятность того, что все частицы окажутся в одном из двух ящиков? Сравните эту вероятность с аналогичной вероятностью для системы из четырех частиц, которая была определена нами как равная 18,18%. Что говорит нам это сравнение о системах еще большего размера?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex9",
     "topic": "Термодинамика",
-    "prompt": "Consider a system similar to the one in Figure 16.8, except that it contains six particles instead of four. What is the probability of havin",
+    "prompt": "Рассмотрим систему, аналогичную той, что изображена на рисунке 16.8, за исключением того, что она содержит шесть частиц вместо четырех. Како",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.9"
     },
-    "attribution": "Оригинал упр. 16.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

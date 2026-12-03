@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGold crystallizes in a face-centered cubic unit cell. The second-order reflection (n = 2) of X-rays for the planes that make up the tops and bottoms of the unit cells is at θ = 22.20°. The wavelength of the X-rays is 1.54 Å. What is the density of metallic gold?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.104, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗолото кристаллизуется в кубической ячейке с центрированием по граням. Второго порядка (n = 2) отражение рентгеновских лучей от плоскостей, образующих верхние и нижние грани элементарных ячеек, наблюдается при θ = 22,20°. Длина волны рентгеновских лучей составляет 1,54 Å. Какова плотность металлического золота?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.104, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex104",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Gold crystallizes in a face-centered cubic unit cell. The second-order reflection (n = 2) of X-rays for the planes that make up the tops and",
+    "prompt": "Золото кристаллизуется в кубической ячейке с центрированием по граням. Второго порядка (n = 2) отражение рентгеновских лучей от плоскостей, ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.104"
     },
-    "attribution": "Оригинал упр. 10.104 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.104 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

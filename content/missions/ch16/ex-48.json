@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt room temperature, the equilibrium constant (Kw) for the self-ionization of water is 1.00 ×× 10−14. Using this information, calculate the standard free energy change for the aqueous reaction of hydrogen ion with hydroxide ion to produce water. (Hint: The reaction is the reverse of the self-ionization reaction.)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПри комнатной температуре константа равновесия (Kw) для автоионизации воды составляет 1,00 ×× 10−14. Используя эти данные, рассчитайте стандартное изменение свободной энергии для реакции в водном растворе между ионом водорода и ионом гидроксильного радикала с образованием воды. (Подсказка: данная реакция является обратной реакцией автоионизации.)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex48",
     "topic": "Термодинамика",
-    "prompt": "At room temperature, the equilibrium constant (Kw) for the self-ionization of water is 1.00 ×× 10−14. Using this information, calculate the ",
+    "prompt": "При комнатной температуре константа равновесия (Kw) для автоионизации воды составляет 1,00 ×× 10−14. Используя эти данные, рассчитайте станд",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.48"
     },
-    "attribution": "Оригинал упр. 16.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the rate law for the elementary termolecular reaction A+2B⟶products?A+2B⟶products? For 3A⟶products?3A⟶products?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКаков закон скорости для элементарной термической реакции A + 2B ⟶ продукты? Каков закон скорости для реакции 3A ⟶ продукты?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.70, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex70",
     "topic": "Кинетика",
-    "prompt": "What is the rate law for the elementary termolecular reaction A+2B⟶products?A+2B⟶products? For 3A⟶products?3A⟶products?",
+    "prompt": "Каков закон скорости для элементарной термической реакции A + 2B ⟶ продукты? Каков закон скорости для реакции 3A ⟶ продукты?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.70"
     },
-    "attribution": "Оригинал упр. 12.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

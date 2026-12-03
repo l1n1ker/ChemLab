@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the number of unpaired electrons expected for [Fe(NO2)6]3−and for [FeF6]3− in terms of crystal field theory.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите количество неспаренных электронов, ожидаемых для [Fe(NO2)6]3− и [FeF6]3− в рамках теории кристаллического поля.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex36",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Determine the number of unpaired electrons expected for [Fe(NO2)6]3−and for [FeF6]3− in terms of crystal field theory.",
+    "prompt": "Определите количество неспаренных электронов, ожидаемых для [Fe(NO2)6]3− и [FeF6]3− в рамках теории кристаллического поля.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.36"
     },
-    "attribution": "Оригинал упр. 19.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

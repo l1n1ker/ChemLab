@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance the following equations by oxidation-reduction methods; note that three elements change oxidation state.\nCo(NO3)2(s)⟶Co2O3(s)+NO2(g)+O2(g)Co(NO3)2(s)⟶Co2O3(s)+NO2(g)+O2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСбалансируйте следующие уравнения методом окисления-восстановления; обратите внимание, что изменяются степени окисления трёх элементов.\nCo(NO3)2(тв.) ⟶ Co2O3(тв.) + NO2(г.) + O2(г.)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/19-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch19-ex22",
     "topic": "Переходные металлы и комплексные соединения",
-    "prompt": "Balance the following equations by oxidation-reduction methods; note that three elements change oxidation state.",
+    "prompt": "Сбалансируйте следующие уравнения методом окисления-восстановления; обратите внимание, что изменяются степени окисления трёх элементов.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
       "exercise": "19.22"
     },
-    "attribution": "Оригинал упр. 19.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 19.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

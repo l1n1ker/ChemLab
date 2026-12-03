@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following atoms would be expected to form negative ions in binary ionic compounds and which would be expected to form positive ions: P, I, Mg, Cl, In, Cs, O, Pb, Co?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакие из следующих атомов, как ожидается, будут образовывать отрицательные ионы в бинарных ионных соединениях, а какие — положительные ионы: P, I, Mg, Cl, In, Cs, O, Pb, Co?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex3",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Which of the following atoms would be expected to form negative ions in binary ionic compounds and which would be expected to form positive ",
+    "prompt": "Какие из следующих атомов, как ожидается, будут образовывать отрицательные ионы в бинарных ионных соединениях, а какие — положительные ионы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.3"
     },
-    "attribution": "Оригинал упр. 7.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

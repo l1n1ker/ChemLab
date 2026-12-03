@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe Henry’s law constant for O2 is 1.3 ×× 10−3 M/atm at 25 °C. Assuming ideal solution behavior, what mass of oxygen would be dissolved in a 40-L aquarium at 25 °C, assuming an atmospheric pressure of 1.00 atm, and that the partial pressure of O2 is 0.21 atm?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПостоянная Генри для O₂ составляет 1,3 × 10⁻³ моль/(л·атм) при 25 °C. При условии идеального поведения раствора, какая масса кислорода будет растворена в аквариуме объемом 40 л при 25 °C, если атмосферное давление равно 1,00 атм, а парциальное давление O₂ составляет 0,21 атм?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex24",
     "topic": "Растворы и коллоиды",
-    "prompt": "The Henry’s law constant for O2 is 1.3 ×× 10−3 M/atm at 25 °C. Assuming ideal solution behavior, what mass of oxygen would be dissolved in a",
+    "prompt": "Постоянная Генри для O₂ составляет 1,3 × 10⁻³ моль/(л·атм) при 25 °C. При условии идеального поведения раствора, какая масса кислорода будет",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.24"
     },
-    "attribution": "Оригинал упр. 11.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

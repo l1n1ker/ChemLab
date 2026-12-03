@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe reaction of CO with Cl2 gives phosgene (COCl2), a poisonous gas used as a chemical weapon during World War I. Use the mechanism shown here to complete the following exercises:\nCl2(g)⇌2Cl(g)Cl2(g)⇌2Cl(g) (fast, k1 represents the forward rate constant, k−1 the reverse rate constant)\nCO(g)+Cl(g)⟶COCl(g)CO(g)+Cl(g)⟶COCl(g) (slow, k2 the rate constant)\nCOCl(g)+Cl(g)⟶COCl2(g)COCl(g)+Cl(g)⟶COCl2(g) (fast, k3 the rate constant)\n(a) Write the overall reaction.\n(b) Identify all intermediates.\n(c) Write the rate law for each elementary reaction.\n(d) Write the overall rate law expression.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРеакция CO с Cl2 образует фосген (COCl2), ядовитый газ, который использовался в качестве химического оружия во время Первой мировой войны. Используя приведенный ниже механизм, выполните следующие задания:\nCl2(г) ⇌ 2Cl(г) Cl2(г) ⇌ 2Cl(г) (быстро, k1 — константа скорости прямой реакции, k−1 — константа скорости обратной реакции)\nCO(г) + Cl(г) ⟶ COCl(г) CO(г) + Cl(г) ⟶ COCl(г) (медленно, k2 — константа скорости)\nCOCl(г) + Cl(г) ⟶ COCl2(г) COCl(г) + Cl(г) ⟶ COCl2(г) (быстро, k3 — константа скорости)\n(a) Запишите общее уравнение реакции.\n(b) Выделите все промежуточные вещества.\n(c) Запишите закон скорости для каждой элементарной реакции.\n(d) Запишите выражение общего закона скорости.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex75",
     "topic": "Кинетика",
-    "prompt": "The reaction of CO with Cl2 gives phosgene (COCl2), a poisonous gas used as a chemical weapon during World War I. Use the mechanism shown he",
+    "prompt": "Реакция CO с Cl2 образует фосген (COCl2), ядовитый газ, который использовался в качестве химического оружия во время Первой мировой войны. И",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.75"
     },
-    "attribution": "Оригинал упр. 12.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

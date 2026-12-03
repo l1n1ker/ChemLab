@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the ionization constant at 25 °C for the weak acid (CH3)2NH2+,(CH3)2NH2+, the conjugate acid of the weak base (CH3)2NH, Kb = 5.9 ×× 10−4?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова константа ионизации при 25 °C для слабого кислоты (CH3)2NH2+, сопряжённой кислоты слабого основания (CH3)2NH, Kb = 5.9 ×× 10−4?\n\nИсточник: OpenStax Chemistry 2e, упр. 14.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex36",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "What is the ionization constant at 25 °C for the weak acid (CH3)2NH2+,(CH3)2NH2+, the conjugate acid of the weak base (CH3)2NH, Kb = 5.9 ×× ",
+    "prompt": "Какова константа ионизации при 25 °C для слабого кислоты (CH3)2NH2+, сопряжённой кислоты слабого основания (CH3)2NH, Kb = 5.9 ×× 10−4?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.36"
     },
-    "attribution": "Оригинал упр. 14.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced equation for each of the following nuclear reactions:\n(a) mercury-180 decays into platinum-176\n(b) zirconium-90 and an electron are produced by the decay of an unstable nucleus\n(c) thorium-232 decays and produces an alpha particle and a radium-228 nucleus, which decays into actinium-228 by beta decay\n(d) neon-19 decays into fluorine-19\n\nИсточник: OpenStax Chemistry 2e, упр. 21.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнение для каждого из следующих ядерных реакций:\n(a) распад ртути-180 в платину-176\n(b) образование циркония-90 и электрона при распаде нестабильного ядра\n(c) распад тория-232 с образованием альфа-частицы и ядра радия-228, которое затем распадается с бета-распадом в актиний-228\n(d) распад неона-19 во фтор-19\n\nИсточник: OpenStax Chemistry 2e, упр. 21.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex46",
     "topic": "Ядерная химия",
-    "prompt": "Write a balanced equation for each of the following nuclear reactions:",
+    "prompt": "Напишите уравнение для каждого из следующих ядерных реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.46"
     },
-    "attribution": "Оригинал упр. 21.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

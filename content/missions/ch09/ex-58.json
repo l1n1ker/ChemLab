@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA cylinder of a gas mixture used for calibration of blood gas analyzers in medical laboratories contains 5.0% CO2, 12.0% O2, and the remainder N2 at a total pressure of 146 atm. What is the partial pressure of each component of this gas? (The percentages given indicate the percent of the total pressure that is due to each component.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЦилиндр с газовой смесью, используемой для калибровки анализаторов газов крови в медицинских лабораториях, содержит 5,0% CO2, 12,0% O2 и остальное N2 при общем давлении 146 атм. Чему равно парциальное давление каждого компонента этой газовой смеси? (Указанные проценты обозначают долю общего давления, приходящуюся на каждый компонент.)\n\nИсточник: OpenStax Chemistry 2e, упр. 9.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch9-ex58",
     "topic": "Газы",
-    "prompt": "A cylinder of a gas mixture used for calibration of blood gas analyzers in medical laboratories contains 5.0% CO2, 12.0% O2, and the remaind",
+    "prompt": "Цилиндр с газовой смесью, используемой для калибровки анализаторов газов крови в медицинских лабораториях, содержит 5,0% CO2, 12,0% O2 и ост",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.58"
     },
-    "attribution": "Оригинал упр. 9.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

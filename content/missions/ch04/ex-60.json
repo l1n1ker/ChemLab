@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following quantities are placed in a container: 1.5 ×× 1024 atoms of hydrogen, 1.0 mol of sulfur, and 88.0 g of diatomic oxygen.\n(a) What is the total mass in grams for the collection of all three elements?\n(b) What is the total number of moles of atoms for the three elements?\n(c) If the mixture of the three elements formed a compound with molecules that contain two hydrogen atoms, one sulfur atom, and four oxygen atoms, which substance is consumed first?\n(d) How many atoms of each remaining element would remain unreacted in the change described in (c)?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ сосуд помещены следующие количества веществ: 1,5 × 10²⁴ атомов водорода, 1,0 моль серы и 88,0 г двухатомного кислорода.\n(a) Какова общая масса в граммах для совокупности всех трёх элементов?\n(b) Каково общее количество молей атомов для трёх элементов?\n(c) Если смесь из трёх элементов образовала бы соединение с молекулами, содержащими два атома водорода, один атом серы и четыре атома кислорода, какое вещество было бы израсходовано первым?\n(d) Сколько атомов каждого оставшегося элемента осталось бы непрореагировавшими в описанном в (c) изменении?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex60",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "The following quantities are placed in a container: 1.5 ×× 1024 atoms of hydrogen, 1.0 mol of sulfur, and 88.0 g of diatomic oxygen.",
+    "prompt": "В сосуд помещены следующие количества веществ: 1,5 × 10²⁴ атомов водорода, 1,0 моль серы и 88,0 г двухатомного кислорода.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.60"
     },
-    "attribution": "Оригинал упр. 4.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

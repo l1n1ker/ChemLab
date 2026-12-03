@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe simplest amino acid is glycine, H2NCH2CO2H. The common feature of amino acids is that they contain the functional groups: an amine group, –NH2, and a carboxylic acid group, –CO2H. An amino acid can function as either an acid or a base. For glycine, the acid strength of the carboxyl group is about the same as that of acetic acid, CH3CO2H, and the base strength of the amino group is slightly greater than that of ammonia, NH3.\n(a) Write the Lewis structures of the ions that form when glycine is dissolved in 1 M HCl and in 1 M KOH.\n(b) Write the Lewis structure of glycine when this amino acid is dissolved in water. (Hint: Consider the relative base strengths of the –NH2 and −CO2−−CO2− groups.)\n\nИсточник: OpenStax Chemistry 2e, упр. 15.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНаиболее простой аминокислотой является глицин, H2NCH2CO2H. Общим свойством аминокислот является наличие функциональных групп: аминогруппы, –NH2, и карбоксильной группы, –CO2H. Аминокислота может действовать как кислота или как основание. Для глицина кислотность карбоксильной группы примерно такая же, как у уксусной кислоты, CH3CO2H, а основность аминогруппы немного выше, чем у аммиака, NH3.\n(a) Напишите структурные формулы ионов, которые образуются при растворении глицина в 1 М HCl и в 1 М KOH.\n(b) Напишите структурную формулу глицина при его растворении в воде. (Подсказка: учтите относительную основность групп –NH2 и −CO2−.)\n\nИсточник: OpenStax Chemistry 2e, упр. 15.83, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex83",
     "topic": "Другие виды равновесий",
-    "prompt": "The simplest amino acid is glycine, H2NCH2CO2H. The common feature of amino acids is that they contain the functional groups: an amine group",
+    "prompt": "Наиболее простой аминокислотой является глицин, H2NCH2CO2H. Общим свойством аминокислот является наличие функциональных групп: аминогруппы, ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.83"
     },
-    "attribution": "Оригинал упр. 15.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

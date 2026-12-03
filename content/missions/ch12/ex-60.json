@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAn elevated level of the enzyme alkaline phosphatase (ALP) in human serum is an indication of possible liver or bone disorder. The level of serum ALP is so low that it is very difficult to measure directly. However, ALP catalyzes a number of reactions, and its relative concentration can be determined by measuring the rate of one of these reactions under controlled conditions. One such reaction is the conversion of p-nitrophenyl phosphate (PNPP) to p-nitrophenoxide ion (PNP) and phosphate ion. Control of temperature during the test is very important; the rate of the reaction increases 1.47 times if the temperature changes from 30 °C to 37 °C. What is the activation energy for the ALP–catalyzed conversion of PNPP to PNP and phosphate?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПовышенный уровень фермента щелочной фосфатазы (ЩФ) в сыворотке человека является признаком возможного заболевания печени или костей. Уровень ЩФ в сыворотке настолько низок, что его прямое измерение крайне затруднено. Однако ЩФ катализирует ряд реакций, и её относительная концентрация может быть определена путём измерения скорости одной из этих реакций при контролируемых условиях. Одной из таких реакций является превращение p-нитрофенилфосфата (PNPP) в ион p-нитрофеноксида (PNP) и ион фосфата. Контроль температуры во время теста очень важен; скорость реакции увеличивается в 1,47 раза при изменении температуры с 30 °C до 37 °C. Какова энергия активации для ЩФ-катализируемого превращения PNPP в PNP и фосфат?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex60",
     "topic": "Кинетика",
-    "prompt": "An elevated level of the enzyme alkaline phosphatase (ALP) in human serum is an indication of possible liver or bone disorder. The level of ",
+    "prompt": "Повышенный уровень фермента щелочной фосфатазы (ЩФ) в сыворотке человека является признаком возможного заболевания печени или костей. Уровен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.60"
     },
-    "attribution": "Оригинал упр. 12.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

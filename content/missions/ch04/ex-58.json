@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA mordant is a substance that combines with a dye to produce a stable fixed color in a dyed fabric. Calcium acetate is used as a mordant. It is prepared by the reaction of acetic acid with calcium hydroxide.\n2CH3CO2H+Ca(OH)2⟶Ca(CH3CO2)2+2H2O2CH3CO2H+Ca(OH)2⟶Ca(CH3CO2)2+2H2O\nWhat mass of Ca(OH)2 is required to react with the acetic acid in 25.0 mL of a solution having a density of 1.065 g/mL and containing 58.0% acetic acid by mass?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМордантий — это вещество, которое связывается с красителем для получения устойчивого закрепленного цвета в окрашенной ткани. Ацетат кальция используется в качестве мордантия. Он готовится в результате реакции уксусной кислоты с гидроксидом кальция:\n2CH3CO2H + Ca(OH)2 ⟶ Ca(CH3CO2)2 + 2H2O\nКакая масса Ca(OH)2 необходима для реакции с уксусной кислотой в 25,0 мл раствора плотностью 1,065 г/мл и содержащего 58,0% уксусной кислоты по массе?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex58",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "A mordant is a substance that combines with a dye to produce a stable fixed color in a dyed fabric. Calcium acetate is used as a mordant. It",
+    "prompt": "Мордантий — это вещество, которое связывается с красителем для получения устойчивого закрепленного цвета в окрашенной ткани. Ацетат кальция ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.58"
     },
-    "attribution": "Оригинал упр. 4.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

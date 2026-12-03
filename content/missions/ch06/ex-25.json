@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the radius, in angstroms, of the orbital of an electron with n = 8 in a hydrogen atom?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКаков радиус орбиты электрона с n = 8 в атоме водорода, выраженный в ангстремах?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.25, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex25",
     "topic": "Электронное строение и периодичность",
-    "prompt": "What is the radius, in angstroms, of the orbital of an electron with n = 8 in a hydrogen atom?",
+    "prompt": "Каков радиус орбиты электрона с n = 8 в атоме водорода, выраженный в ангстремах?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.25"
     },
-    "attribution": "Оригинал упр. 6.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the Nernst equation to explain the drop in voltage observed for some batteries as they discharge.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте уравнение Нернста, чтобы объяснить падение напряжения, наблюдаемое у некоторых батарей при их разряде.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.35, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex35",
     "topic": "Электрохимия",
-    "prompt": "Use the Nernst equation to explain the drop in voltage observed for some batteries as they discharge.",
+    "prompt": "Используйте уравнение Нернста, чтобы объяснить падение напряжения, наблюдаемое у некоторых батарей при их разряде.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.35"
     },
-    "attribution": "Оригинал упр. 17.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

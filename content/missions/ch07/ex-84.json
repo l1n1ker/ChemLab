@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe lattice energy of KF is 794 kJ/mol, and the interionic distance is 269 pm. The Na–F\ndistance in NaF, which has the same structure as KF, is 231 pm. Which of the following values is the closest approximation of the lattice energy of NaF: 682 kJ/mol, 794 kJ/mol, 924 kJ/mol, 1588 kJ/mol, or 3175 kJ/mol? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭнергия решётки KF составляет 794 кДж/моль, а межъионное расстояние равно 269 пм. Расстояние между ионами Na–F в NaF, имеющем ту же структуру, что и KF, составляет 231 пм. Какое из следующих значений является наилучшей оценкой энергии решётки NaF: 682 кДж/моль, 794 кДж/моль, 924 кДж/моль, 1588 кДж/моль или 3175 кДж/моль? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.84, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex84",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "The lattice energy of KF is 794 kJ/mol, and the interionic distance is 269 pm. The Na–F",
+    "prompt": "Энергия решётки KF составляет 794 кДж/моль, а межъионное расстояние равно 269 пм. Расстояние между ионами Na–F в NaF, имеющем ту же структур",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.84"
     },
-    "attribution": "Оригинал упр. 7.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

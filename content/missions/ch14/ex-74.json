@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the concentration of each species present in a 0.010-M solution of phthalic acid, C6H4(CO2H)2.\nC6H4(CO2H)2(aq)+H2O(l)⇌H3O+(aq)+C6H4(CO2H)(CO2)−(aq)Ka\n=1.1×10−3\nC6H4(CO2H)(CO2)–(aq)+H2O(l)⇌H3O+(aq)+C6H4(CO2)22−(aq)Ka=3.9×10−6C6H4(CO2H)2(aq)+H2O(l)⇌H3O+(aq)+C6H4(CO2H)(CO2)−(aq)Ka\n=1.1×10−3\nC6H4(CO2H)(CO2)–(aq)+H2O(l)⇌H3O+(aq)+C6H4(CO2)22−(aq)Ka=3.9×10−6\n\nИсточник: OpenStax Chemistry 2e, упр. 14.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите концентрации всех присутствующих видов в 0,010-м растворе фталевой кислоты C6H4(CO2H)2.\nC6H4(CO2H)2(водн.) + H2O(ж.) ⇌ H3O+(водн.) + C6H4(CO2H)(CO2)−(водн.), Ka = 1,1 × 10−3\nC6H4(CO2H)(CO2)−(водн.) + H2O(ж.) ⇌ H3O+(водн.) + C6H4(CO2)22−(водн.), Ka = 3,9 × 10−6\n\nИсточник: OpenStax Chemistry 2e, упр. 14.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex74",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "Calculate the concentration of each species present in a 0.010-M solution of phthalic acid, C6H4(CO2H)2.",
+    "prompt": "Вычислите концентрации всех присутствующих видов в 0,010-м растворе фталевой кислоты C6H4(CO2H)2.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.74"
     },
-    "attribution": "Оригинал упр. 14.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

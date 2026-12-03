@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the following reaction in aqueous solution:\n5Br−(aq)+BrO3−(aq)+6H+(aq)⟶3Br2(aq)+3H2O(l)5Br−(aq)+BrO3−(aq)+6H+(aq)⟶3Br2(aq)+3H2O(l)\nIf the rate of disappearance of Br–(aq) at a particular moment during the reaction is 3.5 ×× 10−4 mol L−1 s−1, what is the rate of appearance of Br2(aq) at that moment?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим следующую реакцию в водном растворе:\n5Br−(aq)+BrO3−(aq)+6H+(aq)⟶3Br2(aq)+3H2O(l)\nЕсли скорость исчезновения Br−(aq) в определённый момент реакции составляет 3,5 ×× 10−4 моль·л−1·с−1, какова скорость появления Br2(aq) в этот момент?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex6",
     "topic": "Кинетика",
-    "prompt": "Consider the following reaction in aqueous solution:",
+    "prompt": "Рассмотрим следующую реакцию в водном растворе:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.6"
     },
-    "attribution": "Оригинал упр. 12.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarbon tetrachloride, CCl4, was once used as a dry cleaning solvent, but is no longer used because it is carcinogenic. At 57.8 °C, the vapor pressure of CCl4 is 54.0 kPa, and its enthalpy of vaporization is 33.05 kJ/mol. Use this information to estimate the normal boiling point for CCl4.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУглеродный тетрахлорид, CCl4, ранее использовался в качестве растворителя для химчистки, но сейчас не применяется из-за своей канцерогенности. При 57,8 °C давление насыщенного пара CCl4 составляет 54,0 кПа, а его энтальпия парообразования равна 33,05 кДж/моль. Используйте эти данные для оценки нормальной температуры кипения CCl4.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex38",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Carbon tetrachloride, CCl4, was once used as a dry cleaning solvent, but is no longer used because it is carcinogenic. At 57.8 °C, the vapor",
+    "prompt": "Углеродный тетрахлорид, CCl4, ранее использовался в качестве растворителя для химчистки, но сейчас не применяется из-за своей канцерогенност",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.38"
     },
-    "attribution": "Оригинал упр. 10.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite cell schematics for the following cell reactions, using platinum as an inert electrode as needed.\n(a) Mg(s)+Ni2+(aq)⟶Mg2+(aq)+Ni(s)Mg(s)+Ni2+(aq)⟶Mg2+(aq)+Ni(s)\n(b) 2Ag+(aq)+Cu(s)⟶Cu2+(aq)+2Ag(s)2Ag+(aq)+Cu(s)⟶Cu2+(aq)+2Ag(s)\n(c) Mn(s)+Sn(NO3)2(aq)⟶Mn(NO3)2(aq)+Sn(s)Mn(s)+Sn(NO3)2(aq)⟶Mn(NO3)2(aq)+Sn(s)\n(d) 3CuNO3(aq)+Au(NO3)3(aq)⟶3Cu(NO3)2(aq)+Au(s)3CuNO3(aq)+Au(NO3)3(aq)⟶3Cu(NO3)2(aq)+Au(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите схемы гальванических элементов для следующих реакций, используя инертный электрод из платины при необходимости.\n(a) Mg(s)+Ni2+(aq)⟶Mg2+(aq)+Ni(s)\n(b) 2Ag+(aq)+Cu(s)⟶Cu2+(aq)+2Ag(s)\n(c) Mn(s)+Sn(NO3)2(aq)⟶Mn(NO3)2(aq)+Sn(s)\n(d) 3CuNO3(aq)+Au(NO3)3(aq)⟶3Cu(NO3)2(aq)+Au(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex11",
     "topic": "Электрохимия",
-    "prompt": "Write cell schematics for the following cell reactions, using platinum as an inert electrode as needed.",
+    "prompt": "Напишите схемы гальванических элементов для следующих реакций, используя инертный электрод из платины при необходимости.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.11"
     },
-    "attribution": "Оригинал упр. 17.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

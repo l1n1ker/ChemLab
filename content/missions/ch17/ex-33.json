@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider a battery with the overall reaction: Cu(s)+2Ag+(aq)⟶2Ag(s)+Cu2+(aq).Cu(s)+2Ag+(aq)⟶2Ag(s)+Cu2+(aq).\n(a) What is the reaction at the anode and cathode?\n(b) A battery is “dead” when its cell potential is zero. What is the value of Q when this battery is dead?\n(c) If a particular dead battery was found to have [Cu2+] = 0.11 M, what was the concentration of silver ion?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим батарею с общей реакцией: Cu(тв.) + 2Ag+(р-р) ⟶ 2Ag(тв.) + Cu2+(р-р).\n(a) Какая реакция происходит на аноде и катоде?\n(b) Батарея считается «мертвой», когда её электродный потенциал равен нулю. Каково значение Q, когда эта батарея мертва?\n(c) Если была обнаружена, что в определённой мёртвой батарее [Cu2+] = 0,11 М, какова была концентрация ионов серебра?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex33",
     "topic": "Электрохимия",
-    "prompt": "Consider a battery with the overall reaction: Cu(s)+2Ag+(aq)⟶2Ag(s)+Cu2+(aq).Cu(s)+2Ag+(aq)⟶2Ag(s)+Cu2+(aq).",
+    "prompt": "Рассмотрим батарею с общей реакцией: Cu(тв.) + 2Ag+(р-р) ⟶ 2Ag(тв.) + Cu2+(р-р).",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.33"
     },
-    "attribution": "Оригинал упр. 17.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

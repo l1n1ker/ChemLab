@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSuggest an explanation for the observations that ethanol, C2H5OH, is completely miscible with water and that ethanethiol, C2H5SH, is soluble only to the extent of 1.5 g per 100 mL of water.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредложите объяснение наблюдаемым фактам: этанол, C₂H₅OH, полностью смешивается с водой, а этилтиол, C₂H₅SH, растворим лишь до степени 1,5 г на 100 мл воды.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex18",
     "topic": "Растворы и коллоиды",
-    "prompt": "Suggest an explanation for the observations that ethanol, C2H5OH, is completely miscible with water and that ethanethiol, C2H5SH, is soluble",
+    "prompt": "Предложите объяснение наблюдаемым фактам: этанол, C₂H₅OH, полностью смешивается с водой, а этилтиол, C₂H₅SH, растворим лишь до степени 1,5 г",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.18"
     },
-    "attribution": "Оригинал упр. 11.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

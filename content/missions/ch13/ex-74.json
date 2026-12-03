@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssume that the change in concentration of N2O4 is small enough to be neglected in the following problem.\n(a) Calculate the equilibrium concentration of both species in 1.00 L of a solution prepared from 0.129 mol of N2O4 with chloroform as the solvent.\nN2O4(g)⇌2NO2(g)Kc=1.07×10−5N2O4(g)⇌2NO2(g)Kc=1.07×10−5 in chloroform\n(b) Confirm that the change is small enough to be neglected.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПредположим, что изменение концентрации N2O4 достаточно мало, чтобы пренебречь им в следующей задаче.\n(a) Рассчитайте равновесные концентрации обоих веществ в 1,00 л раствора, приготовленного из 0,129 моль N2O4 с хлороформом в качестве растворителя.\nN2O4(г) ⇌ 2NO2(г) Kc = 1,07 × 10−5 в хлороформе\n(b) Подтвердите, что изменение достаточно мало, чтобы пренебречь им.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex74",
     "topic": "Химическое равновесие",
-    "prompt": "Assume that the change in concentration of N2O4 is small enough to be neglected in the following problem.",
+    "prompt": "Предположим, что изменение концентрации N2O4 достаточно мало, чтобы пренебречь им в следующей задаче.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.74"
     },
-    "attribution": "Оригинал упр. 13.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the Lewis symbols for each of the following ions:\n(a) As3–\n(b) I–\n(c) Be2+\n(d) O2–\n(e) Ga3+\n(f) Li+\n(g) N3–\n\nИсточник: OpenStax Chemistry 2e, упр. 7.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите структурные формулы для каждого из следующих ионов:\n(a) As³⁻\n(b) I⁻\n(c) Be²⁺\n(d) O²⁻\n(e) Ga³⁺\n(f) Li⁺\n(g) N³⁻\n\nИсточник: OpenStax Chemistry 2e, упр. 7.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex23",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Write the Lewis symbols for each of the following ions:",
+    "prompt": "Напишите структурные формулы для каждого из следующих ионов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.23"
     },
-    "attribution": "Оригинал упр. 7.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

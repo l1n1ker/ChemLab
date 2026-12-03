@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of sulfur weighing 0.210 g was dissolved in 17.8 g of carbon disulfide, CS2 (Kb = 2.34 °C/m). If the boiling point elevation was 0.107 °C, what is the formula of a sulfur molecule in carbon disulfide (assuming ideal solution behavior)?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПроба серы массой 0,210 г была растворена в 17,8 г дисульфида углерода, CS₂ (Kb = 2,34 °C/м). Если повышение температуры кипения составило 0,107 °C, какова формула молекулы серы в дисульфиде углерода (при условии идеального поведения раствора)?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch11-ex57",
     "topic": "Растворы и коллоиды",
-    "prompt": "A sample of sulfur weighing 0.210 g was dissolved in 17.8 g of carbon disulfide, CS2 (Kb = 2.34 °C/m). If the boiling point elevation was 0.",
+    "prompt": "Проба серы массой 0,210 г была растворена в 17,8 г дисульфида углерода, CS₂ (Kb = 2,34 °C/м). Если повышение температуры кипения составило 0",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.57"
     },
-    "attribution": "Оригинал упр. 11.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

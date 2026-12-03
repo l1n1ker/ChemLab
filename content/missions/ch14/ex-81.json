@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is [H3O+] in a solution of 0.075 M HNO2 and 0.030 M NaNO2?\nHNO2(aq)+H2O(l)⇌H3O+(aq)+NO2−(aq)Ka=4.5×10−5HNO2(aq)+H2O(l)⇌H3O+(aq)+NO2−(aq)Ka=4.5×10−5\n\nИсточник: OpenStax Chemistry 2e, упр. 14.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова концентрация [H3O+] в растворе 0,075 м HNO2 и 0,030 м NaNO2?\nHNO2(р-р)+H2O(ж)⇌H3O+(р-р)+NO2−(р-р) Ka=4,5×10−5\n\nИсточник: OpenStax Chemistry 2e, упр. 14.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex81",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "What is [H3O+] in a solution of 0.075 M HNO2 and 0.030 M NaNO2?",
+    "prompt": "Какова концентрация [H3O+] в растворе 0,075 м HNO2 и 0,030 м NaNO2?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.81"
     },
-    "attribution": "Оригинал упр. 14.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

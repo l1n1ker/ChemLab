@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDefine the term half-life and illustrate it with an example.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПолувыпадательный период (период полураспада) — это время, за которое распадается половина исходного количества радиоактивного изотопа. Например, если у вас есть 100 г радиоактивного изотопа с периодом полураспада 5 лет, то через 5 лет останется 50 г этого изотопа, а еще через 5 лет (всего через 10 лет) — 25 г.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/21-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch21-ex31",
     "topic": "Ядерная химия",
-    "prompt": "Define the term half-life and illustrate it with an example.",
+    "prompt": "Полувыпадательный период (период полураспада) — это время, за которое распадается половина исходного количества радиоактивного изотопа. Напр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
       "exercise": "21.31"
     },
-    "attribution": "Оригинал упр. 21.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 21.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

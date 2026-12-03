@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the phase diagram for water (Figure 10.31), determine the state of water at:\n(a) 35 °C and 85 kPa\n(b) −15 °C and 40 kPa\n(c) −15 °C and 0.1 kPa\n(d) 75 °C and 3 kPa\n(e) 40 °C and 0.1 kPa\n(f) 60 °C and 50 kPa\n\nИсточник: OpenStax Chemistry 2e, упр. 10.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИз фазовой диаграммы воды (рис. 10.31) определите состояние воды при:\n(a) 35 °C и 85 кПа\n(b) −15 °C и 40 кПа\n(c) −15 °C и 0,1 кПа\n(d) 75 °C и 3 кПа\n(e) 40 °C и 0,1 кПа\n(f) 60 °C и 50 кПа\n\nИсточник: OpenStax Chemistry 2e, упр. 10.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex54",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "From the phase diagram for water (Figure 10.31), determine the state of water at:",
+    "prompt": "Из фазовой диаграммы воды (рис. 10.31) определите состояние воды при:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.54"
     },
-    "attribution": "Оригинал упр. 10.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

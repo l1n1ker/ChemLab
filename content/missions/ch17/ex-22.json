@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the standard cell potential for each reaction below, and note whether the reaction is spontaneous under standard state conditions.\n(a) Mn(s)+Ni2+(aq)⟶Mn2+(aq)+Ni(s)Mn(s)+Ni2+(aq)⟶Mn2+(aq)+Ni(s)\n(b) 3Cu2+(aq)+2Al(s)⟶2Al3+(aq)+3Cu(s)3Cu2+(aq)+2Al(s)⟶2Al3+(aq)+3Cu(s)\n(c) Na(s)+LiNO3(aq)⟶NaNO3(aq)+Li(s)Na(s)+LiNO3(aq)⟶NaNO3(aq)+Li(s)\n(d) Ca(NO3)2(aq)+Ba(s)⟶Ba(NO3)2(aq)+Ca(s)Ca(NO3)2(aq)+Ba(s)⟶Ba(NO3)2(aq)+Ca(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите стандартный потенциал каждой из приведенных ниже реакций и укажите, является ли реакция спонтанной в условиях стандартного состояния.\n(a) Mn(тв.) + Ni²⁺(р-р) ⟶ Mn²⁺(р-р) + Ni(тв.)\n(b) 3Cu²⁺(р-р) + 2Al(тв.) ⟶ 2Al³⁺(р-р) + 3Cu(тв.)\n(c) Na(тв.) + LiNO₃(р-р) ⟶ NaNO₃(р-р) + Li(тв.)\n(d) Ca(NO₃)₂(р-р) + Ba(тв.) ⟶ Ba(NO₃)₂(р-р) + Ca(тв.)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/17-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch17-ex22",
     "topic": "Электрохимия",
-    "prompt": "Calculate the standard cell potential for each reaction below, and note whether the reaction is spontaneous under standard state conditions.",
+    "prompt": "Вычислите стандартный потенциал каждой из приведенных ниже реакций и укажите, является ли реакция спонтанной в условиях стандартного состоян",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
       "exercise": "17.22"
     },
-    "attribution": "Оригинал упр. 17.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 17.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

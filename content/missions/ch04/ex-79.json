@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTitration of a 20.0-mL sample of acid rain required 1.7 mL of 0.0811 M NaOH to reach the end point. If we assume that the acidity of the rain is due to the presence of sulfuric acid, what was the concentration of sulfuric acid in this sample of rain?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nТитрование 20,0 мл образца кислотных дождей потребовало 1,7 мл раствора NaOH с концентрацией 0,0811 моль/л для достижения точки эквивалентности. Если предположить, что кислотность дождя обусловлена присутствием серной кислоты, какова была концентрация серной кислоты в этом образце дождя?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.79, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex79",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Titration of a 20.0-mL sample of acid rain required 1.7 mL of 0.0811 M NaOH to reach the end point. If we assume that the acidity of the rai",
+    "prompt": "Титрование 20,0 мл образца кислотных дождей потребовало 1,7 мл раствора NaOH с концентрацией 0,0811 моль/л для достижения точки эквивалентно",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.79"
     },
-    "attribution": "Оригинал упр. 4.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

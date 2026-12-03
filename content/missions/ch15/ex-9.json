@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the ionic equation for the dissolution and the Ksp expression for each of the following slightly soluble ionic compounds:\n(a) LaF3\n(b) CaCO3\n(c) Ag2SO4\n(d) Pb(OH)2\n\nИсточник: OpenStax Chemistry 2e, упр. 15.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите ионное уравнение для растворения и выражение константы произведения растворимости (Ksp) для каждого из следующих малорастворимых ионных соединений:\n(a) LaF3\n(b) CaCO3\n(c) Ag2SO4\n(d) Pb(OH)2\n\nИсточник: OpenStax Chemistry 2e, упр. 15.9, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/15-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch15-ex9",
     "topic": "Другие виды равновесий",
-    "prompt": "Write the ionic equation for the dissolution and the Ksp expression for each of the following slightly soluble ionic compounds:",
+    "prompt": "Напишите ионное уравнение для растворения и выражение константы произведения растворимости (Ksp) для каждого из следующих малорастворимых ио",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
       "exercise": "15.9"
     },
-    "attribution": "Оригинал упр. 15.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 15.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

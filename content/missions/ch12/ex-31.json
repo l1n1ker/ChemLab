@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following data have been determined for the reaction:\nI−+OCl−⟶IO−+Cl−I−+OCl−⟶IO−+Cl−\n1\n2\n3\n[I−]initial[I−]initial (M)\n0.10\n0.20\n0.30\n[OCl−]initial[OCl−]initial (M)\n0.050\n0.050\n0.010\nRate (mol L−1 s−1)\n3.05 ×× 10−4\n6.20 ×× 10−4\n1.83 ×× 10−4\nDetermine the rate law and the rate constant for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля реакции были определены следующие данные:\nI⁻ + OCl⁻ ⟶ IO⁻ + Cl⁻\n\n| № | [I⁻]₀ (М) | [OCl⁻]₀ (М) | Скорость (моль·л⁻¹·с⁻¹) |\n|---|---|---|---|\n| 1 | 0,10 | 0,050 | 3,05 × 10⁻⁴ |\n| 2 | 0,20 | 0,050 | 6,20 × 10⁻⁴ |\n| 3 | 0,30 | 0,010 | 1,83 × 10⁻⁴ |\n\nОпределите закон скорости и константу скорости для этой реакции.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex31",
     "topic": "Кинетика",
-    "prompt": "The following data have been determined for the reaction:",
+    "prompt": "Для реакции были определены следующие данные:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.31"
     },
-    "attribution": "Оригинал упр. 12.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

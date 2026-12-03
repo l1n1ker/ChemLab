@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow much heat, in joules and in calories, must be added to a 75.0–g iron block with a specific heat of 0.449 J/g °C to increase its temperature from 25 °C to its melting temperature of 1535 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько тепла, в джоулях и в калориях, необходимо добавить к железному блоку массой 75,0 г с удельной теплоёмкостью 0,449 Дж/(г·°C), чтобы повысить его температуру от 25 °C до температуры плавления 1535 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/5-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch5-ex6",
     "topic": "Термохимия",
-    "prompt": "How much heat, in joules and in calories, must be added to a 75.0–g iron block with a specific heat of 0.449 J/g °C to increase its temperat",
+    "prompt": "Сколько тепла, в джоулях и в калориях, необходимо добавить к железному блоку массой 75,0 г с удельной теплоёмкостью 0,449 Дж/(г·°C), чтобы п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.6"
     },
-    "attribution": "Оригинал упр. 5.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

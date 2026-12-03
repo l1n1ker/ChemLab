@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA compound containing zinc, aluminum, and sulfur crystallizes with a closest-packed array of sulfide ions. Zinc ions are found in one-eighth of the tetrahedral holes and aluminum ions in one-half of the octahedral holes. What is the empirical formula of the compound?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.90, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСоединение, содержащее цинк, алюминий и серу, кристаллизуется в плотнейшей упаковке ионов сульфида. Ионы цинка занимают одну восьмую часть тетраэдрических пустот, а ионы алюминия — половину октаэдрических пустот. Какова эмпирическая формула этого соединения?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.90, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch10-ex90",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "A compound containing zinc, aluminum, and sulfur crystallizes with a closest-packed array of sulfide ions. Zinc ions are found in one-eighth",
+    "prompt": "Соединение, содержащее цинк, алюминий и серу, кристаллизуется в плотнейшей упаковке ионов сульфида. Ионы цинка занимают одну восьмую часть т",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.90"
     },
-    "attribution": "Оригинал упр. 10.90 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.90 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

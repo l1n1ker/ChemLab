@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGreat Lakes Chemical Company produces bromine, Br2, from bromide salts such as NaBr, in Arkansas brine by treating the brine with chlorine gas. Write a balanced equation for the reaction of NaBr with Cl2.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКомпания Great Lakes Chemical производит бром Br₂ из солей бромида, таких как NaBr, в арканзасской рассоле путем обработки рассола газообразным хлором. Напишите уравнение реакции между NaBr и Cl₂.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex29",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Great Lakes Chemical Company produces bromine, Br2, from bromide salts such as NaBr, in Arkansas brine by treating the brine with chlorine g",
+    "prompt": "Компания Great Lakes Chemical производит бром Br₂ из солей бромида, таких как NaBr, в арканзасской рассоле путем обработки рассола газообраз",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.29"
     },
-    "attribution": "Оригинал упр. 4.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

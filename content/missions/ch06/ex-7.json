@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA photon of light produced by a surgical laser has an energy of 3.027 ×× 10−19 J. Calculate the frequency and wavelength of the photon. What is the total energy in 1 mole of photons? What is the color of the emitted light?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nФотон света, излучаемый хирургическим лазером, обладает энергией 3,027 ×× 10−19 Дж. Рассчитайте частоту и длину волны этого фотона. Какова полная энергия в 1 моле фотонов? Какой цвет имеет излучаемый свет?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch6-ex7",
     "topic": "Электронное строение и периодичность",
-    "prompt": "A photon of light produced by a surgical laser has an energy of 3.027 ×× 10−19 J. Calculate the frequency and wavelength of the photon. What",
+    "prompt": "Фотон света, излучаемый хирургическим лазером, обладает энергией 3,027 ×× 10−19 Дж. Рассчитайте частоту и длину волны этого фотона. Какова п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.7"
     },
-    "attribution": "Оригинал упр. 6.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

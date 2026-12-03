@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the reaction A⟶B+C,A⟶B+C, the following data were obtained at 30 °C:\n[A] (M)\n0.230\n0.356\n0.557\nRate (mol L−1 s−1)\n4.17 ×× 10−4\n9.99 ×× 10−4\n2.44 ×× 10−3\n(a) What is the order of the reaction with respect to [A], and what is the rate law?\n(b) What is the rate constant?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля реакции A ⟶ B + C при 30 °C были получены следующие данные:\n[A] (М)\n0,230\n0,356\n0,557\nСкорость (моль·л⁻¹·с⁻¹)\n4,17 ×× 10⁻⁴\n9,99 ×× 10⁻⁴\n2,44 ×× 10⁻³\n(a) Каков порядок реакции по отношению к [A] и каково уравнение скорости?\n(b) Какова константа скорости?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.27, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch12-ex27",
     "topic": "Кинетика",
-    "prompt": "For the reaction A⟶B+C,A⟶B+C, the following data were obtained at 30 °C:",
+    "prompt": "Для реакции A ⟶ B + C при 30 °C были получены следующие данные:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.27"
     },
-    "attribution": "Оригинал упр. 12.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

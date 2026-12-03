@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete the following partial ICE tables.\n(a)\n2H2(g)+O2(g)⇌2H2O(g)\nchange______+x\n2H2(g)+O2(g)⇌2H2O(g)\nchange______+x\n(b)\nCS2(g)+4H2(g)⇌CH4(g)+2H2S(g)\nchange+x_________\nCS2(g)+4H2(g)⇌CH4(g)+2H2S(g)\nchange+x_________\n(c)\nH2(g)+Cl2(g)⇌2HCl(g)\nchange+x______\nH2(g)+Cl2(g)⇌2HCl(g)\nchange+x______\n(d)\n2NH3(g)+2O2(g)⇌N2O(g)+3H2O(g)\nchange_________+x\n2NH3(g)+2O2(g)⇌N2O(g)+3H2O(g)\nchange_________+x\n(e)\nNH4HS(s)⇌NH3(g)+H2S(g)\nchange+x___\nNH4HS(s)⇌NH3(g)+H2S(g)\nchange+x___\n(f)\nFe(s)+5CO(g)⇌Fe(CO)5(g)\nchange___+x\nFe(s)+5CO(g)⇌Fe(CO)5(g)\nchange___+x\n\nИсточник: OpenStax Chemistry 2e, упр. 13.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗаполните следующие неполные таблицы ICE.\n(a)\n2H2(г) + O2(г) ⇌ 2H2O(г)\nизменение ______ +x\n2H2(г) + O2(г) ⇌ 2H2O(г)\nизменение ______ +x\n(b)\nCS2(г) + 4H2(г) ⇌ CH4(г) + 2H2S(г)\nизменение +x ______\nCS2(г) + 4H2(г) ⇌ CH4(г) + 2H2S(г)\nизменение +x ______\n(c)\nH2(г) + Cl2(г) ⇌ 2HCl(г)\nизменение +x ______\nH2(г) + Cl2(г) ⇌ 2HCl(г)\nизменение +x ______\n(d)\n2NH3(г) + 2O2(г) ⇌ N2O(г) + 3H2O(г)\nизменение ______ +x\n2NH3(г) + 2O2(г) ⇌ N2O(г) + 3H2O(г)\nизменение ______ +x\n(e)\nNH4HS(тв) ⇌ NH3(г) + H2S(г)\nизменение +x ___\nNH4HS(тв) ⇌ NH3(г) + H2S(г)\nизменение +x ___\n(f)\nFe(тв) + 5CO(г) ⇌ Fe(CO)5(г)\nизменение ___ +x\nFe(тв) + 5CO(г) ⇌ Fe(CO)5(г)\nизменение ___ +x\n\nИсточник: OpenStax Chemistry 2e, упр. 13.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex61",
     "topic": "Химическое равновесие",
-    "prompt": "Complete the following partial ICE tables.",
+    "prompt": "Заполните следующие неполные таблицы ICE.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.61"
     },
-    "attribution": "Оригинал упр. 13.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

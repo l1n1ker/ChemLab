@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHeating a sample of Na2CO3⋅xH2O weighing 4.640 g until the removal of the water of hydration leaves 1.720 g of anhydrous Na2CO3. What is the formula of the hydrated compound?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНагревание образца Na2CO3⋅xH2O массой 4,640 г до удаления воды кристаллогидратации приводит к образованию 1,720 г безводного Na2CO3. Какова формула гидратированного соединения?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/18-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch18-ex58",
     "topic": "Металлы, металлоиды, неметаллы",
-    "prompt": "Heating a sample of Na2CO3⋅xH2O weighing 4.640 g until the removal of the water of hydration leaves 1.720 g of anhydrous Na2CO3. What is the",
+    "prompt": "Нагревание образца Na2CO3⋅xH2O массой 4,640 г до удаления воды кристаллогидратации приводит к образованию 1,720 г безводного Na2CO3. Какова ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
       "exercise": "18.58"
     },
-    "attribution": "Оригинал упр. 18.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 18.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

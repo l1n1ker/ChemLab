@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGiven that the ΔGf°ΔGf° for Pb2+(aq) and Cl−(aq) is −24.3 kJ/mole and −131.2 kJ/mole respectively, determine the solubility product, Ksp, for PbCl2(s).\n\nИсточник: OpenStax Chemistry 2e, упр. 16.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУчитывая, что стандартные энергии образования ΔGf° для ионов Pb²⁺(aq) и Cl⁻(aq) составляют −24,3 кДж/моль и −131,2 кДж/моль соответственно, определите произведение растворимости Ksp для твердого PbCl₂.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.57, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch16-ex57",
     "topic": "Термодинамика",
-    "prompt": "Given that the ΔGf°ΔGf° for Pb2+(aq) and Cl−(aq) is −24.3 kJ/mole and −131.2 kJ/mole respectively, determine the solubility product, Ksp, fo",
+    "prompt": "Учитывая, что стандартные энергии образования ΔGf° для ионов Pb²⁺(aq) и Cl⁻(aq) составляют −24,3 кДж/моль и −131,2 кДж/моль соответственно, ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.57"
     },
-    "attribution": "Оригинал упр. 16.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

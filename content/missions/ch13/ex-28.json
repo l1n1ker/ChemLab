@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the expression of the reaction quotient for the ionization of HOCN in water.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыразите выражение для константы равновесной реакции ионизации HOCN в воде.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex28",
     "topic": "Химическое равновесие",
-    "prompt": "Write the expression of the reaction quotient for the ionization of HOCN in water.",
+    "prompt": "Выразите выражение для константы равновесной реакции ионизации HOCN в воде.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.28"
     },
-    "attribution": "Оригинал упр. 13.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

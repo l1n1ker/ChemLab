@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom its position in the periodic table, determine which atom in each pair is more electronegative:\n(a) Br or Cl\n(b) N or O\n(c) S or O\n(d) P or S\n(e) Si or N\n(f) Ba or P\n(g) N or K\n\nИсточник: OpenStax Chemistry 2e, упр. 7.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите, какой атом в каждой паре более электроотрицателен, исходя из его положения в периодической таблице:\n(a) Br или Cl\n(b) N или O\n(c) S или O\n(d) P или S\n(e) Si или N\n(f) Ba или P\n(g) N или K\n\nИсточник: OpenStax Chemistry 2e, упр. 7.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch7-ex15",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "From its position in the periodic table, determine which atom in each pair is more electronegative:",
+    "prompt": "Определите, какой атом в каждой паре более электроотрицателен, исходя из его положения в периодической таблице:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.15"
     },
-    "attribution": "Оригинал упр. 7.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe ionization constant for water (Kw) is 2.9 ×× 10−14 at 40 °C. Calculate [H3O+], [OH−], pH, and pOH for pure water at 40 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПостоянная ионизации воды (Kw) при 40 °C составляет 2,9 × 10−14. Рассчитайте концентрации [H3O+], [OH−], значения pH и pOH для чистой воды при 40 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/14-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch14-ex16",
     "topic": "Кислотно-основные равновесия",
-    "prompt": "The ionization constant for water (Kw) is 2.9 ×× 10−14 at 40 °C. Calculate [H3O+], [OH−], pH, and pOH for pure water at 40 °C.",
+    "prompt": "Постоянная ионизации воды (Kw) при 40 °C составляет 2,9 × 10−14. Рассчитайте концентрации [H3O+], [OH−], значения pH и pOH для чистой воды п",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
       "exercise": "14.16"
     },
-    "attribution": "Оригинал упр. 14.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 14.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the mathematical expression for the reaction quotient, Qc, for each of the following reactions:\n(a) CH4(g)+Cl2(g)⇌CH3Cl(g)+HCl(g)CH4(g)+Cl2(g)⇌CH3Cl(g)+HCl(g)\n(b) N2(g)+O2(g)⇌2NO(g)N2(g)+O2(g)⇌2NO(g)\n(c) 2SO2(g)+O2(g)⇌2SO3(g)2SO2(g)+O2(g)⇌2SO3(g)\n(d) BaSO3(s)⇌BaO(s)+SO2(g)BaSO3(s)⇌BaO(s)+SO2(g)\n(e) P4(g)+5O2(g)⇌P4O10(s)P4(g)+5O2(g)⇌P4O10(s)\n(f) Br2(g)⇌2Br(g)Br2(g)⇌2Br(g)\n(g) CH4(g)+2O2(g)⇌CO2(g)+2H2O(l)CH4(g)+2O2(g)⇌CO2(g)+2H2O(l)\n(h) CuSO4·5H2O(s)⇌CuSO4(s)+5H2O(g)CuSO4·5H2O(s)⇌CuSO4(s)+5H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗапишите математическое выражение для реакционного частного, Qc, для каждой из следующих реакций:\n(a) CH4(г) + Cl2(г) ⇌ CH3Cl(г) + HCl(г)\n(b) N2(г) + O2(г) ⇌ 2NO(г)\n(c) 2SO2(г) + O2(г) ⇌ 2SO3(г)\n(d) BaSO3(тв) ⇌ BaO(тв) + SO2(г)\n(e) P4(г) + 5O2(г) ⇌ P4O10(тв)\n(f) Br2(г) ⇌ 2Br(г)\n(g) CH4(г) + 2O2(г) ⇌ CO2(г) + 2H2O(ж)\n(h) CuSO4·5H2O(тв) ⇌ CuSO4(тв) + 5H2O(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/13-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch13-ex15",
     "topic": "Химическое равновесие",
-    "prompt": "Write the mathematical expression for the reaction quotient, Qc, for each of the following reactions:",
+    "prompt": "Запишите математическое выражение для реакционного частного, Qc, для каждой из следующих реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
       "exercise": "13.15"
     },
-    "attribution": "Оригинал упр. 13.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 13.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }
