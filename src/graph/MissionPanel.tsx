@@ -7,93 +7,89 @@ import type { MissionEngine, MissionState, MissionTree } from '../domain/mission
 import { t } from '../i18n/ru';
 
 /**
- * FR-36 (v0.35): левая выезжающая панель с деревом заданий по тематикам
- * (структура — как оглавление источника). Активное задание — карточка
- * в той же панели: текст, подсказки по одной, атрибуция, индикатор
- * выполнения. Панель отделена от стола.
+ * FR-36 (v0.35): выезжающая боковая панель у левого края с деревом
+ * заданий по разделам/темам (структура — как оглавление источника).
+ * Активное задание — карточка в той же панели: текст, подсказки по одной,
+ * атрибуция, индикатор выполнения. Панель отделена от стола.
  */
 
 interface MissionPanelProps {
+  open: boolean;
   tree: MissionTree;
   engine: MissionEngine;
   state: MissionState;
   onStartTask: (file: string) => void;
+  onClose: () => void;
 }
 
-export function MissionPanel({ tree, engine, state, onStartTask }: MissionPanelProps) {
-  const [collapsed, setCollapsed] = useState(false);
+export function MissionPanel({ open, tree, engine, state, onStartTask, onClose }: MissionPanelProps) {
   const [view, setView] = useState<'tree' | 'task'>('tree');
   const { task } = state;
-
-  // Свёрнутый вид — иконка с индикатором прогресса.
-  if (collapsed) {
-    return (
-      <button
-        type="button"
-        className="fixed left-4 top-16 z-40 rounded-full bg-emerald-600 px-3 py-2 text-sm font-semibold text-white shadow-lg hover:bg-emerald-500"
-        onClick={() => setCollapsed(false)}
-      >
-        {t('mission.open')}
-        {state.completedIds.length > 0 && ` · ${state.completedIds.length}✓`}
-      </button>
-    );
-  }
-
   const showTask = view === 'task' && task !== null;
 
   return (
     <aside
       aria-label={t('mission.open')}
-      className="fixed left-4 top-16 z-40 flex max-h-[70vh] w-80 flex-col rounded-xl border border-slate-200 bg-white shadow-xl dark:border-slate-700 dark:bg-slate-900"
+      aria-hidden={!open}
+      className={`fixed inset-y-0 left-0 z-40 flex w-80 flex-col border-r border-slate-200 bg-white shadow-2xl transition-transform duration-200 dark:border-slate-700 dark:bg-slate-900 ${
+        open ? 'translate-x-0' : 'pointer-events-none invisible -translate-x-full'
+      }`}
     >
-      <div className="flex items-center justify-between border-b border-slate-200 px-3 py-2 dark:border-slate-700">
+      <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-700">
         <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
           {t('mission.open')}
+          {state.completedIds.length > 0 && (
+            <span className="ml-2 text-emerald-600 dark:text-emerald-400">
+              {state.completedIds.length}✓
+            </span>
+          )}
         </h2>
         <button
           type="button"
           aria-label={t('mission.collapse')}
-          className="rounded-md bg-slate-200 px-2 py-0.5 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-          onClick={() => setCollapsed(true)}
+          className="rounded-md bg-slate-200 px-2 py-1 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+          onClick={onClose}
         >
-          —
+          ✕
         </button>
       </div>
 
       <div className="min-h-0 flex-1 overflow-y-auto p-3">
         {!showTask ? (
-          /* Дерево заданий по тематикам */
-          <ul className="space-y-3">
+          /* Дерево: разделы/темы → названия заданий */
+          <ul className="space-y-2">
             {tree.topics.map((topic) => (
               <li key={topic.id}>
-                <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                  {topic.title}
-                </p>
-                <ul className="mt-1 space-y-1">
-                  {topic.tasks.map((item) => {
-                    const completed = state.completedIds.includes(item.id);
-                    const active = task?.id === item.id && !state.done;
-                    return (
-                      <li key={item.id}>
-                        <button
-                          type="button"
-                          className={`w-full rounded-md border px-3 py-2 text-left text-sm ${
-                            active
-                              ? 'border-emerald-400 bg-emerald-50 text-emerald-900 dark:border-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-100'
-                              : 'border-slate-200 text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800'
-                          }`}
-                          onClick={() => {
-                            onStartTask(item.file);
-                            setView('task');
-                          }}
-                        >
-                          {completed && '✓ '}
-                          {item.title}
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
+                <details open className="group">
+                  <summary className="cursor-pointer rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+                    {topic.title}
+                  </summary>
+                  <ul className="mt-1 space-y-1 pl-2">
+                    {topic.tasks.map((item) => {
+                      const completed = state.completedIds.includes(item.id);
+                      const active = task?.id === item.id && !state.done;
+                      return (
+                        <li key={item.id}>
+                          <button
+                            type="button"
+                            className={`w-full rounded-md border px-3 py-2 text-left text-sm ${
+                              active
+                                ? 'border-emerald-400 bg-emerald-50 text-emerald-900 dark:border-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-100'
+                                : 'border-slate-200 text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800'
+                            }`}
+                            onClick={() => {
+                              onStartTask(item.file);
+                              setView('task');
+                            }}
+                          >
+                            {completed && '✓ '}
+                            {item.title}
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </details>
               </li>
             ))}
           </ul>

@@ -190,14 +190,14 @@ export function App() {
         }
       />
 
-      {missionOpen && (
-        <MissionPanel
-          tree={MISSION_TREE}
-          engine={missionEngine}
-          state={missionState}
-          onStartTask={handleStartTask}
-        />
-      )}
+      <MissionPanel
+        open={missionOpen}
+        tree={MISSION_TREE}
+        engine={missionEngine}
+        state={missionState}
+        onStartTask={handleStartTask}
+        onClose={() => setMissionOpen(false)}
+      />
 
       {/* FR-33: карточка элемента из магазина (иконка ℹ) */}
       {infoSymbol && (
