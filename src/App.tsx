@@ -193,7 +193,6 @@ export function App() {
       <MissionPanel
         open={missionOpen}
         tree={MISSION_TREE}
-        engine={missionEngine}
         state={missionState}
         onStartTask={handleStartTask}
         onClose={() => setMissionOpen(false)}

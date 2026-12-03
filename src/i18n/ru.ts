@@ -170,10 +170,6 @@ export const ru = {
 
   'mission.open': 'Задания',
   'mission.collapse': 'Свернуть задания',
-  'mission.hint': 'Подсказка',
-  'mission.taskDone': 'Верно! Задание выполнено.',
-  'mission.back': 'К списку заданий',
-  'mission.source': 'Источник',
 } as const;
 
 export type I18nKey = keyof typeof ru;

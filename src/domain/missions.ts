@@ -42,11 +42,17 @@ export interface TaskDescriptor {
   /** Тема школьной программы (SPEC.md, раздел 14). */
   topic: string;
   prompt: string;
-  hints: string[];
+  /** Подсказки (v0.36: текстом в карточке условия; поле — для будущих форматов). */
+  hints?: string[];
   target: CalculateTarget;
   license: string;
   source?: TaskSource;
   attribution?: string;
+  /**
+   * FR-36 (v0.36): id текстовой карточки с условием в файле задания.
+   * При выполнении движок дописывает отметку в эту карточку.
+   */
+  noteId?: string;
 }
 
 /** Дерево заданий по тематикам (v0.35): content/missions/index.json. */
@@ -72,13 +78,17 @@ export interface MissionState {
   task: TaskDescriptor | null;
   /** Активное задание выполнено. */
   done: boolean;
-  /** Сколько подсказок активного задания открыто. */
-  hintsShown: number;
   /** Id заданий, выполненных за сессию (отметки в дереве). */
   completedIds: string[];
 }
 
-const IDLE: MissionState = { task: null, done: false, hintsShown: 0, completedIds: [] };
+const IDLE: MissionState = { task: null, done: false, completedIds: [] };
+
+/**
+ * Отметка о выполнении — контент карточки задания (RU, как весь контент);
+ * попадает в сохранённый файл рабочего пространства (v0.36).
+ */
+export const TASK_DONE_MARK = '✅ Верно! Задание выполнено.';
 
 /** Проверка предиката «рассчитай» по событию конвертера. */
 export function matchesCalculate(target: CalculateTarget, event: CalculationEvent): boolean {
@@ -116,27 +126,29 @@ export class MissionEngine {
   startTask(task: TaskDescriptor): void {
     this.unsubscribe?.();
     this.unsubscribe = this.store.subscribeEvents((event) => this.handleEvent(event));
-    this.setState({ ...this.state, task, done: false, hintsShown: 0 });
+    this.setState({ ...this.state, task, done: false });
   }
 
   /** Снять активное задание; выполненные за сессию сохраняются. */
   stop(): void {
     this.unsubscribe?.();
     this.unsubscribe = null;
-    this.setState({ ...this.state, task: null, done: false, hintsShown: 0 });
-  }
-
-  /** Открыть следующую подсказку активного задания. */
-  useHint(): void {
-    const { task, hintsShown } = this.state;
-    if (!task || hintsShown >= task.hints.length) return;
-    this.setState({ ...this.state, hintsShown: hintsShown + 1 });
+    this.setState({ ...this.state, task: null, done: false });
   }
 
   private handleEvent(event: LabEvent): void {
     const { task, done } = this.state;
     if (!task || done || event.type !== 'calculation') return;
     if (!matchesCalculate(task.target, event)) return;
+
+    // v0.36: отметка о выполнении дописывается в карточку условия на столе —
+    // она попадает в сохранённый файл «условие + решение».
+    if (task.noteId) {
+      const note = this.store.getSnapshot().notes.find((n) => n.id === task.noteId);
+      if (note && !note.text.includes(TASK_DONE_MARK)) {
+        this.store.updateNoteText(note.id, `${note.text}\n\n${TASK_DONE_MARK}`);
+      }
+    }
 
     this.setState({
       ...this.state,

@@ -109,17 +109,19 @@ describe('FR-36: предикат «рассчитай»', () => {
   });
 });
 
-describe('FR-36: подсказки и управление заданием', () => {
-  it('подсказки открываются по одной и не выходят за пределы списка', () => {
-    const engine = new MissionEngine(new LabStore());
+describe('FR-36: управление заданием и отметка в карточке (v0.36)', () => {
+  it('при выполнении отметка дописывается в карточку условия (noteId) и попадает в файл', () => {
+    const store = new LabStore();
+    store.importState(waterTaskRaw);
+    const engine = new MissionEngine(store);
     engine.startTask(waterTask());
 
-    engine.useHint();
-    engine.useHint();
-    engine.useHint();
-    engine.useHint();
+    reportWaterMass(store, 36);
 
-    expect(engine.getSnapshot().hintsShown).toBe(3);
+    const note = store.getSnapshot().notes.find((n) => n.id === 'task-note');
+    expect(note?.text).toContain('✅ Верно! Задание выполнено.');
+    // Отметка сериализуется вместе со столом.
+    expect(store.exportState()).toContain('Верно! Задание выполнено.');
   });
 
   it('stop() отписывается от событий; выполненные за сессию сохраняются', () => {
@@ -144,7 +146,7 @@ describe('FR-36 (v0.35): задание = файл рабочего простр
     expect(task.file).toBe('water/01-moles-36g.json');
   });
 
-  it('файл задания — валидное рабочее пространство с водой на столе и дескриптором mission', () => {
+  it('файл задания — валидное рабочее пространство с водой, карточкой условия и дескриптором mission', () => {
     const parsed = parseWorkspace(waterTaskRaw);
     expect(parsed.ok).toBe(true);
     if (!parsed.ok) return;
@@ -152,6 +154,10 @@ describe('FR-36 (v0.35): задание = файл рабочего простр
     expect(Object.keys(parsed.file.atoms)).toHaveLength(3);
     expect(Object.keys(parsed.file.bonds)).toHaveLength(2);
     expect(parsed.file.mission?.id).toBe('water-moles-36g');
+    // v0.36: условие — предзаполненная карточка на столе, дескриптор ссылается на неё.
+    const note = parsed.file.notes.find((n) => n.id === parsed.file.mission?.noteId);
+    expect(note?.text).toContain('ЗАДАНИЕ');
+    expect(note?.text).toContain('OpenStax');
   });
 
   it('заимствованная задача несёт source, license CC BY 4.0 и атрибуцию с пометкой перевода (v0.32)', () => {

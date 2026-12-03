@@ -1206,31 +1206,35 @@ describe('FR-25 (v0.30): живой шаблон ввода формулы в UI
   });
 });
 
-describe('FR-36 (v0.35): задания — дерево тем, задание = рабочее пространство', () => {
-  it('Задания → выбор в дереве → стол загружен из файла → 36 г в конвертере → «Верно!»', async () => {
+describe('FR-36 (v0.36): задания — ссылки справа, условие — карточка на столе', () => {
+  it('Задания → ссылка в дереве → стол загружен (вода + карточка условия) → 36 г → отметка в карточке', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
-    // Открываем панель: дерево тем с заданием.
+    // Панель справа: дерево тем со ссылками на задания.
     await user.click(screen.getByRole('button', { name: 'Задания' }));
     const panel = screen.getByRole('complementary', { name: 'Задания' });
     expect(within(panel).getByText('Количество вещества. Молярная масса')).toBeInTheDocument();
 
-    // Старт задания: стол загружается из файла рабочего пространства.
+    // Старт задания: стол загружается из файла — вода и карточка с условием.
     await user.click(within(panel).getByRole('button', { name: /Сколько молей в 36 г воды/ }));
     expect(atomNodes(container)).toHaveLength(3);
     expect(container.querySelector('[data-molecule-label]')!.textContent).toContain('H2O');
-    expect(within(panel).getByText(/На столе — молекула воды/)).toBeInTheDocument();
-
-    // Подсказка открывается по кнопке.
-    await user.click(within(panel).getByRole('button', { name: /Подсказка/ }));
-    expect(within(panel).getByText(/Молярная масса воды/)).toBeInTheDocument();
+    const noteText = () =>
+      (container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement).value;
+    expect(noteText()).toContain('ЗАДАНИЕ');
+    expect(noteText()).toContain('36 г воды');
 
     // Открываем «Подробнее» и вводим массу 36 г — предикат засчитывает задание.
     inspect(atomNodes(container)[0]);
     fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '36' } });
 
-    expect(within(panel).getByText('Верно! Задание выполнено.')).toBeInTheDocument();
+    // Отметка о выполнении дописана в карточку условия на столе.
+    expect(noteText()).toContain('Верно! Задание выполнено.');
+    // Ссылка в дереве помечена выполненной.
+    expect(
+      within(panel).getByRole('button', { name: /✓ Сколько молей в 36 г воды/ }),
+    ).toBeInTheDocument();
   });
 
   it('неверный пересчёт (18 г → 1 моль) задание не засчитывает', async () => {
@@ -1244,6 +1248,7 @@ describe('FR-36 (v0.35): задания — дерево тем, задание 
 
     fireEvent.change(screen.getByLabelText('Масса, г'), { target: { value: '18' } });
 
-    expect(within(panel).queryByText('Верно! Задание выполнено.')).toBeNull();
+    const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
+    expect(note.value).not.toContain('Верно! Задание выполнено.');
   });
 });
