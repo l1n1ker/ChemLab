@@ -1221,6 +1221,9 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     const panel = screen.getByRole('complementary', { name: 'Задания' });
     expect(within(panel).getByText('Органическая химия (10 класс)')).toBeInTheDocument();
 
+    // Группы свёрнуты по умолчанию: раскрываем первую тему.
+    await user.click(within(panel).getByText('Основные идеи химии'));
+
     // Клик по первой ссылке задания (не кнопка закрытия панели).
     const taskButton = within(panel)
       .getAllByRole('button')

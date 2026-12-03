@@ -24,7 +24,7 @@ export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelP
     <aside
       aria-label={t('mission.open')}
       aria-hidden={!open}
-      className={`fixed inset-y-0 right-0 z-40 flex w-72 flex-col border-l border-slate-200 bg-white shadow-2xl transition-transform duration-200 dark:border-slate-700 dark:bg-slate-900 ${
+      className={`fixed inset-y-0 right-0 z-40 flex w-96 flex-col border-l border-slate-200 bg-white shadow-2xl transition-transform duration-200 dark:border-slate-700 dark:bg-slate-900 ${
         open ? 'translate-x-0' : 'pointer-events-none invisible translate-x-full'
       }`}
     >
@@ -46,8 +46,8 @@ export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelP
         <ul className="space-y-2">
           {tree.topics.map((topic) => (
             <li key={topic.id}>
-              <details open className="group">
-                <summary className="cursor-pointer rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+              <details className="group">
+                <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
                   {topic.title}
                 </summary>
                 <ul className="mt-1 space-y-1 pl-2">
