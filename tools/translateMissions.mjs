@@ -84,7 +84,7 @@ for (const topic of tree.topics) {
     const src = json.mission.source;
     json.notes[0].text =
       `ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\n${ru}\n\n` +
-      `Источник: ${src.name}, упр. ${src.exercise}, ${json.mission.license}`;
+      `Источник: ${src.name}, упр. ${src.exercise}, ${json.mission.license}\n${src.url}`;
     json.mission.prompt = ru.split('\n')[0].slice(0, 140);
     json.mission.translated = 'machine';
     json.mission.attribution =

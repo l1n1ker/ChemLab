@@ -119,7 +119,7 @@ function taskJson(chapter, task) {
     notes: [
       {
         id: 'task-note',
-        text: `ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\n${task.text}\n\nИсточник: ${SOURCE_NAME}, упр. ${exercise}, ${LICENSE}`,
+        text: `ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\n${task.text}\n\nИсточник: ${SOURCE_NAME}, упр. ${exercise}, ${LICENSE}\n${url}`,
         x: 60,
         y: 60,
         width: 320,

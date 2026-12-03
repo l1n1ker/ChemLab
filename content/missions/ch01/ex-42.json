@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVisit this density simulation and click the \"reset\" button to ensure all simulator parameters are at their default values.\n(a) Use the water displacement approach to measure the mass and volume of the red block.\n(b) Use the measured mass and volume data from step (a) to calculate the density of the red block.\n(c) Use the vertical green slide control to adjust the fluid density to values well above, then well below, and finally nearly equal to the density of the red block, reporting your observations.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.42, CC BY 4.0",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVisit this density simulation and click the \"reset\" button to ensure all simulator parameters are at their default values.\n(a) Use the water displacement approach to measure the mass and volume of the red block.\n(b) Use the measured mass and volume data from step (a) to calculate the density of the red block.\n(c) Use the vertical green slide control to adjust the fluid density to values well above, then well below, and finally nearly equal to the density of the red block, reporting your observations.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,

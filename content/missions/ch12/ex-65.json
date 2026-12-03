@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the PhET Reactions & Rates interactive simulation to simulate a system. On the “Single collision” tab of the simulation applet, enable the “Energy view” by clicking the “+” icon. Select the first A+BC⟶AB+CA+BC⟶AB+C reaction (A is yellow, B is purple, and C is navy blue). Using the “straight shot” default option, try launching the A atom with varying amounts of energy. What changes when the Total Energy line at launch is below the transition state of the Potential Energy line? Why? What happens when it is above the transition state? Why?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.65, CC BY 4.0",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the PhET Reactions & Rates interactive simulation to simulate a system. On the “Single collision” tab of the simulation applet, enable the “Energy view” by clicking the “+” icon. Select the first A+BC⟶AB+CA+BC⟶AB+C reaction (A is yellow, B is purple, and C is navy blue). Using the “straight shot” default option, try launching the A atom with varying amounts of energy. What changes when the Total Energy line at launch is below the transition state of the Potential Energy line? Why? What happens when it is above the transition state? Why?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.65, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
