@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow much heat, in joules and in calories, must be added to a 75.0–g iron block with a specific heat of 0.449 J/g °C to increase its temperature from 25 °C to its melting temperature of 1535 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.6, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex6",
+    "topic": "Термохимия",
+    "prompt": "How much heat, in joules and in calories, must be added to a 75.0–g iron block with a specific heat of 0.449 J/g °C to increase its temperat",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.6"
+    },
+    "attribution": "Оригинал упр. 5.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

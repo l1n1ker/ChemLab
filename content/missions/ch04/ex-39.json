@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance each of the following equations according to the half-reaction method:\n(a) Sn2+(aq)+Cu2+(aq)⟶Sn4+(aq)+Cu+(aq)Sn2+(aq)+Cu2+(aq)⟶Sn4+(aq)+Cu+(aq)\n(b) H2S(g)+Hg22+(aq)⟶Hg(l)+S(s)(in acid)H2S(g)+Hg22+(aq)⟶Hg(l)+S(s)(in acid)\n(c) CN−(aq)+ClO2(aq)⟶CNO−(aq)+Cl−(aq)(in acid)CN−(aq)+ClO2(aq)⟶CNO−(aq)+Cl−(aq)(in acid)\n(d) Fe2+(aq)+Ce4+(aq)⟶Fe3+(aq)+Ce3+(aq)Fe2+(aq)+Ce4+(aq)⟶Fe3+(aq)+Ce3+(aq)\n(e) HBrO(aq)⟶Br−(aq)+O2(g)(in acid)HBrO(aq)⟶Br−(aq)+O2(g)(in acid)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex39",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Balance each of the following equations according to the half-reaction method:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.39"
+    },
+    "attribution": "Оригинал упр. 4.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAverage atomic masses listed by IUPAC are based on a study of experimental results. Bromine has two isotopes, 79Br and 81Br, whose masses (78.9183 and 80.9163 amu, respectively) and abundances (50.69% and 49.31%, respectively) were determined in earlier experiments. Calculate the average atomic mass of bromine based on these experiments.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.23, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex23",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Average atomic masses listed by IUPAC are based on a study of experimental results. Bromine has two isotopes, 79Br and 81Br, whose masses (7",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.23"
+    },
+    "attribution": "Оригинал упр. 2.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

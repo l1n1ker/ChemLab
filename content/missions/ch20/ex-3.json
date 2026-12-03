@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOn a microscopic level, how does the reaction of bromine with a saturated hydrocarbon differ from its reaction with an unsaturated hydrocarbon? How are they similar?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.3, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex3",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "On a microscopic level, how does the reaction of bromine with a saturated hydrocarbon differ from its reaction with an unsaturated hydrocarb",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.3"
+    },
+    "attribution": "Оригинал упр. 20.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nClassify each substance in the table as either a metallic, ionic, molecular, or covalent network solid:\nSubstance\nAppearance\nMelting Point\nElectrical Conductivity\nSolubility in Water\nX\nlustrous, malleable\n1500 °C\nhigh\ninsoluble\nY\nsoft, yellow\n113 °C\nnone\ninsoluble\nZ\nhard, white\n800 °C\nonly if melted/dissolved\nsoluble\n\nИсточник: OpenStax Chemistry 2e, упр. 10.70, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex70",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Classify each substance in the table as either a metallic, ionic, molecular, or covalent network solid:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.70"
+    },
+    "attribution": "Оригинал упр. 10.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

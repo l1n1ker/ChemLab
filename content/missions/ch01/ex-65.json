@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe diameter of a red blood cell is about 3 ×× 10−4 in. What is its diameter in centimeters?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.65, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex65",
+    "topic": "Основные идеи химии",
+    "prompt": "The diameter of a red blood cell is about 3 ×× 10−4 in. What is its diameter in centimeters?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.65"
+    },
+    "attribution": "Оригинал упр. 1.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

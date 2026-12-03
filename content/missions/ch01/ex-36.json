@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the SI base units or derived units that are appropriate for the following measurements:\n(a) the length of a marathon race (26 miles 385 yards)\n(b) the mass of an automobile\n(c) the volume of a swimming pool\n(d) the speed of an airplane\n(e) the density of gold\n(f) the area of a football field\n(g) the maximum temperature at the South Pole on April 1, 1913\n\nИсточник: OpenStax Chemistry 2e, упр. 1.36, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex36",
+    "topic": "Основные идеи химии",
+    "prompt": "Indicate the SI base units or derived units that are appropriate for the following measurements:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.36"
+    },
+    "attribution": "Оригинал упр. 1.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

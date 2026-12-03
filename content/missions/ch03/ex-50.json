@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider this question: What is the mass of solute in 200.0 L of a 1.556-M solution of KBr?\n(a) Outline the steps necessary to answer the question.\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.50, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex50",
+    "topic": "Состав веществ и растворы",
+    "prompt": "Consider this question: What is the mass of solute in 200.0 L of a 1.556-M solution of KBr?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.50"
+    },
+    "attribution": "Оригинал упр. 3.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

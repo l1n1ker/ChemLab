@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nYou may have heard someone use the figure of speech “slower than molasses in winter” to describe a process that occurs slowly. Explain why this is an apt idiom, using concepts of molecular size and shape, molecular interactions, and the effect of changing temperature.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.25, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex25",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "You may have heard someone use the figure of speech “slower than molasses in winter” to describe a process that occurs slowly. Explain why t",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.25"
+    },
+    "attribution": "Оригинал упр. 10.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

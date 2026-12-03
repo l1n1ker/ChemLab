@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBenzene is one of the compounds used as an octane enhancer in unleaded gasoline. It is manufactured by the catalytic conversion of acetylene to benzene:\n3C2H2⟶C6H63C2H2⟶C6H6\nDraw Lewis structures for these compounds, with resonance structures as appropriate, and determine the hybridization of the carbon atoms in each.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.23, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex23",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Benzene is one of the compounds used as an octane enhancer in unleaded gasoline. It is manufactured by the catalytic conversion of acetylene",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.23"
+    },
+    "attribution": "Оригинал упр. 20.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

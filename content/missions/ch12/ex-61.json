@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn terms of collision theory, to which of the following is the rate of a chemical reaction proportional?\n(a) the change in free energy per second\n(b) the change in temperature per second\n(c) the number of collisions per second\n(d) the number of product molecules\n\nИсточник: OpenStax Chemistry 2e, упр. 12.61, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex61",
+    "topic": "Кинетика",
+    "prompt": "In terms of collision theory, to which of the following is the rate of a chemical reaction proportional?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.61"
+    },
+    "attribution": "Оригинал упр. 12.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

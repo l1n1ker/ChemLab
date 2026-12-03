@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance the equations below assuming they occur in a basic solution.\n(a) SO32−(aq)+Cu(OH)2(s)⟶SO42−(aq)+Cu(OH)(s)SO32−(aq)+Cu(OH)2(s)⟶SO42−(aq)+Cu(OH)(s)\n(b) O2(g)+Mn(OH)2(s)⟶MnO2(s)O2(g)+Mn(OH)2(s)⟶MnO2(s)\n(c) NO3−(aq)+H2(g)⟶NO(g)NO3−(aq)+H2(g)⟶NO(g)\n(d) Al(s)+CrO42−(aq)⟶Al(OH)3(s)+Cr(OH)4−(aq)Al(s)+CrO42−(aq)⟶Al(OH)3(s)+Cr(OH)4−(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.6, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex6",
+    "topic": "Электрохимия",
+    "prompt": "Balance the equations below assuming they occur in a basic solution.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.6"
+    },
+    "attribution": "Оригинал упр. 17.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

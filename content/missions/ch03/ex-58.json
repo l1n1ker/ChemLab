@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of a 1.00-M Fe(NO3)3 solution can be diluted to prepare 1.00 L of a solution with a concentration of 0.250 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.58, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex58",
+    "topic": "Состав веществ и растворы",
+    "prompt": "What volume of a 1.00-M Fe(NO3)3 solution can be diluted to prepare 1.00 L of a solution with a concentration of 0.250 M?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.58"
+    },
+    "attribution": "Оригинал упр. 3.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

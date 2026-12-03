@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAluminum (EAl3+/Al°=−2.07 V)(EAl3+/Al°=−2.07 V) is more easily oxidized than iron (EFe3+/Fe°=−0.477 V),(EFe3+/Fe°=−0.477 V), and yet when both are exposed to the environment, untreated aluminum has very good corrosion resistance while the corrosion resistance of untreated iron is poor. What might explain this observation?\n\nИсточник: OpenStax Chemistry 2e, упр. 17.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex39",
+    "topic": "Электрохимия",
+    "prompt": "Aluminum (EAl3+/Al°=−2.07 V)(EAl3+/Al°=−2.07 V) is more easily oxidized than iron (EFe3+/Fe°=−0.477 V),(EFe3+/Fe°=−0.477 V), and yet when bo",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.39"
+    },
+    "attribution": "Оригинал упр. 17.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

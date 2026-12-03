@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe pH of a 0.15-M solution of HSO4−HSO4− is 1.43. Determine Ka for HSO4−HSO4− from these data.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.66, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex66",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "The pH of a 0.15-M solution of HSO4−HSO4− is 1.43. Determine Ka for HSO4−HSO4− from these data.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.66"
+    },
+    "attribution": "Оригинал упр. 14.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTitanium tetrachloride, TiCl4, has a melting point of −23.2 °C and has a ΔH fusion = 9.37 kJ/mol.\n(a) How much energy is required to melt 263.1 g TiCl4?\n(b) For TiCl4, which will likely have the larger magnitude: ΔH fusion or ΔH vaporization? Explain your reasoning.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.53, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex53",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Titanium tetrachloride, TiCl4, has a melting point of −23.2 °C and has a ΔH fusion = 9.37 kJ/mol.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.53"
+    },
+    "attribution": "Оригинал упр. 10.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

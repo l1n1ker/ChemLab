@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the formulas for the nine compounds that may form when each species in column 1 of the table reacts with each species in column 2.\n1\n2\nNa\nI\nSr\nSe\nAl\nO\n\nИсточник: OpenStax Chemistry 2e, упр. 18.3, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex3",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Predict the formulas for the nine compounds that may form when each species in column 1 of the table reacts with each species in column 2.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.3"
+    },
+    "attribution": "Оригинал упр. 18.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow does an increase in temperature affect rate of reaction? Explain this effect in terms of the collision theory of the reaction rate.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.55, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex55",
+    "topic": "Кинетика",
+    "prompt": "How does an increase in temperature affect rate of reaction? Explain this effect in terms of the collision theory of the reaction rate.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.55"
+    },
+    "attribution": "Оригинал упр. 12.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the simulation to perform the following exercises for a real molecule. You may need to rotate the molecules in three dimensions to see certain dipoles.\n(a) Sketch the bond dipoles and molecular dipole (if any) for O3. Explain your observations.\n(b) Look at the bond dipoles for NH3. Use these dipoles to predict whether N or H is more electronegative.\n(c) Predict whether there should be a molecular dipole for NH3 and, if so, in which direction it will point. Check the molecular dipole box to test your hypothesis.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.113, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex113",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Use the simulation to perform the following exercises for a real molecule. You may need to rotate the molecules in three dimensions to see c",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.113"
+    },
+    "attribution": "Оригинал упр. 7.113 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

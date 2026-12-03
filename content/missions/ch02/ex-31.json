@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the empirical formulas for the following compounds:\n(a) caffeine, C8H10N4O2\n(b) sucrose, C12H22O11\n(c) hydrogen peroxide, H2O2\n(d) glucose, C6H12O6\n(e) ascorbic acid (vitamin C), C6H8O6\n\nИсточник: OpenStax Chemistry 2e, упр. 2.31, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex31",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Determine the empirical formulas for the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.31"
+    },
+    "attribution": "Оригинал упр. 2.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe how graphical methods can be used to determine the order of a reaction and its rate constant from a series of data that includes the concentration of A at varying times.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.32, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex32",
+    "topic": "Кинетика",
+    "prompt": "Describe how graphical methods can be used to determine the order of a reaction and its rate constant from a series of data that includes th",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.32"
+    },
+    "attribution": "Оригинал упр. 12.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

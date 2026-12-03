@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced molecular equation describing each of the following chemical reactions.\n(a) Solid calcium carbonate is heated and decomposes to solid calcium oxide and carbon dioxide gas.\n(b) Gaseous butane, C4H10, reacts with diatomic oxygen gas to yield gaseous carbon dioxide and water vapor.\n(c) Aqueous solutions of magnesium chloride and sodium hydroxide react to produce solid magnesium hydroxide and aqueous sodium chloride.\n(d) Water vapor reacts with sodium metal to produce solid sodium hydroxide and hydrogen gas.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.5, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex5",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Write a balanced molecular equation describing each of the following chemical reactions.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.5"
+    },
+    "attribution": "Оригинал упр. 4.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH°ΔH°\nfor the process Zn(s)+S(s)+2O2(g)⟶ZnSO4(s)Zn(s)+S(s)+2O2(g)⟶ZnSO4(s)\nfrom the following information:\nZn(s)+S(s)⟶ZnS(s)ΔH°=−206.0kJZnS(s)+2O2(g)⟶ZnSO4(s)ΔH°=−776.8kJZn(s)+S(s)⟶ZnS(s)ΔH°=−206.0kJZnS(s)+2O2(g)⟶ZnSO4(s)ΔH°=−776.8kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.64, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex64",
+    "topic": "Термохимия",
+    "prompt": "Calculate ΔH°ΔH°",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.64"
+    },
+    "attribution": "Оригинал упр. 5.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

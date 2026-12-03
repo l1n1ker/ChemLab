@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCompare both the numbers of protons and electrons present in each to rank the following ions in order of increasing radius: As3–, Br–, K+, Mg2+.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.81, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch6-ex81",
+    "topic": "Электронное строение и периодичность",
+    "prompt": "Compare both the numbers of protons and electrons present in each to rank the following ions in order of increasing radius: As3–, Br–, K+, M",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "exercise": "6.81"
+    },
+    "attribution": "Оригинал упр. 6.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

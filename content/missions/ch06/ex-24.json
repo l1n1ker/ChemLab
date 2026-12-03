@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow far from the nucleus in angstroms (1 angstrom = 1 ×× 10–10 m) is the electron in a hydrogen atom if it has an energy of –8.72 ×× 10–20 J?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.24, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch6-ex24",
+    "topic": "Электронное строение и периодичность",
+    "prompt": "How far from the nucleus in angstroms (1 angstrom = 1 ×× 10–10 m) is the electron in a hydrogen atom if it has an energy of –8.72 ×× 10–20 J",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "exercise": "6.24"
+    },
+    "attribution": "Оригинал упр. 6.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

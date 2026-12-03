@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe phosphorus pentoxide used to produce phosphoric acid for cola soft drinks is prepared by burning phosphorus in oxygen.\n(a) What is the limiting reactant when 0.200 mol of P4 and 0.200 mol of O2 react according to P4+5O2⟶P4O10P4+5O2⟶P4O10\n(b) Calculate the percent yield if 10.0 g of P4O10 is isolated from the reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.76, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex76",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "The phosphorus pentoxide used to produce phosphoric acid for cola soft drinks is prepared by burning phosphorus in oxygen.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.76"
+    },
+    "attribution": "Оригинал упр. 4.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

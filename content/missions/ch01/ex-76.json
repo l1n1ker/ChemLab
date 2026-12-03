@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMake the conversion indicated in each of the following:\n(a) the men’s world record long jump, 29 ft 4¼ in., to meters\n(b) the greatest depth of the ocean, about 6.5 mi, to kilometers\n(c) the area of the state of Oregon, 96,981 mi2, to square kilometers\n(d) the volume of 1 gill (exactly 4 oz) to milliliters\n(e) the estimated volume of the oceans, 330,000,000 mi3, to cubic kilometers.\n(f) the mass of a 3525-lb car to kilograms\n(g) the mass of a 2.3-oz egg to grams\n\nИсточник: OpenStax Chemistry 2e, упр. 1.76, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex76",
+    "topic": "Основные идеи химии",
+    "prompt": "Make the conversion indicated in each of the following:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.76"
+    },
+    "attribution": "Оригинал упр. 1.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

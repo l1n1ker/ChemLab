@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom the phase diagram for carbon dioxide in Figure 10.34, determine the state of CO2 at:\n(a) 20 °C and 1000 kPa\n(b) 10 °C and 2000 kPa\n(c) 10 °C and 100 kPa\n(d) −40 °C and 500 kPa\n(e) −80 °C and 1500 kPa\n(f) −80 °C and 10 kPa\n\nИсточник: OpenStax Chemistry 2e, упр. 10.57, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex57",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "From the phase diagram for carbon dioxide in Figure 10.34, determine the state of CO2 at:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.57"
+    },
+    "attribution": "Оригинал упр. 10.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

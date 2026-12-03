@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPerform these calculations for nickel(II) carbonate. (a) With what volume of water must a precipitate containing NiCO3 be washed to dissolve 0.100 g of this compound? Assume that the wash water becomes saturated with NiCO3 (Ksp = 1.36 ×× 10–7).\n(b) If the NiCO3 were a contaminant in a sample of CoCO3 (Ksp = 1.0 ×× 10–12), what mass of CoCO3 would have been lost? Keep in mind that both NiCO3 and CoCO3 dissolve in the same solution.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.41, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex41",
+    "topic": "Другие виды равновесий",
+    "prompt": "Perform these calculations for nickel(II) carbonate. (a) With what volume of water must a precipitate containing NiCO3 be washed to dissolve",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.41"
+    },
+    "attribution": "Оригинал упр. 15.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

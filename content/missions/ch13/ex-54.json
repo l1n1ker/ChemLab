@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 0.72-mol sample of PCl5 is put into a 1.00-L vessel and heated. At equilibrium, the vessel contains 0.40 mol of PCl3(g) and 0.40 mol of Cl2(g). Calculate the value of the equilibrium constant for the decomposition of PCl5 to PCl3 and Cl2 at this temperature.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.54, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex54",
+    "topic": "Химическое равновесие",
+    "prompt": "A 0.72-mol sample of PCl5 is put into a 1.00-L vessel and heated. At equilibrium, the vessel contains 0.40 mol of PCl3(g) and 0.40 mol of Cl",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.54"
+    },
+    "attribution": "Оригинал упр. 13.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

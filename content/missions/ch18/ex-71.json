@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of 0.200 M NaOH is necessary to neutralize the solution produced by dissolving 2.00 g of PCl3 is an excess of water? Note that when H3PO3 is titrated under these conditions, only one proton of the acid molecule reacts.\n\nИсточник: OpenStax Chemistry 2e, упр. 18.71, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex71",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "What volume of 0.200 M NaOH is necessary to neutralize the solution produced by dissolving 2.00 g of PCl3 is an excess of water? Note that w",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.71"
+    },
+    "attribution": "Оригинал упр. 18.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

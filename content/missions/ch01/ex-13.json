@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow do molecules of elements and molecules of compounds differ? In what ways are they similar?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.13, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex13",
+    "topic": "Основные идеи химии",
+    "prompt": "How do molecules of elements and molecules of compounds differ? In what ways are they similar?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.13"
+    },
+    "attribution": "Оригинал упр. 1.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

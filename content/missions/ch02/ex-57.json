@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nEach of the following compounds contains a metal that can exhibit more than one ionic charge. Name these compounds:\n(a) Cr2O3\n(b) FeCl2\n(c) CrO3\n(d) TiCl4\n(e) CoCl2·6H2O\n(f) MoS2\n\nИсточник: OpenStax Chemistry 2e, упр. 2.57, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex57",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Each of the following compounds contains a metal that can exhibit more than one ionic charge. Name these compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.57"
+    },
+    "attribution": "Оригинал упр. 2.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate whether each of the following can be determined exactly or must be measured with some degree of uncertainty:\n(a) the number of eggs in a basket\n(b) the mass of a dozen eggs\n(c) the number of gallons of gasoline necessary to fill an automobile gas tank\n(d) the number of cm in 2 m\n(e) the mass of a textbook\n(f) the time required to drive from San Francisco to Kansas City at an average speed of 53 mi/h\n\nИсточник: OpenStax Chemistry 2e, упр. 1.46, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex46",
+    "topic": "Основные идеи химии",
+    "prompt": "Indicate whether each of the following can be determined exactly or must be measured with some degree of uncertainty:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.46"
+    },
+    "attribution": "Оригинал упр. 1.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

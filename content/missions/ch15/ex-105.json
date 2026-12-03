@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the effect on the amount of CaHPO4 that dissolves and the concentrations of Ca2+ and HPO42−HPO42− when each of the following are added to a mixture of solid CaHPO4 and water at equilibrium?\n(a) CaCl2\n(b) HCl\n(c) KClO4\n(d) NaOH\n(e) CaHPO4\n\nИсточник: OpenStax Chemistry 2e, упр. 15.105, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex105",
+    "topic": "Другие виды равновесий",
+    "prompt": "What is the effect on the amount of CaHPO4 that dissolves and the concentrations of Ca2+ and HPO42−HPO42− when each of the following are add",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.105"
+    },
+    "attribution": "Оригинал упр. 15.105 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

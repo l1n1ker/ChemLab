@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the ionization constant for each of the following acids or bases from the ionization constant of its conjugate base or conjugate acid:\n(a) HTe− (as a base)\n(b) (CH3)3NH+(CH3)3NH+\n(c) HAsO42–HAsO42– (as a base)\n(d) HO2−HO2− (as a base)\n(e) C6H5NH3+C6H5NH3+\n(f) HSO3−HSO3− (as a base)\n\nИсточник: OpenStax Chemistry 2e, упр. 14.58, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex58",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Calculate the ionization constant for each of the following acids or bases from the ionization constant of its conjugate base or conjugate a",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.58"
+    },
+    "attribution": "Оригинал упр. 14.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAbout 50% of urinary calculi (kidney stones) consist of calcium phosphate, Ca3(PO4)2. The normal mid range calcium content excreted in the urine is 0.10 g of Ca2+ per day. The normal mid range amount of urine passed may be taken as 1.4 L per day. What is the maximum concentration of phosphate ion that urine can contain before a calculus begins to form?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.49, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex49",
+    "topic": "Другие виды равновесий",
+    "prompt": "About 50% of urinary calculi (kidney stones) consist of calcium phosphate, Ca3(PO4)2. The normal mid range calcium content excreted in the u",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.49"
+    },
+    "attribution": "Оригинал упр. 15.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

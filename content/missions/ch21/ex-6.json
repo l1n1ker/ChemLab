@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the density of the 1224Mg1224Mg nucleus in g/mL, assuming that it has the typical nuclear diameter of 1 ×× 10–13 cm and is spherical in shape.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.6, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex6",
+    "topic": "Ядерная химия",
+    "prompt": "Calculate the density of the 1224Mg1224Mg nucleus in g/mL, assuming that it has the typical nuclear diameter of 1 ×× 10–13 cm and is spheric",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.6"
+    },
+    "attribution": "Оригинал упр. 21.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

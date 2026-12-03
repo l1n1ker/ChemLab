@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of solid calcium hydroxide, Ca(OH)2, is allowed to stand in water until a saturated solution is formed. A titration of 75.00 mL of this solution with 5.00 ×× 10−2 M HCl requires 36.6 mL of the acid to reach the end point.\nCa(OH)2(aq)+2HCl(aq)⟶CaCl2(aq)+2H2O(l)Ca(OH)2(aq)+2HCl(aq)⟶CaCl2(aq)+2H2O(l)\nWhat is the molarity?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.91, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex91",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "A sample of solid calcium hydroxide, Ca(OH)2, is allowed to stand in water until a saturated solution is formed. A titration of 75.00 mL of ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.91"
+    },
+    "attribution": "Оригинал упр. 4.91 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

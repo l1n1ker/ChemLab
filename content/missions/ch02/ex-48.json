@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following compounds, state whether it is ionic or covalent, and if it is ionic, write the symbols for the ions involved:\n(a) KClO4\n(b) Mg(C2H3O2)2\n(c) H2S\n(d) Ag2S\n(e) N2Cl4\n(f) Co(NO3)2\n\nИсточник: OpenStax Chemistry 2e, упр. 2.48, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex48",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "For each of the following compounds, state whether it is ionic or covalent, and if it is ionic, write the symbols for the ions involved:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.48"
+    },
+    "attribution": "Оригинал упр. 2.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

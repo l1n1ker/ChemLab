@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarbon dioxide decomposes into CO and O2 at elevated temperatures. What is the equilibrium partial pressure of oxygen in a sample at 1000 °C for which the initial pressure of CO2 was 1.15 atm?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.53, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex53",
+    "topic": "Термодинамика",
+    "prompt": "Carbon dioxide decomposes into CO and O2 at elevated temperatures. What is the equilibrium partial pressure of oxygen in a sample at 1000 °C",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.53"
+    },
+    "attribution": "Оригинал упр. 16.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

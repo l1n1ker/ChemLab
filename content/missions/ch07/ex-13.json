@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict which of the following compounds are ionic and which are covalent, based on the location of their constituent atoms in the periodic table:\n(a) Cl2CO\n(b) MnO\n(c) NCl3\n(d) CoBr2\n(e) K2S\n(f) CO\n(g) CaF2\n(h) HI\n(i) CaO\n(j) IBr\n(k) CO2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.13, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 404
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex13",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Predict which of the following compounds are ionic and which are covalent, based on the location of their constituent atoms in the periodic ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.13"
+    },
+    "attribution": "Оригинал упр. 7.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

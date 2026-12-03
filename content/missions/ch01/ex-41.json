@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVisit this density simulation and click the \"turn fluid into water\" button to adjust the density of liquid in the beaker to 1.00 g/mL.\n(a) Use the water displacement approach to measure the mass and volume of the unknown material (select the green block with question marks).\n(b) Use the measured mass and volume data from step (a) to calculate the density of the unknown material.\n(c) Assuming this material is a widely available copper-containing gemstone, what is its likely identity? Compare the measured density to the values tabulated at this gemstone density guide.\n(d) How are mass and density related for blocks of the same volume?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.41, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex41",
+    "topic": "Основные идеи химии",
+    "prompt": "Visit this density simulation and click the \"turn fluid into water\" button to adjust the density of liquid in the beaker to 1.00 g/mL.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.41"
+    },
+    "attribution": "Оригинал упр. 1.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

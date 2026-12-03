@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA student solved the following problem and found [N2O4] = 0.16 M at equilibrium. How could this student recognize that the answer was wrong without reworking the problem? The problem was: What is the equilibrium concentration of N2O4 in a mixture formed from a sample of NO2 with a concentration of 0.10 M?\n2\nNO\n2\n(\ng\n)\n⇌\nN\n2\nO\n4\n(\ng\n)\nK\nc\n=\n160\n2\nNO\n2\n(\ng\n)\n⇌\nN\n2\nO\n4\n(\ng\n)\nK\nc\n=\n160\n\nИсточник: OpenStax Chemistry 2e, упр. 13.73, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex73",
+    "topic": "Химическое равновесие",
+    "prompt": "A student solved the following problem and found [N2O4] = 0.16 M at equilibrium. How could this student recognize that the answer was wrong ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.73"
+    },
+    "attribution": "Оригинал упр. 13.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

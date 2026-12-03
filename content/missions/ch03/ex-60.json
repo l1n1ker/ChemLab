@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf 4.12 L of a 0.850 M-H3PO4 solution is be diluted to a volume of 10.00 L, what is the concentration of the resulting solution?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.60, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex60",
+    "topic": "Состав веществ и растворы",
+    "prompt": "If 4.12 L of a 0.850 M-H3PO4 solution is be diluted to a volume of 10.00 L, what is the concentration of the resulting solution?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.60"
+    },
+    "attribution": "Оригинал упр. 3.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

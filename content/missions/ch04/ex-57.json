@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat volume of a 0.2089 M KI solution contains enough KI to react exactly with the Cu(NO3)2 in 43.88 mL of a 0.3842 M solution of Cu(NO3)2?\n2Cu(NO3)2+4KI⟶2CuI+I2+4KNO32Cu(NO3)2+4KI⟶2CuI+I2+4KNO3\n\nИсточник: OpenStax Chemistry 2e, упр. 4.57, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex57",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "What volume of a 0.2089 M KI solution contains enough KI to react exactly with the Cu(NO3)2 in 43.88 mL of a 0.3842 M solution of Cu(NO3)2?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.57"
+    },
+    "attribution": "Оригинал упр. 4.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

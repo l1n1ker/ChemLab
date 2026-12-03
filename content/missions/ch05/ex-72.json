@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the enthalpy of combustion of propane, C3H8(g), for the formation of H2O(g) and CO2(g). The enthalpy of formation of propane is −104 kJ/mol.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.72, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex72",
+    "topic": "Термохимия",
+    "prompt": "Calculate the enthalpy of combustion of propane, C3H8(g), for the formation of H2O(g) and CO2(g). The enthalpy of formation of propane is −1",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.72"
+    },
+    "attribution": "Оригинал упр. 5.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

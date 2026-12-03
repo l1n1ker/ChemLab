@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the Lewis structure and molecular formula for each of the following hydrocarbons:\n(a) hexane\n(b) 3-methylpentane\n(c) cis-3-hexene\n(d) 4-methyl-1-pentene\n(e) 3-hexyne\n(f) 4-methyl-2-pentyne\n\nИсточник: OpenStax Chemistry 2e, упр. 20.9, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex9",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Write the Lewis structure and molecular formula for each of the following hydrocarbons:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.9"
+    },
+    "attribution": "Оригинал упр. 20.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

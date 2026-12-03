@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAcetylene is a very weak acid; however, it will react with moist silver(I) oxide and form water and a compound composed of silver and carbon. Addition of a solution of HCl to a 0.2352-g sample of the compound of silver and carbon produced acetylene and 0.2822 g of AgCl.\n(a) What is the empirical formula of the compound of silver and carbon?\n(b) The production of acetylene on addition of HCl to the compound of silver and carbon suggests that the carbon is present as the acetylide ion, C22−C22−. Write the formula of the compound showing the acetylide ion.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.28, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex28",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Acetylene is a very weak acid; however, it will react with moist silver(I) oxide and form water and a compound composed of silver and carbon",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.28"
+    },
+    "attribution": "Оригинал упр. 20.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

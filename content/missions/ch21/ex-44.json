@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIsotopes such as 26Al (half-life: 7.2 ×× 105 years) are believed to have been present in our solar system as it formed, but have since decayed and are now called extinct nuclides.\n(a) 26Al decays by β+ emission or electron capture. Write the equations for these two nuclear transformations.\n(b) The earth was formed about 4.7 ×× 109 (4.7 billion) years ago. How old was the earth when 99.999999% of the 26Al originally present had decayed?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.44, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex44",
+    "topic": "Ядерная химия",
+    "prompt": "Isotopes such as 26Al (half-life: 7.2 ×× 105 years) are believed to have been present in our solar system as it formed, but have since decay",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.44"
+    },
+    "attribution": "Оригинал упр. 21.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

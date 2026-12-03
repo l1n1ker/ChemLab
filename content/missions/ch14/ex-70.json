@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine whether aqueous solutions of the following salts are acidic, basic, or neutral:\n(a) FeCl3\n(b) K2CO3\n(c) NH4Br\n(d) KClO4\n\nИсточник: OpenStax Chemistry 2e, упр. 14.70, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex70",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Determine whether aqueous solutions of the following salts are acidic, basic, or neutral:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.70"
+    },
+    "attribution": "Оригинал упр. 14.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt 0 °C and 1.00 atm, as much as 0.70 g of O2 can dissolve in 1 L of water. At 0 °C and 4.00 atm, how many grams of O2 dissolve in 1 L of water?\n\nИсточник: OpenStax Chemistry 2e, упр. 11.21, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch11-ex21",
+    "topic": "Растворы и коллоиды",
+    "prompt": "At 0 °C and 1.00 atm, as much as 0.70 g of O2 can dissolve in 1 L of water. At 0 °C and 4.00 atm, how many grams of O2 dissolve in 1 L of wa",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "exercise": "11.21"
+    },
+    "attribution": "Оригинал упр. 11.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

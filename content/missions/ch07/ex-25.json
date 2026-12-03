@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the Lewis symbols of the ions in each of the following ionic compounds and the Lewis symbols of the atom from which they are formed:\n(a) MgS\n(b) Al2O3\n(c) GaCl3\n(d) K2O\n(e) Li3N\n(f) KF\n\nИсточник: OpenStax Chemistry 2e, упр. 7.25, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex25",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Write the Lewis symbols of the ions in each of the following ionic compounds and the Lewis symbols of the atom from which they are formed:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.25"
+    },
+    "attribution": "Оригинал упр. 7.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

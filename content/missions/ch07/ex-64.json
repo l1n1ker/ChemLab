@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich bond in each of the following pairs of bonds is the strongest?\n(a) C–C or C=CC=C\n(b) C–N or C≡NC≡N\n(c)C≡OC≡O or C=OC=O\n(d) H–F or H–Cl\n(e) C–H or O–H\n(f) C–N or C–O\n\nИсточник: OpenStax Chemistry 2e, упр. 7.64, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex64",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Which bond in each of the following pairs of bonds is the strongest?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.64"
+    },
+    "attribution": "Оригинал упр. 7.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

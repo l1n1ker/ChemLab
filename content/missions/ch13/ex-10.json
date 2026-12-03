@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAmong the solubility rules previously discussed is the statement: Carbonates, phosphates, borates, and arsenates—except those of the ammonium ion and the alkali metals—are insoluble.\n(a) Write the expression for the equilibrium constant for the reaction represented by the equation CaCO3(s)⇌Ca2+(aq)+CO32−(aq).CaCO3(s)⇌Ca2+(aq)+CO32−(aq). Is Kc > 1, < 1, or ≈ 1? Explain your answer.\n(b) Write the expression for the equilibrium constant for the reaction represented by the equation 3Ba2+(aq)+2PO43−(aq)⇌Ba3(PO4)2(s).3Ba2+(aq)+2PO43−(aq)⇌Ba3(PO4)2(s). Is Kc > 1, < 1, or ≈ 1? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.10, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex10",
+    "topic": "Химическое равновесие",
+    "prompt": "Among the solubility rules previously discussed is the statement: Carbonates, phosphates, borates, and arsenates—except those of the ammoniu",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.10"
+    },
+    "attribution": "Оригинал упр. 13.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing Lewis structures, write balanced equations for the following reactions:\n(a) HCl(g)+PH3(g)⟶HCl(g)+PH3(g)⟶\n(b) H3O++CH3−⟶H3O++CH3−⟶\n(c) CaO+SO3⟶CaO+SO3⟶\n(d) NH4++C2H5O−⟶NH4++C2H5O−⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 15.78, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex78",
+    "topic": "Другие виды равновесий",
+    "prompt": "Using Lewis structures, write balanced equations for the following reactions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.78"
+    },
+    "attribution": "Оригинал упр. 15.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

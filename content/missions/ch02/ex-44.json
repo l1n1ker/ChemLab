@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a symbol for each of the following neutral isotopes. Include the atomic number and mass number for each.\n(a) the chalcogen with a mass number of 125\n(b) the halogen whose longest-lived isotope is radioactive\n(c) the noble gas, used in lighting, with 10 electrons and 10 neutrons\n(d) the lightest alkali metal with three neutrons\n\nИсточник: OpenStax Chemistry 2e, упр. 2.44, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex44",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Write a symbol for each of the following neutral isotopes. Include the atomic number and mass number for each.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.44"
+    },
+    "attribution": "Оригинал упр. 2.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSulfuric acid is manufactured by a series of reactions represented by the following equations:\nS8(s)+8O2(g)⟶8SO2(g)S8(s)+8O2(g)⟶8SO2(g)\n2SO2(g)+O2(g)⟶2SO3(g)2SO2(g)+O2(g)⟶2SO3(g)\nSO3(g)+H2O(l)⟶H2SO4(l)SO3(g)+H2O(l)⟶H2SO4(l)\nDraw a Lewis structure, predict the molecular geometry by VSEPR, and determine the hybridization of sulfur for the following:\n(a) circular S8 molecule\n(b) SO2 molecule\n(c) SO3 molecule\n(d) H2SO4 molecule (the hydrogen atoms are bonded to oxygen atoms)\n\nИсточник: OpenStax Chemistry 2e, упр. 8.15, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex15",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Sulfuric acid is manufactured by a series of reactions represented by the following equations:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.15"
+    },
+    "attribution": "Оригинал упр. 8.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

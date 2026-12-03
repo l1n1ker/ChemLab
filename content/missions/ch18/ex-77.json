@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssign an oxidation state to phosphorus in each of the following:\n(a) NaH2PO3\n(b) PF5\n(c) P4O6\n(d) K3PO4\n(e) Na3P\n(f) Na4P2O7\n\nИсточник: OpenStax Chemistry 2e, упр. 18.77, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex77",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Assign an oxidation state to phosphorus in each of the following:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.77"
+    },
+    "attribution": "Оригинал упр. 18.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

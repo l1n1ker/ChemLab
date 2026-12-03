@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA chemist’s 50-Trillion Angstrom Run (see Exercise 1.78) would be an archeologist’s 10,900 cubit run. How long is one cubit in meters and in feet? (1 Å = 1 ×× 10−8 cm)\n\nИсточник: OpenStax Chemistry 2e, упр. 1.79, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex79",
+    "topic": "Основные идеи химии",
+    "prompt": "A chemist’s 50-Trillion Angstrom Run (see Exercise 1.78) would be an archeologist’s 10,900 cubit run. How long is one cubit in meters and in",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.79"
+    },
+    "attribution": "Оригинал упр. 1.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

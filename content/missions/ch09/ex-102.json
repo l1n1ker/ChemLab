@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe the factors responsible for the deviation of the behavior of real gases from that of an\nideal gas.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.102, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex102",
+    "topic": "Газы",
+    "prompt": "Describe the factors responsible for the deviation of the behavior of real gases from that of an",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.102"
+    },
+    "attribution": "Оригинал упр. 9.102 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the periodic table, predict whether the following chlorides are ionic or covalent: SiCl4, PCl3, CaCl2, CsCl, CuCl2, and CrCl3.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.46, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex46",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Using the periodic table, predict whether the following chlorides are ionic or covalent: SiCl4, PCl3, CaCl2, CsCl, CuCl2, and CrCl3.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.46"
+    },
+    "attribution": "Оригинал упр. 2.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAnswer the following questions:\n(a) If XX behaved as an ideal gas, what would its graph of Z vs. P look like?\n(b) For most of this chapter, we performed calculations treating gases as ideal. Was this justified?\n(c) What is the effect of the volume of gas molecules on Z? Under what conditions is this effect small? When is it large? Explain using an appropriate diagram.\n(d) What is the effect of intermolecular attractions on the value of Z? Under what conditions is this effect small? When is it large? Explain using an appropriate diagram.\n(e) In general, under what temperature conditions would you expect Z to have the largest deviations from the Z for an ideal gas?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.105, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex105",
+    "topic": "Газы",
+    "prompt": "Answer the following questions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.105"
+    },
+    "attribution": "Оригинал упр. 9.105 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

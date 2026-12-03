@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA certain nut crunch cereal contains 11.0 grams of sugar (sucrose, C12H22O11) per serving size of 60.0 grams. How many servings of this cereal must be eaten to consume 0.0278 moles of sugar?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.29, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex29",
+    "topic": "Состав веществ и растворы",
+    "prompt": "A certain nut crunch cereal contains 11.0 grams of sugar (sucrose, C12H22O11) per serving size of 60.0 grams. How many servings of this cere",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.29"
+    },
+    "attribution": "Оригинал упр. 3.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

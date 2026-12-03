@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\n“Thermite” reactions have been used for welding metal parts such as railway rails and in metal refining. One such thermite reaction is Fe2O3(s)+2Al(s)⟶Al2O3(s)+2Fe(s).Fe2O3(s)+2Al(s)⟶Al2O3(s)+2Fe(s).\nIs the reaction spontaneous at room temperature under standard conditions? During the reaction, the surroundings absorb 851.8 kJ/mol of heat.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.24, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex24",
+    "topic": "Термодинамика",
+    "prompt": "“Thermite” reactions have been used for welding metal parts such as railway rails and in metal refining. One such thermite reaction is Fe2O3",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.24"
+    },
+    "attribution": "Оригинал упр. 16.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

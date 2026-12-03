@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUranium can be isolated from its ores by dissolving it as UO2(NO3)2, then separating it as solid UO2(C2O4)·3H2O. Addition of 0.4031 g of sodium oxalate, Na2C2O4, to a solution containing 1.481 g of uranyl nitrate, UO2(NO3)2, yields 1.073 g of solid UO2(C2O4)·3H2O.\nNa2C2O4 + UO2(NO3)2 + 3H2O ⟶ UO2(C2O4)·3H2O + 2NaNO3\nDetermine the limiting reactant and the percent yield of this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.73, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex73",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Uranium can be isolated from its ores by dissolving it as UO2(NO3)2, then separating it as solid UO2(C2O4)·3H2O. Addition of 0.4031 g of sod",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.73"
+    },
+    "attribution": "Оригинал упр. 4.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

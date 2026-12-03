@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.\n(a) propene\n(b) 1-butanol\n(c) ethyl propyl ether\n(d) cis-4-bromo-2-heptene\n(e) 2,2,3-trimethylhexane\n(f) formaldehyde\n\nИсточник: OpenStax Chemistry 2e, упр. 20.46, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex46",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Write a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.46"
+    },
+    "attribution": "Оригинал упр. 20.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

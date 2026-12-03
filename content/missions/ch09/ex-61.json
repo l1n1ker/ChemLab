@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMost mixtures of hydrogen gas with oxygen gas are explosive. However, a mixture that contains less than 3.0 % O2 is not. If enough O2 is added to a cylinder of H2 at 33.2 atm to bring the total pressure to 34.5 atm, is the mixture explosive?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.61, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex61",
+    "topic": "Газы",
+    "prompt": "Most mixtures of hydrogen gas with oxygen gas are explosive. However, a mixture that contains less than 3.0 % O2 is not. If enough O2 is add",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.61"
+    },
+    "attribution": "Оригинал упр. 9.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

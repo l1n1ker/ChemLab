@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe equilibrium constant (Kc) for this reaction is 1.60 at 990 °C:\nH\n2\n(\ng\n)\n+\nCO\n2\n(\ng\n)\n⇌\nH\n2\nO\n(\ng\n)\n+\nCO\n(\ng\n)\nH\n2\n(\ng\n)\n+\nCO\n2\n(\ng\n)\n⇌\nH\n2\nO\n(\ng\n)\n+\nCO\n(\ng\n)\nCalculate the number of moles of each component in the final equilibrium mixture obtained from adding 1.00 mol of H2, 2.00 mol of CO2, 0.750 mol of H2O, and 1.00 mol of CO to a 5.00-L container at 990 °C.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.82, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex82",
+    "topic": "Химическое равновесие",
+    "prompt": "The equilibrium constant (Kc) for this reaction is 1.60 at 990 °C:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.82"
+    },
+    "attribution": "Оригинал упр. 13.82 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

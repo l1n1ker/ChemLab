@@ -1,0 +1,61 @@
+// ChemLab — interactive chemistry lab
+// Copyright (C) 2026 ChemLab contributors
+// SPDX-License-Identifier: AGPL-3.0-only
+
+import { useEffect } from 'react';
+import { t } from '../i18n/ru';
+
+/**
+ * FR-37 (v0.38): экран «О проекте» — лицензии и полные атрибуции
+ * (двухуровневая атрибуция: строка источника в карточке задачи + здесь).
+ */
+
+export function AboutModal({ onClose }: { onClose: () => void }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60" onClick={onClose}>
+      <div
+        role="dialog"
+        aria-label={t('about.open')}
+        className="flex max-h-[80vh] w-[min(560px,92vw)] flex-col rounded-xl bg-white shadow-2xl dark:bg-slate-900"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="flex items-center justify-between border-b border-slate-200 px-4 py-2 dark:border-slate-700">
+          <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
+            {t('about.open')}
+          </h2>
+          <button
+            type="button"
+            aria-label={t('about.close')}
+            className="rounded-md bg-slate-200 px-3 py-1 text-sm text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+            onClick={onClose}
+          >
+            ✕
+          </button>
+        </div>
+
+        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4 text-sm text-slate-800 dark:text-slate-200">
+          <p className="font-semibold">{t('app.title')}</p>
+          <p>{t('about.code')}</p>
+          <p>{t('about.content')}</p>
+          <div>
+            <p className="font-semibold">{t('about.sources')}</p>
+            <p className="mt-1 whitespace-pre-line text-slate-600 dark:text-slate-300">
+              {t('about.attributions')}
+            </p>
+          </div>
+          <p className="text-xs text-slate-400 dark:text-slate-500">
+            {t('about.machineTranslation')}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}

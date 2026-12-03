@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarbon forms the CO32−CO32− ion, yet silicon does not form an analogous SiO32−SiO32− ion. Why?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.56, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex56",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Carbon forms the CO32−CO32− ion, yet silicon does not form an analogous SiO32−SiO32− ion. Why?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.56"
+    },
+    "attribution": "Оригинал упр. 18.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMany monatomic ions are found in seawater, including the ions formed from the following list of elements. Write the Lewis symbols for the monatomic ions formed from the following elements:\n(a) Cl\n(b) Na\n(c) Mg\n(d) Ca\n(e) K\n(f) Br\n(g) Sr\n(h) F\n\nИсточник: OpenStax Chemistry 2e, упр. 7.24, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex24",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Many monatomic ions are found in seawater, including the ions formed from the following list of elements. Write the Lewis symbols for the mo",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.24"
+    },
+    "attribution": "Оригинал упр. 7.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

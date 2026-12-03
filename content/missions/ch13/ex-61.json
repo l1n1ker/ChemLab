@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete the following partial ICE tables.\n(a)\n2H2(g)+O2(g)⇌2H2O(g)\nchange______+x\n2H2(g)+O2(g)⇌2H2O(g)\nchange______+x\n(b)\nCS2(g)+4H2(g)⇌CH4(g)+2H2S(g)\nchange+x_________\nCS2(g)+4H2(g)⇌CH4(g)+2H2S(g)\nchange+x_________\n(c)\nH2(g)+Cl2(g)⇌2HCl(g)\nchange+x______\nH2(g)+Cl2(g)⇌2HCl(g)\nchange+x______\n(d)\n2NH3(g)+2O2(g)⇌N2O(g)+3H2O(g)\nchange_________+x\n2NH3(g)+2O2(g)⇌N2O(g)+3H2O(g)\nchange_________+x\n(e)\nNH4HS(s)⇌NH3(g)+H2S(g)\nchange+x___\nNH4HS(s)⇌NH3(g)+H2S(g)\nchange+x___\n(f)\nFe(s)+5CO(g)⇌Fe(CO)5(g)\nchange___+x\nFe(s)+5CO(g)⇌Fe(CO)5(g)\nchange___+x\n\nИсточник: OpenStax Chemistry 2e, упр. 13.61, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex61",
+    "topic": "Химическое равновесие",
+    "prompt": "Complete the following partial ICE tables.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.61"
+    },
+    "attribution": "Оригинал упр. 13.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

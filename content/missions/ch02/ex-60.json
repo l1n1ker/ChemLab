@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following ionic compounds are found in common household products. Name each of the compounds:\n(a) Ca(H2PO4)2\n(b) FeSO4\n(c) CaCO3\n(d) MgO\n(e) NaNO2\n(f) KI\n\nИсточник: OpenStax Chemistry 2e, упр. 2.60, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex60",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "The following ionic compounds are found in common household products. Name each of the compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.60"
+    },
+    "attribution": "Оригинал упр. 2.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

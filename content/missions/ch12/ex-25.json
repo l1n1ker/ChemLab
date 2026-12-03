@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNitrogen monoxide reacts with chlorine according to the equation:\n2NO(g)+Cl2(g)⟶2NOCl(g)2NO(g)+Cl2(g)⟶2NOCl(g)\nThe following initial rates of reaction have been observed for certain reactant concentrations:\n[NO] (mol/L)\n[Cl2] (mol/L)\nRate (mol L−1 h−1)\n0.50\n0.50\n1.14\n1.00\n0.50\n4.56\n1.00\n1.00\n9.12\nWhat is the rate law that describes the rate’s dependence on the concentrations of NO and Cl2? What is the rate constant? What are the orders with respect to each reactant?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.25, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex25",
+    "topic": "Кинетика",
+    "prompt": "Nitrogen monoxide reacts with chlorine according to the equation:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.25"
+    },
+    "attribution": "Оригинал упр. 12.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a nuclear reaction for each step in the formation of\n84218Po\n84218Po\nfrom\n92238U\n,\n92238U\n, which proceeds by a series of decay reactions involving the step-wise emission of α, β, β, α, α, α, α particles, in that order.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.29, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex29",
+    "topic": "Ядерная химия",
+    "prompt": "Write a nuclear reaction for each step in the formation of",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.29"
+    },
+    "attribution": "Оригинал упр. 21.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

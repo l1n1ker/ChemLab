@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the mathematical expression for the reaction quotient, Qc, for each of the following reactions:\n(a) N2(g)+3H2(g)⇌2NH3(g)N2(g)+3H2(g)⇌2NH3(g)\n(b) 4NH3(g)+5O2(g)⇌4NO(g)+6H2O(g)4NH3(g)+5O2(g)⇌4NO(g)+6H2O(g)\n(c) N2O4(g)⇌2NO2(g)N2O4(g)⇌2NO2(g)\n(d) CO2(g)+H2(g)⇌CO(g)+H2O(g)CO2(g)+H2(g)⇌CO(g)+H2O(g)\n(e) NH4Cl(s)⇌NH3(g)+HCl(g)NH4Cl(s)⇌NH3(g)+HCl(g)\n(f) 2Pb(NO3)2(s)⇌2PbO(s)+4NO2(g)+O2(g)2Pb(NO3)2(s)⇌2PbO(s)+4NO2(g)+O2(g)\n(g) 2H2(g)+O2(g)⇌2H2O(l)2H2(g)+O2(g)⇌2H2O(l)\n(h) S8(g)⇌8S(g)S8(g)⇌8S(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.16, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex16",
+    "topic": "Химическое равновесие",
+    "prompt": "Write the mathematical expression for the reaction quotient, Qc, for each of the following reactions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.16"
+    },
+    "attribution": "Оригинал упр. 13.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

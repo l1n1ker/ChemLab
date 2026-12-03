@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSilane (SiH4), phosphine (PH3), and hydrogen sulfide (H2S) melt at −185 °C, −133 °C, and −85 °C, respectively. What does this suggest about the polar character and intermolecular attractions of the three compounds?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.16, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex16",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Silane (SiH4), phosphine (PH3), and hydrogen sulfide (H2S) melt at −185 °C, −133 °C, and −85 °C, respectively. What does this suggest about ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.16"
+    },
+    "attribution": "Оригинал упр. 10.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance the following equations:\n(a) Ag(s)+H2S(g)+O2(g)⟶Ag2S(s)+H2O(l)Ag(s)+H2S(g)+O2(g)⟶Ag2S(s)+H2O(l)\n(b) P4(s)+O2(g)⟶P4O10(s)P4(s)+O2(g)⟶P4O10(s)\n(c) Pb(s)+H2O(l)+O2(g)⟶Pb(OH)2(s)Pb(s)+H2O(l)+O2(g)⟶Pb(OH)2(s)\n(d) Fe(s)+H2O(l)⟶Fe3O4(s)+H2(g)Fe(s)+H2O(l)⟶Fe3O4(s)+H2(g)\n(e) Sc2O3(s)+SO3(l)⟶Sc2(SO4)3(s)Sc2O3(s)+SO3(l)⟶Sc2(SO4)3(s)\n(f) Ca3(PO4)2(aq)+H3PO4(aq)⟶Ca(H2PO4)2(aq)Ca3(PO4)2(aq)+H3PO4(aq)⟶Ca(H2PO4)2(aq)\n(g) Al(s)+H2SO4(aq)⟶Al2(SO4)3(s)+H2(g)Al(s)+H2SO4(aq)⟶Al2(SO4)3(s)+H2(g)\n(h) TiCl4(s)+H2O(g)⟶TiO2(s)+HCl(g)TiCl4(s)+H2O(g)⟶TiO2(s)+HCl(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.4, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex4",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Balance the following equations:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.4"
+    },
+    "attribution": "Оригинал упр. 4.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

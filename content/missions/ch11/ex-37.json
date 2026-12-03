@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the molality of nitric acid in a concentrated solution of nitric acid (68.0% HNO3 by mass)?\n(a) Outline the steps necessary to answer the question.\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.37, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch11-ex37",
+    "topic": "Растворы и коллоиды",
+    "prompt": "What is the molality of nitric acid in a concentrated solution of nitric acid (68.0% HNO3 by mass)?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "exercise": "11.37"
+    },
+    "attribution": "Оригинал упр. 11.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

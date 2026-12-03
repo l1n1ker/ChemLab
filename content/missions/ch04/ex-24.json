@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance the following oxidation-reduction reactions, which give the highest possible oxidation state for the oxidized atoms.\n(a) K(s)+H2O(l)⟶K(s)+H2O(l)⟶\n(b) Ba(s)+HBr(aq)⟶Ba(s)+HBr(aq)⟶\n(c) Sn(s)+I2(s)⟶Sn(s)+I2(s)⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 4.24, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex24",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Complete and balance the following oxidation-reduction reactions, which give the highest possible oxidation state for the oxidized atoms.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.24"
+    },
+    "attribution": "Оригинал упр. 4.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete each of the following equations by adding the missing species:\n(a) 1327Al+24He⟶?+01n1327Al+24He⟶?+01n\n(b) 94239Pu+?⟶\n96\n242Cm+\n01n94239Pu+?⟶\n96\n242Cm+\n01n\n(c) 714N+24He⟶?+11H714N+24He⟶?+11H\n(d) 92235U⟶?+55135Cs+401n92235U⟶?+55135Cs+401n\n\nИсточник: OpenStax Chemistry 2e, упр. 21.13, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 382
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex13",
+    "topic": "Ядерная химия",
+    "prompt": "Complete each of the following equations by adding the missing species:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.13"
+    },
+    "attribution": "Оригинал упр. 21.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

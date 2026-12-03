@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe foul odor of rancid butter is caused by butyric acid, CH3CH2CH2CO2H.\n(a) Draw the Lewis structure and determine the oxidation number and hybridization for each carbon atom in the molecule.\n(b) The esters formed from butyric acid are pleasant-smelling compounds found in fruits and used in perfumes. Draw the Lewis structure for the ester formed from the reaction of butyric acid with 2-propanol.\n\nИсточник: OpenStax Chemistry 2e, упр. 20.48, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex48",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "The foul odor of rancid butter is caused by butyric acid, CH3CH2CH2CO2H.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.48"
+    },
+    "attribution": "Оригинал упр. 20.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

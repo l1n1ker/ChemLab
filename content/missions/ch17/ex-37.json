@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich member of each pair of metals is more likely to corrode (oxidize)?\n(a) Mg or Ca\n(b) Au or Hg\n(c) Fe or Zn\n(d) Ag or Pt\n\nИсточник: OpenStax Chemistry 2e, упр. 17.37, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex37",
+    "topic": "Электрохимия",
+    "prompt": "Which member of each pair of metals is more likely to corrode (oxidize)?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.37"
+    },
+    "attribution": "Оригинал упр. 17.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

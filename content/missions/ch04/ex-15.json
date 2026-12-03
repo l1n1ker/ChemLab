@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSilver can be separated from gold because silver dissolves in nitric acid while gold does not. Is the dissolution of silver in nitric acid an acid-base reaction or an oxidation-reduction reaction? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.15, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex15",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Silver can be separated from gold because silver dissolves in nitric acid while gold does not. Is the dissolution of silver in nitric acid a",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.15"
+    },
+    "attribution": "Оригинал упр. 4.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify and label the Brønsted-Lowry acid, its conjugate base, the Brønsted-Lowry base, and its conjugate acid in each of the following equations:\n(a) NO2−+H2O⟶HNO2+OH−NO2−+H2O⟶HNO2+OH−\n(b) HBr+H2O⟶H3O++Br−HBr+H2O⟶H3O++Br−\n(c) HS−+H2O⟶H2S+OH−HS−+H2O⟶H2S+OH−\n(d) H2PO4−+OH−⟶HPO42−+H2OH2PO4−+OH−⟶HPO42−+H2O\n(e) H2PO4−+HCl⟶H3PO4+Cl−H2PO4−+HCl⟶H3PO4+Cl−\n(f) [Fe(H2O)5(OH)]2++[Al(H2O)6]3+⟶[Fe(H2O)6]3++[Al(H2O)5(OH)]2+[Fe(H2O)5(OH)]2++[Al(H2O)6]3+⟶[Fe(H2O)6]3++[Al(H2O)5(OH)]2+\n(g) CH3OH+H−⟶CH3O−+H2CH3OH+H−⟶CH3O−+H2\n\nИсточник: OpenStax Chemistry 2e, упр. 14.10, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex10",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Identify and label the Brønsted-Lowry acid, its conjugate base, the Brønsted-Lowry base, and its conjugate acid in each of the following equ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.10"
+    },
+    "attribution": "Оригинал упр. 14.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

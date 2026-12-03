@@ -27,6 +27,8 @@ export interface TaskDescriptor {
   topic: string;
   prompt: string;
   license: string;
+  /** v0.38: false — английский оригинал; 'machine' — машинный перевод до вычитки. */
+  translated?: boolean | 'machine';
   source?: TaskSource;
   attribution?: string;
 }

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCompare the atomic and molecular orbital diagrams to identify the member of each of the following pairs that has the highest first ionization energy (the most tightly bound electron) in the gas phase:\n(a) H and H2\n(b) N and N2\n(c) O and O2\n(d) C and C2\n(e) B and B2\n\nИсточник: OpenStax Chemistry 2e, упр. 8.43, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex43",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Compare the atomic and molecular orbital diagrams to identify the member of each of the following pairs that has the highest first ionizatio",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.43"
+    },
+    "attribution": "Оригинал упр. 8.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

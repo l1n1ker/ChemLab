@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the mathematical expression for the reaction quotient, Qc, for each of the following reactions:\n(a) CH4(g)+Cl2(g)⇌CH3Cl(g)+HCl(g)CH4(g)+Cl2(g)⇌CH3Cl(g)+HCl(g)\n(b) N2(g)+O2(g)⇌2NO(g)N2(g)+O2(g)⇌2NO(g)\n(c) 2SO2(g)+O2(g)⇌2SO3(g)2SO2(g)+O2(g)⇌2SO3(g)\n(d) BaSO3(s)⇌BaO(s)+SO2(g)BaSO3(s)⇌BaO(s)+SO2(g)\n(e) P4(g)+5O2(g)⇌P4O10(s)P4(g)+5O2(g)⇌P4O10(s)\n(f) Br2(g)⇌2Br(g)Br2(g)⇌2Br(g)\n(g) CH4(g)+2O2(g)⇌CO2(g)+2H2O(l)CH4(g)+2O2(g)⇌CO2(g)+2H2O(l)\n(h) CuSO4·5H2O(s)⇌CuSO4(s)+5H2O(g)CuSO4·5H2O(s)⇌CuSO4(s)+5H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.15, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex15",
+    "topic": "Химическое равновесие",
+    "prompt": "Write the mathematical expression for the reaction quotient, Qc, for each of the following reactions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.15"
+    },
+    "attribution": "Оригинал упр. 13.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

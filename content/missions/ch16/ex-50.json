@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the decomposition of CaCO3(s) into CaO(s) and CO2(g). What is the equilibrium partial pressure of CO2 at room temperature?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.50, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex50",
+    "topic": "Термодинамика",
+    "prompt": "Consider the decomposition of CaCO3(s) into CaO(s) and CO2(g). What is the equilibrium partial pressure of CO2 at room temperature?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.50"
+    },
+    "attribution": "Оригинал упр. 16.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAn irregularly shaped metal part made from a particular alloy was galvanized with zinc using a Zn(NO3)2 solution. When a current of 2.599 A was used, it took exactly 1 hour to deposit a 0.01123-mm layer of zinc on the part. What was the total surface area of the part? The density of zinc is 7.140 g/cm3.\n\nИсточник: OpenStax Chemistry 2e, упр. 17.49, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex49",
+    "topic": "Электрохимия",
+    "prompt": "An irregularly shaped metal part made from a particular alloy was galvanized with zinc using a Zn(NO3)2 solution. When a current of 2.599 A ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.49"
+    },
+    "attribution": "Оригинал упр. 17.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

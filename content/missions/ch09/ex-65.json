@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nJoseph Priestley first prepared pure oxygen by heating mercuric oxide, HgO:\n2HgO(s)⟶2Hg(l)+O2(g)2HgO(s)⟶2Hg(l)+O2(g)\n(a) Outline the steps necessary to answer the following question: What volume of O2 at 23 °C and 0.975 atm is produced by the decomposition of 5.36 g of HgO?\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.65, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex65",
+    "topic": "Газы",
+    "prompt": "Joseph Priestley first prepared pure oxygen by heating mercuric oxide, HgO:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.65"
+    },
+    "attribution": "Оригинал упр. 9.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

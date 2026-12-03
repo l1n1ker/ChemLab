@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following reactions can be used to prepare samples of metals. Determine the enthalpy change under standard state conditions for each.\n(a) 2Ag2O(s)⟶4Ag(s)+O2(g)2Ag2O(s)⟶4Ag(s)+O2(g)\n(b) SnO(s)+CO(g)⟶Sn(s)+CO2(g)SnO(s)+CO(g)⟶Sn(s)+CO2(g)\n(c) Cr2O3(s)+3H2(g)⟶2Cr(s)+3H2O(l)Cr2O3(s)+3H2(g)⟶2Cr(s)+3H2O(l)\n(d) 2Al(s)+Fe2O3(s)⟶Al2O3(s)+2Fe(s)2Al(s)+Fe2O3(s)⟶Al2O3(s)+2Fe(s)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.70, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex70",
+    "topic": "Термохимия",
+    "prompt": "The following reactions can be used to prepare samples of metals. Determine the enthalpy change under standard state conditions for each.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.70"
+    },
+    "attribution": "Оригинал упр. 5.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

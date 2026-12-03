@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance the following chemical equations:\n(a) hardening of plaster containing slaked lime\nCa(OH)2+CO2⟶Ca(OH)2+CO2⟶\n(b) removal of sulfur dioxide from the flue gas of power plants\nCaO+SO2⟶CaO+SO2⟶\n(c) the reaction of baking powder that produces carbon dioxide gas and causes bread to rise\nNaHCO3+NaH2PO4⟶NaHCO3+NaH2PO4⟶\n\nИсточник: OpenStax Chemistry 2e, упр. 18.57, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex57",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Complete and balance the following chemical equations:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.57"
+    },
+    "attribution": "Оригинал упр. 18.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

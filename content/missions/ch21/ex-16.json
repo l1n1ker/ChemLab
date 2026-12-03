@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTechnetium-99 is prepared from 98Mo. Molybdenum-98 combines with a neutron to give molybdenum-99, an unstable isotope that emits a β particle to yield an excited form of technetium-99, represented as 99Tc*. This excited nucleus relaxes to the ground state, represented as 99Tc, by emitting a γ ray. The ground state of 99Tc then emits a β particle. Write the equations for each of these nuclear reactions.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.16, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex16",
+    "topic": "Ядерная химия",
+    "prompt": "Technetium-99 is prepared from 98Mo. Molybdenum-98 combines with a neutron to give molybdenum-99, an unstable isotope that emits a β particl",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.16"
+    },
+    "attribution": "Оригинал упр. 21.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

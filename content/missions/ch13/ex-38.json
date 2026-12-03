@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow will an increase in temperature affect each of the following equilibria? How will a decrease in the volume of the reaction vessel affect each?\n(a) 2NH3(g)⇌N2(g)+3H2(g)ΔH=92kJ2NH3(g)⇌N2(g)+3H2(g)ΔH=92kJ\n(b) N2(g)+O2(g)⇌2NO(g)ΔH=181kJN2(g)+O2(g)⇌2NO(g)ΔH=181kJ\n(c) 2O3(g)⇌3O2(g)ΔH=−285kJ2O3(g)⇌3O2(g)ΔH=−285kJ\n(d) CaO(s)+CO2(g)⇌CaCO3(s)ΔH=−176kJCaO(s)+CO2(g)⇌CaCO3(s)ΔH=−176kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 13.38, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex38",
+    "topic": "Химическое равновесие",
+    "prompt": "How will an increase in temperature affect each of the following equilibria? How will a decrease in the volume of the reaction vessel affect",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.38"
+    },
+    "attribution": "Оригинал упр. 13.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

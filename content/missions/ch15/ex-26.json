@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming that no equilibria other than dissolution are involved, calculate the concentrations of ions in a saturated solution of each of the following (see Appendix J for solubility products).\n(a) TlCl\n(b) BaF2\n(c) Ag2CrO4\n(d) CaC2O4·H2O\n(e) the mineral anglesite, PbSO4\n\nИсточник: OpenStax Chemistry 2e, упр. 15.26, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex26",
+    "topic": "Другие виды равновесий",
+    "prompt": "Assuming that no equilibria other than dissolution are involved, calculate the concentrations of ions in a saturated solution of each of the",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.26"
+    },
+    "attribution": "Оригинал упр. 15.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

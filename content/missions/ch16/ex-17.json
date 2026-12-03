@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the sign of the entropy change for the following processes. Give a reason for your prediction.\n(a) Na+(aq)+Cl−(aq)⟶NaCl(s)Na+(aq)+Cl−(aq)⟶NaCl(s)\n(b) 2Fe(s)+32O2(g)⟶Fe2O2(s)2Fe(s)+32O2(g)⟶Fe2O2(s)\n(c) 2C6H14(l)+19O2(g)⟶14H2O(g)+12CO2(g)2C6H14(l)+19O2(g)⟶14H2O(g)+12CO2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.17, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex17",
+    "topic": "Термодинамика",
+    "prompt": "Predict the sign of the entropy change for the following processes. Give a reason for your prediction.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.17"
+    },
+    "attribution": "Оригинал упр. 16.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

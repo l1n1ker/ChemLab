@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe ion HTe− is an amphiprotic species; it can act as either an acid or a base.\n(a) What is Ka for the acid reaction of HTe− with H2O?\n(b) What is Kb for the reaction in which HTe− functions as a base in water?\n(c) Demonstrate whether or not the second ionization of H2Te can be neglected in the calculation of [HTe−] in a 0.10 M solution of H2Te.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.76, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex76",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "The ion HTe− is an amphiprotic species; it can act as either an acid or a base.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.76"
+    },
+    "attribution": "Оригинал упр. 14.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

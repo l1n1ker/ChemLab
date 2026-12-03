@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe the molecular structure of each of the following molecules or ions listed. You may wish to review the chapter on chemical bonding and molecular geometry.\n(a) PH3\n(b) PH4+PH4+\n(c) P2H4\n(d) PO43−PO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 18.68, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex68",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Describe the molecular structure of each of the following molecules or ions listed. You may wish to review the chapter on chemical bonding a",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.68"
+    },
+    "attribution": "Оригинал упр. 18.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

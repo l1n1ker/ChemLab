@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the data in Appendix L to calculate equilibrium constants for the following reactions. Assume 298.15 K if no temperature is given.\n(a) AgCl(s)⇌Ag+(aq)+Cl−(aq)AgCl(s)⇌Ag+(aq)+Cl−(aq)\n(b) CdS(s)⇌Cd2+(aq)+S2−(aq)at 377 KCdS(s)⇌Cd2+(aq)+S2−(aq)at 377 K\n(c) Hg2+(aq)+4Br−(aq)⇌[HgBr4]2−(aq)Hg2+(aq)+4Br−(aq)⇌[HgBr4]2−(aq)\n(d) H2O(l)⇌H+(aq)+OH−(aq)at 25°CH2O(l)⇌H+(aq)+OH−(aq)at 25°C\n\nИсточник: OpenStax Chemistry 2e, упр. 17.31, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex31",
+    "topic": "Электрохимия",
+    "prompt": "Use the data in Appendix L to calculate equilibrium constants for the following reactions. Assume 298.15 K if no temperature is given.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.31"
+    },
+    "attribution": "Оригинал упр. 17.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGold crystallizes in a face-centered cubic unit cell. The second-order reflection (n = 2) of X-rays for the planes that make up the tops and bottoms of the unit cells is at θ = 22.20°. The wavelength of the X-rays is 1.54 Å. What is the density of metallic gold?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.104, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex104",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Gold crystallizes in a face-centered cubic unit cell. The second-order reflection (n = 2) of X-rays for the planes that make up the tops and",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.104"
+    },
+    "attribution": "Оригинал упр. 10.104 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

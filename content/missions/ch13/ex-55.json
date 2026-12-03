@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAt 1 atm and 25 °C, NO2 with an initial concentration of 1.00 M is 0.0033% decomposed into NO and O2. Calculate the value of the equilibrium constant for the reaction.\n2\nNO\n2\n(\ng\n)\n⇌\n2\nNO\n(\ng\n)\n+\nO\n2\n(\ng\n)\n2\nNO\n2\n(\ng\n)\n⇌\n2\nNO\n(\ng\n)\n+\nO\n2\n(\ng\n)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.55, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex55",
+    "topic": "Химическое равновесие",
+    "prompt": "At 1 atm and 25 °C, NO2 with an initial concentration of 1.00 M is 0.0033% decomposed into NO and O2. Calculate the value of the equilibrium",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.55"
+    },
+    "attribution": "Оригинал упр. 13.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

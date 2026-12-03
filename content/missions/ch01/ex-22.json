@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMatter is everywhere around us. Make a list by name of fifteen different kinds of matter that you encounter every day. Your list should include (and label at least one example of each) the following: a solid, a liquid, a gas, an element, a compound, a homogenous mixture, a heterogeneous mixture, and a pure substance.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.22, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex22",
+    "topic": "Основные идеи химии",
+    "prompt": "Matter is everywhere around us. Make a list by name of fifteen different kinds of matter that you encounter every day. Your list should incl",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.22"
+    },
+    "attribution": "Оригинал упр. 1.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

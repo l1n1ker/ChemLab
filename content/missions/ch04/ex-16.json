@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the oxidation states of the elements in the following compounds:\n(a) NaI\n(b) GdCl3\n(c) LiNO3\n(d) H2Se\n(e) Mg2Si\n(f) RbO2, rubidium superoxide\n(g) HF\n\nИсточник: OpenStax Chemistry 2e, упр. 4.16, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex16",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Determine the oxidation states of the elements in the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.16"
+    },
+    "attribution": "Оригинал упр. 4.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

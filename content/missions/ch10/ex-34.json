@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify two common observations indicating some solids, such as dry ice and mothballs, have vapor pressures sufficient to sublime?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.34, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex34",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Identify two common observations indicating some solids, such as dry ice and mothballs, have vapor pressures sufficient to sublime?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.34"
+    },
+    "attribution": "Оригинал упр. 10.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

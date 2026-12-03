@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe mass of the atom 919F919F is 18.99840 amu.\n(a) Calculate its binding energy per atom in millions of electron volts.\n(b) Calculate its binding energy per nucleon.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.17, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex17",
+    "topic": "Ядерная химия",
+    "prompt": "The mass of the atom 919F919F is 18.99840 amu.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.17"
+    },
+    "attribution": "Оригинал упр. 21.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

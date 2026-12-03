@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAnalysis of a compound indicates that it contains 77.55% Xe and 22.45% F by mass.\n(a) What is the empirical formula for this compound? (Assume this is also the molecular formula in responding to the remaining parts of this exercise).\n(b) Write a Lewis structure for the compound.\n(c) Predict the shape of the molecules of the compound.\n(d) What hybridization is consistent with the shape you predicted?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.17, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex17",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Analysis of a compound indicates that it contains 77.55% Xe and 22.45% F by mass.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.17"
+    },
+    "attribution": "Оригинал упр. 8.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following molecules and ions contain polar bonds? Which of these molecules and ions have dipole moments?\n(a) ClF5\n(b) ClO2−ClO2−\n(c) TeCl42−TeCl42−\n(d) PCl3\n(e) SeF4\n(f) PH2−PH2−\n(g) XeF2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.97, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex97",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Which of the following molecules and ions contain polar bonds? Which of these molecules and ions have dipole moments?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.97"
+    },
+    "attribution": "Оригинал упр. 7.97 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

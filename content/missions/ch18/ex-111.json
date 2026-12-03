@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the hybridization of xenon in each of the following. You may wish to review the chapter on the advanced theories of covalent bonding.\n(a) XeF2\n(b) XeF4\n(c) XeO3\n(d) XeO4\n(e) XeOF4\n\nИсточник: OpenStax Chemistry 2e, упр. 18.111, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex111",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Give the hybridization of xenon in each of the following. You may wish to review the chapter on the advanced theories of covalent bonding.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.111"
+    },
+    "attribution": "Оригинал упр. 18.111 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

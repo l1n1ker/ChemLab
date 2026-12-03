@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following are properties of isotopes of two elements that are essential in our diet. Determine the number of protons, neutrons and electrons in each and name them.\n(a) atomic number 26, mass number 58, charge of 2+\n(b) atomic number 53, mass number 127, charge of 1−\n\nИсточник: OpenStax Chemistry 2e, упр. 2.17, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex17",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "The following are properties of isotopes of two elements that are essential in our diet. Determine the number of protons, neutrons and elect",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.17"
+    },
+    "attribution": "Оригинал упр. 2.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate [HgCl42−][HgCl42−] in a solution prepared by adding 0.0200 mol of NaCl to 0.250 L of a 0.100-M HgCl2 solution.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.79, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex79",
+    "topic": "Другие виды равновесий",
+    "prompt": "Calculate [HgCl42−][HgCl42−] in a solution prepared by adding 0.0200 mol of NaCl to 0.250 L of a 0.100-M HgCl2 solution.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.79"
+    },
+    "attribution": "Оригинал упр. 15.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

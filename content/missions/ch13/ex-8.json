@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf you observe the following reaction at equilibrium, is it possible to tell whether the reaction started with pure NO2 or with pure N2O4?\n2NO2(g)⇌N2O4(g)2NO2(g)⇌N2O4(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.8, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex8",
+    "topic": "Химическое равновесие",
+    "prompt": "If you observe the following reaction at equilibrium, is it possible to tell whether the reaction started with pure NO2 or with pure N2O4?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.8"
+    },
+    "attribution": "Оригинал упр. 13.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

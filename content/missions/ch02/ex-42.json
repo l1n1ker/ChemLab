@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the periodic table to give the name and symbol for each of the following elements:\n(a) the halogen in the same period as the alkali metal with 11 protons\n(b) the alkaline earth metal in the same period with the neutral noble gas with 18 electrons\n(c) the noble gas in the same row as an isotope with 30 neutrons and 25 protons\n(d) the noble gas in the same period as gold\n\nИсточник: OpenStax Chemistry 2e, упр. 2.42, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex42",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Use the periodic table to give the name and symbol for each of the following elements:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.42"
+    },
+    "attribution": "Оригинал упр. 2.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is [OH−] in a solution of 1.25 M NH3 and 0.78 M NH4NO3?\nNH3(aq)+H2O(l)⇌NH4+(aq)+OH−(aq)Kb=1.8×10−5NH3(aq)+H2O(l)⇌NH4+(aq)+OH−(aq)Kb=1.8×10−5\n\nИсточник: OpenStax Chemistry 2e, упр. 14.83, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex83",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "What is [OH−] in a solution of 1.25 M NH3 and 0.78 M NH4NO3?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.83"
+    },
+    "attribution": "Оригинал упр. 14.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

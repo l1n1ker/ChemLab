@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the balanced cell reaction for the cell schematic below, calculate the standard cell potential, and note whether the reaction is spontaneous under standard state conditions.\nCu\n(\ns\n)\n│\nCu\n2+\n(\na\nq\n)\n║\nAu\n3+\n(\na\nq\n)\n│\nAu\n(\ns\n)\nCu\n(\ns\n)\n│\nCu\n2+\n(\na\nq\n)\n║\nAu\n3+\n(\na\nq\n)\n│\nAu\n(\ns\n)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.23, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex23",
+    "topic": "Электрохимия",
+    "prompt": "Write the balanced cell reaction for the cell schematic below, calculate the standard cell potential, and note whether the reaction is spont",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.23"
+    },
+    "attribution": "Оригинал упр. 17.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

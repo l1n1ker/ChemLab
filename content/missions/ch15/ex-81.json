@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat are the concentrations of Ag+, CN–, and Ag(CN)2−Ag(CN)2− in a saturated solution of AgCN?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.81, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex81",
+    "topic": "Другие виды равновесий",
+    "prompt": "What are the concentrations of Ag+, CN–, and Ag(CN)2−Ag(CN)2− in a saturated solution of AgCN?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.81"
+    },
+    "attribution": "Оригинал упр. 15.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

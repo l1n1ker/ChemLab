@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following quantities are placed in a container: 1.5 ×× 1024 atoms of hydrogen, 1.0 mol of sulfur, and 88.0 g of diatomic oxygen.\n(a) What is the total mass in grams for the collection of all three elements?\n(b) What is the total number of moles of atoms for the three elements?\n(c) If the mixture of the three elements formed a compound with molecules that contain two hydrogen atoms, one sulfur atom, and four oxygen atoms, which substance is consumed first?\n(d) How many atoms of each remaining element would remain unreacted in the change described in (c)?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.60, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex60",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "The following quantities are placed in a container: 1.5 ×× 1024 atoms of hydrogen, 1.0 mol of sulfur, and 88.0 g of diatomic oxygen.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.60"
+    },
+    "attribution": "Оригинал упр. 4.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

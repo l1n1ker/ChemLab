@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following sequence of reactions occurs in the commercial production of aqueous nitric acid:\n4NH3(g)+5O2(g)⟶4NO(g)+6H2O(l)ΔH=−907kJ4NH3(g)+5O2(g)⟶4NO(g)+6H2O(l)ΔH=−907kJ\n2NO(g)+O2(g)⟶2NO2(g)ΔH=−113kJ2NO(g)+O2(g)⟶2NO2(g)ΔH=−113kJ\n3NO2+H2O(l)⟶2HNO3(aq)+NO(g)ΔH=−139kJ3NO2+H2O(l)⟶2HNO3(aq)+NO(g)ΔH=−139kJ\nDetermine the total enthalpy change for the production of one mole of aqueous nitric acid by this process. Coproducts of the net reaction include water and nitrogen monoxide.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.59, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex59",
+    "topic": "Термохимия",
+    "prompt": "The following sequence of reactions occurs in the commercial production of aqueous nitric acid:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.59"
+    },
+    "attribution": "Оригинал упр. 5.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nLime, CaO, is produced by heating calcium carbonate, CaCO3; carbon dioxide is the other product.\n(a) Outline the steps necessary to answer the following question: What volume of carbon dioxide at 875 K and 0.966 atm is produced by the decomposition of 1 ton (1.000 ×× 103 kg) of calcium carbonate?\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.69, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex69",
+    "topic": "Газы",
+    "prompt": "Lime, CaO, is produced by heating calcium carbonate, CaCO3; carbon dioxide is the other product.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.69"
+    },
+    "attribution": "Оригинал упр. 9.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

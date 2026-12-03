@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the equilibrium concentration of Zn2+ in a solution initially with 0.150 M Zn2+ and 2.50 M CN–.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.89, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex89",
+    "topic": "Другие виды равновесий",
+    "prompt": "Calculate the equilibrium concentration of Zn2+ in a solution initially with 0.150 M Zn2+ and 2.50 M CN–.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.89"
+    },
+    "attribution": "Оригинал упр. 15.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain how the heat measured in Example 5.5 differs from the enthalpy change for the exothermic reaction described by the following equation:\nHCl(aq)+NaOH(aq)⟶NaCl(aq)+H2O(l)HCl(aq)+NaOH(aq)⟶NaCl(aq)+H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex39",
+    "topic": "Термохимия",
+    "prompt": "Explain how the heat measured in Example 5.5 differs from the enthalpy change for the exothermic reaction described by the following equatio",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.39"
+    },
+    "attribution": "Оригинал упр. 5.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

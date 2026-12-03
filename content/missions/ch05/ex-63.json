@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH°ΔH° for the process\nSb(s)+52Cl2(g)⟶SbCl5(s)Sb(s)+52Cl2(g)⟶SbCl5(s)\nfrom the following information:\nSb(s)+32Cl2(g)⟶SbCl3(s)ΔH°=−314kJSbCl3(s)+Cl2(g)⟶SbCl5(s)ΔH°=−80kJSb(s)+32Cl2(g)⟶SbCl3(s)ΔH°=−314kJSbCl3(s)+Cl2(g)⟶SbCl5(s)ΔH°=−80kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.63, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex63",
+    "topic": "Термохимия",
+    "prompt": "Calculate ΔH°ΔH° for the process",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.63"
+    },
+    "attribution": "Оригинал упр. 5.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

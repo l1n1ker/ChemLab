@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate what type, or types, of reaction each of the following represents:\n(a) H2O(g)+C(s)⟶CO(g)+H2(g)H2O(g)+C(s)⟶CO(g)+H2(g)\n(b) 2KClO3(s)⟶2KCl(s)+3O2(g)2KClO3(s)⟶2KCl(s)+3O2(g)\n(c) Al(OH)3(aq)+3HCl(aq)⟶AlCl3(aq)+3H2O(l)Al(OH)3(aq)+3HCl(aq)⟶AlCl3(aq)+3H2O(l)\n(d) Pb(NO3)2(aq)+H2SO4(aq)⟶PbSO4(s)+2HNO3(aq)Pb(NO3)2(aq)+H2SO4(aq)⟶PbSO4(s)+2HNO3(aq)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.14, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex14",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Indicate what type, or types, of reaction each of the following represents:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.14"
+    },
+    "attribution": "Оригинал упр. 4.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

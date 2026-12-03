@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the data provided to graphically determine the order and rate constant of the following reaction: SO2Cl2⟶SO2+Cl2SO2Cl2⟶SO2+Cl2\nTime (s)\n0\n5.00 ×× 103\n1.00 ×× 104\n1.50 ×× 104\n[SO2Cl2] (M)\n0.100\n0.0896\n0.0802\n0.0719\nTime (s)\n2.50 ×× 104\n3.00 ×× 104\n4.00 ×× 104\n[SO2Cl2] (M)\n0.0577\n0.0517\n0.0415\n\nИсточник: OpenStax Chemistry 2e, упр. 12.33, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex33",
+    "topic": "Кинетика",
+    "prompt": "Use the data provided to graphically determine the order and rate constant of the following reaction: SO2Cl2⟶SO2+Cl2SO2Cl2⟶SO2+Cl2",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.33"
+    },
+    "attribution": "Оригинал упр. 12.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

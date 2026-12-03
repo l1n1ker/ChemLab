@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the products of the following reactions and balance the equations.\n(a) Zn is added to a solution of Cr2(SO4)3 in acid.\n(b) FeCl2 is added to a solution containing an excess of Cr2O72−Cr2O72− in hydrochloric acid.\n(c) Cr2+ is added to Cr2O72−Cr2O72− in acid solution.\n(d) Mn is heated with CrO3.\n(e) CrO is added to 2HNO3 in water.\n(f) FeCl3 is added to an aqueous solution of NaOH.\n\nИсточник: OpenStax Chemistry 2e, упр. 19.19, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch19-ex19",
+    "topic": "Переходные металлы и комплексные соединения",
+    "prompt": "Predict the products of the following reactions and balance the equations.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "exercise": "19.19"
+    },
+    "attribution": "Оригинал упр. 19.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

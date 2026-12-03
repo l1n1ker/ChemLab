@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify each of the underlined items as a part of either the macroscopic domain, the microscopic domain, or the symbolic domain of chemistry. For those in the symbolic domain, indicate whether they are symbols for a macroscopic or a microscopic feature.\n(a) A certain molecule contains one H atom and one Cl atom.\n(b) Copper wire has a density of about 8 g/cm3.\n(c) The bottle contains 15 grams of Ni powder.\n(d) A sulfur molecule is composed of eight sulfur atoms.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.5, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex5",
+    "topic": "Основные идеи химии",
+    "prompt": "Identify each of the underlined items as a part of either the macroscopic domain, the microscopic domain, or the symbolic domain of chemistr",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.5"
+    },
+    "attribution": "Оригинал упр. 1.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the electron pair geometry and the molecular structure of each of the following molecules or ions:\n(a) IF6+IF6+\n(b) CF4\n(c) BF3\n(d) SiF5−SiF5−\n(e) BeCl2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.92, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex92",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Identify the electron pair geometry and the molecular structure of each of the following molecules or ions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.92"
+    },
+    "attribution": "Оригинал упр. 7.92 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

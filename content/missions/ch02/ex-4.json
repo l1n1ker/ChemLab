@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSamples of compound X, Y, and Z are analyzed, with results shown here.\nCompoundDescriptionMass of CarbonMass of Hydrogen\nXclear, colorless, liquid with strong odor1.776 g0.148 g\nYclear, colorless, liquid with strong odor1.974 g0.329 g\nZclear, colorless, liquid with strong odor7.812 g0.651 g\nDo these data provide example(s) of the law of definite proportions, the law of multiple proportions, neither, or both? What do these data tell you about compounds X, Y, and Z?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.4, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex4",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Samples of compound X, Y, and Z are analyzed, with results shown here.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.4"
+    },
+    "attribution": "Оригинал упр. 2.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

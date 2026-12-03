@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe active ingredient formed by aspirin in the body is salicylic acid, C6H4OH(CO2H). The carboxyl group (−CO2H) acts as a weak acid. The phenol group (an OH group bonded to an aromatic ring) also acts as an acid but a much weaker acid. List, in order of descending concentration, all of the ionic and molecular species present in a 0.001-M aqueous solution of C6H4OH(CO2H).\n\nИсточник: OpenStax Chemistry 2e, упр. 14.45, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex45",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "The active ingredient formed by aspirin in the body is salicylic acid, C6H4OH(CO2H). The carboxyl group (−CO2H) acts as a weak acid. The phe",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.45"
+    },
+    "attribution": "Оригинал упр. 14.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

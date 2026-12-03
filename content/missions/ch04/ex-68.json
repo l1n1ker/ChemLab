@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn a laboratory experiment, the reaction of 3.0 mol of H2 with 2.0 mol of I2 produced 1.0 mol of HI. Determine the theoretical yield in grams and the percent yield for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.68, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex68",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "In a laboratory experiment, the reaction of 3.0 mol of H2 with 2.0 mol of I2 produced 1.0 mol of HI. Determine the theoretical yield in gram",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.68"
+    },
+    "attribution": "Оригинал упр. 4.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

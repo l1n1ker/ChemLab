@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBarium crystallizes in a body-centered cubic unit cell with an edge length of 5.025 Å\n(a) What is the atomic radius of barium in this structure?\n(b) Calculate the density of barium.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.83, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex83",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Barium crystallizes in a body-centered cubic unit cell with an edge length of 5.025 Å",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.83"
+    },
+    "attribution": "Оригинал упр. 10.83 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

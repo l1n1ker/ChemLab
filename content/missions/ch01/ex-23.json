@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen elemental iron corrodes it combines with oxygen in the air to ultimately form red brown iron(III) oxide called rust. (a) If a shiny iron nail with an initial mass of 23.2 g is weighed after being coated in a layer of rust, would you expect the mass to have increased, decreased, or remained the same? Explain. (b) If the mass of the iron nail increases to 24.1 g, what mass of oxygen combined with the iron?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.23, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex23",
+    "topic": "Основные идеи химии",
+    "prompt": "When elemental iron corrodes it combines with oxygen in the air to ultimately form red brown iron(III) oxide called rust. (a) If a shiny iro",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.23"
+    },
+    "attribution": "Оригинал упр. 1.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

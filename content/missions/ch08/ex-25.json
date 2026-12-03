@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA useful solvent that will dissolve salts as well as organic compounds is the compound acetonitrile, H3CCN. It is present in paint strippers.\n(a) Write the Lewis structure for acetonitrile, and indicate the direction of the dipole moment in the molecule.\n(b) Identify the hybrid orbitals used by the carbon atoms in the molecule to form σ bonds.\n(c) Describe the atomic orbitals that form the π bonds in the molecule. Note that it is not necessary to hybridize the nitrogen atom.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.25, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex25",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "A useful solvent that will dissolve salts as well as organic compounds is the compound acetonitrile, H3CCN. It is present in paint strippers",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.25"
+    },
+    "attribution": "Оригинал упр. 8.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

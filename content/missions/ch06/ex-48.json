@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing complete subshell notation (not abbreviations, 1s22s22p6, and so forth), predict the electron configuration of each of the following atoms:\n(a) C\n(b) P\n(c) V\n(d) Sb\n(e) Sm\n\nИсточник: OpenStax Chemistry 2e, упр. 6.48, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch6-ex48",
+    "topic": "Электронное строение и периодичность",
+    "prompt": "Using complete subshell notation (not abbreviations, 1s22s22p6, and so forth), predict the electron configuration of each of the following a",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "exercise": "6.48"
+    },
+    "attribution": "Оригинал упр. 6.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

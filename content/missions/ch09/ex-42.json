@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA liter of methane gas, CH4, at STP contains more atoms of hydrogen than does a liter of pure hydrogen gas, H2, at STP. Using Avogadro’s law as a starting point, explain why.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.42, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex42",
+    "topic": "Газы",
+    "prompt": "A liter of methane gas, CH4, at STP contains more atoms of hydrogen than does a liter of pure hydrogen gas, H2, at STP. Using Avogadro’s law",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.42"
+    },
+    "attribution": "Оригинал упр. 9.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the equilibrium concentration of Ni2+ in a 1.0-M solution [Ni(NH3)6](NO3)2.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.86, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex86",
+    "topic": "Другие виды равновесий",
+    "prompt": "Calculate the equilibrium concentration of Ni2+ in a 1.0-M solution [Ni(NH3)6](NO3)2.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.86"
+    },
+    "attribution": "Оригинал упр. 15.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following nuclei do not lie in the band of stability. How would they be expected to decay?\n(a)\n1528P\n1528P\n(b)\n92235U\n92235U\n(c)\n2037Ca\n2037Ca\n(d)\n39L\ni\n39L\ni\n(e)\n96245Cm\n96245Cm\n\nИсточник: OpenStax Chemistry 2e, упр. 21.27, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex27",
+    "topic": "Ядерная химия",
+    "prompt": "The following nuclei do not lie in the band of stability. How would they be expected to decay?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.27"
+    },
+    "attribution": "Оригинал упр. 21.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

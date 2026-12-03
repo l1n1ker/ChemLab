@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following compounds, when dissolved in a 0.01-M solution of HClO4, has a solubility greater than in pure water: CuCl, CaCO3, MnS, PbBr2, CaF2? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.102, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex102",
+    "topic": "Другие виды равновесий",
+    "prompt": "Which of the following compounds, when dissolved in a 0.01-M solution of HClO4, has a solubility greater than in pure water: CuCl, CaCO3, Mn",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.102"
+    },
+    "attribution": "Оригинал упр. 15.102 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

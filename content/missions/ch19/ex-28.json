@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the coordination number for each metal ion in the following compounds:\n(a) [Co(CO3)3]3− (note that CO32− is bidentate in this complex)\n(b) [Cu(NH3)4]2+\n(c) [Co(NH3)4Br2]2(SO4)\n(d) [Pt(NH3)4][PtCl4]\n(e) [Cr(en)3](NO3)3\n(f) [Pd(NH3)2Br2] (square planar)\n(g) K3[Cu(Cl)5]\n(h) [Zn(NH3)2Cl2]\n\nИсточник: OpenStax Chemistry 2e, упр. 19.28, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch19-ex28",
+    "topic": "Переходные металлы и комплексные соединения",
+    "prompt": "Give the coordination number for each metal ion in the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "exercise": "19.28"
+    },
+    "attribution": "Оригинал упр. 19.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

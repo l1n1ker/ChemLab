@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the standard enthalpy of formation data in Appendix G, show how the standard enthalpy of formation of HCl(g) can be used to determine the bond energy.\n\nИсточник: OpenStax Chemistry 2e, упр. 7.69, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex69",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Using the standard enthalpy of formation data in Appendix G, show how the standard enthalpy of formation of HCl(g) can be used to determine ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.69"
+    },
+    "attribution": "Оригинал упр. 7.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

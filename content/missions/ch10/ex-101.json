@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the spacing between crystal planes that diffract X-rays with a wavelength of 1.541 Å at an angle θ of 15.55° (first order diffraction)?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.101, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex101",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "What is the spacing between crystal planes that diffract X-rays with a wavelength of 1.541 Å at an angle θ of 15.55° (first order diffractio",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.101"
+    },
+    "attribution": "Оригинал упр. 10.101 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the value of the equilibrium constant KP for the reaction 2NO(g)+Cl2(g)⇌2NOCl(g)2NO(g)+Cl2(g)⇌2NOCl(g) from these equilibrium pressures: NO, 0.050 atm; Cl2, 0.30 atm; NOCl, 1.2 atm.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.56, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex56",
+    "topic": "Химическое равновесие",
+    "prompt": "Calculate the value of the equilibrium constant KP for the reaction 2NO(g)+Cl2(g)⇌2NOCl(g)2NO(g)+Cl2(g)⇌2NOCl(g) from these equilibrium pres",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.56"
+    },
+    "attribution": "Оригинал упр. 13.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

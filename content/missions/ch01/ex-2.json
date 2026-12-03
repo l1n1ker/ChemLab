@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify each of the following statements as being most similar to a hypothesis, a law, or a theory. Explain your reasoning.\n(a) Falling barometric pressure precedes the onset of bad weather.\n(b) All life on earth has evolved from a common, primitive organism through the process of natural selection.\n(c) My truck’s gas mileage has dropped significantly, probably because it’s due for a tune-up.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.2, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex2",
+    "topic": "Основные идеи химии",
+    "prompt": "Identify each of the following statements as being most similar to a hypothesis, a law, or a theory. Explain your reasoning.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.2"
+    },
+    "attribution": "Оригинал упр. 1.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

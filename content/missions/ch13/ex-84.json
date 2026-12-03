@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe equilibrium constant (Kc) for this reaction is 5.0 at a given temperature.\nCO\n(\ng\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\nCO\n2\n(\ng\n)\n+\nH\n2\n(\ng\n)\nCO\n(\ng\n)\n+\nH\n2\nO\n(\ng\n)\n⇌\nCO\n2\n(\ng\n)\n+\nH\n2\n(\ng\n)\n(a) On analysis, an equilibrium mixture of the substances present at the given temperature was found to contain 0.20 mol of CO, 0.30 mol of water vapor, and 0.90 mol of H2 in a liter. How many moles of CO2 were there in the equilibrium mixture?\n(b) Maintaining the same temperature, additional H2 was added to the system, and some water vapor was removed by drying. A new equilibrium mixture was thereby established containing 0.40 mol of CO, 0.30 mol of water vapor, and 1.2 mol of H2 in a liter. How many moles of CO2 were in the new equilibrium mixture? Compare this with the quantity in part (a), and discuss whether the second value is reasonable. Explain how it is possible for the water vapor concentration to be the same in the two equilibrium solutions even though some vapor was removed before the second equilibrium was established.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.84, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex84",
+    "topic": "Химическое равновесие",
+    "prompt": "The equilibrium constant (Kc) for this reaction is 5.0 at a given temperature.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.84"
+    },
+    "attribution": "Оригинал упр. 13.84 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nClassify each of the following as an element, a compound, or a mixture:\n(a) copper\n(b) water\n(c) nitrogen\n(d) sulfur\n(e) air\n(f) sucrose\n(g) a substance composed of molecules each of which contains two iodine atoms\n(h) gasoline\n\nИсточник: OpenStax Chemistry 2e, упр. 1.16, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex16",
+    "topic": "Основные идеи химии",
+    "prompt": "Classify each of the following as an element, a compound, or a mixture:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.16"
+    },
+    "attribution": "Оригинал упр. 1.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

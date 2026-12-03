@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe binding of oxygen by hemoglobin (Hb), giving oxyhemoglobin (HbO2), is partially regulated by the concentration of H3O+ and dissolved CO2 in the blood. Although the equilibrium is complicated, it can be summarized as\nHbO\n2\n(\na\nq\n)\n+\nH\n3\nO\n+\n(\na\nq\n)\n+\nCO\n2\n(\ng\n)\n⇌\nCO\n2\n−\nHb\n−\nH\n+\n+\nO\n2\n(\ng\n)\n+\nH\n2\nO\n(\nl\n)\nHbO\n2\n(\na\nq\n)\n+\nH\n3\nO\n+\n(\na\nq\n)\n+\nCO\n2\n(\ng\n)\n⇌\nCO\n2\n−\nHb\n−\nH\n+\n+\nO\n2\n(\ng\n)\n+\nH\n2\nO\n(\nl\n)\n(a) Write the equilibrium constant expression for this reaction.\n(b) Explain why the production of lactic acid and CO2 in a muscle during exertion stimulates release of O2 from the oxyhemoglobin in the blood passing through the muscle.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.87, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex87",
+    "topic": "Химическое равновесие",
+    "prompt": "The binding of oxygen by hemoglobin (Hb), giving oxyhemoglobin (HbO2), is partially regulated by the concentration of H3O+ and dissolved CO2",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.87"
+    },
+    "attribution": "Оригинал упр. 13.87 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

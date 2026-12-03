@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a formula for each of the following compounds:\n(a) silicon dioxide\n(b) silicon tetraiodide\n(c) silane\n(d) silicon carbide\n(e) magnesium silicide\n\nИсточник: OpenStax Chemistry 2e, упр. 18.40, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex40",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Write a formula for each of the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.40"
+    },
+    "attribution": "Оригинал упр. 18.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

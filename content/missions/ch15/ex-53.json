@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPerform the following calculations involving concentrations of iodate ions:\n(a) The iodate ion concentration of a saturated solution of La(IO3)3 was found to be 3.1 ×× 10–3 mol/L. Find the Ksp.\n(b) Find the concentration of iodate ions in a saturated solution of Cu(IO3)2 (Ksp = 7.4 ×× 10–8).\n\nИсточник: OpenStax Chemistry 2e, упр. 15.53, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex53",
+    "topic": "Другие виды равновесий",
+    "prompt": "Perform the following calculations involving concentrations of iodate ions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.53"
+    },
+    "attribution": "Оригинал упр. 15.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

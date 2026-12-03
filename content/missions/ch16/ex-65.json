@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAn important source of copper is from the copper ore, chalcocite, a form of copper(I) sulfide. When heated, the Cu2S decomposes to form copper and sulfur described by the following equation:\nCu2S(s)⟶Cu(s)+S(s)Cu2S(s)⟶Cu(s)+S(s)\n(a) Determine ΔG°ΔG° for the decomposition of Cu2S(s).\n(b) The reaction of sulfur with oxygen yields sulfur dioxide as the only product. Write an equation that describes this reaction, and determine ΔG°ΔG° for the process.\n(c) The production of copper from chalcocite is performed by roasting the Cu2S in air to produce the Cu. By combining the equations from Parts (a) and (b), write the equation that describes the roasting of the chalcocite, and explain why coupling these reactions together makes for a more efficient process for the production of the copper.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.65, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex65",
+    "topic": "Термодинамика",
+    "prompt": "An important source of copper is from the copper ore, chalcocite, a form of copper(I) sulfide. When heated, the Cu2S decomposes to form copp",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.65"
+    },
+    "attribution": "Оригинал упр. 16.65 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

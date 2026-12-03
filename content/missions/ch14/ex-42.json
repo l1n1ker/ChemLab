@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRank the compounds in each of the following groups in order of increasing acidity or basicity, as indicated, and explain the order you assign.\n(a) acidity: HCl, HBr, HI\n(b) basicity: H2O, OH−, H−, Cl−\n(c) basicity: Mg(OH)2, Si(OH)4, ClO3(OH) (Hint: Formula could also be written as HClO4.)\n(d) acidity: HF, H2O, NH3, CH4\n\nИсточник: OpenStax Chemistry 2e, упр. 14.42, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex42",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Rank the compounds in each of the following groups in order of increasing acidity or basicity, as indicated, and explain the order you assig",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.42"
+    },
+    "attribution": "Оригинал упр. 14.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

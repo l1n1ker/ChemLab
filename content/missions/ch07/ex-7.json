@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the electron configuration for each of the following ions:\n(a) As3–\n(b) I–\n(c) Be2+\n(d) Cd2+\n(e) O2–\n(f) Ga3+\n(g) Li+\n(h) N3–\n(i) Sn2+\n(j) Co2+\n(k) Fe2+\n(l) As3+\n\nИсточник: OpenStax Chemistry 2e, упр. 7.7, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 426
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex7",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Write the electron configuration for each of the following ions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.7"
+    },
+    "attribution": "Оригинал упр. 7.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

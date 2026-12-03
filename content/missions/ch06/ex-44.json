@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following equations describe particle-like behavior? Which describe wavelike behavior? Do any involve both types of behavior? Describe the reasons for your choices.\n(a) c = λν\n(b) E=mν22E=mν22\n(c) r=n2a0Zr=n2a0Z\n(d) E = hν\n(e) λ=hmνλ=hmν\n\nИсточник: OpenStax Chemistry 2e, упр. 6.44, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch6-ex44",
+    "topic": "Электронное строение и периодичность",
+    "prompt": "Which of the following equations describe particle-like behavior? Which describe wavelike behavior? Do any involve both types of behavior? D",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "exercise": "6.44"
+    },
+    "attribution": "Оригинал упр. 6.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

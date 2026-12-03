@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHydrogen sulfide is a pollutant found in natural gas. Following its removal, it is converted to sulfur by the reaction 2H2S(g)+SO2(g)⇌38S8(s,rhombic)+2H2O(l).2H2S(g)+SO2(g)⇌38S8(s,rhombic)+2H2O(l). What is the equilibrium constant for this reaction? Is the reaction endothermic or exothermic?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.49, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex49",
+    "topic": "Термодинамика",
+    "prompt": "Hydrogen sulfide is a pollutant found in natural gas. Following its removal, it is converted to sulfur by the reaction 2H2S(g)+SO2(g)⇌38S8(s",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.49"
+    },
+    "attribution": "Оригинал упр. 16.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

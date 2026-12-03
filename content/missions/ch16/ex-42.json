@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the equilibrium constant at 25 °C for each of the following reactions from the value of ΔG° given.\n(a) I2(s)+Cl2(g)⟶2ICl(g)ΔG°=−10.88 kJI2(s)+Cl2(g)⟶2ICl(g)ΔG°=−10.88 kJ\n(b) H2(g)+I2(s)⟶2HI(g)ΔG°=3.4 kJH2(g)+I2(s)⟶2HI(g)ΔG°=3.4 kJ\n(c) CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)ΔG°=−39 kJCS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)ΔG°=−39 kJ\n(d) 2SO2(g)+O2(g)⟶2SO3(g)ΔG°=−141.82 kJ2SO2(g)+O2(g)⟶2SO3(g)ΔG°=−141.82 kJ\n(e) CS2(g)⟶CS2(l)ΔG°=−1.88 kJCS2(g)⟶CS2(l)ΔG°=−1.88 kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 16.42, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex42",
+    "topic": "Термодинамика",
+    "prompt": "Calculate the equilibrium constant at 25 °C for each of the following reactions from the value of ΔG° given.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.42"
+    },
+    "attribution": "Оригинал упр. 16.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

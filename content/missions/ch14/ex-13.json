@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nState which of the following species are amphiprotic and write chemical equations illustrating the amphiprotic character of these species.\n(a) NH3NH3\n(b) HPO42−HPO42−\n(c) Br−\n(d) NH4+NH4+\n(e) AsO43−AsO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 14.13, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex13",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "State which of the following species are amphiprotic and write chemical equations illustrating the amphiprotic character of these species.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.13"
+    },
+    "attribution": "Оригинал упр. 14.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

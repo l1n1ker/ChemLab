@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the SI base units or derived units that are appropriate for the following measurements:\n(a) the mass of the moon\n(b) the distance from Dallas to Oklahoma City\n(c) the speed of sound\n(d) the density of air\n(e) the temperature at which alcohol boils\n(f) the area of the state of Delaware\n(g) the volume of a flu shot or a measles vaccination\n\nИсточник: OpenStax Chemistry 2e, упр. 1.37, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex37",
+    "topic": "Основные идеи химии",
+    "prompt": "Indicate the SI base units or derived units that are appropriate for the following measurements:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.37"
+    },
+    "attribution": "Оригинал упр. 1.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

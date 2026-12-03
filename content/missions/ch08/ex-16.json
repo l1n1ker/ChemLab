@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nTwo important industrial chemicals, ethene, C2H4, and propene, C3H6, are produced by the steam (or thermal) cracking process:\n2\nC\n3\nH\n8\n(\ng\n)\n⟶\nC\n2\nH\n4\n(\ng\n)\n+\nC\n3\nH\n6\n(\ng\n)\n+\nCH\n4\n(\ng\n)\n+\nH\n2\n(\ng\n)\n2\nC\n3\nH\n8\n(\ng\n)\n⟶\nC\n2\nH\n4\n(\ng\n)\n+\nC\n3\nH\n6\n(\ng\n)\n+\nCH\n4\n(\ng\n)\n+\nH\n2\n(\ng\n)\nFor each of the four carbon compounds, do the following:\n(a) Draw a Lewis structure.\n(b) Predict the geometry about the carbon atom.\n(c) Determine the hybridization of each type of carbon atom.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.16, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex16",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Two important industrial chemicals, ethene, C2H4, and propene, C3H6, are produced by the steam (or thermal) cracking process:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.16"
+    },
+    "attribution": "Оригинал упр. 8.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

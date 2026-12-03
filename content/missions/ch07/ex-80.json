@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich compound in each of the following pairs has the larger lattice energy? Note: Mg2+ and Li+ have similar radii; O2– and F– have similar radii. Explain your choices.\n(a) MgO or MgSe\n(b) LiF or MgO\n(c) Li2O or LiCl\n(d) Li2Se or MgO\n\nИсточник: OpenStax Chemistry 2e, упр. 7.80, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex80",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Which compound in each of the following pairs has the larger lattice energy? Note: Mg2+ and Li+ have similar radii; O2– and F– have similar ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.80"
+    },
+    "attribution": "Оригинал упр. 7.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

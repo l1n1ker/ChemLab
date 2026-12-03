@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA sample of rock was found to contain 8.23 mg of rubidium-87 and 0.47 mg of strontium-87.\n(a) Calculate the age of the rock if the half-life of the decay of rubidium by β emission is 4.7 ×× 1010 y.\n(b) If some\n3887Sr\n3887Sr\nwas initially present in the rock, would the rock be younger, older, or the same age as the age calculated in (a)? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 21.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex39",
+    "topic": "Ядерная химия",
+    "prompt": "A sample of rock was found to contain 8.23 mg of rubidium-87 and 0.47 mg of strontium-87.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.39"
+    },
+    "attribution": "Оригинал упр. 21.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

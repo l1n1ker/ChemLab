@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming each pair of half-reactions below takes place in an acidic solution, write a balanced equation for the overall reaction.\n(a) Ca⟶Ca2++2e−,Ca⟶Ca2++2e−, F2+2e−⟶2F−F2+2e−⟶2F−\n(b) Li⟶Li++e−,Li⟶Li++e−, Cl2+2e−⟶2Cl−Cl2+2e−⟶2Cl−\n(c) Fe⟶Fe3++3e−,Fe⟶Fe3++3e−, Br2+2e−⟶2Br−Br2+2e−⟶2Br−\n(d) Ag⟶Ag++e−,Ag⟶Ag++e−, MnO4−+4H++3e−⟶MnO2+2H2OMnO4−+4H++3e−⟶MnO2+2H2O\n\nИсточник: OpenStax Chemistry 2e, упр. 17.3, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex3",
+    "topic": "Электрохимия",
+    "prompt": "Assuming each pair of half-reactions below takes place in an acidic solution, write a balanced equation for the overall reaction.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.3"
+    },
+    "attribution": "Оригинал упр. 17.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the Co2+ equilibrium concentration when 0.010 mole of [Co(NH3)6](NO3)2 is added to a solution with 0.25 M NH3. Assume the volume is 1.00 L.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.91, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex91",
+    "topic": "Другие виды равновесий",
+    "prompt": "Calculate the Co2+ equilibrium concentration when 0.010 mole of [Co(NH3)6](NO3)2 is added to a solution with 0.25 M NH3. Assume the volume i",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.91"
+    },
+    "attribution": "Оригинал упр. 15.91 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

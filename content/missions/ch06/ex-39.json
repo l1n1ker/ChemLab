@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSketch the boundary surface of a dx2−y2dx2−y2 and a py orbital. Be sure to show and label the axes.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch6-ex39",
+    "topic": "Электронное строение и периодичность",
+    "prompt": "Sketch the boundary surface of a dx2−y2dx2−y2 and a py orbital. Be sure to show and label the axes.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "exercise": "6.39"
+    },
+    "attribution": "Оригинал упр. 6.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

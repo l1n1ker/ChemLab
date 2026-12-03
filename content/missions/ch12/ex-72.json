@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the rate law for each of the following elementary reactions:\n(a) O3→sunlightO2+OO3→sunlightO2+O\n(b) O3+Cl⟶O2+ClOO3+Cl⟶O2+ClO\n(c) ClO+O⟶Cl+O2ClO+O⟶Cl+O2\n(d) O3+NO⟶NO2+O2O3+NO⟶NO2+O2\n(e) NO2+O⟶NO+O2NO2+O⟶NO+O2\n\nИсточник: OpenStax Chemistry 2e, упр. 12.72, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex72",
+    "topic": "Кинетика",
+    "prompt": "Write the rate law for each of the following elementary reactions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.72"
+    },
+    "attribution": "Оригинал упр. 12.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

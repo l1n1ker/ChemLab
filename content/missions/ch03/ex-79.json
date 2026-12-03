@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nD5W is a solution used as an intravenous fluid. It is a 5.0% by mass solution of dextrose (C6H12O6) in water. If the density of D5W is 1.029 g/mL, calculate the molarity of dextrose in the solution.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.79, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex79",
+    "topic": "Состав веществ и растворы",
+    "prompt": "D5W is a solution used as an intravenous fluid. It is a 5.0% by mass solution of dextrose (C6H12O6) in water. If the density of D5W is 1.029",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.79"
+    },
+    "attribution": "Оригинал упр. 3.79 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the standard free energy data in Appendix G to determine the free energy change for each of the following reactions, which are run under standard state conditions and 25 °C. Identify each as either spontaneous or nonspontaneous at these conditions.\n(a) C(s, graphite)+O2(g)⟶CO2(g)C(s, graphite)+O2(g)⟶CO2(g)\n(b) O2(g)+N2(g)⟶2NO(g)O2(g)+N2(g)⟶2NO(g)\n(c) 2Cu(s)+S(g)⟶Cu2S(s)2Cu(s)+S(g)⟶Cu2S(s)\n(d) CaO(s)+H2O(l)⟶Ca(OH)2(s)CaO(s)+H2O(l)⟶Ca(OH)2(s)\n(e) Fe2O3(s)+3CO(g)⟶2Fe(s)+3CO2(g)Fe2O3(s)+3CO(g)⟶2Fe(s)+3CO2(g)\n(f) CaSO4·2H2O(s)⟶CaSO4(s)+2H2O(g)CaSO4·2H2O(s)⟶CaSO4(s)+2H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.34, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex34",
+    "topic": "Термодинамика",
+    "prompt": "Use the standard free energy data in Appendix G to determine the free energy change for each of the following reactions, which are run under",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.34"
+    },
+    "attribution": "Оригинал упр. 16.34 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

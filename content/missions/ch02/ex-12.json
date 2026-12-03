@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the symbol for each of the following ions:\n(a) the ion with a 3+ charge, 28 electrons, and a mass number of 71\n(b) the ion with 36 electrons, 35 protons, and 45 neutrons\n(c) the ion with 86 electrons, 142 neutrons, and a 4+ charge\n(d) the ion with a 2+ charge, atomic number 38, and mass number 87\n\nИсточник: OpenStax Chemistry 2e, упр. 2.12, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex12",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Write the symbol for each of the following ions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.12"
+    },
+    "attribution": "Оригинал упр. 2.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf 1.000 g of\n88226Ra\n88226Ra\nproduces 0.0001 mL of the gas\n86222Rn\n86222Rn\nat STP (standard temperature and pressure) in 24 h, what is the half-life of 226Ra in years?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.35, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex35",
+    "topic": "Ядерная химия",
+    "prompt": "If 1.000 g of",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.35"
+    },
+    "attribution": "Оригинал упр. 21.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

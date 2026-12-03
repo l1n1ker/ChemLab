@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat mass of silver oxide, Ag2O, is required to produce 25.0 g of silver sulfadiazine, AgC10H9N4SO2, from the reaction of silver oxide and sulfadiazine?\n2C10H10N4SO2+Ag2O⟶2AgC10H9N4SO2+H2O2C10H10N4SO2+Ag2O⟶2AgC10H9N4SO2+H2O\n\nИсточник: OpenStax Chemistry 2e, упр. 4.50, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex50",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "What mass of silver oxide, Ag2O, is required to produce 25.0 g of silver sulfadiazine, AgC10H9N4SO2, from the reaction of silver oxide and s",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.50"
+    },
+    "attribution": "Оригинал упр. 4.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

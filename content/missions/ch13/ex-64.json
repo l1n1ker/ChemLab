@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAnalysis of the gases in a sealed reaction vessel containing NH3, N2, and H2 at equilibrium at 400 °C established the concentration of N2 to be 1.2 M and the concentration of H2 to be 0.24 M.\nN\n2\n(\ng\n)\n+\n3\nH\n2\n(\ng\n)\n⇌\n2\nNH\n3\n(\ng\n)\nK\nc\n=\n0.50\nat\n400\n°\nC\nN\n2\n(\ng\n)\n+\n3\nH\n2\n(\ng\n)\n⇌\n2\nNH\n3\n(\ng\n)\nK\nc\n=\n0.50\nat\n400\n°\nC\nCalculate the equilibrium molar concentration of NH3.\n\nИсточник: OpenStax Chemistry 2e, упр. 13.64, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex64",
+    "topic": "Химическое равновесие",
+    "prompt": "Analysis of the gases in a sealed reaction vessel containing NH3, N2, and H2 at equilibrium at 400 °C established the concentration of N2 to",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.64"
+    },
+    "attribution": "Оригинал упр. 13.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

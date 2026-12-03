@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGallium chloride is formed by the reaction of 2.6 L of a 1.44 M solution of HCl according to the following equation: 2Ga+6HCl⟶2GaCl3+3H2.2Ga+6HCl⟶2GaCl3+3H2.\n(a) Outline the steps necessary to determine the number of moles and mass of gallium chloride.\n(b) Perform the calculations outlined.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.47, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex47",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Gallium chloride is formed by the reaction of 2.6 L of a 1.44 M solution of HCl according to the following equation: 2Ga+6HCl⟶2GaCl3+3H2.2Ga",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.47"
+    },
+    "attribution": "Оригинал упр. 4.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

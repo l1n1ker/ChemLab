@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA cubic unit cell contains manganese ions at the corners and fluoride ions at the center of each edge.\n(a) What is the empirical formula of this compound? Explain your answer.\n(b) What is the coordination number of the Mn3+ ion?\n(c) Calculate the edge length of the unit cell if the radius of a Mn3+ ion is 0.65 A.\n(d) Calculate the density of the compound.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.100, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex100",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "A cubic unit cell contains manganese ions at the corners and fluoride ions at the center of each edge.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.100"
+    },
+    "attribution": "Оригинал упр. 10.100 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

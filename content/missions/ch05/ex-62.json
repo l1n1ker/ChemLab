@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich produces more heat?\nOs(s)+2O2(g)⟶OsO4(s)Os(s)+2O2(g)⟶OsO4(s)\nor\nOs(s)+2O2(g)⟶OsO4(g)Os(s)+2O2(g)⟶OsO4(g)\nfor the phase change OsO4(s)⟶OsO4(g)ΔH=56.4kJOsO4(s)⟶OsO4(g)ΔH=56.4kJ\n\nИсточник: OpenStax Chemistry 2e, упр. 5.62, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex62",
+    "topic": "Термохимия",
+    "prompt": "Which produces more heat?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.62"
+    },
+    "attribution": "Оригинал упр. 5.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

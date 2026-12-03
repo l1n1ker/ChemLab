@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following pairs of ions, write the formula of the compound they will form:\n(a) Ca2+, S2−\n(b) NH4+,NH4+, SO42−SO42−\n(c) Al3+, Br−\n(d) Na+, HPO42−HPO42−\n(e) Mg2+, PO43−PO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 2.49, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex49",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "For each of the following pairs of ions, write the formula of the compound they will form:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.49"
+    },
+    "attribution": "Оригинал упр. 2.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

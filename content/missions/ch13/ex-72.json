@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA student solved the following problem and found the equilibrium concentrations to be [SO2] = 0.590 M, [O2] = 0.0450 M, and [SO3] = 0.260 M. How could this student check the work without reworking the problem? The problem was: For the following reaction at 600 °C:\n2\nSO\n2\n(\ng\n)\n+\nO\n2\n(\ng\n)\n⇌\n2\nSO\n3\n(\ng\n)\nK\nc\n=\n4.32\n2\nSO\n2\n(\ng\n)\n+\nO\n2\n(\ng\n)\n⇌\n2\nSO\n3\n(\ng\n)\nK\nc\n=\n4.32\n\nИсточник: OpenStax Chemistry 2e, упр. 13.72, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex72",
+    "topic": "Химическое равновесие",
+    "prompt": "A student solved the following problem and found the equilibrium concentrations to be [SO2] = 0.590 M, [O2] = 0.0450 M, and [SO3] = 0.260 M.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.72"
+    },
+    "attribution": "Оригинал упр. 13.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

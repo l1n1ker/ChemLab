@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict which compound in each of the following pairs of compounds is more acidic and explain your reasoning for each.\n(a) HSO4−HSO4− or HSeO4−HSeO4−\n(b) NH3 or H2O\n(c) PH3 or HI\n(d) NH3 or PH3\n(e) H2S or HBr\n\nИсточник: OpenStax Chemistry 2e, упр. 14.41, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex41",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Predict which compound in each of the following pairs of compounds is more acidic and explain your reasoning for each.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.41"
+    },
+    "attribution": "Оригинал упр. 14.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

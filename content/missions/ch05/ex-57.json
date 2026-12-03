@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many kilojoules of heat will be released when exactly 1 mole of manganese, Mn, is burned to form Mn3O4(s) at standard state conditions?\n\nИсточник: OpenStax Chemistry 2e, упр. 5.57, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex57",
+    "topic": "Термохимия",
+    "prompt": "How many kilojoules of heat will be released when exactly 1 mole of manganese, Mn, is burned to form Mn3O4(s) at standard state conditions?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.57"
+    },
+    "attribution": "Оригинал упр. 5.57 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

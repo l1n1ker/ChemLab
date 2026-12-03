@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the electron pair geometry and the molecular structure of each of the following:\n(a) IOF5 (I is the central atom)\n(b) POCl3 (P is the central atom)\n(c) Cl2SeO (Se is the central atom)\n(d) ClSO+ (S is the central atom)\n(e) F2SO (S is the central atom)\n(f) NO2−NO2−\n(g) SiO44−SiO44−\n\nИсточник: OpenStax Chemistry 2e, упр. 7.96, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex96",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Predict the electron pair geometry and the molecular structure of each of the following:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.96"
+    },
+    "attribution": "Оригинал упр. 7.96 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

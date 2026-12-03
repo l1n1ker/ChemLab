@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following equation represents a reversible decomposition:\nCaCO3(s)⇌CaO(s)+CO2(g)CaCO3(s)⇌CaO(s)+CO2(g)\nUnder what conditions will decomposition in a closed container proceed to completion so that no CaCO3 remains?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.31, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex31",
+    "topic": "Химическое равновесие",
+    "prompt": "The following equation represents a reversible decomposition:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.31"
+    },
+    "attribution": "Оригинал упр. 13.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

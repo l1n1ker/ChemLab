@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe enthalpy of vaporization of CO2(l) is 9.8 kJ/mol. Would you expect the enthalpy of vaporization of CS2(l) to be 28 kJ/mol, 9.8 kJ/mol, or −8.4 kJ/mol? Discuss the plausibility of each of these answers.\n\nИсточник: OpenStax Chemistry 2e, упр. 10.47, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex47",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "The enthalpy of vaporization of CO2(l) is 9.8 kJ/mol. Would you expect the enthalpy of vaporization of CS2(l) to be 28 kJ/mol, 9.8 kJ/mol, o",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.47"
+    },
+    "attribution": "Оригинал упр. 10.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

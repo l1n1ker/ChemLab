@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the standard enthalpy of formation data in Appendix G, determine which bond is stronger: the P–Cl bond in PCl3(g) or in PCl5(g)?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.72, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex72",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Using the standard enthalpy of formation data in Appendix G, determine which bond is stronger: the P–Cl bond in PCl3(g) or in PCl5(g)?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.72"
+    },
+    "attribution": "Оригинал упр. 7.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

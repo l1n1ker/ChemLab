@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalcium cyclamate Ca(C6H11NHSO3)2 is an artificial sweetener used in many countries around the world but is banned in the United States. It can be purified industrially by converting it to the barium salt through reaction of the acid C6H11NHSO3H with barium carbonate, treatment with sulfuric acid (barium sulfate is very insoluble), and then neutralization with calcium hydroxide. Write the balanced equations for these reactions.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.36, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex36",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Calcium cyclamate Ca(C6H11NHSO3)2 is an artificial sweetener used in many countries around the world but is banned in the United States. It ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.36"
+    },
+    "attribution": "Оригинал упр. 4.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

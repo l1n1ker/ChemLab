@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOzone decomposes to oxygen according to the equation 2O3(g)⟶3O2(g).2O3(g)⟶3O2(g). Write the equation that relates the rate expressions for this reaction in terms of the disappearance of O3 and the formation of oxygen.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.2, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex2",
+    "topic": "Кинетика",
+    "prompt": "Ozone decomposes to oxygen according to the equation 2O3(g)⟶3O2(g).2O3(g)⟶3O2(g). Write the equation that relates the rate expressions for t",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.2"
+    },
+    "attribution": "Оригинал упр. 12.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

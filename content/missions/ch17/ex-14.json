@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance each reaction below, and write a cell schematic representing the reaction as it would occur in a galvanic cell.\n(a) Al(s)+Zr4+(aq)⟶Al3+(aq)+Zr(s)Al(s)+Zr4+(aq)⟶Al3+(aq)+Zr(s)\n(b) Ag+(aq)+NO(g)⟶Ag(s)+NO3−(aq)(acidic solution)Ag+(aq)+NO(g)⟶Ag(s)+NO3−(aq)(acidic solution)\n(c) SiO32−(aq)+Mg(s)⟶Si(s)+Mg(OH)2(s)(basic solution)SiO32−(aq)+Mg(s)⟶Si(s)+Mg(OH)2(s)(basic solution)\n(d) ClO3−(aq)+MnO2(s)⟶Cl−(aq)+MnO4−(aq)(basic solution)ClO3−(aq)+MnO2(s)⟶Cl−(aq)+MnO4−(aq)(basic solution)\n\nИсточник: OpenStax Chemistry 2e, упр. 17.14, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex14",
+    "topic": "Электрохимия",
+    "prompt": "Balance each reaction below, and write a cell schematic representing the reaction as it would occur in a galvanic cell.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.14"
+    },
+    "attribution": "Оригинал упр. 17.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGiven:\nP4(s)+5O2(g)⟶P4O10(s)ΔG°=−2697.0 kJ/molP4(s)+5O2(g)⟶P4O10(s)ΔG°=−2697.0 kJ/mol\n2H2(g)+O2(g)⟶2H2O(g)ΔG°=−457.18 kJ/mol2H2(g)+O2(g)⟶2H2O(g)ΔG°=−457.18 kJ/mol\n6H2O(g)+P4O10(s)⟶4H3PO4(l)ΔG°=−428.66 kJ/mol6H2O(g)+P4O10(s)⟶4H3PO4(l)ΔG°=−428.66 kJ/mol\n(a) Determine the standard free energy of formation, ΔGf°,ΔGf°, for phosphoric acid.\n(b) How does your calculated result compare to the value in Appendix G? Explain.\n\nИсточник: OpenStax Chemistry 2e, упр. 16.35, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex35",
+    "topic": "Термодинамика",
+    "prompt": "Given:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.35"
+    },
+    "attribution": "Оригинал упр. 16.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

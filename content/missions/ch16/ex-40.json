@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔG° for each of the following reactions from the equilibrium constant at the temperature given.\n(a) Cl2(g)+Br2(g)⟶2BrCl(g)T=25°CKp=4.7×10−2Cl2(g)+Br2(g)⟶2BrCl(g)T=25°CKp=4.7×10−2\n(b) 2SO2(g)+O2(g)⇌2SO3(g)T=500°CKp=48.22SO2(g)+O2(g)⇌2SO3(g)T=500°CKp=48.2\n(c) H2O(l)⇌H2O(g)T=60°CKp=0.196H2O(l)⇌H2O(g)T=60°CKp=0.196\n(d) CoO(s)+CO(g)⇌Co(s)+CO2(g)T=550°CKp=4.90×102CoO(s)+CO(g)⇌Co(s)+CO2(g)T=550°CKp=4.90×102\n(e) CH3NH2(aq)+H2O(l)⟶CH3NH3+(aq)+OH−(aq)T=25°CKb=4.4×10−4CH3NH2(aq)+H2O(l)⟶CH3NH3+(aq)+OH−(aq)T=25°CKb=4.4×10−4\n(f) PbI2(s)⟶Pb2+(aq)+2I−(aq)T=25°CKsp=8.7×10−9PbI2(s)⟶Pb2+(aq)+2I−(aq)T=25°CKsp=8.7×10−9\n\nИсточник: OpenStax Chemistry 2e, упр. 16.40, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex40",
+    "topic": "Термодинамика",
+    "prompt": "Calculate ΔG° for each of the following reactions from the equilibrium constant at the temperature given.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.40"
+    },
+    "attribution": "Оригинал упр. 16.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

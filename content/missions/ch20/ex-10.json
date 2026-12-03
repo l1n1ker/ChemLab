@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the chemical formula, condensed formula, and Lewis structure for each of the following hydrocarbons:\n(a) heptane\n(b) 3-methylhexane\n(c) trans-3-heptene\n(d) 4-methyl-1-hexene\n(e) 2-heptyne\n(f) 3,4-dimethyl-1-pentyne\n\nИсточник: OpenStax Chemistry 2e, упр. 20.10, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex10",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Write the chemical formula, condensed formula, and Lewis structure for each of the following hydrocarbons:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.10"
+    },
+    "attribution": "Оригинал упр. 20.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

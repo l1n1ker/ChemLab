@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the molar solubility of Sn(OH)2 in a buffer solution containing equal concentrations of NH3 and NH4+.NH4+.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.92, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex92",
+    "topic": "Другие виды равновесий",
+    "prompt": "Calculate the molar solubility of Sn(OH)2 in a buffer solution containing equal concentrations of NH3 and NH4+.NH4+.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.92"
+    },
+    "attribution": "Оригинал упр. 15.92 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

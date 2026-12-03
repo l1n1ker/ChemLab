@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPerform the following calculations and report each answer with the correct number of significant figures.\n(a) 628 ×× 342\n(b) (5.63 ×× 102) ×× (7.4 ×× 103)\n(c) 28.013.48328.013.483\n(d) 8119 ×× 0.000023\n(e) 14.98 + 27,340 + 84.7593\n(f) 42.7 + 0.259\n\nИсточник: OpenStax Chemistry 2e, упр. 1.53, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex53",
+    "topic": "Основные идеи химии",
+    "prompt": "Perform the following calculations and report each answer with the correct number of significant figures.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.53"
+    },
+    "attribution": "Оригинал упр. 1.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

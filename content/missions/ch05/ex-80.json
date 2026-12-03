@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nEthanol, C2H5OH, is used as a fuel for motor vehicles, particularly in Brazil.\n(a) Write the balanced equation for the combustion of ethanol to CO2(g) and H2O(g), and, using the data in Appendix G, calculate the enthalpy of combustion of 1 mole of ethanol.\n(b) The density of ethanol is 0.7893 g/mL. Calculate the enthalpy of combustion of exactly 1 L of ethanol.\n(c) Assuming that an automobile’s mileage is directly proportional to the heat of combustion of the fuel, calculate how much farther an automobile could be expected to travel on 1 L of gasoline than on 1 L of ethanol. Assume that gasoline has the heat of combustion and the density of n–octane, C8H18 (ΔHf°=−208.4kJ/mol;(ΔHf°=−208.4kJ/mol; density = 0.7025 g/mL).\n\nИсточник: OpenStax Chemistry 2e, упр. 5.80, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex80",
+    "topic": "Термохимия",
+    "prompt": "Ethanol, C2H5OH, is used as a fuel for motor vehicles, particularly in Brazil.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.80"
+    },
+    "attribution": "Оригинал упр. 5.80 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

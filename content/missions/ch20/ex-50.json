@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures:\n(a) ethanol reacts with propionic acid\n(b) benzoic acid, C6H5CO2H, is added to a solution of sodium hydroxide\n\nИсточник: OpenStax Chemistry 2e, упр. 20.50, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex50",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Write two complete, balanced equations for each of the following reactions, one using condensed formulas and one using Lewis structures:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.50"
+    },
+    "attribution": "Оригинал упр. 20.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

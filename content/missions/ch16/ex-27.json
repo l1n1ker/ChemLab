@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBy calculating ΔSuniv at each temperature, determine if the melting of 1 mole of NaCl(s) is spontaneous at 500 °C and at 700 °C.\nSNaCl(s)°=72.11Jmol·KSNaCl(l)°=95.06Jmol·KΔHfusion°=27.95 kJ/molSNaCl(s)°=72.11Jmol·KSNaCl(l)°=95.06Jmol·KΔHfusion°=27.95 kJ/mol\nWhat assumptions are made about the thermodynamic information (entropy and enthalpy values) used to solve this problem?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.27, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex27",
+    "topic": "Термодинамика",
+    "prompt": "By calculating ΔSuniv at each temperature, determine if the melting of 1 mole of NaCl(s) is spontaneous at 500 °C and at 700 °C.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.27"
+    },
+    "attribution": "Оригинал упр. 16.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow long would it take to reduce 1 mole of each of the following ions using the current indicated?\n(a) Al3+, 1.234 A\n(b) Ca2+, 22.2 A\n(c) Cr5+, 37.45 A\n(d) Au3+, 3.57 A\n\nИсточник: OpenStax Chemistry 2e, упр. 17.47, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex47",
+    "topic": "Электрохимия",
+    "prompt": "How long would it take to reduce 1 mole of each of the following ions using the current indicated?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.47"
+    },
+    "attribution": "Оригинал упр. 17.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

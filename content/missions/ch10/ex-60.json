@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDry ice, CO2(s), does not melt at atmospheric pressure. It sublimes at a temperature of −78 °C. What is the lowest pressure at which CO2(s) will melt to give CO2(l)? At approximately what temperature will this occur? (See Figure 10.34 for the phase diagram.)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.60, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex60",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Dry ice, CO2(s), does not melt at atmospheric pressure. It sublimes at a temperature of −78 °C. What is the lowest pressure at which CO2(s) ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.60"
+    },
+    "attribution": "Оригинал упр. 10.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

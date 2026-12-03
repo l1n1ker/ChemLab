@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSolve these problems about lumber dimensions.\n(a) To describe to a European how houses are constructed in the US, the dimensions of “two-by-four” lumber must be converted into metric units. The thickness ×× width ×× length dimensions are 1.50 in. ×× 3.50 in. ×× 8.00 ft in the US. What are the dimensions in cm ×× cm ×× m?\n(b) This lumber can be used as vertical studs, which are typically placed 16.0 in. apart. What is that distance in centimeters?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.85, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex85",
+    "topic": "Основные идеи химии",
+    "prompt": "Solve these problems about lumber dimensions.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.85"
+    },
+    "attribution": "Оригинал упр. 1.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

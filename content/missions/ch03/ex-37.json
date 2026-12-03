@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the empirical formulas for compounds with the following percent compositions:\n(a) 15.8% carbon and 84.2% sulfur\n(b) 40.0% carbon, 6.7% hydrogen, and 53.3% oxygen\n\nИсточник: OpenStax Chemistry 2e, упр. 3.37, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex37",
+    "topic": "Состав веществ и растворы",
+    "prompt": "Determine the empirical formulas for compounds with the following percent compositions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.37"
+    },
+    "attribution": "Оригинал упр. 3.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

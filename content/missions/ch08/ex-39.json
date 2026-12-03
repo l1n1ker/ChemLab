@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why an electron in the bonding molecular orbital in the H2 molecule has a lower energy than an electron in the 1s atomic orbital of either of the separated hydrogen atoms.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex39",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Explain why an electron in the bonding molecular orbital in the H2 molecule has a lower energy than an electron in the 1s atomic orbital of ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.39"
+    },
+    "attribution": "Оригинал упр. 8.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

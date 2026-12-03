@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRound off each of the following numbers to two significant figures:\n(a) 0.436\n(b) 9.000\n(c) 27.2\n(d) 135\n(e) 1.497 ×× 10−3\n(f) 0.445\n\nИсточник: OpenStax Chemistry 2e, упр. 1.51, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex51",
+    "topic": "Основные идеи химии",
+    "prompt": "Round off each of the following numbers to two significant figures:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.51"
+    },
+    "attribution": "Оригинал упр. 1.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

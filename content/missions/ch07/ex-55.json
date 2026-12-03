@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw all possible resonance structures for each of these compounds. Determine the formal charge on each atom in each of the resonance structures:\n(a) O3\n(b) SO2\n(c) NO2−NO2−\n(d) NO3−NO3−\n\nИсточник: OpenStax Chemistry 2e, упр. 7.55, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex55",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Draw all possible resonance structures for each of these compounds. Determine the formal charge on each atom in each of the resonance struct",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.55"
+    },
+    "attribution": "Оригинал упр. 7.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

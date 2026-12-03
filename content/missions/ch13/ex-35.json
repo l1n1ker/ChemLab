@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA necessary step in the manufacture of sulfuric acid is the formation of sulfur trioxide, SO3, from sulfur dioxide, SO2, and oxygen, O2, shown here. At high temperatures, the rate of formation of SO3 is higher, but the equilibrium amount (concentration or partial pressure) of SO3 is lower than it would be at lower temperatures.\n2SO2(g)+O2(g)⇌2SO3(g)2SO2(g)+O2(g)⇌2SO3(g)\n(a) Does the equilibrium constant for the reaction increase, decrease, or remain about the same as the temperature increases?\n(b) Is the reaction endothermic or exothermic?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.35, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex35",
+    "topic": "Химическое равновесие",
+    "prompt": "A necessary step in the manufacture of sulfuric acid is the formation of sulfur trioxide, SO3, from sulfur dioxide, SO2, and oxygen, O2, sho",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.35"
+    },
+    "attribution": "Оригинал упр. 13.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

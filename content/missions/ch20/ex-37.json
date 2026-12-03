@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMTBE, Methyl tert-butyl ether, CH3OC(CH3)3, is used as an oxygen source in oxygenated gasolines. MTBE is manufactured by reacting 2-methylpropene with methanol.\n(a) Using Lewis structures, write the chemical equation representing the reaction.\n(b) What volume of methanol, density 0.7915 g/mL, is required to produce exactly 1000 kg of MTBE, assuming a 100% yield?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.37, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex37",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "MTBE, Methyl tert-butyl ether, CH3OC(CH3)3, is used as an oxygen source in oxygenated gasolines. MTBE is manufactured by reacting 2-methylpr",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.37"
+    },
+    "attribution": "Оригинал упр. 20.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

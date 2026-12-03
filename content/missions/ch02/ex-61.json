@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat are the IUPAC names of the following compounds?\n(a) manganese dioxide\n(b) mercurous chloride (Hg2Cl2)\n(c) ferric nitrate [Fe(NO3)3]\n(d) titanium tetrachloride\n(e) cupric bromide (CuBr2)\n\nИсточник: OpenStax Chemistry 2e, упр. 2.61, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex61",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "What are the IUPAC names of the following compounds?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.61"
+    },
+    "attribution": "Оригинал упр. 2.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

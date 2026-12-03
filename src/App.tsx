@@ -7,6 +7,7 @@ import { deriveMolecules, LabStore } from './domain/labStore';
 import type { MissionTree } from './domain/missions';
 import { parseWorkspace } from './domain/workspaceFile';
 import { ResultModal } from './graph/ResultModal';
+import { AboutModal } from './graph/AboutModal';
 import { MissionPanel } from './graph/MissionPanel';
 import { t } from './i18n/ru';
 import { readStoredTheme, setStoredTheme } from './theme';
@@ -36,6 +37,7 @@ export function App() {
 
   const [shopOpen, setShopOpen] = useState(false);
   const [missionOpen, setMissionOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   // FR-30: выбор раскладки запоминается в пределах сессии.
   const [layoutId, setLayoutId] = useState('mendeleev');
   const [inspectedId, setInspectedId] = useState<string | null>(null);
@@ -136,6 +138,14 @@ export function App() {
           >
             {t('mission.open')}
           </button>
+          {/* FR-37: лицензии и атрибуции */}
+          <button
+            type="button"
+            className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+            onClick={() => setAboutOpen(true)}
+          >
+            {t('about.open')}
+          </button>
           {/* FR-38: выбор темы — справа вверху */}
           <ThemeSwitcher />
         </div>
@@ -185,6 +195,8 @@ export function App() {
         onStartTask={handleStartTask}
         onClose={() => setMissionOpen(false)}
       />
+
+      {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
 
       {/* FR-33: карточка элемента из магазина (иконка ℹ) */}
       {infoSymbol && (

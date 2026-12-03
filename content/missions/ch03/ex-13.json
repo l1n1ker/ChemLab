@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the molar mass of each of the following:\n(a) S8\n(b) C5H12\n(c) Sc2(SO4)3\n(d) CH3COCH3 (acetone)\n(e) C6H12O6 (glucose)\n\nИсточник: OpenStax Chemistry 2e, упр. 3.13, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex13",
+    "topic": "Состав веществ и растворы",
+    "prompt": "Calculate the molar mass of each of the following:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.13"
+    },
+    "attribution": "Оригинал упр. 3.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

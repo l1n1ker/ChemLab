@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider molecular, complete ionic, and net ionic equations.\n(a) What is the difference between these types of equations?\n(b) In what circumstance would the complete and net ionic equations for a reaction be identical?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.2, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex2",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Consider molecular, complete ionic, and net ionic equations.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.2"
+    },
+    "attribution": "Оригинал упр. 4.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

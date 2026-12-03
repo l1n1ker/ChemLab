@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many grams of Epsom salts (MgSO4⋅7H2O) will form from 5.0 kg of magnesium?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.99, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex99",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "How many grams of Epsom salts (MgSO4⋅7H2O) will form from 5.0 kg of magnesium?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.99"
+    },
+    "attribution": "Оригинал упр. 18.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

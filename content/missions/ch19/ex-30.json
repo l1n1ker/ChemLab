@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw diagrams for any cis, trans, and optical isomers that could exist for the following (en is ethylenediamine):\n(a) [Co(en)2(NO2)Cl]+\n(b) [Co(en)2Cl2]+\n(c) [Pt(NH3)2Cl4]\n(d) [Cr(en)3]3+\n(e) [Pt(NH3)2Cl2]\n\nИсточник: OpenStax Chemistry 2e, упр. 19.30, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch19-ex30",
+    "topic": "Переходные металлы и комплексные соединения",
+    "prompt": "Draw diagrams for any cis, trans, and optical isomers that could exist for the following (en is ethylenediamine):",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "exercise": "19.30"
+    },
+    "attribution": "Оригинал упр. 19.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

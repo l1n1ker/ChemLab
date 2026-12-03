@@ -1192,23 +1192,46 @@ describe('FR-25 (v0.30): живой шаблон ввода формулы в UI
   });
 });
 
-describe('FR-36 (v0.37): задания — ссылки справа, условие — карточка на пустом столе', () => {
-  it('Задания → ссылка в дереве → пустой стол с карточкой условия (без готовых веществ)', async () => {
+describe('FR-37 (v0.38): экран «О проекте» — лицензии и атрибуции', () => {
+  it('кнопка в шапке открывает модалку с лицензиями кода, контента и источников', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'О проекте' }));
+
+    const dialog = screen.getByRole('dialog', { name: 'О проекте' });
+    expect(dialog.textContent).toContain('AGPL-3.0');
+    expect(dialog.textContent).toContain('CC BY 4.0');
+    expect(dialog.textContent).toContain('OpenStax');
+    expect(dialog.textContent).toContain('PubChem');
+    expect(dialog.textContent).toContain('komed3');
+
+    await user.click(within(dialog).getByRole('button', { name: 'Закрыть' }));
+    expect(screen.queryByRole('dialog', { name: 'О проекте' })).toBeNull();
+  });
+});
+
+describe('FR-36 (v0.38): задания — ссылки справа, карточка условия на пустом столе', () => {
+  it('Задания → ссылка в дереве → стол загружен из файла: пустой стол + карточка условия', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
-    // Панель справа: дерево тем со ссылками на задания.
+    // Панель справа: дерево тем со ссылками на задания (массовый занос OpenStax).
     await user.click(screen.getByRole('button', { name: 'Задания' }));
     const panel = screen.getByRole('complementary', { name: 'Задания' });
-    expect(within(panel).getByText('Количество вещества. Молярная масса')).toBeInTheDocument();
+    expect(within(panel).getByText('Органическая химия (10 класс)')).toBeInTheDocument();
 
-    // Старт задания: стол загружается из файла — только карточка с условием.
-    await user.click(within(panel).getByRole('button', { name: /Сколько молей в 36 г воды/ }));
+    // Клик по первой ссылке задания (не кнопка закрытия панели).
+    const taskButton = within(panel)
+      .getAllByRole('button')
+      .find((b) => b.getAttribute('aria-label') !== 'Свернуть задания')!;
+    await user.click(taskButton);
+
+    // Стол пуст (вещества ученик собирает сам), условие — карточка на столе.
     expect(atomNodes(container)).toHaveLength(0);
     const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
     expect(note.value).toContain('ЗАДАНИЕ');
-    expect(note.value).toContain('36 г воды');
     expect(note.value).toContain('OpenStax');
-    expect(note.value).not.toContain('Подсказки');
+    expect(note.value).toContain('CC BY 4.0');
   });
 });

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each pair of standard free energy change and electron stoichiometry values below, calculate a corresponding standard cell potential.\n(a) 12 kJ/mol, n = 3\n(b) −45 kJ/mol, n = 1\n\nИсточник: OpenStax Chemistry 2e, упр. 17.28, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch17-ex28",
+    "topic": "Электрохимия",
+    "prompt": "For each pair of standard free energy change and electron stoichiometry values below, calculate a corresponding standard cell potential.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-exercises",
+      "exercise": "17.28"
+    },
+    "attribution": "Оригинал упр. 17.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

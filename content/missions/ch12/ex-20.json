@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe decomposition of acetaldehyde is a second order reaction with a rate constant of 4.71 ×× 10−8 L mol−1 s−1. What is the instantaneous rate of decomposition of acetaldehyde in a solution with a concentration of 5.55 ×× 10−4 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.20, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex20",
+    "topic": "Кинетика",
+    "prompt": "The decomposition of acetaldehyde is a second order reaction with a rate constant of 4.71 ×× 10−8 L mol−1 s−1. What is the instantaneous rat",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.20"
+    },
+    "attribution": "Оригинал упр. 12.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

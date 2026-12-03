@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the bond energies in Table 7.2, determine the approximate enthalpy change for each of the following reactions:\n(a) Cl2(g)+3F2(g)⟶2ClF3(g)Cl2(g)+3F2(g)⟶2ClF3(g)\n(b) H2C=CH2(g)+H2(g)⟶H3CCH3(g)H2C=CH2(g)+H2(g)⟶H3CCH3(g)\n(c) 2C2H6(g)+7O2(g)⟶4CO2(g)+6H2O(g)2C2H6(g)+7O2(g)⟶4CO2(g)+6H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.66, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex66",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Using the bond energies in Table 7.2, determine the approximate enthalpy change for each of the following reactions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.66"
+    },
+    "attribution": "Оригинал упр. 7.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

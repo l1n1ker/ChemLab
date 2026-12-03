@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFrom their positions in the periodic table, arrange the atoms in each of the following series in order of increasing electronegativity:\n(a) As, H, N, P, Sb\n(b) Cl, H, P, S, Si\n(c) Br, Cl, Ge, H, Sr\n(d) Ca, H, K, N, Si\n(e) Cl, Cs, Ge, H, Sr\n\nИсточник: OpenStax Chemistry 2e, упр. 7.18, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex18",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "From their positions in the periodic table, arrange the atoms in each of the following series in order of increasing electronegativity:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.18"
+    },
+    "attribution": "Оригинал упр. 7.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

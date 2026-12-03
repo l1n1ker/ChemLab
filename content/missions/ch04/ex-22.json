@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete and balance the following acid-base equations:\n(a) A solution of HClO4 is added to a solution of LiOH.\n(b) Aqueous H2SO4 reacts with NaOH.\n(c) Ba(OH)2 reacts with HF gas.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.22, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex22",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Complete and balance the following acid-base equations:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.22"
+    },
+    "attribution": "Оригинал упр. 4.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

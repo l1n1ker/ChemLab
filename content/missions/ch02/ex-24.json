@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVariations in average atomic mass may be observed for elements obtained from different sources. Lithium provides an example of this. The isotopic composition of lithium from naturally occurring minerals is 7.5% 6Li and 92.5% 7Li, which have masses of 6.01512 amu and 7.01600 amu, respectively. A commercial source of lithium, recycled from a military source, was 3.75% 6Li (and the rest 7Li). Calculate the average atomic mass values for each of these two sources.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.24, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex24",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Variations in average atomic mass may be observed for elements obtained from different sources. Lithium provides an example of this. The iso",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.24"
+    },
+    "attribution": "Оригинал упр. 2.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the atoms that correspond to each of the following electron configurations. Then, write the Lewis symbol for the common ion formed from each atom:\n(a) 1s22s22p5\n(b) 1s22s22p63s2\n(c) 1s22s22p63s23p64s23d10\n(d) 1s22s22p63s23p64s23d104p4\n(e) 1s22s22p63s23p64s23d104p1\n\nИсточник: OpenStax Chemistry 2e, упр. 7.38, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex38",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Identify the atoms that correspond to each of the following electron configurations. Then, write the Lewis symbol for the common ion formed ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.38"
+    },
+    "attribution": "Оригинал упр. 7.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

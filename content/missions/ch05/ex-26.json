@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen 50.0 g of 0.200 M NaCl(aq) at 24.1 °C is added to 100.0 g of 0.100 M AgNO3(aq) at 24.1 °C in a calorimeter, the temperature increases to 25.2 °C as AgCl(s) forms. Assuming the specific heat of the solution and products is 4.20 J/g °C, calculate the approximate amount of heat in joules produced.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.26, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex26",
+    "topic": "Термохимия",
+    "prompt": "When 50.0 g of 0.200 M NaCl(aq) at 24.1 °C is added to 100.0 g of 0.100 M AgNO3(aq) at 24.1 °C in a calorimeter, the temperature increases t",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.26"
+    },
+    "attribution": "Оригинал упр. 5.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

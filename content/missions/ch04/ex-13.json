@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate what type, or types, of reaction each of the following represents:\n(a) Ca(s)+Br2(l)⟶CaBr2(s)Ca(s)+Br2(l)⟶CaBr2(s)\n(b) Ca(OH)2(aq)+2HBr(aq)⟶CaBr2(aq)+2H2O(l)Ca(OH)2(aq)+2HBr(aq)⟶CaBr2(aq)+2H2O(l)\n(c) C6H12(l)+9O2(g)⟶6CO2(g)+6H2O(g)C6H12(l)+9O2(g)⟶6CO2(g)+6H2O(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.13, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex13",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Indicate what type, or types, of reaction each of the following represents:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.13"
+    },
+    "attribution": "Оригинал упр. 4.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

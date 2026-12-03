@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nLiquid N2O3 is dark blue at low temperatures, but the color fades and becomes greenish at higher temperatures as the compound decomposes to NO and NO2. At 25 °C, a value of KP = 1.91 has been established for this decomposition. If 0.236 moles of N2O3 are placed in a 1.52-L vessel at 25 °C, calculate the equilibrium partial pressures of N2O3(g), NO2(g), and NO(g).\n\nИсточник: OpenStax Chemistry 2e, упр. 13.88, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex88",
+    "topic": "Химическое равновесие",
+    "prompt": "Liquid N2O3 is dark blue at low temperatures, but the color fades and becomes greenish at higher temperatures as the compound decomposes to ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.88"
+    },
+    "attribution": "Оригинал упр. 13.88 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

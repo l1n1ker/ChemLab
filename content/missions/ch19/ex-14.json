@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 2.5624-g sample of a pure solid alkali metal chloride is dissolved in water and treated with excess silver nitrate. The resulting precipitate, filtered and dried, weighs 3.03707 g. What was the percent by mass of chloride ion in the original compound? What is the identity of the salt?\n\nИсточник: OpenStax Chemistry 2e, упр. 19.14, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch19-ex14",
+    "topic": "Переходные металлы и комплексные соединения",
+    "prompt": "A 2.5624-g sample of a pure solid alkali metal chloride is dissolved in water and treated with excess silver nitrate. The resulting precipit",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "exercise": "19.14"
+    },
+    "attribution": "Оригинал упр. 19.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

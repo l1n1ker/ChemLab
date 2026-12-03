@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the dissociation constant, Kd = 3.3 ×× 10–19, calculate the equilibrium concentrations of Cd2+ and CN– in a 0.250-M solution of Cd(CN)42−.Cd(CN)42−.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.68, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex68",
+    "topic": "Другие виды равновесий",
+    "prompt": "Using the dissociation constant, Kd = 3.3 ×× 10–19, calculate the equilibrium concentrations of Cd2+ and CN– in a 0.250-M solution of Cd(CN)",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.68"
+    },
+    "attribution": "Оригинал упр. 15.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

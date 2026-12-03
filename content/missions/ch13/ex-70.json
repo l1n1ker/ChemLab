@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSodium sulfate 10−hydrate, Na2SO4·10H2O, dehydrates according to the equation\nNa\n2\nSO\n4\n·\n10\nH\n2\nO\n(\ns\n)\n⇌\nNa\n2\nSO\n4\n(\ns\n)\n+\n10\nH\n2\nO\n(\ng\n)\nK\nP\n=\n4.08\n×\n10\n−25\nat\n25\n°C\nNa\n2\nSO\n4\n·\n10\nH\n2\nO\n(\ns\n)\n⇌\nNa\n2\nSO\n4\n(\ns\n)\n+\n10\nH\n2\nO\n(\ng\n)\nK\nP\n=\n4.08\n×\n10\n−25\nat\n25\n°C\nWhat is the pressure of water vapor at equilibrium with a mixture of Na2SO4·10H2O and NaSO4?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.70, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex70",
+    "topic": "Химическое равновесие",
+    "prompt": "Sodium sulfate 10−hydrate, Na2SO4·10H2O, dehydrates according to the equation",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.70"
+    },
+    "attribution": "Оригинал упр. 13.70 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

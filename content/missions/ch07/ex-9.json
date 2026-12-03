@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite out the full electron configuration for each of the following atoms and for the monatomic ion found in binary ionic compounds containing the element:\n(a) Al\n(b) Br\n(c) Sr\n(d) Li\n(e) As\n(f) S\n\nИсточник: OpenStax Chemistry 2e, упр. 7.9, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex9",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Write out the full electron configuration for each of the following atoms and for the monatomic ion found in binary ionic compounds containi",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.9"
+    },
+    "attribution": "Оригинал упр. 7.9 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

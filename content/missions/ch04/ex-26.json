@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen heated to 700–800 °C, diamonds, which are pure carbon, are oxidized by atmospheric oxygen. (They burn!) Write the balanced equation for this reaction.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.26, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex26",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "When heated to 700–800 °C, diamonds, which are pure carbon, are oxidized by atmospheric oxygen. (They burn!) Write the balanced equation for",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.26"
+    },
+    "attribution": "Оригинал упр. 4.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

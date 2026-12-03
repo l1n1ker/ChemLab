@@ -170,6 +170,14 @@ export const ru = {
 
   'mission.open': 'Задания',
   'mission.collapse': 'Свернуть задания',
+
+  'about.open': 'О проекте',
+  'about.close': 'Закрыть',
+  'about.code': 'Код: AGPL-3.0-only — исходники открыты, github.com/l1n1ker/ChemLab',
+  'about.content': 'Контент и данные: CC BY 4.0',
+  'about.sources': 'Источники данных и задач:',
+  'about.attributions': '• PubChem (NCBI) — общественное достояние: структуры, 3D-геометрия, свойства веществ\n• komed3/periodic-table — MIT: данные элементов периодической таблицы\n• Цвета CPK — общепринятая палитра Jmol\n• OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.) — CC BY 4.0: задачи, переведённые и адаптированные с английского',
+  'about.machineTranslation': 'Задачи, отмеченные «машинный перевод», переведены локальной моделью и ждут вычитки — сверяйтесь с оригиналом.',
 } as const;
 
 export type I18nKey = keyof typeof ru;

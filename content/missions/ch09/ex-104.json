@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA 0.245-L flask contains 0.467 mol CO2 at 159 °C. Calculate the pressure:\n(a) using the ideal gas law\n(b) using the van der Waals equation\n(c) Explain the reason for the difference.\n(d) Identify which correction (that for P or V) is dominant and why.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.104, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex104",
+    "topic": "Газы",
+    "prompt": "A 0.245-L flask contains 0.467 mol CO2 at 159 °C. Calculate the pressure:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.104"
+    },
+    "attribution": "Оригинал упр. 9.104 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

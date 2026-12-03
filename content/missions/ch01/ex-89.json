@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate these masses.\n(a) What is the mass of 6.00 cm3 of mercury, density = 13.5939 g/cm3?\n(b) What is the mass of 25.0 mL octane, density = 0.702 g/cm3?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.89, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex89",
+    "topic": "Основные идеи химии",
+    "prompt": "Calculate these masses.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.89"
+    },
+    "attribution": "Оригинал упр. 1.89 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

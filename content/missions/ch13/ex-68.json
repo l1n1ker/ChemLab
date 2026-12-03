@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCobalt metal can be prepared by reducing cobalt(II) oxide with carbon monoxide.\nCoO\n(\ns\n)\n+\nCO\n(\ng\n)\n⇌\nCo\n(\ns\n)\n+\nCO\n2\n(\ng\n)\nK\nc\n=\n4.90\n×\n10\n2\nat\n550\n°C\nCoO\n(\ns\n)\n+\nCO\n(\ng\n)\n⇌\nCo\n(\ns\n)\n+\nCO\n2\n(\ng\n)\nK\nc\n=\n4.90\n×\n10\n2\nat\n550\n°C\nWhat concentration of CO remains in an equilibrium mixture with [CO2] = 0.100 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 13.68, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex68",
+    "topic": "Химическое равновесие",
+    "prompt": "Cobalt metal can be prepared by reducing cobalt(II) oxide with carbon monoxide.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.68"
+    },
+    "attribution": "Оригинал упр. 13.68 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

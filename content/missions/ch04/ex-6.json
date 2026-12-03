@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced equation describing each of the following chemical reactions.\n(a) Solid potassium chlorate, KClO3, decomposes to form solid potassium chloride and diatomic oxygen gas.\n(b) Solid aluminum metal reacts with solid diatomic iodine to form solid Al2I6.\n(c) When solid sodium chloride is added to aqueous sulfuric acid, hydrogen chloride gas and aqueous sodium sulfate are produced.\n(d) Aqueous solutions of phosphoric acid and potassium hydroxide react to produce aqueous potassium dihydrogen phosphate and liquid water.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.6, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex6",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Write a balanced equation describing each of the following chemical reactions.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.6"
+    },
+    "attribution": "Оригинал упр. 4.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

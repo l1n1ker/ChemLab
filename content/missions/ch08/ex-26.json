@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the molecule allene, H2C=C=CH2,H2C=C=CH2, give the hybridization of each carbon atom. Will the hydrogen atoms be in the same plane or perpendicular planes?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.26, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex26",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "For the molecule allene, H2C=C=CH2,H2C=C=CH2, give the hybridization of each carbon atom. Will the hydrogen atoms be in the same plane or pe",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.26"
+    },
+    "attribution": "Оригинал упр. 8.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

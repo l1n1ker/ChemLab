@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA solution contains 1.0 ×× 10–2 mol of KI and 0.10 mol of KCl per liter. AgNO3 is gradually added to this solution. Which forms first, solid AgI or solid AgCl?\n\nИсточник: OpenStax Chemistry 2e, упр. 15.47, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex47",
+    "topic": "Другие виды равновесий",
+    "prompt": "A solution contains 1.0 ×× 10–2 mol of KI and 0.10 mol of KCl per liter. AgNO3 is gradually added to this solution. Which forms first, solid",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.47"
+    },
+    "attribution": "Оригинал упр. 15.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

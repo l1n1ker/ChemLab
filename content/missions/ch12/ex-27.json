@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the reaction A⟶B+C,A⟶B+C, the following data were obtained at 30 °C:\n[A] (M)\n0.230\n0.356\n0.557\nRate (mol L−1 s−1)\n4.17 ×× 10−4\n9.99 ×× 10−4\n2.44 ×× 10−3\n(a) What is the order of the reaction with respect to [A], and what is the rate law?\n(b) What is the rate constant?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.27, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 382
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex27",
+    "topic": "Кинетика",
+    "prompt": "For the reaction A⟶B+C,A⟶B+C, the following data were obtained at 30 °C:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.27"
+    },
+    "attribution": "Оригинал упр. 12.27 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

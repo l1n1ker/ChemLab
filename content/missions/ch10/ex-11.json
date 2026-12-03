@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nArrange each of the following sets of compounds in order of increasing boiling point temperature:\n(a) HCl, H2O, SiH4\n(b) F2, Cl2, Br2\n(c) CH4, C2H6, C3H8\n(d) O2, NO, N2\n\nИсточник: OpenStax Chemistry 2e, упр. 10.11, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex11",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Arrange each of the following sets of compounds in order of increasing boiling point temperature:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.11"
+    },
+    "attribution": "Оригинал упр. 10.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

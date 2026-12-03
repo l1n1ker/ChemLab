@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVisit this density simulation and click the “turn fluid into water” button to adjust the density of liquid in the beaker to 1.00 g/mL. Change the block material to foam, and then wait patiently until the foam block stops bobbing up and down in the water.\n(a) The foam block should be floating on the surface of the water (that is, only partially submerged). What is the volume of water displaced?\n(b) Use the water volume from part (a) and the density of water (1.00 g/mL) to calculate the mass of water displaced.\n(c) Remove and weigh the foam block. How does the block’s mass compare to the mass of displaced water from part (b)?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.43, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex43",
+    "topic": "Основные идеи химии",
+    "prompt": "Visit this density simulation and click the “turn fluid into water” button to adjust the density of liquid in the beaker to 1.00 g/mL. Chang",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.43"
+    },
+    "attribution": "Оригинал упр. 1.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

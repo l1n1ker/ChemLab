@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse scientific (exponential) notation to express the following quantities in terms of the SI base units in Table 1.2:\n(a) 0.13 g\n(b) 232 Gg\n(c) 5.23 pm\n(d) 86.3 mg\n(e) 37.6 cm\n(f) 54 μm\n(g) 1 Ts\n(h) 27 ps\n(i) 0.15 mK\n\nИсточник: OpenStax Chemistry 2e, упр. 1.71, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 360
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex71",
+    "topic": "Основные идеи химии",
+    "prompt": "Use scientific (exponential) notation to express the following quantities in terms of the SI base units in Table 1.2:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.71"
+    },
+    "attribution": "Оригинал упр. 1.71 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

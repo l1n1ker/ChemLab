@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow can a radioactive nuclide be used to show that the equilibrium:\nAgCl(s)⇌Ag+(aq)+Cl−(aq)AgCl(s)⇌Ag+(aq)+Cl−(aq)\nis a dynamic equilibrium?\n\nИсточник: OpenStax Chemistry 2e, упр. 21.55, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex55",
+    "topic": "Ядерная химия",
+    "prompt": "How can a radioactive nuclide be used to show that the equilibrium:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.55"
+    },
+    "attribution": "Оригинал упр. 21.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

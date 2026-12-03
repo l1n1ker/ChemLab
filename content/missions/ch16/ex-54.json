@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCarbon tetrachloride, an important industrial solvent, is prepared by the chlorination of methane at 850 K.\nCH4(g)+4Cl2(g)⟶CCl4(g)+4HCl(g)CH4(g)+4Cl2(g)⟶CCl4(g)+4HCl(g)\nWhat is the equilibrium constant for the reaction at 850 K? Would the reaction vessel need to be heated or cooled to keep the temperature of the reaction constant?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.54, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex54",
+    "topic": "Термодинамика",
+    "prompt": "Carbon tetrachloride, an important industrial solvent, is prepared by the chlorination of methane at 850 K.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.54"
+    },
+    "attribution": "Оригинал упр. 16.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

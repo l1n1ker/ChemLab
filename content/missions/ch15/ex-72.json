@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the mass of potassium cyanide ion that must be added to 100 mL of solution to dissolve 2.0 ×× 10–2 mol of silver cyanide, AgCN.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.72, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex72",
+    "topic": "Другие виды равновесий",
+    "prompt": "Calculate the mass of potassium cyanide ion that must be added to 100 mL of solution to dissolve 2.0 ×× 10–2 mol of silver cyanide, AgCN.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.72"
+    },
+    "attribution": "Оригинал упр. 15.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

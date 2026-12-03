@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a symbol for each of the following neutral isotopes. Include the atomic number and mass number for each.\n(a) the alkali metal with 11 protons and a mass number of 23\n(b) the noble gas element with 75 neutrons in its nucleus and 54 electrons in the neutral atom\n(c) the isotope with 33 protons and 40 neutrons in its nucleus\n(d) the alkaline earth metal with 88 electrons and 138 neutrons\n\nИсточник: OpenStax Chemistry 2e, упр. 2.43, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex43",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "Write a symbol for each of the following neutral isotopes. Include the atomic number and mass number for each.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.43"
+    },
+    "attribution": "Оригинал упр. 2.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

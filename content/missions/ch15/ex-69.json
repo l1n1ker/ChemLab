@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the dissociation constant, Kd = 3.4 ×× 10–15, calculate the equilibrium concentrations of Zn2+ and OH– in a 0.0465-M solution of Zn(OH)42−.Zn(OH)42−.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.69, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex69",
+    "topic": "Другие виды равновесий",
+    "prompt": "Using the dissociation constant, Kd = 3.4 ×× 10–15, calculate the equilibrium concentrations of Zn2+ and OH– in a 0.0465-M solution of Zn(OH",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.69"
+    },
+    "attribution": "Оригинал упр. 15.69 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

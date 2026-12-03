@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn the early days of automobiles, illumination at night was provided by burning acetylene, C2H2. Though no longer used as auto headlamps, acetylene is still used as a source of light by some cave explorers. The acetylene is (was) prepared in the lamp by the reaction of water with calcium carbide, CaC2:\nCaC2(s)+2H2O(l)⟶Ca(OH)2(s)+C2H2(g).CaC2(s)+2H2O(l)⟶Ca(OH)2(s)+C2H2(g).\nCalculate the standard enthalpy of the reaction. The ΔHf°ΔHf° of CaC2 is −15.14 kcal/mol.\n\nИсточник: OpenStax Chemistry 2e, упр. 5.77, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex77",
+    "topic": "Термохимия",
+    "prompt": "In the early days of automobiles, illumination at night was provided by burning acetylene, C2H2. Though no longer used as auto headlamps, ac",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.77"
+    },
+    "attribution": "Оригинал упр. 5.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

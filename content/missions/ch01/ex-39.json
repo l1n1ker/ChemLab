@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the name of the prefix and the quantity indicated by the following symbols that are used with SI base units.\n(a) c\n(b) d\n(c) G\n(d) k\n(e) m\n(f) n\n(g) p\n(h) T\n\nИсточник: OpenStax Chemistry 2e, упр. 1.39, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex39",
+    "topic": "Основные идеи химии",
+    "prompt": "Give the name of the prefix and the quantity indicated by the following symbols that are used with SI base units.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.39"
+    },
+    "attribution": "Оригинал упр. 1.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

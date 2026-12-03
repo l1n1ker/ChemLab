@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nNitrogen monoxide, NO, reacts with hydrogen, H2, according to the following equation:\n2NO+2H2⟶N2+2H2O2NO+2H2⟶N2+2H2O\nWhat would the rate law be if the mechanism for this reaction were:\n2NO+H2⟶N2+H2O2(slow)H2O2+H2⟶2H2O(fast)2NO+H2⟶N2+H2O2(slow)H2O2+H2⟶2H2O(fast)\n\nИсточник: OpenStax Chemistry 2e, упр. 12.73, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex73",
+    "topic": "Кинетика",
+    "prompt": "Nitrogen monoxide, NO, reacts with hydrogen, H2, according to the following equation:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.73"
+    },
+    "attribution": "Оригинал упр. 12.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

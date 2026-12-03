@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the Lewis structures for CO2 and CO, and predict the number of σ and π bonds for each molecule.\n(a) CO2\n(b) CO\n\nИсточник: OpenStax Chemistry 2e, упр. 8.8, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex8",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Draw the Lewis structures for CO2 and CO, and predict the number of σ and π bonds for each molecule.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.8"
+    },
+    "attribution": "Оригинал упр. 8.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

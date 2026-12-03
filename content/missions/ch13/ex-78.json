@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat are the concentrations of PCl5, PCl3, and Cl2 in an equilibrium mixture produced by the decomposition of a sample of pure PCl5 with [PCl5] = 2.00 M?\nPCl\n5\n(\ng\n)\n⇌\nPCl\n3\n(\ng\n)\n+\nCl\n2\n(\ng\n)\nK\nc\n=\n0.0211\nPCl\n5\n(\ng\n)\n⇌\nPCl\n3\n(\ng\n)\n+\nCl\n2\n(\ng\n)\nK\nc\n=\n0.0211\n\nИсточник: OpenStax Chemistry 2e, упр. 13.78, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex78",
+    "topic": "Химическое равновесие",
+    "prompt": "What are the concentrations of PCl5, PCl3, and Cl2 in an equilibrium mixture produced by the decomposition of a sample of pure PCl5 with [PC",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.78"
+    },
+    "attribution": "Оригинал упр. 13.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

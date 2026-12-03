@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite balanced chemical equations for the reactions used to prepare each of the following compounds from the given starting material(s). In some cases, additional reactants may be required.\n(a) solid ammonium nitrate from gaseous molecular nitrogen via a two-step process (first reduce the nitrogen to ammonia, then neutralize the ammonia with an appropriate acid)\n(b) gaseous hydrogen bromide from liquid molecular bromine via a one-step redox reaction\n(c) gaseous H2S from solid Zn and S via a two-step process (first a redox reaction between the starting materials, then reaction of the product with a strong acid)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.35, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex35",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Write balanced chemical equations for the reactions used to prepare each of the following compounds from the given starting material(s). In ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.35"
+    },
+    "attribution": "Оригинал упр. 4.35 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

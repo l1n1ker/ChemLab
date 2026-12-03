@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSometimes equilibria for complex ions are described in terms of dissociation constants, Kd. For the complex ion AlF63−AlF63− the dissociation reaction is:\nAlF63−⇌Al3++6F−AlF63−⇌Al3++6F− and Kd=[Al3+][F−]6[AlF63−]=2×10−24Kd=[Al3+][F−]6[AlF63−]=2×10−24\nCalculate the value of the formation constant, Kf, for AlF63−.AlF63−.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.66, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex66",
+    "topic": "Другие виды равновесий",
+    "prompt": "Sometimes equilibria for complex ions are described in terms of dissociation constants, Kd. For the complex ion AlF63−AlF63− the dissociatio",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.66"
+    },
+    "attribution": "Оригинал упр. 15.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

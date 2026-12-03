@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the electron pair geometry and the molecular structure of each of the following molecules:\n(a) ClNO (N is the central atom)\n(b) CS2\n(c) Cl2CO (C is the central atom)\n(d) Cl2SO (S is the central atom)\n(e) SO2F2 (S is the central atom)\n(f) XeO2F2 (Xe is the central atom)\n(g) ClOF2+ClOF2+ (Cl is the central atom)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.95, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex95",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Identify the electron pair geometry and the molecular structure of each of the following molecules:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.95"
+    },
+    "attribution": "Оригинал упр. 7.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

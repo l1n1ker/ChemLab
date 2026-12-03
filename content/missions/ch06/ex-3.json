@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFM-95, an FM radio station, broadcasts at a frequency of 9.51 ×× 107 s−1 (95.1 MHz). What is the wavelength of these radio waves in meters?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.3, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch6-ex3",
+    "topic": "Электронное строение и периодичность",
+    "prompt": "FM-95, an FM radio station, broadcasts at a frequency of 9.51 ×× 107 s−1 (95.1 MHz). What is the wavelength of these radio waves in meters?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "exercise": "6.3"
+    },
+    "attribution": "Оригинал упр. 6.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

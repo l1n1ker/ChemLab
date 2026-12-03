@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following reactions all occur in a blast furnace. Which of these are redox reactions?\n(a) 3Fe2O3(s)+CO(g)⟶2Fe3O4(s)+CO2(g)3Fe2O3(s)+CO(g)⟶2Fe3O4(s)+CO2(g)\n(b) Fe3O4(s)+CO(g)⟶3FeO(s)+CO2(g)Fe3O4(s)+CO(g)⟶3FeO(s)+CO2(g)\n(c) FeO(s)+CO(g)⟶Fe(l)+CO2(g)FeO(s)+CO(g)⟶Fe(l)+CO2(g)\n(d) C(s)+O2(g)⟶CO2(g)C(s)+O2(g)⟶CO2(g)\n(e) C(s)+CO2(g)⟶2CO(g)C(s)+CO2(g)⟶2CO(g)\n(f) CaCO3(s)⟶CaO(s)+CO2(g)CaCO3(s)⟶CaO(s)+CO2(g)\n(g) CaO(s)+SiO2(s)⟶CaSiO3(l)CaO(s)+SiO2(s)⟶CaSiO3(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 19.8, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch19-ex8",
+    "topic": "Переходные металлы и комплексные соединения",
+    "prompt": "The following reactions all occur in a blast furnace. Which of these are redox reactions?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/19-exercises",
+      "exercise": "19.8"
+    },
+    "attribution": "Оригинал упр. 19.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

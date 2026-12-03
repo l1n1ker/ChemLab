@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConvert the values of Kc to values of KP or the values of KP to values of Kc.\n(a) Cl2(g)+Br2(g)⇌2BrCl(g)Kc=4.7×10−2at25°CCl2(g)+Br2(g)⇌2BrCl(g)Kc=4.7×10−2at25°C\n(b) 2SO2(g)+O2(g)⇌2SO3(g)KP=48.2at500°C2SO2(g)+O2(g)⇌2SO3(g)KP=48.2at500°C\n(c) CaCl2·6H2O(s)⇌CaCl2(s)+6H2O(g)KP=5.09×10−44at25°CCaCl2·6H2O(s)⇌CaCl2(s)+6H2O(g)KP=5.09×10−44at25°C\n(d) H2O(l)⇌H2O(g)KP=0.196at60°CH2O(l)⇌H2O(g)KP=0.196at60°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.26, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex26",
+    "topic": "Химическое равновесие",
+    "prompt": "Convert the values of Kc to values of KP or the values of KP to values of Kc.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.26"
+    },
+    "attribution": "Оригинал упр. 13.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the standard entropy data in Appendix G to determine the change in entropy for each of the following reactions. All the processes occur at the standard conditions and 25 °C.\n(a) MnO2(s)⟶Mn(s)+O2(g)MnO2(s)⟶Mn(s)+O2(g)\n(b) H2(g)+Br2(l)⟶2HBr(g)H2(g)+Br2(l)⟶2HBr(g)\n(c) Cu(s)+S(g)⟶CuS(s)Cu(s)+S(g)⟶CuS(s)\n(d) 2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)2LiOH(s)+CO2(g)⟶Li2CO3(s)+H2O(g)\n(e) CH4(g)+O2(g)⟶C(s,graphite)+2H2O(g)CH4(g)+O2(g)⟶C(s,graphite)+2H2O(g)\n(f) CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)CS2(g)+3Cl2(g)⟶CCl4(g)+S2Cl2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 16.28, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex28",
+    "topic": "Термодинамика",
+    "prompt": "Use the standard entropy data in Appendix G to determine the change in entropy for each of the following reactions. All the processes occur ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.28"
+    },
+    "attribution": "Оригинал упр. 16.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

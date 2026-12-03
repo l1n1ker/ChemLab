@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the Lewis structures and predict the shape of each compound or ion:\n(a) CO2\n(b) NO2−NO2−\n(c) SO3\n(d) SO32−SO32−\n\nИсточник: OpenStax Chemistry 2e, упр. 7.106, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex106",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Draw the Lewis structures and predict the shape of each compound or ion:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.106"
+    },
+    "attribution": "Оригинал упр. 7.106 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

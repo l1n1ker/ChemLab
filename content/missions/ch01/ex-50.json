@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following quantities were reported on the labels of commercial products. Determine the number of significant figures in each.\n(a) 0.0055 g active ingredients\n(b) 12 tablets\n(c) 3% hydrogen peroxide\n(d) 5.5 ounces\n(e) 473 mL\n(f) 1.75% bismuth\n(g) 0.001% phosphoric acid\n(h) 99.80% inert ingredients\n\nИсточник: OpenStax Chemistry 2e, упр. 1.50, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex50",
+    "topic": "Основные идеи химии",
+    "prompt": "The following quantities were reported on the labels of commercial products. Determine the number of significant figures in each.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.50"
+    },
+    "attribution": "Оригинал упр. 1.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

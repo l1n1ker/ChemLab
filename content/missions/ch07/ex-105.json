@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDescribe the molecular structure around the indicated atom or atoms:\n(a) the sulfur atom in sulfuric acid, H2SO4 [(HO)2SO2]\n(b) the chlorine atom in chloric acid, HClO3 [HOClO2]\n(c) the oxygen atom in hydrogen peroxide, HOOH\n(d) the nitrogen atom in nitric acid, HNO3 [HONO2]\n(e) the oxygen atom in the OH group in nitric acid, HNO3 [HONO2]\n(f) the central oxygen atom in the ozone molecule, O3\n(g) each of the carbon atoms in propyne, CH3CCH\n(h) the carbon atom in Freon, CCl2F2\n(i) each of the carbon atoms in allene, H2CCCH2\n\nИсточник: OpenStax Chemistry 2e, упр. 7.105, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 360
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex105",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Describe the molecular structure around the indicated atom or atoms:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.105"
+    },
+    "attribution": "Оригинал упр. 7.105 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

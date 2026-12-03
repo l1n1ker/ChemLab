@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nToluene, C6H5CH3, is oxidized by air under carefully controlled conditions to benzoic acid, C6H5CO2H, which is used to prepare the food preservative sodium benzoate, C6H5CO2Na. What is the percent yield of a reaction that converts 1.000 kg of toluene to 1.21 kg of benzoic acid?\n2\nC\n6\nH\n5\nCH\n3\n+\n3\nO\n2\n⟶\n2\nC\n6\nH\n5\nCO\n2\nH\n+\n2\nH\n2\nO\n2\nC\n6\nH\n5\nCH\n3\n+\n3\nO\n2\n⟶\n2\nC\n6\nH\n5\nCO\n2\nH\n+\n2\nH\n2\nO\n\nИсточник: OpenStax Chemistry 2e, упр. 4.67, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex67",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Toluene, C6H5CH3, is oxidized by air under carefully controlled conditions to benzoic acid, C6H5CO2H, which is used to prepare the food pres",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.67"
+    },
+    "attribution": "Оригинал упр. 4.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate ΔH for the reaction described by the equation. (Hint: Use the value for the approximate amount of heat absorbed by the reaction that you calculated in a previous exercise.)\nBa(OH)2·8H2O(s)+2NH4SCN(aq)⟶Ba(SCN)2(aq)+2NH3(aq)+10H2O(l)Ba(OH)2·8H2O(s)+2NH4SCN(aq)⟶Ba(SCN)2(aq)+2NH3(aq)+10H2O(l)\n\nИсточник: OpenStax Chemistry 2e, упр. 5.42, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 184
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch5-ex42",
+    "topic": "Термохимия",
+    "prompt": "Calculate ΔH for the reaction described by the equation. (Hint: Use the value for the approximate amount of heat absorbed by the reaction th",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
+      "exercise": "5.42"
+    },
+    "attribution": "Оригинал упр. 5.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

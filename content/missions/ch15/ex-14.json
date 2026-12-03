@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAssuming that no equilibria other than dissolution are involved, calculate the molar solubility of each of the following from its solubility product:\n(a) Ag2SO4\n(b) PbBr2\n(c) AgI\n(d) CaC2O4·H2O\n\nИсточник: OpenStax Chemistry 2e, упр. 15.14, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex14",
+    "topic": "Другие виды равновесий",
+    "prompt": "Assuming that no equilibria other than dissolution are involved, calculate the molar solubility of each of the following from its solubility",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.14"
+    },
+    "attribution": "Оригинал упр. 15.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

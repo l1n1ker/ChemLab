@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nEthylene can be produced by the pyrolysis of ethane:\nC2H6⟶C2H4+H2C2H6⟶C2H4+H2\nHow many kilograms of ethylene is produced by the pyrolysis of 1.000 ×× 103 kg of ethane, assuming a 100.0% yield?\n\nИсточник: OpenStax Chemistry 2e, упр. 20.29, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex29",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Ethylene can be produced by the pyrolysis of ethane:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.29"
+    },
+    "attribution": "Оригинал упр. 20.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

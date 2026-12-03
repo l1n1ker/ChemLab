@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConvert the values of Kc to values of KP or the values of KP to values of Kc.\n(a) N2(g)+3H2(g)⇌2NH3(g)Kc=0.50at400°CN2(g)+3H2(g)⇌2NH3(g)Kc=0.50at400°C\n(b) H2(g)+I2(g)⇌2HI(g)Kc=50.2at448°CH2(g)+I2(g)⇌2HI(g)Kc=50.2at448°C\n(c) Na2SO4·10H2O(s)⇌Na2SO4(s)+10H2O(g)KP=4.08×10−25at25°CNa2SO4·10H2O(s)⇌Na2SO4(s)+10H2O(g)KP=4.08×10−25at25°C\n(d) H2O(l)⇌H2O(g)KP=0.122at50°CH2O(l)⇌H2O(g)KP=0.122at50°C\n\nИсточник: OpenStax Chemistry 2e, упр. 13.25, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex25",
+    "topic": "Химическое равновесие",
+    "prompt": "Convert the values of Kc to values of KP or the values of KP to values of Kc.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.25"
+    },
+    "attribution": "Оригинал упр. 13.25 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

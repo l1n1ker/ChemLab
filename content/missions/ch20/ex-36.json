@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDraw the condensed formulas for each of the following compounds:\n(a) dipropyl ether\n(b) 2,2-dimethyl-3-hexanol\n(c) 2-ethoxybutane\n\nИсточник: OpenStax Chemistry 2e, упр. 20.36, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex36",
+    "topic": "Органическая химия (10 класс)",
+    "prompt": "Draw the condensed formulas for each of the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.36"
+    },
+    "attribution": "Оригинал упр. 20.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

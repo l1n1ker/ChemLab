@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following reaction has KP = 4.50 ×× 10−5 at 720 K.\nN2(g)+3H2(g)⇌2NH3(g)N2(g)+3H2(g)⇌2NH3(g)\nIf a reaction vessel is filled with each gas to the partial pressures listed, in which direction will it shift to reach equilibrium? P(NH3) = 93 atm, P(N2) = 48 atm, and P(H2) = 52 atm\n\nИсточник: OpenStax Chemistry 2e, упр. 13.19, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex19",
+    "topic": "Химическое равновесие",
+    "prompt": "The following reaction has KP = 4.50 ×× 10−5 at 720 K.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.19"
+    },
+    "attribution": "Оригинал упр. 13.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

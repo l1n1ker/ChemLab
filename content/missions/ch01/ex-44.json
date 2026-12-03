@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExpress each of the following numbers in scientific notation with correct significant figures:\n(a) 711.0\n(b) 0.239\n(c) 90743\n(d) 134.2\n(e) 0.05499\n(f) 10000.0\n(g) 0.000000738592\n\nИсточник: OpenStax Chemistry 2e, упр. 1.44, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex44",
+    "topic": "Основные идеи химии",
+    "prompt": "Express each of the following numbers in scientific notation with correct significant figures:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.44"
+    },
+    "attribution": "Оригинал упр. 1.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

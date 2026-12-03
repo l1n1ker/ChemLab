@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why the pH does not change significantly when a small amount of an acid or a base is added to a solution that contains equal amounts of the acid H3PO4 and a salt of its conjugate base NaH2PO4.\n\nИсточник: OpenStax Chemistry 2e, упр. 14.78, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex78",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Explain why the pH does not change significantly when a small amount of an acid or a base is added to a solution that contains equal amounts",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.78"
+    },
+    "attribution": "Оригинал упр. 14.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

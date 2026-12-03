@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the following isotopes that have missing information, fill in the missing information to complete the notation\n(a) 1434X1434X\n(b) X36PX36P\n(c) X57MnX57Mn\n(d) 56121X56121X\n\nИсточник: OpenStax Chemistry 2e, упр. 21.3, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex3",
+    "topic": "Ядерная химия",
+    "prompt": "For the following isotopes that have missing information, fill in the missing information to complete the notation",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.3"
+    },
+    "attribution": "Оригинал упр. 21.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

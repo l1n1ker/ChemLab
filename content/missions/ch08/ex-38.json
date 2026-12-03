@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the bond order for an ion with this configuration:\n(\nσ\n2\ns\n)\n2\n(\nσ\n2\ns\n*\n)\n2\n(\nσ\n2\np\nx\n)\n2\n(\nπ\n2\np\ny\n,\nπ\n2\np\nz\n)\n4\n(\nπ\n2\np\ny\n*\n,\nπ\n2\np\nz\n*\n)\n3\n(\nσ\n2\ns\n)\n2\n(\nσ\n2\ns\n*\n)\n2\n(\nσ\n2\np\nx\n)\n2\n(\nπ\n2\np\ny\n,\nπ\n2\np\nz\n)\n4\n(\nπ\n2\np\ny\n*\n,\nπ\n2\np\nz\n*\n)\n3\n\nИсточник: OpenStax Chemistry 2e, упр. 8.38, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex38",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Calculate the bond order for an ion with this configuration:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.38"
+    },
+    "attribution": "Оригинал упр. 8.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

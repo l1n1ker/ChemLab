@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many grams of Zn(CN)2(s) (117.44 g/mol) would be soluble in 100 mL of H2O? Include the balanced reaction and the expression for Ksp in your answer. The Ksp value for Zn(CN)2(s) is 3.0 ×× 10–16.\n\nИсточник: OpenStax Chemistry 2e, упр. 15.60, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch15-ex60",
+    "topic": "Другие виды равновесий",
+    "prompt": "How many grams of Zn(CN)2(s) (117.44 g/mol) would be soluble in 100 mL of H2O? Include the balanced reaction and the expression for Ksp in y",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/15-exercises",
+      "exercise": "15.60"
+    },
+    "attribution": "Оригинал упр. 15.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

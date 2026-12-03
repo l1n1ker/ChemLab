@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate whether each of the following molecules is polar or nonpolar. You may wish to review the chapter on chemical bonding and molecular geometry.\n(a) XeF2\n(b) XeF4\n(c) XeO3\n(d) XeO4\n(e) XeOF4\n\nИсточник: OpenStax Chemistry 2e, упр. 18.113, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex113",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Indicate whether each of the following molecules is polar or nonpolar. You may wish to review the chapter on chemical bonding and molecular ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.113"
+    },
+    "attribution": "Оригинал упр. 18.113 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

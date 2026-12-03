@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the name and symbol of the prefixes used with SI units to indicate multiplication by the following exact quantities.\n(a) 103\n(b) 10−2\n(c) 0.1\n(d) 10−3\n(e) 1,000,000\n(f) 0.000001\n\nИсточник: OpenStax Chemistry 2e, упр. 1.38, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 294
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex38",
+    "topic": "Основные идеи химии",
+    "prompt": "Give the name and symbol of the prefixes used with SI units to indicate multiplication by the following exact quantities.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.38"
+    },
+    "attribution": "Оригинал упр. 1.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

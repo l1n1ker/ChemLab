@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite conversion factors (as ratios) for the number of:\n(a) kilometers in 1 mile\n(b) liters in 1 cubic foot\n(c) grams in 1 ounce\n\nИсточник: OpenStax Chemistry 2e, упр. 1.58, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex58",
+    "topic": "Основные идеи химии",
+    "prompt": "Write conversion factors (as ratios) for the number of:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.58"
+    },
+    "attribution": "Оригинал упр. 1.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

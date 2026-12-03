@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite balanced chemical equations for the following reactions:\n(a) zinc metal heated in a stream of oxygen gas\n(b) zinc carbonate heated until loss of mass stops\n(c) zinc carbonate added to a solution of acetic acid, CH3CO2H\n(d) zinc added to a solution of hydrobromic acid\n\nИсточник: OpenStax Chemistry 2e, упр. 18.81, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex81",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Write balanced chemical equations for the following reactions:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.81"
+    },
+    "attribution": "Оригинал упр. 18.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

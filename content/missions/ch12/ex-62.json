@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHydrogen iodide, HI, decomposes in the gas phase to produce hydrogen, H2, and iodine, I2. The value of the rate constant, k, for the reaction was measured at several different temperatures and the data are shown here:\nTemperature (K)\nk (L mol−1 s−1)\n555\n6.23 ×× 10−7\n575\n2.42 ×× 10−6\n645\n1.44 ×× 10−4\n700\n2.01 ×× 10−3\nWhat is the value of the activation energy (in kJ/mol) for this reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.62, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 404
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex62",
+    "topic": "Кинетика",
+    "prompt": "Hydrogen iodide, HI, decomposes in the gas phase to produce hydrogen, H2, and iodine, I2. The value of the rate constant, k, for the reactio",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.62"
+    },
+    "attribution": "Оригинал упр. 12.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

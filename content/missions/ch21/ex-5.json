@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the nuclide notation, including charge if applicable, for atoms with the following characteristics:\n(a) 25 protons, 20 neutrons, 24 electrons\n(b) 45 protons, 24 neutrons, 43 electrons\n(c) 53 protons, 89 neutrons, 54 electrons\n(d) 97 protons, 146 neutrons, 97 electrons\n\nИсточник: OpenStax Chemistry 2e, упр. 21.5, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex5",
+    "topic": "Ядерная химия",
+    "prompt": "Write the nuclide notation, including charge if applicable, for atoms with the following characteristics:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.5"
+    },
+    "attribution": "Оригинал упр. 21.5 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the pH and the pOH of each of the following solutions at 25 °C for which the substances ionize completely:\n(a) 0.000259 M HClO4\n(b) 0.21 M NaOH\n(c) 0.000071 M Ba(OH)2\n(d) 2.5 M KOH\n\nИсточник: OpenStax Chemistry 2e, упр. 14.19, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch14-ex19",
+    "topic": "Кислотно-основные равновесия",
+    "prompt": "Calculate the pH and the pOH of each of the following solutions at 25 °C for which the substances ionize completely:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-exercises",
+      "exercise": "14.19"
+    },
+    "attribution": "Оригинал упр. 14.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

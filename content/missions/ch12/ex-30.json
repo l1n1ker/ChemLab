@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe annual production of HNO3 in 2013 was 60 million metric tons Most of that was prepared by the following sequence of reactions, each run in a separate reaction vessel.\n(a) 4NH3(g)+5O2(g)⟶4NO(g)+6H2O(g)4NH3(g)+5O2(g)⟶4NO(g)+6H2O(g)\n(b) 2NO(g)+O2(g)⟶2NO2(g)2NO(g)+O2(g)⟶2NO2(g)\n(c) 3NO2(g)+H2O(l)⟶2HNO3(aq)+NO(g)3NO2(g)+H2O(l)⟶2HNO3(aq)+NO(g)\nThe first reaction is run by burning ammonia in air over a platinum catalyst. This reaction is fast. The reaction in equation (c) is also fast. The second reaction limits the rate at which nitric acid can be prepared from ammonia. If equation (b) is second order in NO and first order in O2, what is the rate of formation of NO2 when the oxygen concentration is 0.50 M and the nitric oxide concentration is 0.75 M? The rate constant for the reaction is 5.8 ×× 10−6 L2 mol−2 s−1.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.30, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex30",
+    "topic": "Кинетика",
+    "prompt": "The annual production of HNO3 in 2013 was 60 million metric tons Most of that was prepared by the following sequence of reactions, each run ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.30"
+    },
+    "attribution": "Оригинал упр. 12.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

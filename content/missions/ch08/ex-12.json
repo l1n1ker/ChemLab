@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the hybridization of the central atom in each of the following?\n(a) BeH2\n(b) SF6\n(c) PO43−PO43−\n(d) PCl5\n\nИсточник: OpenStax Chemistry 2e, упр. 8.12, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex12",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "What is the hybridization of the central atom in each of the following?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.12"
+    },
+    "attribution": "Оригинал упр. 8.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

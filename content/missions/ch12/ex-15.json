@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow will the rate of reaction change for the process: CO(g)+NO2(g)⟶CO2(g)+NO(g)CO(g)+NO2(g)⟶CO2(g)+NO(g) if the rate law for the reaction is rate=k[NO2]2?rate=k[NO2]2?\n(a) Decreasing the pressure of NO2 from 0.50 atm to 0.250 atm.\n(b) Increasing the concentration of CO from 0.01 M to 0.03 M.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.15, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 206
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex15",
+    "topic": "Кинетика",
+    "prompt": "How will the rate of reaction change for the process: CO(g)+NO2(g)⟶CO2(g)+NO(g)CO(g)+NO2(g)⟶CO2(g)+NO(g) if the rate law for the reaction is",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.15"
+    },
+    "attribution": "Оригинал упр. 12.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

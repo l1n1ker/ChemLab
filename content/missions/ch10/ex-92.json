@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following elements reacts with sulfur to form a solid in which the sulfur atoms form a closest-packed array with all of the octahedral holes occupied: Li, Na, Be, Ca, or Al?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.92, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex92",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Which of the following elements reacts with sulfur to form a solid in which the sulfur atoms form a closest-packed array with all of the oct",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.92"
+    },
+    "attribution": "Оригинал упр. 10.92 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

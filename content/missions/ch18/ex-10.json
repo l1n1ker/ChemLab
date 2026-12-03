@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe elements sodium, aluminum, and chlorine are in the same period.\n(a) Which has the greatest electronegativity?\n(b) Which of the atoms is smallest?\n(c) Write the Lewis structure for the simplest covalent compound that can form between aluminum and chlorine.\n(d) Will the oxide of each element be acidic, basic, or amphoteric?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.10, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex10",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "The elements sodium, aluminum, and chlorine are in the same period.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.10"
+    },
+    "attribution": "Оригинал упр. 18.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following nuclei lie within the band of stability shown in Figure 21.2?\n(a) argon-40\n(b) oxygen-16\n(c) 122Ba\n(d) 58Ni\n(e) 205Tl\n(f) 210Tl\n(g) 226Ra\n(h) magnesium-24\n\nИсточник: OpenStax Chemistry 2e, упр. 21.10, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 338
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch21-ex10",
+    "topic": "Ядерная химия",
+    "prompt": "Which of the following nuclei lie within the band of stability shown in Figure 21.2?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/21-exercises",
+      "exercise": "21.10"
+    },
+    "attribution": "Оригинал упр. 21.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

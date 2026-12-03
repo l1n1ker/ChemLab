@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the best choice in each of the following. You may wish to review the chapter on electronic structure for relevant examples.\n(a) the most metallic of the elements Al, Be, and Ba\n(b) the most covalent of the compounds NaCl, CaCl2, and BeCl2\n(c) the lowest first ionization energy among the elements Rb, K, and Li\n(d) the smallest among Al, Al+, and Al3+\n(e) the largest among Cs+, Ba2+, and Xe\n\nИсточник: OpenStax Chemistry 2e, упр. 18.4, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 272
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex4",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "Predict the best choice in each of the following. You may wish to review the chapter on electronic structure for relevant examples.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.4"
+    },
+    "attribution": "Оригинал упр. 18.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following, indicate the hybridization of the nitrogen atom (for N3−,N3−, the central nitrogen).\n(a) N2F4\n(b) NH2−NH2−\n(c) NF3\n(d) N3−N3−\n\nИсточник: OpenStax Chemistry 2e, упр. 18.60, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex60",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "For each of the following, indicate the hybridization of the nitrogen atom (for N3−,N3−, the central nitrogen).",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.60"
+    },
+    "attribution": "Оригинал упр. 18.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

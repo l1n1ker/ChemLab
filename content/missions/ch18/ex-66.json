@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe equivalence point for the titration of a 25.00-mL sample of CsOH solution with 0.1062 M HNO3 is at 35.27 mL. What is the concentration of the CsOH solution?\n\nИсточник: OpenStax Chemistry 2e, упр. 18.66, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch18-ex66",
+    "topic": "Металлы, металлоиды, неметаллы",
+    "prompt": "The equivalence point for the titration of a 25.00-mL sample of CsOH solution with 0.1062 M HNO3 is at 35.27 mL. What is the concentration o",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/18-exercises",
+      "exercise": "18.66"
+    },
+    "attribution": "Оригинал упр. 18.66 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

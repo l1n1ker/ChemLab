@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA friend tells you that the 2s orbital for fluorine starts off at a much lower energy than the 2s orbital for lithium, so the resulting σ2s molecular orbital in F2 is more stable than in Li2. Do you agree?\n\nИсточник: OpenStax Chemistry 2e, упр. 8.45, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 162
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex45",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "A friend tells you that the 2s orbital for fluorine starts off at a much lower energy than the 2s orbital for lithium, so the resulting σ2s ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.45"
+    },
+    "attribution": "Оригинал упр. 8.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

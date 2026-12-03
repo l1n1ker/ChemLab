@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many significant figures are contained in each of the following measurements?\n(a) 38.7 g\n(b) 2 ×× 1018 m\n(c) 3,486,002 kg\n(d) 9.74150 ×× 10−4 J\n(e) 0.0613 cm3\n(f) 17.0 kg\n(g) 0.01400 g/mL\n\nИсточник: OpenStax Chemistry 2e, упр. 1.48, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex48",
+    "topic": "Основные идеи химии",
+    "prompt": "How many significant figures are contained in each of the following measurements?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.48"
+    },
+    "attribution": "Оригинал упр. 1.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the minimum mass of CaCO3 required to establish equilibrium at a certain temperature in a 6.50-L container if the equilibrium constant (Kc) is 0.50 for the decomposition reaction of CaCO3 at that temperature?\nCaCO\n3\n(\ns\n)\n⇌\nCaO\n(\ns\n)\n+\nCO\n2\n(\ng\n)\nCaCO\n3\n(\ns\n)\n⇌\nCaO\n(\ns\n)\n+\nCO\n2\n(\ng\n)\n\nИсточник: OpenStax Chemistry 2e, упр. 13.81, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch13-ex81",
+    "topic": "Химическое равновесие",
+    "prompt": "What is the minimum mass of CaCO3 required to establish equilibrium at a certain temperature in a 6.50-L container if the equilibrium consta",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/13-exercises",
+      "exercise": "13.81"
+    },
+    "attribution": "Оригинал упр. 13.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

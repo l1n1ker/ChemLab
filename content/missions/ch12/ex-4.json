@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA study of the rate of dimerization of C4H6 gave the data shown in the table:\n2C4H6⟶C8H122C4H6⟶C8H12\nTime (s)\n0\n1600\n3200\n4800\n6200\n[C4H6] (M)\n1.00 ×× 10−2\n5.04 ×× 10−3\n3.37 ×× 10−3\n2.53 ×× 10−3\n2.08 ×× 10−3\n(a) Determine the average rate of dimerization between 0 s and 1600 s, and between 1600 s and 3200 s.\n(b) Estimate the instantaneous rate of dimerization at 3200 s from a graph of time versus [C4H6]. What are the units of this rate?\n(c) Determine the average rate of formation of C8H12 at 1600 s and the instantaneous rate of formation at 3200 s from the rates found in parts (a) and (b).\n\nИсточник: OpenStax Chemistry 2e, упр. 12.4, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex4",
+    "topic": "Кинетика",
+    "prompt": "A study of the rate of dimerization of C4H6 gave the data shown in the table:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.4"
+    },
+    "attribution": "Оригинал упр. 12.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

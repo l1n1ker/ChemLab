@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the molarity of the diluted solution when each of the following solutions is diluted to the given final volume?\n(a) 1.00 L of a 0.250-M solution of Fe(NO3)3 is diluted to a final volume of 2.00 L\n(b) 0.5000 L of a 0.1222-M solution of C3H7OH is diluted to a final volume of 1.250 L\n(c) 2.35 L of a 0.350-M solution of H3PO4 is diluted to a final volume of 4.00 L\n(d) 22.50 mL of a 0.025-M solution of C12H22O11 is diluted to 100.0 mL\n\nИсточник: OpenStax Chemistry 2e, упр. 3.63, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 250
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex63",
+    "topic": "Состав веществ и растворы",
+    "prompt": "What is the molarity of the diluted solution when each of the following solutions is diluted to the given final volume?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.63"
+    },
+    "attribution": "Оригинал упр. 3.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

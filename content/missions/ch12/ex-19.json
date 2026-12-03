@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe rate constant for the radioactive decay of 14C is 1.21 ×× 10−4 year−1. The products of the decay are nitrogen atoms and electrons (beta particles):\n614C⟶714N+e−614C⟶714N+e−\nrate=k[614C]rate=k[614C]\nWhat is the instantaneous rate of production of N atoms in a sample with a carbon-14 content of 6.5 ×× 10−9 M?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.19, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 228
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex19",
+    "topic": "Кинетика",
+    "prompt": "The rate constant for the radioactive decay of 14C is 1.21 ×× 10−4 year−1. The products of the decay are nitrogen atoms and electrons (beta ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.19"
+    },
+    "attribution": "Оригинал упр. 12.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

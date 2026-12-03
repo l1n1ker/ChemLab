@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the more polar bond in each of the following pairs of bonds:\n(a) HF or HCl\n(b) NO or CO\n(c) SH or OH\n(d) PCl or SCl\n(e) CH or NH\n(f) SO or PO\n(g) CN or NN\n\nИсточник: OpenStax Chemistry 2e, упр. 7.21, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 316
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex21",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Identify the more polar bond in each of the following pairs of bonds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.21"
+    },
+    "attribution": "Оригинал упр. 7.21 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

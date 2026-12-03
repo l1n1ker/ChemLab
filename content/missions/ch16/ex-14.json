@@ -1,0 +1,31 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider two processes: sublimation of I2(s) and melting of I2(s) (Note: the latter process can occur at the same temperature but somewhat higher pressure).\nI\n2\n(\ns\n)\n⟶\nI\n2\n(\ng\n)\nI\n2\n(\ns\n)\n⟶\nI\n2\n(\ng\n)\nI\n2\n(\ns\n)\n⟶\nI\n2\n(\nl\n)\nI\n2\n(\ns\n)\n⟶\nI\n2\n(\nl\n)\nIs ΔS positive or negative in these processes? In which of the processes will the magnitude of the entropy change be greater?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.14, CC BY 4.0",
+      "x": 60,
+      "y": 60,
+      "width": 320,
+      "height": 430
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch16-ex14",
+    "topic": "Термодинамика",
+    "prompt": "Consider two processes: sublimation of I2(s) and melting of I2(s) (Note: the latter process can occur at the same temperature but somewhat h",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "exercise": "16.14"
+    },
+    "attribution": "Оригинал упр. 16.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}
