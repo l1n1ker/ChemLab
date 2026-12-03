@@ -17,7 +17,7 @@
   "settings": {},
   "mission": {
     "id": "os-ch20-ex35",
-    "topic": "Органическая химия (10 класс)",
+    "topic": "Органическая химия",
     "prompt": "Write the condensed structures of all isomers with the formula C2H6O2. Label the functional group (or groups) of each isomer.",
     "license": "CC BY 4.0",
     "translated": false,

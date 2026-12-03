@@ -2,14 +2,16 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { MissionTree } from '../domain/missions';
+import { useState } from 'react';
+import type { MissionTree, MissionTreeTopic } from '../domain/missions';
 import { t } from '../i18n/ru';
 
 /**
- * FR-36 (v0.36/v0.37): выезжающая боковая панель у правого края — только
- * список ссылок: дерево разделов/тем → названия заданий. Условие задания —
- * предзаполненная карточка на столе (FR-35 внутри файла задания), панель
- * содержимого задания не показывает. Автопроверка отключена (v0.37, TBD).
+ * FR-36 (v0.36…v0.39): выезжающая панель у правого края — только список
+ * ссылок: дерево разделов/тем → названия заданий. Условие задания —
+ * карточка на столе. Два вида (v0.39): «по темам» (как в источнике) и
+ * «по классам» (перегруппировка тем по атрибуту grade); переключатель —
+ * в заголовке панели.
  */
 
 interface MissionPanelProps {
@@ -19,7 +21,42 @@ interface MissionPanelProps {
   onClose: () => void;
 }
 
+type ViewMode = 'source' | 'grade';
+
+function TopicGroup({ topic, onStartTask }: { topic: MissionTreeTopic; onStartTask: (file: string) => void }) {
+  return (
+    <details className="group">
+      <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+        {topic.title}
+      </summary>
+      <ul className="mt-1 space-y-1 pl-2">
+        {topic.tasks.map((item) => (
+          <li key={item.id}>
+            <button
+              type="button"
+              className="w-full rounded-md border border-slate-200 px-3 py-2 text-left text-sm text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+              onClick={() => onStartTask(item.file)}
+            >
+              {item.title}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
 export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelProps) {
+  const [view, setView] = useState<ViewMode>('source');
+
+  // «По классам»: темы перегруппированы по атрибуту grade (v0.39).
+  const byGrade = new Map<number, MissionTreeTopic[]>();
+  for (const topic of tree.topics) {
+    const grade = topic.grade ?? 0;
+    byGrade.set(grade, [...(byGrade.get(grade) ?? []), topic]);
+  }
+  const grades = [...byGrade.keys()].sort((a, b) => a - b);
+
   return (
     <aside
       aria-label={t('mission.open')}
@@ -28,45 +65,69 @@ export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelP
         open ? 'translate-x-0' : 'pointer-events-none invisible translate-x-full'
       }`}
     >
-      <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-700">
+      <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-4 py-3 dark:border-slate-700">
         <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
           {t('mission.open')}
         </h2>
-        <button
-          type="button"
-          aria-label={t('mission.collapse')}
-          className="rounded-md bg-slate-200 px-2 py-1 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-          onClick={onClose}
-        >
-          ✕
-        </button>
+        <div className="flex items-center gap-1">
+          {/* v0.39: переключатель вида дерева */}
+          <div role="group" aria-label={t('mission.view.label')} className="flex rounded-md border border-slate-300 dark:border-slate-600">
+            {(['source', 'grade'] as const).map((mode) => (
+              <button
+                key={mode}
+                type="button"
+                aria-pressed={view === mode}
+                className={`px-2 py-0.5 text-xs ${
+                  view === mode
+                    ? 'bg-slate-700 text-white dark:bg-slate-200 dark:text-slate-900'
+                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                }`}
+                onClick={() => setView(mode)}
+              >
+                {t(mode === 'source' ? 'mission.view.source' : 'mission.view.grade')}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label={t('mission.collapse')}
+            className="rounded-md bg-slate-200 px-2 py-1 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+            onClick={onClose}
+          >
+            ✕
+          </button>
+        </div>
       </div>
 
       <nav className="min-h-0 flex-1 overflow-y-auto p-3">
-        <ul className="space-y-2">
-          {tree.topics.map((topic) => (
-            <li key={topic.id}>
-              <details className="group">
-                <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
-                  {topic.title}
-                </summary>
-                <ul className="mt-1 space-y-1 pl-2">
-                  {topic.tasks.map((item) => (
-                    <li key={item.id}>
-                      <button
-                        type="button"
-                        className="w-full rounded-md border border-slate-200 px-3 py-2 text-left text-sm text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-                        onClick={() => onStartTask(item.file)}
-                      >
-                        {item.title}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            </li>
-          ))}
-        </ul>
+        {view === 'source' ? (
+          <ul className="space-y-2">
+            {tree.topics.map((topic) => (
+              <li key={topic.id}>
+                <TopicGroup topic={topic} onStartTask={onStartTask} />
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <ul className="space-y-2">
+            {grades.map((grade) => (
+              <li key={grade}>
+                <details className="group">
+                  <summary className="cursor-pointer rounded-md px-2 py-1.5 text-sm font-bold text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800">
+                    {t('mission.grade', { grade })}
+                  </summary>
+                  <ul className="mt-1 space-y-2 pl-2">
+                    {byGrade.get(grade)!.map((topic) => (
+                      <li key={topic.id}>
+                        <TopicGroup topic={topic} onStartTask={onStartTask} />
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </li>
+            ))}
+          </ul>
+        )}
       </nav>
     </aside>
   );

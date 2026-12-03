@@ -170,6 +170,10 @@ export const ru = {
 
   'mission.open': 'Задания',
   'mission.collapse': 'Свернуть задания',
+  'mission.view.label': 'Вид списка заданий',
+  'mission.view.source': 'По темам',
+  'mission.view.grade': 'По классам',
+  'mission.grade': '{grade} класс',
 
   'about.open': 'О проекте',
   'about.close': 'Закрыть',

@@ -1219,15 +1219,15 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     // Панель справа: дерево тем со ссылками на задания (массовый занос OpenStax).
     await user.click(screen.getByRole('button', { name: 'Задания' }));
     const panel = screen.getByRole('complementary', { name: 'Задания' });
-    expect(within(panel).getByText('Органическая химия (10 класс)')).toBeInTheDocument();
+    expect(within(panel).getByText('Органическая химия')).toBeInTheDocument();
 
     // Группы свёрнуты по умолчанию: раскрываем первую тему.
-    await user.click(within(panel).getByText('Основные идеи химии'));
+    const summary = within(panel).getByText('Основные идеи химии');
+    await user.click(summary);
 
-    // Клик по первой ссылке задания (не кнопка закрытия панели).
-    const taskButton = within(panel)
-      .getAllByRole('button')
-      .find((b) => b.getAttribute('aria-label') !== 'Свернуть задания')!;
+    // Клик по первой ссылке задания внутри раскрытой группы.
+    const group = summary.closest('details')!;
+    const taskButton = within(group as HTMLElement).getAllByRole('button')[0];
     await user.click(taskButton);
 
     // Стол пуст (вещества ученик собирает сам), условие — карточка на столе.
@@ -1236,5 +1236,29 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     expect(note.value).toContain('ЗАДАНИЕ');
     expect(note.value).toContain('OpenStax');
     expect(note.value).toContain('CC BY 4.0');
+  });
+
+  it('v0.39: переключатель «По классам» пересобирает дерево в разрезе классов', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Задания' }));
+    const panel = screen.getByRole('complementary', { name: 'Задания' });
+
+    // По умолчанию — «по темам» (как в источнике), классовых групп нет.
+    expect(within(panel).queryByText('10 класс')).toBeNull();
+
+    await user.click(within(panel).getByRole('button', { name: 'По классам' }));
+
+    // Классы стали группами верхнего уровня; темы — внутри класса.
+    expect(within(panel).getByText('8 класс')).toBeInTheDocument();
+    expect(within(panel).getByText('10 класс')).toBeInTheDocument();
+    await user.click(within(panel).getByText('10 класс'));
+    expect(within(panel).getByText('Органическая химия')).toBeInTheDocument();
+
+    // Обратно к темам источника.
+    await user.click(within(panel).getByRole('button', { name: 'По темам' }));
+    expect(within(panel).queryByText('10 класс')).toBeNull();
+    expect(within(panel).getByText('Органическая химия')).toBeInTheDocument();
   });
 });

@@ -17,7 +17,7 @@
   "settings": {},
   "mission": {
     "id": "os-ch20-ex1",
-    "topic": "Органическая химия (10 класс)",
+    "topic": "Органическая химия",
     "prompt": "Write the chemical formula and Lewis structure of the following, each of which contains five carbon atoms:",
     "license": "CC BY 4.0",
     "translated": false,

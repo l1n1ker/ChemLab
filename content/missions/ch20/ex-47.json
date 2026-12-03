@@ -17,7 +17,7 @@
   "settings": {},
   "mission": {
     "id": "os-ch20-ex47",
-    "topic": "Органическая химия (10 класс)",
+    "topic": "Органическая химия",
     "prompt": "Write a condensed structural formula, such as CH3CH3, and describe the molecular geometry at each carbon atom.",
     "license": "CC BY 4.0",
     "translated": false,

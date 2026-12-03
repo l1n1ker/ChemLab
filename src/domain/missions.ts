@@ -44,6 +44,8 @@ export interface MissionTreeTask {
 export interface MissionTreeTopic {
   id: string;
   title: string;
+  /** Класс школьной программы (v0.39) — для перегруппировки дерева «по классам». */
+  grade?: number;
   tasks: MissionTreeTask[];
 }
 
