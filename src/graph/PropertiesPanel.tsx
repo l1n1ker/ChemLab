@@ -5,6 +5,7 @@
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
 import { fmt, Formula, formatOxidation } from './format';
+import { KbBlock } from './KbBlock';
 
 /**
  * FR-6: панель свойств выбранной молекулы.
@@ -122,6 +123,8 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
           </p>
         </>
       )}
+
+      {substance && <KbBlock entityRef={`substance:${substance.id}`} />}
     </section>
   );
 }

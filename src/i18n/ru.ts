@@ -126,6 +126,10 @@ export const ru = {
   'atomcard.period': 'Период',
   'atomcard.freeValence': 'Свободных валентностей',
 
+  'kb.title': 'Почему так / Узнать больше',
+  'kb.topic': 'Тема',
+  'kb.source': 'Источник',
+
   'result.open': 'Подробнее',
   'result.title': 'Просмотр результата',
   'result.dismantle': 'Разобрать на атомы',
@@ -180,7 +184,7 @@ export const ru = {
   'about.code': 'Код: AGPL-3.0-only — исходники открыты, github.com/l1n1ker/ChemLab',
   'about.content': 'Контент и данные: CC BY 4.0',
   'about.sources': 'Источники данных и задач:',
-  'about.attributions': '• PubChem (NCBI) — общественное достояние: структуры, 3D-геометрия, свойства веществ\n• komed3/periodic-table — MIT: данные элементов периодической таблицы\n• Цвета CPK — общепринятая палитра Jmol\n• OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.) — CC BY 4.0: задачи, переведённые и адаптированные с английского',
+  'about.attributions': '• PubChem (NCBI) — общественное достояние: структуры, 3D-геометрия, свойства веществ\n• komed3/periodic-table — MIT: данные элементов периодической таблицы\n• Цвета CPK — общепринятая палитра Jmol\n• OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.) — CC BY 4.0: задачи, переведённые и адаптированные с английского\n• База знаний (микро-карточки «Почему так») — собственные тексты ChemLab, CC BY 4.0; кураторские ссылки — PubChem и Википедия',
   'about.machineTranslation': 'Задачи, отмеченные «машинный перевод», переведены локальной моделью и ждут вычитки — сверяйтесь с оригиналом.',
 } as const;
 

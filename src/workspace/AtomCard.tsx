@@ -5,6 +5,7 @@
 import { ELEMENTS } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
 import { fmt } from '../graph/format';
+import { KbBlock } from '../graph/KbBlock';
 import { t } from '../i18n/ru';
 import { getLayout, groupLabel } from './layouts';
 
@@ -62,6 +63,7 @@ export function AtomCardContent({ symbol, freeValence, layoutId }: AtomCardConte
           </div>
         ))}
       </dl>
+      <KbBlock entityRef={`element:${symbol}`} />
     </div>
   );
 }
