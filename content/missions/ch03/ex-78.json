@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA cough syrup contains 5.0% ethyl alcohol, C2H5OH, by mass. If the density of the solution is 0.9928 g/mL, determine the molarity of the alcohol in the cough syrup.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСироп от кашля содержит 5,0 % этилового спирта, C2H5OH, по массе. Если плотность раствора составляет 0,9928 г/мл, определите молярную концентрацию спирта в сиропе от кашля.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.78, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex78",
     "topic": "Состав веществ и растворы",
-    "prompt": "A cough syrup contains 5.0% ethyl alcohol, C2H5OH, by mass. If the density of the solution is 0.9928 g/mL, determine the molarity of the alc",
+    "prompt": "Сироп от кашля содержит 5,0 % этилового спирта, C2H5OH, по массе. Если плотность раствора составляет 0,9928 г/мл, определите молярную концен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.78"
     },
-    "attribution": "Оригинал упр. 3.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.78 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

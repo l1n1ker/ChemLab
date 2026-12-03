@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMake the conversion indicated in each of the following:\n(a) the men’s world record long jump, 29 ft 4¼ in., to meters\n(b) the greatest depth of the ocean, about 6.5 mi, to kilometers\n(c) the area of the state of Oregon, 96,981 mi2, to square kilometers\n(d) the volume of 1 gill (exactly 4 oz) to milliliters\n(e) the estimated volume of the oceans, 330,000,000 mi3, to cubic kilometers.\n(f) the mass of a 3525-lb car to kilograms\n(g) the mass of a 2.3-oz egg to grams\n\nИсточник: OpenStax Chemistry 2e, упр. 1.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыполните указанные ниже преобразования:\n(a) мировой рекорд по прыжкам в длину у мужчин, 29 футов 4¼ дюйма, в метры\n(b) наибольшая глубина океана, около 6,5 миль, в километры\n(c) площадь штата Орегон, 96 981 ми², в квадратные километры\n(d) объем 1 гилла (ровно 4 унции) в миллилитры\n(e) оценочный объем океанов, 330 000 000 ми³, в кубические километры\n(f) масса автомобиля массой 3525 фунтов в килограммы\n(g) масса яйца массой 2,3 унции в граммы\n\nИсточник: OpenStax Chemistry 2e, упр. 1.76, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex76",
     "topic": "Основные идеи химии",
-    "prompt": "Make the conversion indicated in each of the following:",
+    "prompt": "Выполните указанные ниже преобразования:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.76"
     },
-    "attribution": "Оригинал упр. 1.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.76 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

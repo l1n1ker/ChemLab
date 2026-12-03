@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the empirical or molecular formula mass and the molar mass of each of the following minerals:\n(a) limestone, CaCO3\n(b) halite, NaCl\n(c) beryl, Be3Al2Si6O18\n(d) malachite, Cu2(OH)2CO3\n(e) turquoise, CuAl6(PO4)4(OH)8(H2O)4\n\nИсточник: OpenStax Chemistry 2e, упр. 3.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите эмпирическую или молярную массу и молярную массу каждого из следующих минералов:\n(a) известняк, CaCO3\n(b) галит, NaCl\n(c) берилл, Be3Al2Si6O18\n(d) малахит, Cu2(OH)2CO3\n(e) турмалин, CuAl6(PO4)4(OH)8(H2O)4\n\nИсточник: OpenStax Chemistry 2e, упр. 3.14, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex14",
     "topic": "Состав веществ и растворы",
-    "prompt": "Calculate the empirical or molecular formula mass and the molar mass of each of the following minerals:",
+    "prompt": "Вычислите эмпирическую или молярную массу и молярную массу каждого из следующих минералов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.14"
     },
-    "attribution": "Оригинал упр. 3.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.14 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

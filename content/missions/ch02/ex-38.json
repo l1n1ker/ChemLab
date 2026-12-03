@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the periodic table, classify each of the following elements as a metal or a nonmetal, and then further classify each as a main-group (representative) element, transition metal, or inner transition metal:\n(a) cobalt\n(b) europium\n(c) iodine\n(d) indium\n(e) lithium\n(f) oxygen\n(g) cadmium\n(h) terbium\n(i) rhenium\n\nИсточник: OpenStax Chemistry 2e, упр. 2.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя периодическую таблицу, классифицируйте каждый из следующих элементов как металл или неметалл, а затем дополнительно классифицируйте их как элемент главной подгруппы (представительный элемент), переходный металл или внутренний переходный металл:\n(a) кобальт\n(b) европий\n(c) йод\n(d) индий\n(e) литий\n(f) кислород\n(g) кадмий\n(ж) тербий\n(z) рений\n\nИсточник: OpenStax Chemistry 2e, упр. 2.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex38",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Using the periodic table, classify each of the following elements as a metal or a nonmetal, and then further classify each as a main-group (",
+    "prompt": "Используя периодическую таблицу, классифицируйте каждый из следующих элементов как металл или неметалл, а затем дополнительно классифицируйт",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.38"
     },
-    "attribution": "Оригинал упр. 2.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

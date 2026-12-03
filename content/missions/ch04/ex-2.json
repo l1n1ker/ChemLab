@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider molecular, complete ionic, and net ionic equations.\n(a) What is the difference between these types of equations?\n(b) In what circumstance would the complete and net ionic equations for a reaction be identical?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите молекулярные, полные ионные и сокращённые ионные уравнения.\n(a) В чём заключается разница между этими типами уравнений?\n(b) При каких обстоятельствах полные и сокращённые ионные уравнения для реакции будут идентичны?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.2, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex2",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Consider molecular, complete ionic, and net ionic equations.",
+    "prompt": "Рассмотрите молекулярные, полные ионные и сокращённые ионные уравнения.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.2"
     },
-    "attribution": "Оригинал упр. 4.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.2 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

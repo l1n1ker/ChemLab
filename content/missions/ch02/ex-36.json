@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the Build a Molecule simulation to repeat Exercise 2.34, but build a molecule with three carbons, seven hydrogens, and one chlorine.\n(a) Draw the structural formula of this molecule and state its name.\n(b) Can you arrange these atoms to make a different molecule? If so, draw its structural formula and state its name.\n(c) How are the molecules drawn in (a) and (b) the same? How do they differ? What are they called (the type of relationship between these molecules, not their names)?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте симуляцию «Создание молекулы» для повторения упражнения 2.34, но создайте молекулу с тремя атомами углерода, семью атомами водорода и одним атомом хлора.\n(a) Нарисуйте структурную формулу этой молекулы и укажите её название.\n(b) Можно ли расположить эти атомы так, чтобы получить другую молекулу? Если да, то нарисуйте её структурную формулу и укажите название.\n(c) В чём сходство между молекулами, изображёнными в пунктах (a) и (b)? В чём они различаются? Как их называют (тип взаимосвязи между этими молекулами, а не их названия)?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex36",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Use the Build a Molecule simulation to repeat Exercise 2.34, but build a molecule with three carbons, seven hydrogens, and one chlorine.",
+    "prompt": "Используйте симуляцию «Создание молекулы» для повторения упражнения 2.34, но создайте молекулу с тремя атомами углерода, семью атомами водор",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.36"
     },
-    "attribution": "Оригинал упр. 2.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

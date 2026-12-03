@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSoccer is played with a round ball having a circumference between 27 and 28 in. and a weight between 14 and 16 oz. What are these specifications in units of centimeters and grams?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nФутбол играется с круглым мячом, имеющим окружность от 27 до 28 дюймов и вес от 14 до 16 унций. Каковы эти спецификации в единицах сантиметров и граммов?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex61",
     "topic": "Основные идеи химии",
-    "prompt": "Soccer is played with a round ball having a circumference between 27 and 28 in. and a weight between 14 and 16 oz. What are these specificat",
+    "prompt": "Футбол играется с круглым мячом, имеющим окружность от 27 до 28 дюймов и вес от 14 до 16 унций. Каковы эти спецификации в единицах сантиметр",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.61"
     },
-    "attribution": "Оригинал упр. 1.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

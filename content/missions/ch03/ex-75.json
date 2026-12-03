@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn Canada and the United Kingdom, devices that measure blood glucose levels provide a reading in millimoles per liter. If a measurement of 5.3 mM is observed, what is the concentration of glucose (C6H12O6) in mg/dL?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ Канаде и Великобритании устройства для измерения уровня глюкозы в крови выдают показания в миллимолях на литр. Если наблюдается измерение 5,3 мМ, какова концентрация глюкозы (C6H12O6) в мг/дл?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex75",
     "topic": "Состав веществ и растворы",
-    "prompt": "In Canada and the United Kingdom, devices that measure blood glucose levels provide a reading in millimoles per liter. If a measurement of 5",
+    "prompt": "В Канаде и Великобритании устройства для измерения уровня глюкозы в крови выдают показания в миллимолях на литр. Если наблюдается измерение ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.75"
     },
-    "attribution": "Оригинал упр. 3.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

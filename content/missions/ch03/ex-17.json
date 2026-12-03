@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the mass of each of the following:\n(a) 0.0146 mol KOH\n(b) 10.2 mol ethane, C2H6\n(c) 1.6 ×× 10−3 mol Na2 SO4\n(d) 6.854 ×× 103 mol glucose, C6 H12 O6\n(e) 2.86 mol Co(NH3)6Cl3\n\nИсточник: OpenStax Chemistry 2e, упр. 3.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите массу каждого из следующих веществ:\n(a) 0,0146 моль KOH\n(b) 10,2 моль этана, C2H6\n(c) 1,6 ×× 10−3 моль Na2SO4\n(d) 6,854 ×× 103 моль глюкозы, C6H12O6\n(e) 2,86 моль Co(NH3)6Cl3\n\nИсточник: OpenStax Chemistry 2e, упр. 3.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex17",
     "topic": "Состав веществ и растворы",
-    "prompt": "Determine the mass of each of the following:",
+    "prompt": "Определите массу каждого из следующих веществ:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.17"
     },
-    "attribution": "Оригинал упр. 3.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

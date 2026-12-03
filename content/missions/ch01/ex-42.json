@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVisit this density simulation and click the \"reset\" button to ensure all simulator parameters are at their default values.\n(a) Use the water displacement approach to measure the mass and volume of the red block.\n(b) Use the measured mass and volume data from step (a) to calculate the density of the red block.\n(c) Use the vertical green slide control to adjust the fluid density to values well above, then well below, and finally nearly equal to the density of the red block, reporting your observations.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПосетите эту симуляцию плотности и нажмите кнопку «Сброс», чтобы убедиться, что все параметры симулятора установлены в значения по умолчанию. (a) Используйте метод вытеснения воды для измерения массы и объема красного блока. (b) Используйте данные о измеренной массе и объеме из шага (a) для расчета плотности красного блока. (c) Используйте вертикальную зеленую ползунковую панель управления для изменения плотности жидкости до значений значительно выше, затем значительно ниже, и в конечном итоге почти равных плотности красного блока, сообщая о ваших наблюдениях.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex42",
     "topic": "Основные идеи химии",
-    "prompt": "Visit this density simulation and click the \"reset\" button to ensure all simulator parameters are at their default values.",
+    "prompt": "Посетите эту симуляцию плотности и нажмите кнопку «Сброс», чтобы убедиться, что все параметры симулятора установлены в значения по умолчанию",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.42"
     },
-    "attribution": "Оригинал упр. 1.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

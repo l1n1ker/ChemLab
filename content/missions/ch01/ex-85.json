@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSolve these problems about lumber dimensions.\n(a) To describe to a European how houses are constructed in the US, the dimensions of “two-by-four” lumber must be converted into metric units. The thickness ×× width ×× length dimensions are 1.50 in. ×× 3.50 in. ×× 8.00 ft in the US. What are the dimensions in cm ×× cm ×× m?\n(b) This lumber can be used as vertical studs, which are typically placed 16.0 in. apart. What is that distance in centimeters?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРешите эти задачи по размерам пиломатериалов.\n(a) Чтобы объяснить европейцу, как строятся дома в США, размеры пиломатериала «два на четыре» необходимо перевести в метрическую систему. Размеры толщины ×× ширина ×× длина составляют 1,50 дюйма ×× 3,50 дюйма ×× 8,00 футов в США. Каковы эти размеры в см ×× см ×× м?\n(b) Этот пиломатериал можно использовать в качестве вертикальных стоек, которые обычно устанавливаются с интервалом 16,0 дюйма. Какое это расстояние в сантиметрах?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.85, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex85",
     "topic": "Основные идеи химии",
-    "prompt": "Solve these problems about lumber dimensions.",
+    "prompt": "Решите эти задачи по размерам пиломатериалов.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.85"
     },
-    "attribution": "Оригинал упр. 1.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.85 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

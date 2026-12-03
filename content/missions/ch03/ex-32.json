@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat information is needed to determine the molecular formula of a compound from the empirical formula?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля определения молекулярной формулы вещества по его эмпирической формуле необходима молярная масса соединения.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex32",
     "topic": "Состав веществ и растворы",
-    "prompt": "What information is needed to determine the molecular formula of a compound from the empirical formula?",
+    "prompt": "Для определения молекулярной формулы вещества по его эмпирической формуле необходима молярная масса соединения.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.32"
     },
-    "attribution": "Оригинал упр. 3.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

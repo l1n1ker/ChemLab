@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nRound off each of the following numbers to two significant figures:\n(a) 0.436\n(b) 9.000\n(c) 27.2\n(d) 135\n(e) 1.497 ×× 10−3\n(f) 0.445\n\nИсточник: OpenStax Chemistry 2e, упр. 1.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОкруглите каждое из следующих чисел до двух значащих цифр:\n(a) 0,44\n(b) 9,0\n(c) 27\n(d) 140\n(e) 1,5 × 10−3\n(f) 0,45\n\nИсточник: OpenStax Chemistry 2e, упр. 1.51, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex51",
     "topic": "Основные идеи химии",
-    "prompt": "Round off each of the following numbers to two significant figures:",
+    "prompt": "Округлите каждое из следующих чисел до двух значащих цифр:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.51"
     },
-    "attribution": "Оригинал упр. 1.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.51 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

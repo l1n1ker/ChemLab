@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDiamond is one form of elemental carbon. An engagement ring contains a diamond weighing 1.25 carats (1 carat = 200 mg). How many atoms are present in the diamond?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nАлмаз представляет собой одну из аллотропных модификаций углерода. Свадебное кольцо содержит алмаз массой 1,25 карата (1 карат = 200 мг). Сколько атомов содержится в этом алмазе?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex26",
     "topic": "Состав веществ и растворы",
-    "prompt": "Diamond is one form of elemental carbon. An engagement ring contains a diamond weighing 1.25 carats (1 carat = 200 mg). How many atoms are p",
+    "prompt": "Алмаз представляет собой одну из аллотропных модификаций углерода. Свадебное кольцо содержит алмаз массой 1,25 карата (1 карат = 200 мг). Ск",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.26"
     },
-    "attribution": "Оригинал упр. 3.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

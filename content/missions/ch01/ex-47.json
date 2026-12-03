@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate whether each of the following can be determined exactly or must be measured with some degree of uncertainty:\n(a) the number of seconds in an hour\n(b) the number of pages in this book\n(c) the number of grams in your weight\n(d) the number of grams in 3 kilograms\n(e) the volume of water you drink in one day\n(f) the distance from San Francisco to Kansas City\n\nИсточник: OpenStax Chemistry 2e, упр. 1.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите, можно ли точно определить каждое из следующего или его необходимо измерить с некоторой степенью неопределенности:\n(a) количество секунд в часе\n(b) количество страниц в этой книге\n(c) количество граммов в вашем весе\n(d) количество граммов в 3 килограммах\n(e) объем воды, которую вы выпиваете за один день\n(ж) расстояние от Сан-Франциско до Канзас-Сити\n\nИсточник: OpenStax Chemistry 2e, упр. 1.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex47",
     "topic": "Основные идеи химии",
-    "prompt": "Indicate whether each of the following can be determined exactly or must be measured with some degree of uncertainty:",
+    "prompt": "Укажите, можно ли точно определить каждое из следующего или его необходимо измерить с некоторой степенью неопределенности:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.47"
     },
-    "attribution": "Оригинал упр. 1.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

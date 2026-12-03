@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat mass of HCl is contained in 45.0 mL of an aqueous HCl solution that has a density of 1.19 g cm–3 and contains 37.21% HCl by mass?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова масса HCl, содержащаяся в 45,0 мл водного раствора HCl с плотностью 1,19 г·см⁻³ и содержанием 37,21 % HCl по массе?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex72",
     "topic": "Состав веществ и растворы",
-    "prompt": "What mass of HCl is contained in 45.0 mL of an aqueous HCl solution that has a density of 1.19 g cm–3 and contains 37.21% HCl by mass?",
+    "prompt": "Какова масса HCl, содержащаяся в 45,0 мл водного раствора HCl с плотностью 1,19 г·см⁻³ и содержанием 37,21 % HCl по массе?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.72"
     },
-    "attribution": "Оригинал упр. 3.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

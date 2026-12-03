@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the SI base units or derived units that are appropriate for the following measurements:\n(a) the length of a marathon race (26 miles 385 yards)\n(b) the mass of an automobile\n(c) the volume of a swimming pool\n(d) the speed of an airplane\n(e) the density of gold\n(f) the area of a football field\n(g) the maximum temperature at the South Pole on April 1, 1913\n\nИсточник: OpenStax Chemistry 2e, упр. 1.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите соответствующие для следующих измерений основные единицы СИ или производные единицы:\n(a) длина марафонской гонки (26 миль 385 ярдов)\n(b) масса автомобиля\n(c) объём бассейна для плавания\n(d) скорость самолёта\n(e) плотность золота\n(f) площадь футбольного поля\n(g) максимальная температура на Южном полюсе 1 апреля 1913 года\n\nИсточник: OpenStax Chemistry 2e, упр. 1.36, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex36",
     "topic": "Основные идеи химии",
-    "prompt": "Indicate the SI base units or derived units that are appropriate for the following measurements:",
+    "prompt": "Укажите соответствующие для следующих измерений основные единицы СИ или производные единицы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.36"
     },
-    "attribution": "Оригинал упр. 1.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.36 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCopper(I) iodide (CuI) is often added to table salt as a dietary source of iodine. How many moles of CuI are contained in 1.00 lb (454 g) of table salt containing 0.0100% CuI by mass?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nХлорид меди(I) (CuI) часто добавляют в поваренную соль как источник йода в рационе питания. Сколько молей CuI содержится в 1,00 фунта (454 г) поваренной соли, содержащей 0,0100% CuI по массе?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex77",
     "topic": "Состав веществ и растворы",
-    "prompt": "Copper(I) iodide (CuI) is often added to table salt as a dietary source of iodine. How many moles of CuI are contained in 1.00 lb (454 g) of",
+    "prompt": "Хлорид меди(I) (CuI) часто добавляют в поваренную соль как источник йода в рационе питания. Сколько молей CuI содержится в 1,00 фунта (454 г",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.77"
     },
-    "attribution": "Оригинал упр. 3.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the molarity of each of the following solutions:\n(a) 1.457 mol KCl in 1.500 L of solution\n(b) 0.515 g of H2SO4 in 1.00 L of solution\n(c) 20.54 g of Al(NO3)3 in 1575 mL of solution\n(d) 2.76 kg of CuSO4·5H2O in 1.45 L of solution\n(e) 0.005653 mol of Br2 in 10.00 mL of solution\n(f) 0.000889 g of glycine, C2H5NO2, in 1.05 mL of solution\n\nИсточник: OpenStax Chemistry 2e, упр. 3.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите молярность каждого из следующих растворов:\n(a) 1,457 моль KCl в 1,500 л раствора\n(b) 0,515 г H2SO4 в 1,00 л раствора\n(c) 20,54 г Al(NO3)3 в 1575 мл раствора\n(d) 2,76 кг CuSO4·5H2O в 1,45 л раствора\n(e) 0,005653 моль Br2 в 10,00 мл раствора\n(f) 0,000889 г глицина, C2H5NO2, в 1,05 мл раствора\n\nИсточник: OpenStax Chemistry 2e, упр. 3.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex48",
     "topic": "Состав веществ и растворы",
-    "prompt": "Determine the molarity of each of the following solutions:",
+    "prompt": "Определите молярность каждого из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.48"
     },
-    "attribution": "Оригинал упр. 3.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.48 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

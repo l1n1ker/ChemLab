@@ -1231,6 +1231,10 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     await user.click(taskButton);
 
     // Стол пуст (вещества ученик собирает сам), условие — карточка на столе.
+    // Файл задания подгружается лениво — ждём появления карточки.
+    await waitFor(() =>
+      expect(container.querySelector('[data-note-id] textarea')).not.toBeNull(),
+    );
     expect(atomNodes(container)).toHaveLength(0);
     const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
     expect(note.value).toContain('ЗАДАНИЕ');

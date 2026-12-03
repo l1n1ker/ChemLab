@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate these masses.\n(a) What is the mass of 4.00 cm3 of sodium, density = 0.97 g/cm3 ?\n(b) What is the mass of 125 mL gaseous chlorine, density = 3.16 g/L?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.90, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите эти массы.\n(a) Какова масса 4,00 см³ натрия при плотности 0,97 г/см³?\n(b) Какова масса 125 мл газообразного хлора при плотности 3,16 г/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.90, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex90",
     "topic": "Основные идеи химии",
-    "prompt": "Calculate these masses.",
+    "prompt": "Вычислите эти массы.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.90"
     },
-    "attribution": "Оригинал упр. 1.90 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.90 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

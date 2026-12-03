@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many significant figures are contained in each of the following measurements?\n(a) 53 cm\n(b) 2.05 ×× 108 m\n(c) 86,002 J\n(d) 9.740 ×× 104 m/s\n(e) 10.0613 m3\n(f) 0.17 g/mL\n(g) 0.88400 s\n\nИсточник: OpenStax Chemistry 2e, упр. 1.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько значащих цифр содержится в каждом из следующих измерений?\n(a) 53 см\n(b) 2,05 × 10⁸ м\n(c) 86 002 Дж\n(d) 9,740 × 10⁴ м/с\n(e) 10,0613 м³\n(ж) 0,17 г/мл\n(г) 0,88400 с\n\nИсточник: OpenStax Chemistry 2e, упр. 1.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex49",
     "topic": "Основные идеи химии",
-    "prompt": "How many significant figures are contained in each of the following measurements?",
+    "prompt": "Сколько значащих цифр содержится в каждом из следующих измерений?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.49"
     },
-    "attribution": "Оригинал упр. 1.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

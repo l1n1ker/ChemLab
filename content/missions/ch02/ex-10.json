@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn what way are isotopes of a given element always different? In what way(s) are they always the same?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ каком отношении изотопы данного элемента всегда различаются? В каком отношении(ях) они всегда одинаковы?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.10, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex10",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "In what way are isotopes of a given element always different? In what way(s) are they always the same?",
+    "prompt": "В каком отношении изотопы данного элемента всегда различаются? В каком отношении(ях) они всегда одинаковы?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.10"
     },
-    "attribution": "Оригинал упр. 2.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.10 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

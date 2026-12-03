@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nVisit this density simulation and click the \"turn fluid into water\" button to adjust the density of liquid in the beaker to 1.00 g/mL.\n(a) Use the water displacement approach to measure the mass and volume of the unknown material (select the green block with question marks).\n(b) Use the measured mass and volume data from step (a) to calculate the density of the unknown material.\n(c) Assuming this material is a widely available copper-containing gemstone, what is its likely identity? Compare the measured density to the values tabulated at this gemstone density guide.\n(d) How are mass and density related for blocks of the same volume?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПосетите эту симуляцию плотности и нажмите кнопку «преобразовать жидкость в воду», чтобы установить плотность жидкости в колбе на уровне 1,00 г/мл.\n(a) Используйте метод вытеснения водой для измерения массы и объема неизвестного материала (выберите зеленый блок с вопросительными знаками).\n(b) Используя данные о массе и объеме, полученные на этапе (a), рассчитайте плотность неизвестного материала.\n(c) Предполагая, что данный материал является широко распространенным драгоценным камнем, содержащим медь, какова его вероятная идентичность? Сравните измеренную плотность со значениями, приведенными в справочнике плотности этого драгоценного камня.\n(d) Как связаны масса и плотность для блоков одинакового объема?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex41",
     "topic": "Основные идеи химии",
-    "prompt": "Visit this density simulation and click the \"turn fluid into water\" button to adjust the density of liquid in the beaker to 1.00 g/mL.",
+    "prompt": "Посетите эту симуляцию плотности и нажмите кнопку «преобразовать жидкость в воду», чтобы установить плотность жидкости в колбе на уровне 1,0",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.41"
     },
-    "attribution": "Оригинал упр. 1.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

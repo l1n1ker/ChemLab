@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the periodic table to give the name and symbol for each of the following elements:\n(a) the halogen in the same period as the alkali metal with 11 protons\n(b) the alkaline earth metal in the same period with the neutral noble gas with 18 electrons\n(c) the noble gas in the same row as an isotope with 30 neutrons and 25 protons\n(d) the noble gas in the same period as gold\n\nИсточник: OpenStax Chemistry 2e, упр. 2.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте таблицу Менделеева, чтобы указать название и символ каждого из следующих элементов:\n(a) галоген в том же периоде, что и щелочной металл с 11 протонами;\n(b) щелочноземельный металл в том же периоде, что и инертный газ с 18 электронами;\n(c) инертный газ в той же строке, что и изотоп с 30 нейтронами и 25 протонами;\n(d) инертный газ в том же периоде, что и золото.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex42",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Use the periodic table to give the name and symbol for each of the following elements:",
+    "prompt": "Используйте таблицу Менделеева, чтобы указать название и символ каждого из следующих элементов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.42"
     },
-    "attribution": "Оригинал упр. 2.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIf 0.1718 L of a 0.3556-M C3H7OH solution is diluted to a concentration of 0.1222 M, what is the volume of the resulting solution?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЕсли 0,1718 л раствора C3H7OH с концентрацией 0,3556 моль/л разбавить до концентрации 0,1222 моль/л, каков будет объём полученного раствора?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.59, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex59",
     "topic": "Состав веществ и растворы",
-    "prompt": "If 0.1718 L of a 0.3556-M C3H7OH solution is diluted to a concentration of 0.1222 M, what is the volume of the resulting solution?",
+    "prompt": "Если 0,1718 л раствора C3H7OH с концентрацией 0,3556 моль/л разбавить до концентрации 0,1222 моль/л, каков будет объём полученного раствора?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.59"
     },
-    "attribution": "Оригинал упр. 3.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.59 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

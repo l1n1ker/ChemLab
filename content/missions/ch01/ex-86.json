@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe mercury content of a stream was believed to be above the minimum considered safe—1 part per billion (ppb) by weight. An analysis indicated that the concentration was 0.68 parts per billion. What quantity of mercury in grams was present in 15.0 L of the water, the density of which is 0.998 g/ml? (1 ppb Hg=1 ng Hg1 g water)(1 ppb Hg=1 ng Hg1 g water)\n\nИсточник: OpenStax Chemistry 2e, упр. 1.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСодержание ртути в потоке воды считалось выше минимально безопасного уровня — 1 часть на миллиард (ppb) по массе. Анализ показал, что концентрация составляет 0,68 части на миллиард. Определите массу ртути в граммах, содержащуюся в 15,0 л воды, плотность которой равна 0,998 г/мл. (1 ppb Hg = 1 нг Hg на 1 г воды).\n\nИсточник: OpenStax Chemistry 2e, упр. 1.86, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex86",
     "topic": "Основные идеи химии",
-    "prompt": "The mercury content of a stream was believed to be above the minimum considered safe—1 part per billion (ppb) by weight. An analysis indicat",
+    "prompt": "Содержание ртути в потоке воды считалось выше минимально безопасного уровня — 1 часть на миллиард (ppb) по массе. Анализ показал, что концен",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.86"
     },
-    "attribution": "Оригинал упр. 1.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.86 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe approximate minimum daily dietary requirement of the amino acid leucine, C6H13NO2, is 1.1 g. What is this requirement in moles?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПримерный минимальный суточный диетический уровень аминокислоты лейцина, C6H13NO2, составляет 1,1 г. Какова эта потребность в молях?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex20",
     "topic": "Состав веществ и растворы",
-    "prompt": "The approximate minimum daily dietary requirement of the amino acid leucine, C6H13NO2, is 1.1 g. What is this requirement in moles?",
+    "prompt": "Примерный минимальный суточный диетический уровень аминокислоты лейцина, C6H13NO2, составляет 1,1 г. Какова эта потребность в молях?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.20"
     },
-    "attribution": "Оригинал упр. 3.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

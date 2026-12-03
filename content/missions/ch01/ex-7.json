@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe amount of heat required to melt 2 lbs of ice is twice the amount of heat required to melt 1 lb of ice. Is this observation a macroscopic or microscopic description of chemical behavior? Explain your answer.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКоличество тепла, необходимое для плавления 2 фунтов льда, вдвое больше количества тепла, необходимого для плавления 1 фунта льда. Является ли это наблюдение макроскопическим или микроскопическим описанием химического поведения? Объясните свой ответ.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.7, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex7",
     "topic": "Основные идеи химии",
-    "prompt": "The amount of heat required to melt 2 lbs of ice is twice the amount of heat required to melt 1 lb of ice. Is this observation a macroscopic",
+    "prompt": "Количество тепла, необходимое для плавления 2 фунтов льда, вдвое больше количества тепла, необходимого для плавления 1 фунта льда. Является ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.7"
     },
-    "attribution": "Оригинал упр. 1.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.7 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

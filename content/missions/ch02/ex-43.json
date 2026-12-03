@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a symbol for each of the following neutral isotopes. Include the atomic number and mass number for each.\n(a) the alkali metal with 11 protons and a mass number of 23\n(b) the noble gas element with 75 neutrons in its nucleus and 54 electrons in the neutral atom\n(c) the isotope with 33 protons and 40 neutrons in its nucleus\n(d) the alkaline earth metal with 88 electrons and 138 neutrons\n\nИсточник: OpenStax Chemistry 2e, упр. 2.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите символы для каждого из следующих нейтральных изотопов. Укажите атомный номер и массовое число для каждого.\n(a) щелочной металл с 11 протонами и массовым числом 23\n(b) благородный газ, у которого в ядре 75 нейтронов и в нейтральном атоме 54 электрона\n(c) изотоп с 33 протонами и 40 нейтронами в ядре\n(d) щелочноземельный металл с 88 электронами и 138 нейтронами\n\nИсточник: OpenStax Chemistry 2e, упр. 2.43, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex43",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Write a symbol for each of the following neutral isotopes. Include the atomic number and mass number for each.",
+    "prompt": "Напишите символы для каждого из следующих нейтральных изотопов. Укажите атомный номер и массовое число для каждого.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.43"
     },
-    "attribution": "Оригинал упр. 2.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.43 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

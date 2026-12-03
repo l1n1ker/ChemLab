@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nClassify the six underlined properties in the following paragraph as chemical or physical:\nFluorine is a pale yellow gas that reacts with most substances. The free element melts at −220 °C and boils at −188 °C. Finely divided metals burn in fluorine with a bright flame. Nineteen grams of fluorine will react with 1.0 gram of hydrogen.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКлассифицируйте шесть подчеркнутых свойств в следующем абзаце как химические или физические: Фтор — это бледно-жёлтый газ, который реагирует с большинством веществ. Свободный элемент плавится при −220 °C и кипит при −188 °C. Тонко измельчённые металлы горят во фторе с ярким пламенем. Десять девять граммов фтора реагируют с 1,0 граммом водорода.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex26",
     "topic": "Основные идеи химии",
-    "prompt": "Classify the six underlined properties in the following paragraph as chemical or physical:",
+    "prompt": "Классифицируйте шесть подчеркнутых свойств в следующем абзаце как химические или физические: Фтор — это бледно-жёлтый газ, который реагирует",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.26"
     },
-    "attribution": "Оригинал упр. 1.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.26 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

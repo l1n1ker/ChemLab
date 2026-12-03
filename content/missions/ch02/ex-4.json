@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nSamples of compound X, Y, and Z are analyzed, with results shown here.\nCompoundDescriptionMass of CarbonMass of Hydrogen\nXclear, colorless, liquid with strong odor1.776 g0.148 g\nYclear, colorless, liquid with strong odor1.974 g0.329 g\nZclear, colorless, liquid with strong odor7.812 g0.651 g\nDo these data provide example(s) of the law of definite proportions, the law of multiple proportions, neither, or both? What do these data tell you about compounds X, Y, and Z?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПробы соединений X, Y и Z были проанализированы; результаты представлены ниже.\nСоединениеОписаниеМасса углеродаМасса водорода\nXпрозрачная бесцветная жидкость с резким запахом1,776 г0,148 г\nYпрозрачная бесцветная жидкость с резким запахом1,974 г0,329 г\nZпрозрачная бесцветная жидкость с резким запахом7,812 г0,651 г\nПредоставляют ли эти данные пример(ы) закона постоянных пропорций, закона кратных пропорций, ни того ни другого или обоих? Что эти данные говорят о соединениях X, Y и Z?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex4",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Samples of compound X, Y, and Z are analyzed, with results shown here.",
+    "prompt": "Пробы соединений X, Y и Z были проанализированы; результаты представлены ниже.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.4"
     },
-    "attribution": "Оригинал упр. 2.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

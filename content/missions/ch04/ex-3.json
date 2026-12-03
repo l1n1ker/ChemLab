@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nBalance the following equations:\n(a) PCl5(s)+H2O(l)⟶POCl3(l)+HCl(aq)PCl5(s)+H2O(l)⟶POCl3(l)+HCl(aq)\n(b) Cu(s)+HNO3(aq)⟶Cu(NO3)2(aq)+H2O(l)+NO(g)Cu(s)+HNO3(aq)⟶Cu(NO3)2(aq)+H2O(l)+NO(g)\n(c) H2(g)+I2(s)⟶HI(s)H2(g)+I2(s)⟶HI(s)\n(d) Fe(s)+O2(g)⟶Fe2O3(s)Fe(s)+O2(g)⟶Fe2O3(s)\n(e) Na(s)+H2O(l)⟶NaOH(aq)+H2(g)Na(s)+H2O(l)⟶NaOH(aq)+H2(g)\n(f)\n(\nNH4\n)2\nCr2O7(s)⟶Cr2O3(s)+N2(g)+H2O(g)\n(\nNH4\n)2\nCr2O7(s)⟶Cr2O3(s)+N2(g)+H2O(g)\n(g) P4(s)+Cl2(g)⟶PCl3(l)P4(s)+Cl2(g)⟶PCl3(l)\n(h) PtCl4(s)⟶Pt(s)+Cl2(g)PtCl4(s)⟶Pt(s)+Cl2(g)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСбалансировать следующие уравнения:\n(a) PCl5(тв.) + H2O(ж) ⟶ POCl3(ж) + HCl(водн.)\n(b) Cu(тв.) + HNO3(водн.) ⟶ Cu(NO3)2(водн.) + H2O(ж) + NO(г)\n(c) H2(г) + I2(тв.) ⟶ HI(тв.)\n(d) Fe(тв.) + O2(г) ⟶ Fe2O3(тв.)\n(e) Na(тв.) + H2O(ж) ⟶ NaOH(водн.) + H2(г)\n(f) (NH4)2Cr2O7(тв.) ⟶ Cr2O3(тв.) + N2(г) + H2O(г)\n(g) P4(тв.) + Cl2(г) ⟶ PCl3(ж)\n(h) PtCl4(тв.) ⟶ Pt(тв.) + Cl2(г)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex3",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Balance the following equations:",
+    "prompt": "Сбалансировать следующие уравнения:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.3"
     },
-    "attribution": "Оригинал упр. 4.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

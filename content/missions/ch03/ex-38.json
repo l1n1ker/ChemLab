@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the empirical formulas for compounds with the following percent compositions:\n(a) 43.6% phosphorus and 56.4% oxygen\n(b) 28.7% K, 1.5% H, 22.8% P, and 47.0% O\n\nИсточник: OpenStax Chemistry 2e, упр. 3.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите эмпирические формулы для соединений со следующими массовыми долями элементов:\n(a) 43,6% фосфора и 56,4% кислорода\n(b) 28,7% K, 1,5% H, 22,8% P и 47,0% O\n\nИсточник: OpenStax Chemistry 2e, упр. 3.38, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex38",
     "topic": "Состав веществ и растворы",
-    "prompt": "Determine the empirical formulas for compounds with the following percent compositions:",
+    "prompt": "Определите эмпирические формулы для соединений со следующими массовыми долями элементов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.38"
     },
-    "attribution": "Оригинал упр. 3.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.38 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

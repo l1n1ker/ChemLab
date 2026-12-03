@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider this question: What is the molarity of KMnO4 in a solution of 0.0908 g of KMnO4 in 0.500 L of solution?\n(a) Outline the steps necessary to answer the question.\n(b) Answer the question.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим этот вопрос: какова молярность раствора KMnO4, содержащего 0,0908 г KMnO4 в 0,500 л раствора?\n(a) Опишите шаги, необходимые для ответа на этот вопрос.\n(b) Дайте ответ на этот вопрос.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex53",
     "topic": "Состав веществ и растворы",
-    "prompt": "Consider this question: What is the molarity of KMnO4 in a solution of 0.0908 g of KMnO4 in 0.500 L of solution?",
+    "prompt": "Рассмотрим этот вопрос: какова молярность раствора KMnO4, содержащего 0,0908 г KMnO4 в 0,500 л раствора?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.53"
     },
-    "attribution": "Оригинал упр. 3.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

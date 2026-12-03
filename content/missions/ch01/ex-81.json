@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAs an instructor is preparing for an experiment, he requires 225 g phosphoric acid. The only container readily available is a 150-mL Erlenmeyer flask. Is it large enough to contain the acid, whose density is 1.83 g/mL?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПодготовка к эксперименту: преподавателю требуется 225 г фосфорной кислоты. Единственный доступный сосуд — колбочка Эрленмейера объемом 150 мл. Достаточно ли она для содержания кислоты, плотность которой составляет 1,83 г/мл?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.81, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex81",
     "topic": "Основные идеи химии",
-    "prompt": "As an instructor is preparing for an experiment, he requires 225 g phosphoric acid. The only container readily available is a 150-mL Erlenme",
+    "prompt": "Подготовка к эксперименту: преподавателю требуется 225 г фосфорной кислоты. Единственный доступный сосуд — колбочка Эрленмейера объемом 150 ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.81"
     },
-    "attribution": "Оригинал упр. 1.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.81 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

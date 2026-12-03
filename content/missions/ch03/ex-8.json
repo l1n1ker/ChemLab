@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCompare 1 mole of H2, 1 mole of O2, and 1 mole of F2.\n(a) Which has the largest number of molecules? Explain why.\n(b) Which has the greatest mass? Explain why.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСравните 1 моль H2, 1 моль O2 и 1 моль F2.\n(a) У какого из них наибольшее число молекул? Объясните почему.\n(b) У какого из них наибольшая масса? Объясните почему.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.8, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex8",
     "topic": "Состав веществ и растворы",
-    "prompt": "Compare 1 mole of H2, 1 mole of O2, and 1 mole of F2.",
+    "prompt": "Сравните 1 моль H2, 1 моль O2 и 1 моль F2.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.8"
     },
-    "attribution": "Оригинал упр. 3.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.8 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

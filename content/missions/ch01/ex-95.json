@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConvert the temperature of the coldest area in a freezer, −10 °F, to degrees Celsius and kelvin.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПереведите температуру самой холодной зоны в морозильной камере, −10 °F, в градусы Цельсия и кельвины.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.95, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex95",
     "topic": "Основные идеи химии",
-    "prompt": "Convert the temperature of the coldest area in a freezer, −10 °F, to degrees Celsius and kelvin.",
+    "prompt": "Переведите температуру самой холодной зоны в морозильной камере, −10 °F, в градусы Цельсия и кельвины.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.95"
     },
-    "attribution": "Оригинал упр. 1.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.95 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

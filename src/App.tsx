@@ -21,14 +21,20 @@ import { WorkspaceCanvas } from './workspace/WorkspaceCanvas';
 /**
  * FR-36 (v0.35): задания — файлы рабочего пространства в content/missions/
  * (content-as-code, TR-6), попадают в бандл статикой; бэкенд не нужен (NFR-3).
+ * Индекс — eagerly, файлы заданий — лениво (1676 файлов не раздувают стартовый бандл).
  */
 const missionFiles = import.meta.glob('../content/missions/**/*.json', {
+  query: '?raw',
+  import: 'default',
+}) as Record<string, () => Promise<string>>;
+
+const indexFiles = import.meta.glob('../content/missions/index.json', {
   query: '?raw',
   import: 'default',
   eager: true,
 }) as Record<string, string>;
 
-const MISSION_TREE: MissionTree = JSON.parse(missionFiles['../content/missions/index.json']);
+const MISSION_TREE: MissionTree = JSON.parse(indexFiles['../content/missions/index.json']);
 
 export function App() {
   const [store] = useState(() => new LabStore());
@@ -90,9 +96,10 @@ export function App() {
 
   // FR-36 (v0.35/v0.37): старт задания — стол загружается из файла рабочего
   // пространства (условие — карточка на столе; автопроверка отключена, TBD).
-  function handleStartTask(file: string) {
-    const raw = missionFiles[`../content/missions/${file}`];
-    if (!raw) return;
+  async function handleStartTask(file: string) {
+    const load = missionFiles[`../content/missions/${file}`];
+    if (!load) return;
+    const raw = await load();
     const parsed = parseWorkspace(raw);
     if (!parsed.ok || !parsed.file.mission) return;
     store.importState(raw);

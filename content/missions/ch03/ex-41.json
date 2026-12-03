@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the empirical and molecular formula for chrysotile asbestos. Chrysotile has the following percent composition: 28.03% Mg, 21.60% Si, 1.16% H, and 49.21% O. The molar mass for chrysotile is 520.8 g/mol.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите эмпирическую и молекулярную формулу хризотил-асбеста. Хризотил имеет следующий процентный состав: 28,03% Mg, 21,60% Si, 1,16% H и 49,21% O. Молярная масса хризотила составляет 520,8 г/моль.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex41",
     "topic": "Состав веществ и растворы",
-    "prompt": "Determine the empirical and molecular formula for chrysotile asbestos. Chrysotile has the following percent composition: 28.03% Mg, 21.60% S",
+    "prompt": "Определите эмпирическую и молекулярную формулу хризотил-асбеста. Хризотил имеет следующий процентный состав: 28,03% Mg, 21,60% Si, 1,16% H и",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.41"
     },
-    "attribution": "Оригинал упр. 3.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

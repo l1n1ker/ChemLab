@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA large piece of jewelry has a mass of 132.6 g. A graduated cylinder initially contains 48.6 mL water. When the jewelry is submerged in the graduated cylinder, the total volume increases to 61.2 mL.\n(a) Determine the density of this piece of jewelry.\n(b) Assuming that the jewelry is made from only one substance, what substance is it likely to be? Explain.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nБольшой предмет ювелирных изделий имеет массу 132,6 г. Измерительный цилиндр изначально содержит 48,6 мл воды. Когда ювелирное изделие погружают в измерительный цилиндр, общий объём увеличивается до 61,2 мл.\n(a) Определите плотность этого предмета ювелирных изделий.\n(b) Предполагая, что предмет изготовлен из одного вещества, какое вещество это, вероятно? Объясните.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex40",
     "topic": "Основные идеи химии",
-    "prompt": "A large piece of jewelry has a mass of 132.6 g. A graduated cylinder initially contains 48.6 mL water. When the jewelry is submerged in the ",
+    "prompt": "Большой предмет ювелирных изделий имеет массу 132,6 г. Измерительный цилиндр изначально содержит 48,6 мл воды. Когда ювелирное изделие погру",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.40"
     },
-    "attribution": "Оригинал упр. 1.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

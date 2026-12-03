@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat is the final concentration of the solution produced when 225.5 mL of a 0.09988-M solution of Na2CO3 is allowed to evaporate until the solution volume is reduced to 45.00 mL?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакова конечная концентрация раствора, полученного при выпаривании 225,5 мл 0,09988-моль/л раствора Na2CO3 до уменьшения объёма раствора до 45,00 мл?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.64, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex64",
     "topic": "Состав веществ и растворы",
-    "prompt": "What is the final concentration of the solution produced when 225.5 mL of a 0.09988-M solution of Na2CO3 is allowed to evaporate until the s",
+    "prompt": "Какова конечная концентрация раствора, полученного при выпаривании 225,5 мл 0,09988-моль/л раствора Na2CO3 до уменьшения объёма раствора до ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.64"
     },
-    "attribution": "Оригинал упр. 3.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.64 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMany of the items you purchase are mixtures of pure compounds. Select three of these commercial products and prepare a list of the ingredients that are pure compounds.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМногие из покупаемых вами товаров представляют собой смеси чистых соединений. Выберите три таких коммерческих продукта и составьте список ингредиентов, которые являются чистыми соединениями.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.15, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex15",
     "topic": "Основные идеи химии",
-    "prompt": "Many of the items you purchase are mixtures of pure compounds. Select three of these commercial products and prepare a list of the ingredien",
+    "prompt": "Многие из покупаемых вами товаров представляют собой смеси чистых соединений. Выберите три таких коммерческих продукта и составьте список ин",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.15"
     },
-    "attribution": "Оригинал упр. 1.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.15 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

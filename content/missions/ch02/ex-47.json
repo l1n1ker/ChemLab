@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following compounds, state whether it is ionic or covalent. If it is ionic, write the symbols for the ions involved:\n(a) NF3\n(b) BaO\n(c) (NH4)2CO3\n(d) Sr(H2PO4)2\n(e) IBr\n(f) Na2O\n\nИсточник: OpenStax Chemistry 2e, упр. 2.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждого из следующих соединений укажите, является ли оно ионным или ковалентным. Если соединение ионное, запишите символы участвующих ионов:\n(a) NF3 — ковалентное;\n(b) BaO — ионное (Ba²⁺, O²⁻);\n(c) (NH4)2CO3 — ионное (NH4⁺, CO3²⁻);\n(d) Sr(H2PO4)2 — ионное (Sr²⁺, H2PO4⁻);\n(e) IBr — ковалентное;\n(f) Na2O — ионное (Na⁺, O²⁻).\n\nИсточник: OpenStax Chemistry 2e, упр. 2.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex47",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "For each of the following compounds, state whether it is ionic or covalent. If it is ionic, write the symbols for the ions involved:",
+    "prompt": "Для каждого из следующих соединений укажите, является ли оно ионным или ковалентным. Если соединение ионное, запишите символы участвующих ио",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.47"
     },
-    "attribution": "Оригинал упр. 2.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

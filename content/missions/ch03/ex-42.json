@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPolymers are large molecules composed of simple units repeated many times. Thus, they often have relatively simple empirical formulas. Calculate the empirical formulas of the following polymers:\n(a) Lucite (Plexiglas); 59.9% C, 8.06% H, 32.0% O\n(b) Saran; 24.8% C, 2.0% H, 73.1% Cl\n(c) polyethylene; 86% C, 14% H\n(d) polystyrene; 92.3% C, 7.7% H\n(e) Orlon; 67.9% C, 5.70% H, 26.4% N\n\nИсточник: OpenStax Chemistry 2e, упр. 3.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПолимеры — это крупные молекулы, состоящие из простых повторяющихся звеньев. Следовательно, они часто имеют относительно простые эмпирические формулы. Вычислите эмпирические формулы следующих полимеров:\n(a) Люцит (Плексиглас): 59,9% C, 8,06% H, 32,0% O\n(b) Саран: 24,8% C, 2,0% H, 73,1% Cl\n(c) полиэтилен: 86% C, 14% H\n(d) полистирол: 92,3% C, 7,7% H\n(e) Орлон: 67,9% C, 5,70% H, 26,4% N\n\nИсточник: OpenStax Chemistry 2e, упр. 3.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex42",
     "topic": "Состав веществ и растворы",
-    "prompt": "Polymers are large molecules composed of simple units repeated many times. Thus, they often have relatively simple empirical formulas. Calcu",
+    "prompt": "Полимеры — это крупные молекулы, состоящие из простых повторяющихся звеньев. Следовательно, они часто имеют относительно простые эмпирически",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.42"
     },
-    "attribution": "Оригинал упр. 3.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen elemental iron corrodes it combines with oxygen in the air to ultimately form red brown iron(III) oxide called rust. (a) If a shiny iron nail with an initial mass of 23.2 g is weighed after being coated in a layer of rust, would you expect the mass to have increased, decreased, or remained the same? Explain. (b) If the mass of the iron nail increases to 24.1 g, what mass of oxygen combined with the iron?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКогда металлическое железо корродирует, оно соединяется с кислородом воздуха и в конечном итоге образует красно-коричневый оксид железа(III), называемый ржавчиной. (a) Если блестящий железный гвоздь с начальной массой 23,2 г взвесить после того, как он будет покрыт слоем ржавчины, вы ожидаете ли увеличения, уменьшения или неизменности массы? Объясните. (b) Если масса железного гвоздя увеличивается до 24,1 г, какая масса кислорода соединилась с железом?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex23",
     "topic": "Основные идеи химии",
-    "prompt": "When elemental iron corrodes it combines with oxygen in the air to ultimately form red brown iron(III) oxide called rust. (a) If a shiny iro",
+    "prompt": "Когда металлическое железо корродирует, оно соединяется с кислородом воздуха и в конечном итоге образует красно-коричневый оксид железа(III)",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.23"
     },
-    "attribution": "Оригинал упр. 1.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

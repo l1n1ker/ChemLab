@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following pairs of ions, write the formula of the compound they will form:\n(a) K+, O2−\n(b) NH4+,NH4+, PO43−PO43−\n(c) Al3+, O2−\n(d) Na+, CO32−CO32−\n(e) Ba2+, PO43−PO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 2.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждой из следующих пар ионов запишите формулу соединения, которое они образуют:\n(a) K+, O2−\n(b) NH4+, NH4+, PO43−\n(c) Al3+, O2−\n(d) Na+, CO32−\n(e) Ba2+, PO43−\n\nИсточник: OpenStax Chemistry 2e, упр. 2.50, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex50",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "For each of the following pairs of ions, write the formula of the compound they will form:",
+    "prompt": "Для каждой из следующих пар ионов запишите формулу соединения, которое они образуют:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.50"
     },
-    "attribution": "Оригинал упр. 2.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.50 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

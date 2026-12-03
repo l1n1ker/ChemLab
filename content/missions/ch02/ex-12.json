@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the symbol for each of the following ions:\n(a) the ion with a 3+ charge, 28 electrons, and a mass number of 71\n(b) the ion with 36 electrons, 35 protons, and 45 neutrons\n(c) the ion with 86 electrons, 142 neutrons, and a 4+ charge\n(d) the ion with a 2+ charge, atomic number 38, and mass number 87\n\nИсточник: OpenStax Chemistry 2e, упр. 2.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите символы для каждого из следующих ионов:\n(a) ион с зарядом 3+, 28 электронами и массовым числом 71\n(b) ион с 36 электронами, 35 протонами и 45 нейтронами\n(c) ион с 86 электронами, 142 нейтронами и зарядом 4+\n(d) ион с зарядом 2+, атомным номером 38 и массовым числом 87\n\nИсточник: OpenStax Chemistry 2e, упр. 2.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex12",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Write the symbol for each of the following ions:",
+    "prompt": "Напишите символы для каждого из следующих ионов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.12"
     },
-    "attribution": "Оригинал упр. 2.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.12 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

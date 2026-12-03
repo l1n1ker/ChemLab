@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the molarity for each of the following solutions:\n(a) 0.444 mol of CoCl2 in 0.654 L of solution\n(b) 98.0 g of phosphoric acid, H3PO4, in 1.00 L of solution\n(c) 0.2074 g of calcium hydroxide, Ca(OH)2, in 40.00 mL of solution\n(d) 10.5 kg of Na2SO4·10H2O in 18.60 L of solution\n(e) 7.0 ×× 10−3 mol of I2 in 100.0 mL of solution\n(f) 1.8 ×× 104 mg of HCl in 0.075 L of solution\n\nИсточник: OpenStax Chemistry 2e, упр. 3.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите молярность для каждого из следующих растворов:\n(a) 0,444 моль CoCl2 в 0,654 л раствора\n(b) 98,0 г фосфорной кислоты, H3PO4, в 1,00 л раствора\n(c) 0,2074 г гидроксида кальция, Ca(OH)2, в 40,00 мл раствора\n(d) 10,5 кг Na2SO4·10H2O в 18,60 л раствора\n(e) 7,0 ×× 10−3 моль I2 в 100,0 мл раствора\n(f) 1,8 ×× 104 мг HCl в 0,075 л раствора\n\nИсточник: OpenStax Chemistry 2e, упр. 3.47, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex47",
     "topic": "Состав веществ и растворы",
-    "prompt": "Determine the molarity for each of the following solutions:",
+    "prompt": "Определите молярность для каждого из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.47"
     },
-    "attribution": "Оригинал упр. 3.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.47 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

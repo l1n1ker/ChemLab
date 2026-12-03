@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify each of the underlined items as a part of either the macroscopic domain, the microscopic domain, or the symbolic domain of chemistry. For any in the symbolic domain, indicate whether they are symbols for a macroscopic or a microscopic feature.\n(a) The mass of a lead pipe is 14 lb.\n(b) The mass of a certain chlorine atom is 35 amu.\n(c) A bottle with a label that reads Al contains aluminum metal.\n(d) Al is the symbol for an aluminum atom.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите каждый из подчеркнутых элементов как часть макроскопической, микроскопической или символической областей химии. Для элементов символической области укажите, являются ли они символами макроскопического или микроскопического признака.\n(a) Масса свинцовой трубы составляет 14 фунтов.\n(b) Масса определенного атома хлора равна 35 а.е.м.\n(c) Бутылка с этикеткой Al содержит металлический алюминий.\n(d) Al — это символ атома алюминия.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex4",
     "topic": "Основные идеи химии",
-    "prompt": "Identify each of the underlined items as a part of either the macroscopic domain, the microscopic domain, or the symbolic domain of chemistr",
+    "prompt": "Определите каждый из подчеркнутых элементов как часть макроскопической, микроскопической или символической областей химии. Для элементов сим",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.4"
     },
-    "attribution": "Оригинал упр. 1.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.4 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

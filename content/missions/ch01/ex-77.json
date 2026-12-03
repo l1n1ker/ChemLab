@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nMake the conversion indicated in each of the following:\n(a) the length of a soccer field, 120 m (three significant figures), to feet\n(b) the height of Mt. Kilimanjaro, at 19,565 ft, the highest mountain in Africa, to kilometers\n(c) the area of an 8.5- × 11-inch sheet of paper in cm2\n(d) the displacement volume of an automobile engine, 161 in.3, to liters\n(e) the estimated mass of the atmosphere, 5.6 × 1015 tons, to kilograms\n(f) the mass of a bushel of rye, 32.0 lb, to kilograms\n(g) the mass of a 5.00-grain aspirin tablet to milligrams (1 grain = 0.00229 oz)\n\nИсточник: OpenStax Chemistry 2e, упр. 1.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыполните указанные ниже преобразования:\n(a) длина футбольного поля, 120 м (три значащие цифры), в футы\n(b) высота горы Килиманджаро, 19 565 футов, самой высокой горы Африки, в километры\n(c) площадь листа бумаги размером 8,5 × 11 дюймов в см²\n(d) объем вытеснения двигателя автомобиля, 161 дюйм³, в литры\n(e) оцененная масса атмосферы, 5,6 × 10¹⁵ тонн, в килограммы\n(ж) масса бушеля ржи, 32,0 фунта, в килограммы\n(z) масса таблетки аспирина массой 5,00 зерен в миллиграммы (1 зерно = 0,00229 унции)\n\nИсточник: OpenStax Chemistry 2e, упр. 1.77, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex77",
     "topic": "Основные идеи химии",
-    "prompt": "Make the conversion indicated in each of the following:",
+    "prompt": "Выполните указанные ниже преобразования:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.77"
     },
-    "attribution": "Оригинал упр. 1.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.77 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

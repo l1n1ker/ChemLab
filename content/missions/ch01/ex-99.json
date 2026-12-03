@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe weather in Europe was unusually warm during the summer of 1995. The TV news reported temperatures as high as 45 °C. What was the temperature on the Fahrenheit scale?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ Европе летом 1995 года была необычно жаркая погода. Телевизионные новости сообщали о температурах до 45 °C. Какая это была температура по шкале Фаренгейта?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex99",
     "topic": "Основные идеи химии",
-    "prompt": "The weather in Europe was unusually warm during the summer of 1995. The TV news reported temperatures as high as 45 °C. What was the tempera",
+    "prompt": "В Европе летом 1995 года была необычно жаркая погода. Телевизионные новости сообщали о температурах до 45 °C. Какая это была температура по ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.99"
     },
-    "attribution": "Оригинал упр. 1.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

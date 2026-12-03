@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the number of moles and the mass of the solute in each of the following solutions:\n(a) 325 mL of 8.23 ×× 10−5 M KI, a source of iodine in the diet\n(b) 75.0 mL of 2.2 ×× 10−5 M H2SO4, a sample of acid rain\n(c) 0.2500 L of 0.1135 M K2CrO4, an analytical reagent used in iron assays\n(d) 10.5 L of 3.716 M (NH4)2SO4, a liquid fertilizer\n\nИсточник: OpenStax Chemistry 2e, упр. 3.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите количество вещества и массу растворённого вещества в каждом из следующих растворов:\n(a) 325 мл 8,23 × 10−5 моль/л KI — источник йода в рационе питания;\n(b) 75,0 мл 2,2 × 10−5 моль/л H2SO4 — образец кислотных дождей;\n(c) 0,2500 л 0,1135 моль/л K2CrO4 — аналитический реагент, используемый при определении железа;\n(d) 10,5 л 3,716 моль/л (NH4)2SO4 — жидкое удобрение.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.52, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex52",
     "topic": "Состав веществ и растворы",
-    "prompt": "Calculate the number of moles and the mass of the solute in each of the following solutions:",
+    "prompt": "Вычислите количество вещества и массу растворённого вещества в каждом из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.52"
     },
-    "attribution": "Оригинал упр. 3.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.52 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

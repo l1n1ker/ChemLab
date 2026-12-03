@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify each of the following statements as being most similar to a hypothesis, a law, or a theory. Explain your reasoning.\n(a) The pressure of a sample of gas is directly proportional to the temperature of the gas.\n(b) Matter consists of tiny particles that can combine in specific ratios to form substances with specific properties.\n(c) At a higher temperature, solids (such as salt or sugar) will dissolve better in water.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите, какое из следующих утверждений наиболее похоже на гипотезу, закон или теорию. Объясните свою точку зрения.\n(a) Давление образца газа прямо пропорционально температуре газа.\n(b) Вещество состоит из мельчайших частиц, которые могут соединяться в определённых соотношениях для образования веществ с определёнными свойствами.\n(c) При более высокой температуре твёрдые вещества (например, соль или сахар) лучше растворяются в воде.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.3, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex3",
     "topic": "Основные идеи химии",
-    "prompt": "Identify each of the following statements as being most similar to a hypothesis, a law, or a theory. Explain your reasoning.",
+    "prompt": "Определите, какое из следующих утверждений наиболее похоже на гипотезу, закон или теорию. Объясните свою точку зрения.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.3"
     },
-    "attribution": "Оригинал упр. 1.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.3 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

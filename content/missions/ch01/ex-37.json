@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate the SI base units or derived units that are appropriate for the following measurements:\n(a) the mass of the moon\n(b) the distance from Dallas to Oklahoma City\n(c) the speed of sound\n(d) the density of air\n(e) the temperature at which alcohol boils\n(f) the area of the state of Delaware\n(g) the volume of a flu shot or a measles vaccination\n\nИсточник: OpenStax Chemistry 2e, упр. 1.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите основные единицы СИ или производные единицы, подходящие для следующих измерений:\n(a) масса Луны\n(b) расстояние от Далласа до Оклахома-Сити\n(c) скорость звука\n(d) плотность воздуха\n(e) температура кипения алкоголя\n(f) площадь штата Делавэр\n(g) объём прививки от гриппа или кори\n\nИсточник: OpenStax Chemistry 2e, упр. 1.37, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex37",
     "topic": "Основные идеи химии",
-    "prompt": "Indicate the SI base units or derived units that are appropriate for the following measurements:",
+    "prompt": "Укажите основные единицы СИ или производные единицы, подходящие для следующих измерений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.37"
     },
-    "attribution": "Оригинал упр. 1.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.37 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

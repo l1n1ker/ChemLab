@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe hardness of water (hardness count) is usually expressed in parts per million (by mass) of CaCO3, which is equivalent to milligrams of CaCO3 per liter of water. What is the molar concentration of Ca2+ ions in a water sample with a hardness count of 175 mg CaCO3/L?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЖёсткость воды (жёсткость) обычно выражается в частях на миллион (по массе) CaCO₃, что эквивалентно миллиграммам CaCO₃ на литр воды. Какова молярная концентрация ионов Ca²⁺ в образце воды с жёсткостью 175 мг CaCO₃/л?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex73",
     "topic": "Состав веществ и растворы",
-    "prompt": "The hardness of water (hardness count) is usually expressed in parts per million (by mass) of CaCO3, which is equivalent to milligrams of Ca",
+    "prompt": "Жёсткость воды (жёсткость) обычно выражается в частях на миллион (по массе) CaCO₃, что эквивалентно миллиграммам CaCO₃ на литр воды. Какова ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.73"
     },
-    "attribution": "Оригинал упр. 3.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

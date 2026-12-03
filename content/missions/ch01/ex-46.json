@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIndicate whether each of the following can be determined exactly or must be measured with some degree of uncertainty:\n(a) the number of eggs in a basket\n(b) the mass of a dozen eggs\n(c) the number of gallons of gasoline necessary to fill an automobile gas tank\n(d) the number of cm in 2 m\n(e) the mass of a textbook\n(f) the time required to drive from San Francisco to Kansas City at an average speed of 53 mi/h\n\nИсточник: OpenStax Chemistry 2e, упр. 1.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите, можно ли точно определить каждое из следующего или его необходимо измерить с некоторой степенью неопределенности:\n(a) количество яиц в корзине;\n(b) масса дюжины яиц;\n(c) количество галлонов бензина, необходимое для заполнения топливного бака автомобиля;\n(d) количество сантиметров в 2 м;\n(e) масса учебника;\n(f) время, необходимое для поездки из Сан-Франциско в Канзас-Сити при средней скорости 53 ми/ч.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.46, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex46",
     "topic": "Основные идеи химии",
-    "prompt": "Indicate whether each of the following can be determined exactly or must be measured with some degree of uncertainty:",
+    "prompt": "Укажите, можно ли точно определить каждое из следующего или его необходимо измерить с некоторой степенью неопределенности:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.46"
     },
-    "attribution": "Оригинал упр. 1.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.46 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

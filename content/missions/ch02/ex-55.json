@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the formulas of the following compounds:\n(a) chlorine dioxide\n(b) dinitrogen tetraoxide\n(c) potassium phosphide\n(d) silver sulfide\n(e) aluminum fluoride trihydrate\n(f) silicon dioxide\n\nИсточник: OpenStax Chemistry 2e, упр. 2.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите формулы следующих соединений:\n(a) хлористый диоксид\n(b) азотистый тетраоксид\n(c) фосфид калия\n(d) сульфид серебра\n(e) фторид алюминия тригидрат\n(f) оксид кремния\n\nИсточник: OpenStax Chemistry 2e, упр. 2.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex55",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Write the formulas of the following compounds:",
+    "prompt": "Напишите формулы следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.55"
     },
-    "attribution": "Оригинал упр. 2.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

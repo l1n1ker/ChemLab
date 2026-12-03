@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAverage atomic masses listed by IUPAC are based on a study of experimental results. Bromine has two isotopes, 79Br and 81Br, whose masses (78.9183 and 80.9163 amu, respectively) and abundances (50.69% and 49.31%, respectively) were determined in earlier experiments. Calculate the average atomic mass of bromine based on these experiments.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСредние атомные массы, опубликованные IUPAC, основаны на изучении экспериментальных данных. Бром имеет два изотопа — ⁷⁹Br и ⁸¹Br, чьи массы (78,9183 и 80,9163 а.е.м. соответственно) и содержание (50,69% и 49,31% соответственно) были определены в предыдущих экспериментах. Рассчитайте среднюю атомную массу брома на основе этих экспериментов.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex23",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Average atomic masses listed by IUPAC are based on a study of experimental results. Bromine has two isotopes, 79Br and 81Br, whose masses (7",
+    "prompt": "Средние атомные массы, опубликованные IUPAC, основаны на изучении экспериментальных данных. Бром имеет два изотопа — ⁷⁹Br и ⁸¹Br, чьи массы ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.23"
     },
-    "attribution": "Оригинал упр. 2.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.23 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

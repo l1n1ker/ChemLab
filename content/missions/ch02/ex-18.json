@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the number of protons, electrons, and neutrons in neutral atoms of each of the following isotopes:\n(a) 510B510B\n(b) 80199Hg80199Hg\n(c) 2963Cu2963Cu\n(d) 613C613C\n(e) 3477Se3477Se\n\nИсточник: OpenStax Chemistry 2e, упр. 2.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите количество протонов, электронов и нейтронов в нейтральных атомах каждого из следующих изотопов:\n(a) ${}^{10}_{5}\\text{B}$\n(b) ${}^{199}_{80}\\text{Hg}$\n(c) ${}^{63}_{29}\\text{Cu}$\n(d) ${}^{13}_{6}\\text{C}$\n(e) ${}^{77}_{34}\\text{Se}$\n\nИсточник: OpenStax Chemistry 2e, упр. 2.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex18",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Give the number of protons, electrons, and neutrons in neutral atoms of each of the following isotopes:",
+    "prompt": "Укажите количество протонов, электронов и нейтронов в нейтральных атомах каждого из следующих изотопов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.18"
     },
-    "attribution": "Оригинал упр. 2.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

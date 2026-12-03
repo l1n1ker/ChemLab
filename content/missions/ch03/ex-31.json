@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following represents the least number of molecules?\n(a) 20.0 g of H2O (18.02 g/mol)\n(b) 77.0 g of CH4 (16.06 g/mol)\n(c) 68.0 g of C3H6 (42.08 g/mol)\n(d) 100.0 g of N2O (44.02 g/mol)\n(e) 84.0 g of HF (20.01 g/mol)\n\nИсточник: OpenStax Chemistry 2e, упр. 3.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакой из следующих вариантов соответствует наименьшему количеству молекул?\n(a) 20,0 г H2O (18,02 г/моль)\n(b) 77,0 г CH4 (16,06 г/моль)\n(c) 68,0 г C3H6 (42,08 г/моль)\n(d) 100,0 г N2O (44,02 г/моль)\n(e) 84,0 г HF (20,01 г/моль)\n\nИсточник: OpenStax Chemistry 2e, упр. 3.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex31",
     "topic": "Состав веществ и растворы",
-    "prompt": "Which of the following represents the least number of molecules?",
+    "prompt": "Какой из следующих вариантов соответствует наименьшему количеству молекул?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.31"
     },
-    "attribution": "Оригинал упр. 3.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

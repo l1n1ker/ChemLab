@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConvert the temperature of scalding water, 54 °C, into degrees Fahrenheit and kelvin.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.94, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nПреобразуйте температуру кипящей воды, 54 °C, в градусы Фаренгейта и кельвины.\n\nИсточник: OpenStax Chemistry 2e, упр. 1.94, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex94",
     "topic": "Основные идеи химии",
-    "prompt": "Convert the temperature of scalding water, 54 °C, into degrees Fahrenheit and kelvin.",
+    "prompt": "Преобразуйте температуру кипящей воды, 54 °C, в градусы Фаренгейта и кельвины.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.94"
     },
-    "attribution": "Оригинал упр. 1.94 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.94 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

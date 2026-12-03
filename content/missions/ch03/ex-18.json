@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the number of moles of the compound and determine the number of moles of each type of atom in each of the following:\n(a) 2.12 g of potassium bromide, KBr\n(b) 0.1488 g of phosphoric acid, H3PO4\n(c) 23 kg of calcium carbonate, CaCO3\n(d) 78.452 g of aluminum sulfate, Al2(SO4)3\n(e) 0.1250 mg of caffeine, C8H10N4O2\n\nИсточник: OpenStax Chemistry 2e, упр. 3.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите количество молей вещества и количество молей каждого типа атомов в каждом из следующих случаев:\n(a) 2,12 г бромида калия, KBr\n(b) 0,1488 г ортофосфорной кислоты, H3PO4\n(c) 23 кг карбоната кальция, CaCO3\n(d) 78,452 г сульфата алюминия, Al2(SO4)3\n(e) 0,1250 мг кофеина, C8H10N4O2\n\nИсточник: OpenStax Chemistry 2e, упр. 3.18, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex18",
     "topic": "Состав веществ и растворы",
-    "prompt": "Determine the number of moles of the compound and determine the number of moles of each type of atom in each of the following:",
+    "prompt": "Определите количество молей вещества и количество молей каждого типа атомов в каждом из следующих случаев:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.18"
     },
-    "attribution": "Оригинал упр. 3.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.18 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

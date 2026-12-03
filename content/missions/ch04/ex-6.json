@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite a balanced equation describing each of the following chemical reactions.\n(a) Solid potassium chlorate, KClO3, decomposes to form solid potassium chloride and diatomic oxygen gas.\n(b) Solid aluminum metal reacts with solid diatomic iodine to form solid Al2I6.\n(c) When solid sodium chloride is added to aqueous sulfuric acid, hydrogen chloride gas and aqueous sodium sulfate are produced.\n(d) Aqueous solutions of phosphoric acid and potassium hydroxide react to produce aqueous potassium dihydrogen phosphate and liquid water.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнения для следующих химических реакций:\n(a) Твёрдый хлорат калия, KClO3, разлагается с образованием твёрдого хлорида калия и газообразного кислорода O2.\n(b) Твёрдый алюминий реагирует с твёрдым йодом для образования твёрдого Al2I6.\n(c) При добавлении твёрдого хлорида натрия к водному раствору серной кислоты образуются газообразный хлороводород и водный раствор сульфата натрия.\n(d) Водные растворы фосфорной кислоты и гидроксида калия реагируют с образованием водного раствора дигидрофосфата калия и жидкой воды.\n\nИсточник: OpenStax Chemistry 2e, упр. 4.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch4-ex6",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Write a balanced equation describing each of the following chemical reactions.",
+    "prompt": "Напишите уравнения для следующих химических реакций:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.6"
     },
-    "attribution": "Оригинал упр. 4.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.6 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

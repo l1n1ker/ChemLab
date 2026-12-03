@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the periodic table to give the name and symbol for each of the following elements:\n(a) the noble gas in the same period as germanium\n(b) the alkaline earth metal in the same period as selenium\n(c) the halogen in the same period as lithium\n(d) the chalcogen in the same period as cadmium\n\nИсточник: OpenStax Chemistry 2e, упр. 2.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуйте периодическую таблицу, чтобы указать название и символ для каждого из следующих элементов:\n(a) благородный газ в том же периоде, что и германий\n(b) щелочноземельный металл в том же периоде, что и селен\n(c) галоген в том же периоде, что и литий\n(d) халькоген в том же периоде, что и кадмий\n\nИсточник: OpenStax Chemistry 2e, упр. 2.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex41",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Use the periodic table to give the name and symbol for each of the following elements:",
+    "prompt": "Используйте периодическую таблицу, чтобы указать название и символ для каждого из следующих элементов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.41"
     },
-    "attribution": "Оригинал упр. 2.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

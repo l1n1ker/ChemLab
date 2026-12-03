@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe label on a box of cereal gives the mass of cereal in two units: 978 grams and 34.5 oz. Use this information to find a conversion factor between the English and metric units. How many significant figures can you justify in your conversion factor?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНа этикетке коробки с хлопьями указана масса продукта в двух единицах измерения: 978 г и 34,5 унции. Используйте эту информацию для нахождения коэффициента перевода между английскими и метрическими единицами. Сколько значащих цифр можно обосновать в вашем коэффициенте перевода?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex60",
     "topic": "Основные идеи химии",
-    "prompt": "The label on a box of cereal gives the mass of cereal in two units: 978 grams and 34.5 oz. Use this information to find a conversion factor ",
+    "prompt": "На этикетке коробки с хлопьями указана масса продукта в двух единицах измерения: 978 г и 34,5 унции. Используйте эту информацию для нахожден",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.60"
     },
-    "attribution": "Оригинал упр. 1.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

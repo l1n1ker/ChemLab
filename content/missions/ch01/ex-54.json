@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPerform the following calculations and report each answer with the correct number of significant figures.\n(a) 62.8 ×× 34\n(b) 0.147 + 0.0066 + 0.012\n(c) 38 ×× 95 ×× 1.792\n(d) 15 – 0.15 – 0.6155\n(e) 8.78×(0.05000.478)8.78×(0.05000.478)\n(f) 140 + 7.68 + 0.014\n(g) 28.7 – 0.0483\n(h) (88.5−87.57)45.13(88.5−87.57)45.13\n\nИсточник: OpenStax Chemistry 2e, упр. 1.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыполните следующие вычисления и укажите каждый ответ с правильным количеством значащих цифр.\n(a) 62,8 ×× 34\n(b) 0,147 + 0,0066 + 0,012\n(c) 38 ×× 95 ×× 1,792\n(d) 15 – 0,15 – 0,6155\n(e) 8,78×(0,05000.478)8,78×(0,05000.478)\n(f) 140 + 7,68 + 0,014\n(g) 28,7 – 0,0483\n(h) (88,5−87,57)45,13(88,5−87,57)45,13\n\nИсточник: OpenStax Chemistry 2e, упр. 1.54, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex54",
     "topic": "Основные идеи химии",
-    "prompt": "Perform the following calculations and report each answer with the correct number of significant figures.",
+    "prompt": "Выполните следующие вычисления и укажите каждый ответ с правильным количеством значащих цифр.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.54"
     },
-    "attribution": "Оригинал упр. 1.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.54 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

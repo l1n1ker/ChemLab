@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAn element has the following natural abundances and isotopic masses: 90.92% abundance with 19.99 amu, 0.26% abundance with 20.99 amu, and 8.82% abundance with 21.99 amu. Calculate the average atomic mass of this element.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭлемент имеет следующие естественные изотопные составы и массы изотопов: 90,92 % с массой 19,99 а.е.м., 0,26 % с массой 20,99 а.е.м. и 8,82 % с массой 21,99 а.е.м. Рассчитайте среднюю атомную массу этого элемента.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex22",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "An element has the following natural abundances and isotopic masses: 90.92% abundance with 19.99 amu, 0.26% abundance with 20.99 amu, and 8.",
+    "prompt": "Элемент имеет следующие естественные изотопные составы и массы изотопов: 90,92 % с массой 19,99 а.е.м., 0,26 % с массой 20,99 а.е.м. и 8,82 ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.22"
     },
-    "attribution": "Оригинал упр. 2.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

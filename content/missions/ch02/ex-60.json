@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following ionic compounds are found in common household products. Name each of the compounds:\n(a) Ca(H2PO4)2\n(b) FeSO4\n(c) CaCO3\n(d) MgO\n(e) NaNO2\n(f) KI\n\nИсточник: OpenStax Chemistry 2e, упр. 2.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены названия следующих ионных соединений, которые встречаются в обычных бытовых продуктах:\n(a) дигидрофосфат кальция\n(b) сульфат железа(II)\n(c) карбонат кальция\n(d) оксид магния\n(e) нитрит натрия\n(f) йодид калия\n\nИсточник: OpenStax Chemistry 2e, упр. 2.60, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex60",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "The following ionic compounds are found in common household products. Name each of the compounds:",
+    "prompt": "Ниже приведены названия следующих ионных соединений, которые встречаются в обычных бытовых продуктах:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.60"
     },
-    "attribution": "Оригинал упр. 2.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.60 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

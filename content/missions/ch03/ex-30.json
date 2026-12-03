@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA tube of toothpaste contains 0.76 g of sodium monofluorophosphate (Na2PO3F) in 100 mL.\n(a) What mass of fluorine atoms in mg was present?\n(b) How many fluorine atoms were present?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ тюбике зубной пасты содержится 0,76 г монофторфосфата натрия (Na2PO3F) в 100 мл.\n(a) Какова масса атомов фтора в мг, содержащихся в этом количестве?\n(b) Сколько атомов фтора было присутствовать?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex30",
     "topic": "Состав веществ и растворы",
-    "prompt": "A tube of toothpaste contains 0.76 g of sodium monofluorophosphate (Na2PO3F) in 100 mL.",
+    "prompt": "В тюбике зубной пасты содержится 0,76 г монофторфосфата натрия (Na2PO3F) в 100 мл.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.30"
     },
-    "attribution": "Оригинал упр. 3.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

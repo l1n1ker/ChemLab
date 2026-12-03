@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat are the IUPAC names of the following compounds?\n(a) manganese dioxide\n(b) mercurous chloride (Hg2Cl2)\n(c) ferric nitrate [Fe(NO3)3]\n(d) titanium tetrachloride\n(e) cupric bromide (CuBr2)\n\nИсточник: OpenStax Chemistry 2e, упр. 2.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКаковы названия по номенклатуре IUPAC следующих соединений?\n(a) диоксид марганца\n(b) хлорид ртути(I) (Hg₂Cl₂)\n(c) нитрат железа(III) [Fe(NO₃)₃]\n(d) тетрахлорид титана\n(e) бромид меди(II) (CuBr₂)\n\nИсточник: OpenStax Chemistry 2e, упр. 2.61, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex61",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "What are the IUPAC names of the following compounds?",
+    "prompt": "Каковы названия по номенклатуре IUPAC следующих соединений?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.61"
     },
-    "attribution": "Оригинал упр. 2.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.61 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

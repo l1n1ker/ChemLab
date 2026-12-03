@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOpen the Build an Atom simulation and click on the Atom icon.\n(a) Pick any one of the first 10 elements that you would like to build and state its symbol.\n(b) Drag protons, neutrons, and electrons onto the atom template to make an atom of your element.\nState the numbers of protons, neutrons, and electrons in your atom, as well as the net charge and mass number.\n(c) Click on “Net Charge” and “Mass Number,” check your answers to (b), and correct, if needed.\n(d) Predict whether your atom will be stable or unstable. State your reasoning.\n(e) Check the “Stable/Unstable” box. Was your answer to (d) correct? If not, first predict what you can do to make a stable atom of your element, and then do it and see if it works. Explain your reasoning.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОткройте симуляцию «Создание атома» и нажмите на значок Атома.\n(a) Выберите любой из первых десяти элементов, которые вы хотите создать, и укажите его символ.\n(b) Перетащите протоны, нейтроны и электроны на шаблон атома для создания атома вашего элемента.\nУкажите количество протонов, нейтронов и электронов в вашем атоме, а также суммарный заряд и массовое число.\n(c) Нажмите на «Суммарный заряд» и «Массовое число», проверьте свои ответы по пункту (b) и при необходимости исправьте их.\n(d) Предскажите, будет ли ваш атом стабильным или нестабильным. Изложите свое обоснование.\n(e) Отметьте галочкой поле «Стабильный/Нестабильный». Был ли ваш ответ по пункту (d) правильным? Если нет, сначала предскажите, что можно сделать для получения стабильного атома вашего элемента, затем выполните это и проверьте, сработало ли это. Объясните свое обоснование.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex13",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Open the Build an Atom simulation and click on the Atom icon.",
+    "prompt": "Откройте симуляцию «Создание атома» и нажмите на значок Атома.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.13"
     },
-    "attribution": "Оригинал упр. 2.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

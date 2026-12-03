@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete the following conversions between SI units.\n(a) 612 g = ________ mg\n(b) 8.160 m = ________ cm\n(c) 3779 μg = ________ g\n(d) 781 mL = ________ L\n(e) 4.18 kg = ________ g\n(f) 27.8 m = ________ km\n(g) 0.13 mL = ________ L\n(h) 1738 km = ________ m\n(i) 1.9 Gg = ________ g\n\nИсточник: OpenStax Chemistry 2e, упр. 1.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВыполните следующие преобразования между единицами СИ:\n(a) 612 г = ________ мг\n(b) 8,160 м = ________ см\n(c) 3779 мкг = ________ г\n(d) 781 мл = ________ л\n(e) 4,18 кг = ________ г\n(f) 27,8 м = ________ км\n(g) 0,13 мл = ________ л\n(h) 1738 км = ________ м\n(i) 1,9 Гг = ________ г\n\nИсточник: OpenStax Chemistry 2e, упр. 1.72, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex72",
     "topic": "Основные идеи химии",
-    "prompt": "Complete the following conversions between SI units.",
+    "prompt": "Выполните следующие преобразования между единицами СИ:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.72"
     },
-    "attribution": "Оригинал упр. 1.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.72 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

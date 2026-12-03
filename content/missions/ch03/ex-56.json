@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the molarity of each of the following solutions:\n(a) 293 g HCl in 666 mL of solution, a concentrated HCl solution\n(b) 2.026 g FeCl3 in 0.1250 L of a solution used as an unknown in general chemistry laboratories\n(c) 0.001 mg Cd2+ in 0.100 L, the maximum permissible concentration of cadmium in drinking water\n(d) 0.0079 g C7H5SNO3 in one ounce (29.6 mL), the concentration of saccharin in a diet soft drink.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите молярность каждого из следующих растворов:\n(a) 293 г HCl в 666 мл раствора, концентрированный раствор HCl;\n(b) 2,026 г FeCl3 в 0,1250 л раствора, используемого как неизвестный образец в общих химических лабораториях;\n(c) 0,001 мг Cd²⁺ в 0,100 л, максимально допустимая концентрация кадмия в питьевой воде;\n(d) 0,0079 г C7H5SNO3 в одной унции (29,6 мл), концентрация сакCHARИНА в диетическом безалкогольном напитке.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.56, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex56",
     "topic": "Состав веществ и растворы",
-    "prompt": "Calculate the molarity of each of the following solutions:",
+    "prompt": "Вычислите молярность каждого из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.56"
     },
-    "attribution": "Оригинал упр. 3.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.56 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe following are properties of isotopes of two elements that are essential in our diet. Determine the number of protons, neutrons and electrons in each and name them.\n(a) atomic number 26, mass number 58, charge of 2+\n(b) atomic number 53, mass number 127, charge of 1−\n\nИсточник: OpenStax Chemistry 2e, упр. 2.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены свойства изотопов двух элементов, которые являются важными для нашего рациона. Определите количество протонов, нейтронов и электронов в каждом из них и назовите их.\n(a) атомный номер 26, массовое число 58, заряд 2+\n(b) атомный номер 53, массовое число 127, заряд 1−\n\nИсточник: OpenStax Chemistry 2e, упр. 2.17, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex17",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "The following are properties of isotopes of two elements that are essential in our diet. Determine the number of protons, neutrons and elect",
+    "prompt": "Ниже приведены свойства изотопов двух элементов, которые являются важными для нашего рациона. Определите количество протонов, нейтронов и эл",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.17"
     },
-    "attribution": "Оригинал упр. 2.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.17 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

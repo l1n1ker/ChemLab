@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the number of protons, neutrons, and electrons in the following isotopes that are used in medical diagnoses:\n(a) atomic number 9, mass number 18, charge of 1−\n(b) atomic number 43, mass number 99, charge of 7+\n(c) atomic number 53, atomic mass number 131, charge of 1−\n(d) atomic number 81, atomic mass number 201, charge of 1+\n(e) Name the elements in parts (a), (b), (c), and (d).\n\nИсточник: OpenStax Chemistry 2e, упр. 2.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите количество протонов, нейтронов и электронов в следующих изотопах, используемых в медицинской диагностике:\n(a) атомный номер 9, массовое число 18, заряд 1−\n(b) атомный номер 43, массовое число 99, заряд 7+\n(c) атомный номер 53, массовое число 131, заряд 1−\n(d) атомный номер 81, массовое число 201, заряд 1+\n(e) Назовите элементы в пунктах (a), (b), (c) и (d).\n\nИсточник: OpenStax Chemistry 2e, упр. 2.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex16",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Determine the number of protons, neutrons, and electrons in the following isotopes that are used in medical diagnoses:",
+    "prompt": "Определите количество протонов, нейтронов и электронов в следующих изотопах, используемых в медицинской диагностике:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.16"
     },
-    "attribution": "Оригинал упр. 2.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.16 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

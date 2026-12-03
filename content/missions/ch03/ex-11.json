@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow are the molecular mass and the molar mass of a compound similar and how are they different?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКак молекулярная масса и молярная масса вещества похожи, а чем они отличаются?\n\nИсточник: OpenStax Chemistry 2e, упр. 3.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex11",
     "topic": "Состав веществ и растворы",
-    "prompt": "How are the molecular mass and the molar mass of a compound similar and how are they different?",
+    "prompt": "Как молекулярная масса и молярная масса вещества похожи, а чем они отличаются?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.11"
     },
-    "attribution": "Оригинал упр. 3.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

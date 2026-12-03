@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the molarity of each of the following solutions:\n(a) 0.195 g of cholesterol, C27H46O, in 0.100 L of serum, the average concentration of cholesterol in human serum\n(b) 4.25 g of NH3 in 0.500 L of solution, the concentration of NH3 in household ammonia\n(c) 1.49 kg of isopropyl alcohol, C3H7OH, in 2.50 L of solution, the concentration of isopropyl alcohol in rubbing alcohol\n(d) 0.029 g of I2 in 0.100 L of solution, the solubility of I2 in water at 20 °C\n\nИсточник: OpenStax Chemistry 2e, упр. 3.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите молярность каждого из следующих растворов:\n(a) 0,195 г холестерина, C27H46O, в 0,100 л сыворотки; средняя концентрация холестерина в человеческой сыворотке\n(b) 4,25 г NH3 в 0,500 л раствора; концентрация NH3 в бытовом аммиаке\n(c) 1,49 кг изопропилового спирта, C3H7OH, в 2,50 л раствора; концентрация изопропилового спирта в медицинском спирте\n(d) 0,029 г I2 в 0,100 л раствора; растворимость I2 в воде при 20 °C\n\nИсточник: OpenStax Chemistry 2e, упр. 3.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex55",
     "topic": "Состав веществ и растворы",
-    "prompt": "Calculate the molarity of each of the following solutions:",
+    "prompt": "Вычислите молярность каждого из следующих растворов:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.55"
     },
-    "attribution": "Оригинал упр. 3.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the formulas of the following compounds:\n(a) rubidium bromide\n(b) magnesium selenide\n(c) sodium oxide\n(d) calcium chloride\n(e) hydrogen fluoride\n(f) gallium phosphide\n(g) aluminum bromide\n(h) ammonium sulfate\n\nИсточник: OpenStax Chemistry 2e, упр. 2.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите формулы следующих соединений:\n(a) бромид рубидия\n(b) селенид магния\n(c) оксид натрия\n(d) хлорид кальция\n(e) фторид водорода\n(f) фосфид галлия\n(g) бромид алюминия\n(h) сульфат аммония\n\nИсточник: OpenStax Chemistry 2e, упр. 2.53, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex53",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Write the formulas of the following compounds:",
+    "prompt": "Напишите формулы следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.53"
     },
-    "attribution": "Оригинал упр. 2.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.53 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

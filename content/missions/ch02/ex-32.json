@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the empirical formulas for the following compounds:\n(a) acetic acid, C2H4O2\n(b) citric acid, C6H8O7\n(c) hydrazine, N2H4\n(d) nicotine, C10H14N2\n(e) butane, C4H10\n\nИсточник: OpenStax Chemistry 2e, упр. 2.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите эмпирические формулы для следующих соединений:\n(a) уксусная кислота, C2H4O2\n(b) лимонная кислота, C6H8O7\n(c) гидразин, N2H4\n(d) никотин, C10H14N2\n(e) бутан, C4H10\n\nИсточник: OpenStax Chemistry 2e, упр. 2.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex32",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Determine the empirical formulas for the following compounds:",
+    "prompt": "Определите эмпирические формулы для следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.32"
     },
-    "attribution": "Оригинал упр. 2.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

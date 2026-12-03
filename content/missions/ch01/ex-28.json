@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nClassify each of the following changes as physical or chemical:\n(a) coal burning\n(b) ice melting\n(c) mixing chocolate syrup with milk\n(d) explosion of a firecracker\n(e) magnetizing of a screwdriver\n\nИсточник: OpenStax Chemistry 2e, упр. 1.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКлассифицируйте каждое из следующих изменений как физическое или химическое:\n(a) сжигание угля\n(b) плавление льда\n(c) смешивание шоколадного сиропа с молоком\n(d) взрыв петарды\n(e) намагничивание отвертки\n\nИсточник: OpenStax Chemistry 2e, упр. 1.28, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex28",
     "topic": "Основные идеи химии",
-    "prompt": "Classify each of the following changes as physical or chemical:",
+    "prompt": "Классифицируйте каждое из следующих изменений как физическое или химическое:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.28"
     },
-    "attribution": "Оригинал упр. 1.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.28 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOpen the Isotopes and Atomic Mass simulator and select the Mixtures simulator, hide the “Percent Composition” and “Average Atomic Mass” boxes, and then select the element boron.\n(a) Write the symbols of the isotopes of boron that are shown as naturally occurring in significant amounts.\n(b) Predict the relative amounts (percentages) of these boron isotopes found in nature. Explain the reasoning behind your choice.\n(c) Add isotopes to the black box to make a mixture that matches your prediction in (b). You may drag isotopes from their bins or click on “More” and then move the sliders to the appropriate amounts.\n(d) Reveal the “Percent Composition” and “Average Atomic Mass” boxes. How well does your mixture match with your prediction? If necessary, adjust the isotope amounts to match your prediction.\n(e) Select “Nature’s” mix of isotopes and compare it to your prediction. How well does your prediction compare with the naturally occurring mixture? Explain. If necessary, adjust your amounts to make them match “Nature’s” amounts as closely as possible.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОткройте симулятор «Изотопы и атомная масса» и выберите симулятор «Смеси». Скройте окна «Процентный состав» и «Средняя атомная масса», затем выберите элемент бор.\n(a) Запишите символы изотопов бора, которые показаны как встречающиеся в природе в значительных количествах.\n(b) Предскажите относительные количества (проценты) этих изотопов бора, встречающихся в природе. Объясните обоснование вашего выбора.\n(c) Добавьте изотопы в черный ящик, чтобы создать смесь, соответствующую вашему предсказанию в пункте (b). Вы можете перетаскивать изотопы из их контейнеров или нажать «Больше» и затем двигать ползунки до нужных значений.\n(d) Откройте окна «Процентный состав» и «Средняя атомная масса». Насколько хорошо ваша смесь соответствует вашему предсказанию? При необходимости отрегулируйте количество изотопов, чтобы соответствовать предсказанию.\n(e) Выберите смесь изотопов «Природы» и сравните её со своим предсказанием. Насколько хорошо ваше предсказание соответствует естественной смеси? Объясните. При необходимости отрегулируйте количества, чтобы максимально точно совпасть с природными значениями.\n\nИсточник: OpenStax Chemistry 2e, упр. 2.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex20",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Open the Isotopes and Atomic Mass simulator and select the Mixtures simulator, hide the “Percent Composition” and “Average Atomic Mass” boxe",
+    "prompt": "Откройте симулятор «Изотопы и атомная масса» и выберите симулятор «Смеси». Скройте окна «Процентный состав» и «Средняя атомная масса», затем",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.20"
     },
-    "attribution": "Оригинал упр. 2.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

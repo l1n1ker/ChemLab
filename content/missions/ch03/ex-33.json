@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nCalculate the following to four significant figures:\n(a) the percent composition of ammonia, NH3\n(b) the percent composition of photographic fixer solution (“hypo”), Na2S2O3\n(c) the percent of calcium ion in Ca3(PO4)2\n\nИсточник: OpenStax Chemistry 2e, упр. 3.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВычислите следующие значения с точностью до четырех значащих цифр:\n(a) массовая доля азота в аммиаке, NH3\n(b) массовая доля натрия в растворе фиксажа для фотопленки («гипосульфит»), Na2S2O3\n(c) массовая доля иона кальция в Ca3(PO4)2\n\nИсточник: OpenStax Chemistry 2e, упр. 3.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex33",
     "topic": "Состав веществ и растворы",
-    "prompt": "Calculate the following to four significant figures:",
+    "prompt": "Вычислите следующие значения с точностью до четырех значащих цифр:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.33"
     },
-    "attribution": "Оригинал упр. 3.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

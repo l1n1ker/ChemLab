@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite conversion factors (as ratios) for the number of:\n(a) kilometers in 1 mile\n(b) liters in 1 cubic foot\n(c) grams in 1 ounce\n\nИсточник: OpenStax Chemistry 2e, упр. 1.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите коэффициенты пересчёта (в виде отношений) для количества:\n(a) километров в 1 миле\n(b) литров в 1 кубическом футе\n(c) граммов в 1 унции\n\nИсточник: OpenStax Chemistry 2e, упр. 1.58, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch1-ex58",
     "topic": "Основные идеи химии",
-    "prompt": "Write conversion factors (as ratios) for the number of:",
+    "prompt": "Напишите коэффициенты пересчёта (в виде отношений) для количества:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
       "exercise": "1.58"
     },
-    "attribution": "Оригинал упр. 1.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 1.58 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

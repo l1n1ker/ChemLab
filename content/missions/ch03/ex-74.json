@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe level of mercury in a stream was suspected to be above the minimum considered safe (1 part per billion by weight). An analysis indicated that the concentration was 0.68 parts per billion. Assume a density of 1.0 g/mL and calculate the molarity of mercury in the stream.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСодержание ртути в ручье подозревалось быть выше минимально безопасного уровня (1 часть на миллиард по массе). Анализ показал, что концентрация составляет 0,68 части на миллиард. При плотности 1,0 г/мл рассчитайте молярность ртути в ручье.\n\nИсточник: OpenStax Chemistry 2e, упр. 3.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch3-ex74",
     "topic": "Состав веществ и растворы",
-    "prompt": "The level of mercury in a stream was suspected to be above the minimum considered safe (1 part per billion by weight). An analysis indicated",
+    "prompt": "Содержание ртути в ручье подозревалось быть выше минимально безопасного уровня (1 часть на миллиард по массе). Анализ показал, что концентра",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
       "exercise": "3.74"
     },
-    "attribution": "Оригинал упр. 3.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 3.74 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

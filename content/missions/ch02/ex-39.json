@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUsing the periodic table, identify the lightest member of each of the following groups:\n(a) noble gases\n(b) alkaline earth metals\n(c) alkali metals\n(d) chalcogens\n\nИсточник: OpenStax Chemistry 2e, упр. 2.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nИспользуя периодическую таблицу, определите самый лёгкий элемент каждой из следующих групп:\n(a) благородные газы\n(b) щелочноземельные металлы\n(c) щелочные металлы\n(d) халькогены\n\nИсточник: OpenStax Chemistry 2e, упр. 2.39, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "x": 60,
       "y": 60,
       "width": 320,
@@ -18,14 +18,14 @@
   "mission": {
     "id": "os-ch2-ex39",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Using the periodic table, identify the lightest member of each of the following groups:",
+    "prompt": "Используя периодическую таблицу, определите самый лёгкий элемент каждой из следующих групп:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.39"
     },
-    "attribution": "Оригинал упр. 2.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.39 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }
