@@ -74,15 +74,15 @@ function inspect(atomNode: HTMLElement) {
 }
 
 describe('FR-28: магазин — модалка с периодической таблицей и корзиной', () => {
-  it('полная таблица: 18 элементов активны, остальные затемнены с подсказкой', async () => {
+  it('полная таблица активна (v0.40): все 118 элементов доступны, затемнённых нет', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
 
     expect(cell('O').dataset.dimmed).toBeUndefined();
-    expect(cell('Og').dataset.dimmed).toBeUndefined(); // недоступен ≠ затемнён фильтром
-    expect(cell('Og').getAttribute('aria-disabled')).toBe('true');
-    expect(cell('Og').title).toContain('Откроется позже');
+    expect(cell('Og').dataset.dimmed).toBeUndefined(); // активен, не затемнён
+    expect(cell('Og').getAttribute('aria-disabled')).toBe('false');
+    expect(cell('Og').title).not.toContain('Откроется позже');
   });
 
   it('корзина O×1 + H×2 → «Готово» → три атома рядком от верхнего левого угла', async () => {
@@ -130,14 +130,14 @@ describe('FR-28: магазин — модалка с периодической
 });
 
 describe('FR-29: фильтры и поиск таблицы', () => {
-  it('фильтр «неметалл»: 12 совпадений, сетка не перестраивается, затемнённые некликабельны', async () => {
+  it('фильтр «неметалл»: 17 совпадений (все 118 активны, v0.40), сетка не перестраивается, затемнённые некликабельны', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
 
     await user.selectOptions(screen.getByLabelText('Категория'), 'nonmetal');
 
-    expect(screen.getByText('Совпадений: 12')).toBeInTheDocument();
+    expect(screen.getByText('Совпадений: 17')).toBeInTheDocument();
     const na = cell('Na');
     expect(na.dataset.dimmed).toBe('true');
     // Позиция Na не изменилась (gridColumn всё ещё 2).
@@ -147,7 +147,7 @@ describe('FR-29: фильтры и поиск таблицы', () => {
     expect(screen.getByText('Элемент не соответствует фильтру')).toBeInTheDocument();
 
     await user.click(within(screen.getByRole('status')).getByRole('button', { name: 'Сбросить фильтры' }));
-    expect(screen.getByText('Совпадений: 31')).toBeInTheDocument();
+    expect(screen.getByText('Совпадений: 118')).toBeInTheDocument();
   });
 
   it('текстовый поиск по названию и символу', async () => {
@@ -186,7 +186,7 @@ describe('FR-30: раскладки таблицы', () => {
 
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: '17' })).toBeInTheDocument();
-    expect(screen.getByText('Совпадений: 12')).toBeInTheDocument();
+    expect(screen.getByText('Совпадений: 17')).toBeInTheDocument();
   });
 });
 

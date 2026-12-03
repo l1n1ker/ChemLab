@@ -4,7 +4,7 @@
 
 import type { Element } from '../types';
 import { ELEMENT_FACTS } from './elementsFacts.generated';
-import { ELEMENT_OVERLAY } from './elementsOverlay';
+import { CPK_COLORS, ELEMENT_OVERLAY } from './elementsOverlay';
 import { PERIODIC_TABLE } from './periodicTable';
 
 /**
@@ -13,22 +13,23 @@ import { PERIODIC_TABLE } from './periodicTable';
  * редакторская надстройка из elementsOverlay.ts (валентности DR-2, CPK),
  * русские названия из periodicTable.ts.
  * NFR-4: данные версионируются как часть спеки; изменение = ревизия спеки.
- * Активный набор — ключи overlay; у благородных газов список валентностей
- * пуст — соединений нет (v0.28), ЭО не задана (P1).
+ * Активный набор (v0.40) — все 118 элементов: валентности 31 школьного —
+ * рукописный overlay (DR-2), остальных — из степеней окисления снапшота;
+ * пустой список (благородные газы, сверхтяжёлые) — соединений нет (FR-5, P1).
  */
 export const ELEMENTS: Record<string, Element> = Object.fromEntries(
-  Object.entries(ELEMENT_OVERLAY).map(([symbol, overlay]) => {
+  PERIODIC_TABLE.map((entry) => {
+    const symbol = entry.symbol;
     const facts = ELEMENT_FACTS[symbol];
     if (!facts) throw new Error(`Нет фактов для элемента: ${symbol}`);
-    const entry = PERIODIC_TABLE.find((e) => e.symbol === symbol);
-    if (!entry) throw new Error(`Нет позиции в таблице для элемента: ${symbol}`);
+    const overlay = ELEMENT_OVERLAY[symbol];
     const element: Element = {
       symbol,
       name: entry.name,
       atomicNumber: facts.atomicNumber,
       atomicMass: facts.atomicMass,
-      valences: overlay.valences,
-      cpkColor: overlay.cpkColor,
+      valences: overlay ? overlay.valences : facts.valences,
+      cpkColor: overlay ? overlay.cpkColor : CPK_COLORS[symbol] ?? '#D9D9D9',
       ...(facts.electronegativity !== undefined
         ? { electronegativity: facts.electronegativity }
         : {}),

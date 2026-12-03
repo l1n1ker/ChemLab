@@ -32,10 +32,27 @@ for (const [key, entry] of Object.entries(snapshot)) {
     throw new Error(`Нет атомной массы для ${symbol}`);
   }
   const pauling = entry.negativity?.pauling;
+  // v0.40: валентности из степеней окисления снапшота — модули ненулевых
+  // степеней; скобочные (экзотические) исключаются; вики-разметка снимается.
+  const osRaw = entry.oxidation_state;
+  const valences = [];
+  if (typeof osRaw === 'string') {
+    for (const token of osRaw.replace(/'''/g, '').split(',')) {
+      const t = token.trim();
+      if (!t || t.startsWith('(')) continue;
+      const n = parseInt(t.replace('±', ''), 10);
+      if (!Number.isNaN(n) && n !== 0) {
+        const v = Math.abs(n);
+        if (!valences.includes(v)) valences.push(v);
+      }
+    }
+  }
+  valences.sort((a, b) => a - b);
   facts[symbol] = {
     symbol,
     atomicNumber: entry.number,
     atomicMass: round3(mass),
+    valences,
     ...(typeof pauling === 'number' ? { electronegativity: pauling } : {}),
   };
   void key;
@@ -45,7 +62,8 @@ const body = Object.values(facts)
   .sort((a, b) => a.atomicNumber - b.atomicNumber)
   .map((f) => {
     const en = f.electronegativity === undefined ? '' : `, electronegativity: ${f.electronegativity}`;
-    return `  ${f.symbol}: { symbol: '${f.symbol}', atomicNumber: ${f.atomicNumber}, atomicMass: ${f.atomicMass}${en} },`;
+    const val = `, valences: [${f.valences.join(', ')}]`;
+    return `  ${f.symbol}: { symbol: '${f.symbol}', atomicNumber: ${f.atomicNumber}, atomicMass: ${f.atomicMass}${en}${val} },`;
   })
   .join('\n');
 
@@ -64,6 +82,12 @@ export interface ElementFacts {
   atomicMass: number;
   /** ЭО Полинга; отсутствует, где справочно не определена (благородные газы, P1). */
   electronegativity?: number;
+  /**
+   * Валентности из степеней окисления снапшота (v0.40): модули ненулевых
+   * степеней без скобочных; пустой список — нет данных (благородные газы,
+   * сверхтяжёлые) — соединений в школьной модели не образуют (FR-5, P1).
+   */
+  valences: number[];
 }
 
 export const ELEMENT_FACTS: Record<string, ElementFacts> = {

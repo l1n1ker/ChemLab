@@ -6,7 +6,7 @@ import type { BondKind, BondOrder, Substance } from '../types';
 import { ELEMENTS } from './elements';
 
 /**
- * Каталог веществ M1 — 23 вещества (SPEC.md 7.2).
+ * Каталог веществ (SPEC.md 7.2) — 99 записей с дополнением v0.40.
  * Структура — эталон для сопоставления по DR-6 (структура, не формула).
  * Справочная геометрия (FR-11) задана только для подтверждённых справочных
  * углов; остальное — эвристика с ярлыком «схематичная геометрия» (P1, R2).
@@ -417,6 +417,567 @@ const SEEDS: SubstanceSeed[] = [
     class: 'salt', stateAtSTP: 'solid',
     properties: { mp: 455, density: 5.56, densityUnit: 'g/cm3' },
     structure: { atoms: [atom('Ag'), atom('Cl')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  // --- Дополнение v0.40: вещества школьной программы (SPEC.md 7.2) ---
+  // Свойств и справочной геометрии нет — схематичная геометрия (R2, P1).
+  // Простые молекулярные.
+  {
+    id: 'f2', formula: 'F2', name: 'Фтор', molarMass: mm([['F', 2]]),
+    class: 'simple', stateAtSTP: 'gas',
+    structure: { atoms: [atom('F'), atom('F')], bonds: [bond(0, 1, 1)] },
+  },
+  {
+    id: 'i2', formula: 'I2', name: 'Иод', molarMass: mm([['I', 2]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('I'), atom('I')], bonds: [bond(0, 1, 1)] },
+  },
+  // Цепочная схема озона; резонанс не моделируется (P3).
+  {
+    id: 'o3', formula: 'O3', name: 'Озон', molarMass: mm([['O', 3]]),
+    class: 'simple', stateAtSTP: 'gas',
+    structure: {
+      atoms: [atom('O'), atom('O'), atom('O')],
+      bonds: [bond(0, 1, 1), bond(1, 2, 1)],
+    },
+  },
+  // Простые атомарные (реагенты стола, как v0.14).
+  {
+    id: 'li', formula: 'Li', name: 'Литий', molarMass: mm([['Li', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Li')], bonds: [] },
+  },
+  {
+    id: 'k', formula: 'K', name: 'Калий', molarMass: mm([['K', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('K')], bonds: [] },
+  },
+  {
+    id: 'mg', formula: 'Mg', name: 'Магний', molarMass: mm([['Mg', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Mg')], bonds: [] },
+  },
+  {
+    id: 'ca', formula: 'Ca', name: 'Кальций', molarMass: mm([['Ca', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Ca')], bonds: [] },
+  },
+  {
+    id: 'al', formula: 'Al', name: 'Алюминий', molarMass: mm([['Al', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Al')], bonds: [] },
+  },
+  {
+    id: 'ba', formula: 'Ba', name: 'Барий', molarMass: mm([['Ba', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Ba')], bonds: [] },
+  },
+  {
+    id: 'cu', formula: 'Cu', name: 'Медь', molarMass: mm([['Cu', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Cu')], bonds: [] },
+  },
+  {
+    id: 'ag', formula: 'Ag', name: 'Серебро', molarMass: mm([['Ag', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Ag')], bonds: [] },
+  },
+  {
+    id: 'si', formula: 'Si', name: 'Кремний', molarMass: mm([['Si', 1]]),
+    class: 'simple', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Si')], bonds: [] },
+  },
+  // Оксиды.
+  {
+    id: 'na2o', formula: 'Na2O', name: 'Оксид натрия', molarMass: mm([['Na', 2], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Na'), atom('Na'), atom('O')],
+      bonds: [bond(0, 2, 1, 'ionic'), bond(1, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'k2o', formula: 'K2O', name: 'Оксид калия', molarMass: mm([['K', 2], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('K'), atom('K'), atom('O')],
+      bonds: [bond(0, 2, 1, 'ionic'), bond(1, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'mgo', formula: 'MgO', name: 'Оксид магния', molarMass: mm([['Mg', 1], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Mg'), atom('O')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  {
+    id: 'bao', formula: 'BaO', name: 'Оксид бария', molarMass: mm([['Ba', 1], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Ba'), atom('O')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  {
+    id: 'al2o3', formula: 'Al2O3', name: 'Оксид алюминия', molarMass: mm([['Al', 2], ['O', 3]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Al'), atom('Al'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(0, 2, 1, 'ionic'), bond(0, 3, 1, 'ionic'), bond(0, 4, 1, 'ionic'),
+        bond(1, 2, 1, 'ionic'), bond(1, 3, 1, 'ionic'), bond(1, 4, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'feo', formula: 'FeO', name: 'Оксид железа(II)', molarMass: mm([['Fe', 1], ['O', 1]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Fe'), atom('O')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  // Молекулярная схема с мостиковыми O: каждый P — 5 связей (DR-2).
+  {
+    id: 'p2o5', formula: 'P2O5', name: 'Оксид фосфора(V)', molarMass: mm([['P', 2], ['O', 5]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('P'), atom('P'), atom('O'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(0, 2, 2), bond(1, 3, 2),
+        bond(0, 4, 1), bond(1, 4, 1),
+        bond(0, 5, 1), bond(1, 5, 1),
+        bond(0, 6, 1), bond(1, 6, 1),
+      ],
+    },
+  },
+  // Молекулярная схема O=Si=O; реальный SiO2 — ковалентная сеть (P1, ярлык).
+  {
+    id: 'sio2', formula: 'SiO2', name: 'Диоксид кремния', molarMass: mm([['Si', 1], ['O', 2]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Si'), atom('O'), atom('O')],
+      bonds: [bond(0, 1, 2), bond(0, 2, 2)],
+    },
+  },
+  {
+    id: 'mno2', formula: 'MnO2', name: 'Диоксид марганца', molarMass: mm([['Mn', 1], ['O', 2]]),
+    class: 'oxide', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Mn'), atom('O'), atom('O')],
+      bonds: [bond(0, 1, 2), bond(0, 2, 2)],
+    },
+  },
+  // Кислоты.
+  {
+    id: 'hf', formula: 'HF', name: 'Фтороводород', molarMass: mm([['H', 1], ['F', 1]]),
+    class: 'acid', stateAtSTP: 'gas',
+    structure: { atoms: [atom('H'), atom('F')], bonds: [bond(0, 1, 1)] },
+  },
+  {
+    id: 'hbr', formula: 'HBr', name: 'Бромоводород', molarMass: mm([['H', 1], ['Br', 1]]),
+    class: 'acid', stateAtSTP: 'gas',
+    structure: { atoms: [atom('H'), atom('Br')], bonds: [bond(0, 1, 1)] },
+  },
+  {
+    id: 'hi', formula: 'HI', name: 'Иодоводород', molarMass: mm([['H', 1], ['I', 1]]),
+    class: 'acid', stateAtSTP: 'gas',
+    structure: { atoms: [atom('H'), atom('I')], bonds: [bond(0, 1, 1)] },
+  },
+  {
+    id: 'hno3', formula: 'HNO3', name: 'Азотная кислота', molarMass: mm([['H', 1], ['N', 1], ['O', 3]]),
+    class: 'acid', stateAtSTP: 'liquid',
+    structure: {
+      atoms: [atom('N'), atom('O'), atom('O'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 2), bond(0, 2, 1), bond(0, 3, 1), bond(3, 4, 1)],
+    },
+  },
+  // stateAtSTP опущено (P1): существует только в растворе.
+  {
+    id: 'h2so3', formula: 'H2SO3', name: 'Сернистая кислота', molarMass: mm([['H', 2], ['S', 1], ['O', 3]]),
+    class: 'acid',
+    structure: {
+      atoms: [atom('S'), atom('O'), atom('O'), atom('O'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 2), bond(0, 2, 1), bond(0, 3, 1),
+        bond(2, 4, 1), bond(3, 5, 1),
+      ],
+    },
+  },
+  {
+    id: 'h3po4', formula: 'H3PO4', name: 'Ортофосфорная кислота', molarMass: mm([['H', 3], ['P', 1], ['O', 4]]),
+    class: 'acid', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('P'), atom('O'), atom('O'), atom('O'), atom('O'), atom('H'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 2), bond(0, 2, 1), bond(0, 3, 1), bond(0, 4, 1),
+        bond(2, 5, 1), bond(3, 6, 1), bond(4, 7, 1),
+      ],
+    },
+  },
+  // stateAtSTP опущено (P1): неустойчива, распадается на CO2 и воду.
+  {
+    id: 'h2co3', formula: 'H2CO3', name: 'Угольная кислота', molarMass: mm([['H', 2], ['C', 1], ['O', 3]]),
+    class: 'acid',
+    structure: {
+      atoms: [atom('C'), atom('O'), atom('O'), atom('O'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 2), bond(0, 2, 1), bond(0, 3, 1),
+        bond(2, 4, 1), bond(3, 5, 1),
+      ],
+    },
+  },
+  // Основания.
+  {
+    id: 'mgoh2', formula: 'Mg(OH)2', name: 'Гидроксид магния', molarMass: mm([['Mg', 1], ['O', 2], ['H', 2]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Mg'), atom('O'), atom('H'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(1, 2, 1), bond(0, 3, 1, 'ionic'), bond(3, 4, 1)],
+    },
+  },
+  {
+    id: 'baoh2', formula: 'Ba(OH)2', name: 'Гидроксид бария', molarMass: mm([['Ba', 1], ['O', 2], ['H', 2]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Ba'), atom('O'), atom('H'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(1, 2, 1), bond(0, 3, 1, 'ionic'), bond(3, 4, 1)],
+    },
+  },
+  {
+    id: 'aloh3', formula: 'Al(OH)3', name: 'Гидроксид алюминия', molarMass: mm([['Al', 1], ['O', 3], ['H', 3]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Al'), atom('O'), atom('O'), atom('O'), atom('H'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 1, 'ionic'), bond(1, 4, 1),
+        bond(0, 2, 1, 'ionic'), bond(2, 5, 1),
+        bond(0, 3, 1, 'ionic'), bond(3, 6, 1),
+      ],
+    },
+  },
+  {
+    id: 'cuoh2', formula: 'Cu(OH)2', name: 'Гидроксид меди(II)', molarMass: mm([['Cu', 1], ['O', 2], ['H', 2]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Cu'), atom('O'), atom('H'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(1, 2, 1), bond(0, 3, 1, 'ionic'), bond(3, 4, 1)],
+    },
+  },
+  {
+    id: 'znoh2', formula: 'Zn(OH)2', name: 'Гидроксид цинка', molarMass: mm([['Zn', 1], ['O', 2], ['H', 2]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Zn'), atom('O'), atom('H'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(1, 2, 1), bond(0, 3, 1, 'ionic'), bond(3, 4, 1)],
+    },
+  },
+  {
+    id: 'feoh2', formula: 'Fe(OH)2', name: 'Гидроксид железа(II)', molarMass: mm([['Fe', 1], ['O', 2], ['H', 2]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Fe'), atom('O'), atom('H'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(1, 2, 1), bond(0, 3, 1, 'ionic'), bond(3, 4, 1)],
+    },
+  },
+  {
+    id: 'feoh3', formula: 'Fe(OH)3', name: 'Гидроксид железа(III)', molarMass: mm([['Fe', 1], ['O', 3], ['H', 3]]),
+    class: 'base', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Fe'), atom('O'), atom('O'), atom('O'), atom('H'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 1, 'ionic'), bond(1, 4, 1),
+        bond(0, 2, 1, 'ionic'), bond(2, 5, 1),
+        bond(0, 3, 1, 'ionic'), bond(3, 6, 1),
+      ],
+    },
+  },
+  // Соли — хлориды, иодиды, сульфиды, перманганат.
+  {
+    id: 'cacl2', formula: 'CaCl2', name: 'Хлорид кальция', molarMass: mm([['Ca', 1], ['Cl', 2]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Ca'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'mgcl2', formula: 'MgCl2', name: 'Хлорид магния', molarMass: mm([['Mg', 1], ['Cl', 2]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Mg'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'bacl2', formula: 'BaCl2', name: 'Хлорид бария', molarMass: mm([['Ba', 1], ['Cl', 2]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Ba'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'alcl3', formula: 'AlCl3', name: 'Хлорид алюминия', molarMass: mm([['Al', 1], ['Cl', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Al'), atom('Cl'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic'), bond(0, 3, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'fecl3', formula: 'FeCl3', name: 'Хлорид железа(III)', molarMass: mm([['Fe', 1], ['Cl', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Fe'), atom('Cl'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic'), bond(0, 3, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'cucl2', formula: 'CuCl2', name: 'Хлорид меди(II)', molarMass: mm([['Cu', 1], ['Cl', 2]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Cu'), atom('Cl'), atom('Cl')],
+      bonds: [bond(0, 1, 1, 'ionic'), bond(0, 2, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'ki', formula: 'KI', name: 'Иодид калия', molarMass: mm([['K', 1], ['I', 1]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: { atoms: [atom('K'), atom('I')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  {
+    id: 'fes', formula: 'FeS', name: 'Сульфид железа(II)', molarMass: mm([['Fe', 1], ['S', 1]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: { atoms: [atom('Fe'), atom('S')], bonds: [bond(0, 1, 1, 'ionic')] },
+  },
+  // Mn — 7 связей (3 двойных + 1 одинарная, DR-2); K — ионная к одиночной O.
+  {
+    id: 'kmno4', formula: 'KMnO4', name: 'Перманганат калия', molarMass: mm([['K', 1], ['Mn', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('K'), atom('Mn'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 2),
+        bond(1, 5, 1), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  // Сульфаты: S — 6 связей (2 двойных + 2 одинарных, DR-2).
+  {
+    id: 'na2so4', formula: 'Na2SO4', name: 'Сульфат натрия', molarMass: mm([['Na', 2], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Na'), atom('Na'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(2, 3, 2), bond(2, 4, 2), bond(2, 5, 1), bond(2, 6, 1),
+        bond(0, 5, 1, 'ionic'), bond(1, 6, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'k2so4', formula: 'K2SO4', name: 'Сульфат калия', molarMass: mm([['K', 2], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('K'), atom('K'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(2, 3, 2), bond(2, 4, 2), bond(2, 5, 1), bond(2, 6, 1),
+        bond(0, 5, 1, 'ionic'), bond(1, 6, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'caso4', formula: 'CaSO4', name: 'Сульфат кальция', molarMass: mm([['Ca', 1], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Ca'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 1), bond(1, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'baso4', formula: 'BaSO4', name: 'Сульфат бария', molarMass: mm([['Ba', 1], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Ba'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 1), bond(1, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'cuso4', formula: 'CuSO4', name: 'Сульфат меди(II)', molarMass: mm([['Cu', 1], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Cu'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 1), bond(1, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'feso4', formula: 'FeSO4', name: 'Сульфат железа(II)', molarMass: mm([['Fe', 1], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Fe'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 1), bond(1, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'znso4', formula: 'ZnSO4', name: 'Сульфат цинка', molarMass: mm([['Zn', 1], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Zn'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 1), bond(1, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'mgso4', formula: 'MgSO4', name: 'Сульфат магния', molarMass: mm([['Mg', 1], ['S', 1], ['O', 4]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Mg'), atom('S'), atom('O'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 2), bond(1, 4, 1), bond(1, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(0, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  // Нитраты: N — 4 связи (двойная + 2 одинарных, DR-2).
+  {
+    id: 'nano3', formula: 'NaNO3', name: 'Нитрат натрия', molarMass: mm([['Na', 1], ['N', 1], ['O', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Na'), atom('N'), atom('O'), atom('O'), atom('O')],
+      bonds: [bond(1, 2, 2), bond(1, 3, 1), bond(1, 4, 1), bond(0, 3, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'kno3', formula: 'KNO3', name: 'Нитрат калия', molarMass: mm([['K', 1], ['N', 1], ['O', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('K'), atom('N'), atom('O'), atom('O'), atom('O')],
+      bonds: [bond(1, 2, 2), bond(1, 3, 1), bond(1, 4, 1), bond(0, 3, 1, 'ionic')],
+    },
+  },
+  {
+    id: 'agno3', formula: 'AgNO3', name: 'Нитрат серебра', molarMass: mm([['Ag', 1], ['N', 1], ['O', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Ag'), atom('N'), atom('O'), atom('O'), atom('O')],
+      bonds: [bond(1, 2, 2), bond(1, 3, 1), bond(1, 4, 1), bond(0, 3, 1, 'ionic')],
+    },
+  },
+  // Карбонаты.
+  {
+    id: 'na2co3', formula: 'Na2CO3', name: 'Карбонат натрия', molarMass: mm([['Na', 2], ['C', 1], ['O', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Na'), atom('Na'), atom('C'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(2, 3, 2), bond(2, 4, 1), bond(2, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(1, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'k2co3', formula: 'K2CO3', name: 'Карбонат калия', molarMass: mm([['K', 2], ['C', 1], ['O', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('K'), atom('K'), atom('C'), atom('O'), atom('O'), atom('O')],
+      bonds: [
+        bond(2, 3, 2), bond(2, 4, 1), bond(2, 5, 1),
+        bond(0, 4, 1, 'ionic'), bond(1, 5, 1, 'ionic'),
+      ],
+    },
+  },
+  {
+    id: 'nahco3', formula: 'NaHCO3', name: 'Гидрокарбонат натрия', molarMass: mm([['Na', 1], ['H', 1], ['C', 1], ['O', 3]]),
+    class: 'salt', stateAtSTP: 'solid',
+    structure: {
+      atoms: [atom('Na'), atom('C'), atom('O'), atom('O'), atom('O'), atom('H')],
+      bonds: [
+        bond(1, 2, 2), bond(1, 3, 1), bond(1, 4, 1),
+        bond(4, 5, 1), bond(0, 3, 1, 'ionic'),
+      ],
+    },
+  },
+  // Органика (обзорный ациклический набор, v0.40; класс не задан — P1).
+  {
+    id: 'c2h6', formula: 'C2H6', name: 'Этан', molarMass: mm([['C', 2], ['H', 6]]),
+    stateAtSTP: 'gas',
+    structure: {
+      atoms: [atom('C'), atom('C'), atom('H'), atom('H'), atom('H'), atom('H'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 1),
+        bond(0, 2, 1), bond(0, 3, 1), bond(0, 4, 1),
+        bond(1, 5, 1), bond(1, 6, 1), bond(1, 7, 1),
+      ],
+    },
+  },
+  {
+    id: 'c2h4', formula: 'C2H4', name: 'Этен', molarMass: mm([['C', 2], ['H', 4]]),
+    stateAtSTP: 'gas',
+    structure: {
+      atoms: [atom('C'), atom('C'), atom('H'), atom('H'), atom('H'), atom('H')],
+      bonds: [bond(0, 1, 2), bond(0, 2, 1), bond(0, 3, 1), bond(1, 4, 1), bond(1, 5, 1)],
+    },
+  },
+  {
+    id: 'c2h2', formula: 'C2H2', name: 'Этин', molarMass: mm([['C', 2], ['H', 2]]),
+    stateAtSTP: 'gas',
+    structure: {
+      atoms: [atom('C'), atom('C'), atom('H'), atom('H')],
+      bonds: [bond(0, 1, 3), bond(0, 2, 1), bond(1, 3, 1)],
+    },
+  },
+  {
+    id: 'ch3oh', formula: 'CH3OH', name: 'Метанол', molarMass: mm([['C', 1], ['H', 4], ['O', 1]]),
+    stateAtSTP: 'liquid',
+    structure: {
+      atoms: [atom('C'), atom('O'), atom('H'), atom('H'), atom('H'), atom('H')],
+      bonds: [bond(0, 1, 1), bond(0, 2, 1), bond(0, 3, 1), bond(0, 4, 1), bond(1, 5, 1)],
+    },
+  },
+  {
+    id: 'c2h5oh', formula: 'C2H5OH', name: 'Этанол', molarMass: mm([['C', 2], ['H', 6], ['O', 1]]),
+    stateAtSTP: 'liquid',
+    structure: {
+      atoms: [atom('C'), atom('C'), atom('O'), atom('H'), atom('H'), atom('H'), atom('H'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 1), bond(1, 2, 1),
+        bond(0, 3, 1), bond(0, 4, 1), bond(0, 5, 1),
+        bond(1, 6, 1), bond(1, 7, 1), bond(2, 8, 1),
+      ],
+    },
+  },
+  {
+    id: 'ch2o', formula: 'CH2O', name: 'Формальдегид', molarMass: mm([['C', 1], ['H', 2], ['O', 1]]),
+    stateAtSTP: 'gas',
+    structure: {
+      atoms: [atom('C'), atom('O'), atom('H'), atom('H')],
+      bonds: [bond(0, 1, 2), bond(0, 2, 1), bond(0, 3, 1)],
+    },
+  },
+  {
+    id: 'hcooh', formula: 'HCOOH', name: 'Муравьиная кислота', molarMass: mm([['H', 2], ['C', 1], ['O', 2]]),
+    stateAtSTP: 'liquid',
+    structure: {
+      atoms: [atom('H'), atom('C'), atom('O'), atom('O'), atom('H')],
+      bonds: [bond(0, 1, 1), bond(1, 2, 2), bond(1, 3, 1), bond(3, 4, 1)],
+    },
+  },
+  {
+    id: 'ch3cooh', formula: 'CH3COOH', name: 'Уксусная кислота', molarMass: mm([['C', 2], ['H', 4], ['O', 2]]),
+    stateAtSTP: 'liquid',
+    structure: {
+      atoms: [atom('C'), atom('C'), atom('O'), atom('O'), atom('H'), atom('H'), atom('H'), atom('H')],
+      bonds: [
+        bond(0, 1, 1), bond(1, 2, 2), bond(1, 3, 1),
+        bond(0, 4, 1), bond(0, 5, 1), bond(0, 6, 1), bond(3, 7, 1),
+      ],
+    },
   },
 ];
 

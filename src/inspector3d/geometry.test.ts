@@ -171,9 +171,22 @@ describe('TR-7: 3D-геометрия из конформеров PubChem (сн�
     expect(angle).toBeLessThan(105);
   });
 
-  it('все вещества каталога покрыты фактами снапшота; ионные — честно без 3D (P1)', () => {
+  it('вещества до v0.40 покрыты фактами снапшота; ионные — честно без 3D (P1)', () => {
+    // Дополнение v0.40 (SPEC.md 7.2): без фактов — схематичная геометрия (R2),
+    // покрытие снапшотами — отдельный инкремент (TR-7).
+    const v040 = new Set([
+      'f2', 'i2', 'o3', 'li', 'k', 'mg', 'ca', 'al', 'ba', 'cu', 'ag', 'si',
+      'na2o', 'k2o', 'mgo', 'bao', 'al2o3', 'feo', 'p2o5', 'sio2', 'mno2',
+      'hf', 'hbr', 'hi', 'hno3', 'h2so3', 'h3po4', 'h2co3',
+      'mgoh2', 'baoh2', 'aloh3', 'cuoh2', 'znoh2', 'feoh2', 'feoh3',
+      'cacl2', 'mgcl2', 'bacl2', 'alcl3', 'fecl3', 'cucl2', 'ki', 'fes', 'kmno4',
+      'na2so4', 'k2so4', 'caso4', 'baso4', 'cuso4', 'feso4', 'znso4', 'mgso4',
+      'nano3', 'kno3', 'agno3', 'na2co3', 'k2co3', 'nahco3',
+      'c2h6', 'c2h4', 'c2h2', 'ch3oh', 'c2h5oh', 'ch2o', 'hcooh', 'ch3cooh',
+    ]);
     for (const substance of SUBSTANCES) {
-      expect(SUBSTANCE_FACTS[substance.id]).toBeDefined();
+      if (v040.has(substance.id)) continue;
+      expect(SUBSTANCE_FACTS[substance.id], substance.id).toBeDefined();
     }
     expect(SUBSTANCE_FACTS.h2o.coords).toHaveLength(3);
     expect(SUBSTANCE_FACTS.nacl.coords).toBeUndefined();

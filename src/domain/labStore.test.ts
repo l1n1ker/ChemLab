@@ -541,9 +541,9 @@ describe('FR-1/FR-34 (v0.27): удаление атомов и молекул', 
   });
 });
 
-describe('v0.28: расширение набора элементов до 31 (SPEC.md 7.1)', () => {
-  it('справочник содержит 31 элемент; валентности расширения — из спеки', () => {
-    expect(Object.keys(ELEMENTS)).toHaveLength(31);
+describe('v0.40: полная таблица — 118 активных (SPEC.md 7.1)', () => {
+  it('справочник содержит все 118 элементов; валентности школьных — рукописные, остальных — из снапшота', () => {
+    expect(Object.keys(ELEMENTS)).toHaveLength(118);
     expect(ELEMENTS.Li.valences).toEqual([1]);
     expect(ELEMENTS.Pb.valences).toEqual([2, 4]);
     expect(ELEMENTS.Mn.valences).toEqual([2, 4, 7]);
