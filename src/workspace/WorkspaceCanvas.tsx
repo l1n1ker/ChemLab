@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { deriveMolecules, type LabState, type LabStore } from '../domain/labStore';
 import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
@@ -53,6 +53,15 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   const panRef = useRef<{ id: number; x: number; y: number; left: number; top: number; moved: boolean } | null>(null);
   const suppressClickRef = useRef(false);
   const [panning, setPanning] = useState(false);
+
+  // v0.49: при открытии видимая область центрирована на холсте.
+  useEffect(() => {
+    const el = localRef.current;
+    if (!el || el.clientWidth === 0) return;
+    el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+    el.scrollTop = (el.scrollHeight - el.clientHeight) / 2;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const [bondMenuId, setBondMenuId] = useState<string | null>(null);
   const [menuMoleculeId, setMenuMoleculeId] = useState<string | null>(null);
   const bondDragRef = useRef(bondDrag);
@@ -129,7 +138,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   }
 
   return (
-    <section aria-label={t('workspace.title')} className="flex min-h-0 flex-1 flex-col">
+    <section aria-label={t('workspace.title')} className="flex min-h-0 min-w-0 flex-1 flex-col">
       {/* v0.45: тулбар — «Реактивы» текстом, широкое поле формулы, далее иконки с разделителями */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 px-4 py-2 dark:border-slate-700">
         <button
