@@ -7,6 +7,16 @@
 /* FR-38: тёмная тема включается классом .dark на <html> (Tailwind v4). */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* NFR-6: каретка ввода контрастна фону в обеих темах (не наследуем белую). */
+input,
+textarea {
+  caret-color: rgb(15 23 42);
+}
+.dark input,
+.dark textarea {
+  caret-color: rgb(226 232 240);
+}
+
 /* FR-40 (v0.48): слабая точечная сетка холста — видно панорамирование и прокрутку. */
 .canvas-dots {
   background-image: radial-gradient(circle, rgb(100 116 139 / 0.28) 1px, transparent 1.5px);
