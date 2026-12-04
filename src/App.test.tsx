@@ -1255,29 +1255,30 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     expect(note.value).toContain('CC BY 4.0');
   });
 
-  it('v0.52: после старта задания видимая область центрируется на содержимом', async () => {
+  it('v0.53: старт задания добавляет содержимое в видимую область, не двигая стол', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
     await user.click(screen.getByRole('button', { name: 'Задания' }));
     const panel = screen.getByRole('complementary', { name: 'Задания' });
-    await user.click(within(panel).getByText('Основные идеи химии'));
-    const group = within(panel).getByText('Основные идеи химии').closest('details')!;
+    const summary = within(panel).getByText('Основные идеи химии');
+    await user.click(summary);
+    const group = summary.closest('details')!;
     await user.click(within(group as HTMLElement).getAllByRole('button')[0]);
 
-    await waitFor(() =>
-      expect(container.querySelector('[data-note-id]')).not.toBeNull(),
-    );
-    const note = container.querySelector('[data-note-id]') as HTMLElement;
-    const nx = parseFloat(note.style.left);
-    const ny = parseFloat(note.style.top);
-    const nw = parseFloat(note.style.width);
-    const nh = parseFloat(note.style.height);
-
-    // В jsdom clientWidth/clientHeight равны 0: scroll = центр рамки содержимого.
+    await waitFor(() => expect(container.querySelector('[data-note-id]')).not.toBeNull());
+    // Стол не прокручивается…
     const ws = screen.getByTestId('workspace');
-    expect(ws.scrollLeft).toBeCloseTo(nx + nw / 2);
-    expect(ws.scrollTop).toBeCloseTo(ny + nh / 2);
+    expect(ws.scrollLeft).toBe(0);
+    expect(ws.scrollTop).toBe(0);
+    // …а карточка задания переносится в видимую область (левый верх + отступ).
+    const note = container.querySelector('[data-note-id]') as HTMLElement;
+    expect(note.style.left).toBe('60px');
+    expect(note.style.top).toBe('60px');
+
+    // Повторный старт того же задания: карточка добавляется, а не заменяет.
+    await user.click(within(group as HTMLElement).getAllByRole('button')[0]);
+    await waitFor(() => expect(container.querySelectorAll('[data-note-id]')).toHaveLength(2));
   });
 
   it('v0.39: переключатель «По классам» пересобирает дерево в разрезе классов', async () => {

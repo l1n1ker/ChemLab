@@ -64,31 +64,35 @@ export function App() {
     URL.revokeObjectURL(url);
   }
 
-  // FR-23 (v0.52): после загрузки файла/задания видимая область
+  /** Рамка содержимого стола (атомы + зоны + карточки); null, если стол пуст. */
+  function contentBounds(content: {
+    atoms: Record<string, { position: { x: number; y: number } }>;
+    zones: { x: number; y: number; width: number; height: number }[];
+    notes: { x: number; y: number; width: number; height: number }[];
+  }): { minX: number; minY: number; maxX: number; maxY: number } | null {
+    const xs: number[] = [];
+    const ys: number[] = [];
+    for (const atom of Object.values(content.atoms)) {
+      xs.push(atom.position.x);
+      ys.push(atom.position.y);
+    }
+    for (const rect of [...content.zones, ...content.notes]) {
+      xs.push(rect.x, rect.x + rect.width);
+      ys.push(rect.y, rect.y + rect.height);
+    }
+    if (xs.length === 0) return null;
+    return { minX: Math.min(...xs), minY: Math.min(...ys), maxX: Math.max(...xs), maxY: Math.max(...ys) };
+  }
+
+  // FR-23 (v0.52): после загрузки файла видимая область
   // центрируется на загруженном содержимом; координаты не меняются.
   function scrollToContent() {
     const ws = workspaceEl.current;
     if (!ws) return;
-    const s = store.getSnapshot();
-    const xs: number[] = [];
-    const ys: number[] = [];
-    for (const atom of Object.values(s.atoms)) {
-      xs.push(atom.position.x);
-      ys.push(atom.position.y);
-    }
-    for (const zone of s.zones) {
-      xs.push(zone.x, zone.x + zone.width);
-      ys.push(zone.y, zone.y + zone.height);
-    }
-    for (const note of s.notes) {
-      xs.push(note.x, note.x + note.width);
-      ys.push(note.y, note.y + note.height);
-    }
-    if (xs.length === 0) return;
-    const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
-    const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
-    ws.scrollLeft = cx - ws.clientWidth / 2;
-    ws.scrollTop = cy - ws.clientHeight / 2;
+    const bounds = contentBounds(store.getSnapshot());
+    if (!bounds) return;
+    ws.scrollLeft = (bounds.minX + bounds.maxX) / 2 - ws.clientWidth / 2;
+    ws.scrollTop = (bounds.minY + bounds.maxY) / 2 - ws.clientHeight / 2;
   }
 
   // FR-23: загрузить файл — стол заменяется, настройки применяются (FR-30/FR-38).
@@ -126,16 +130,21 @@ export function App() {
     });
   }
 
-  // FR-36 (v0.35/v0.37): старт задания — стол загружается из файла рабочего
-  // пространства (условие — карточка на столе; автопроверка отключена, TBD).
+  // FR-36 (v0.35/v0.53): старт задания — содержимое файла добавляется к столу
+  // (несколько заданий могут жить рядом) и сдвигается в видимую область
+  // (условие — карточка на столе; автопроверка отключена, TBD).
   async function handleStartTask(file: string) {
     const load = missionFiles[`../content/missions/${file}`];
     if (!load) return;
     const raw = await load();
     const parsed = parseWorkspace(raw);
     if (!parsed.ok || !parsed.file.mission) return;
-    store.importState(raw);
-    scrollToContent();
+    const ws = workspaceEl.current;
+    const bounds = contentBounds(parsed.file);
+    const offset = bounds
+      ? { x: (ws?.scrollLeft ?? 0) + 60 - bounds.minX, y: (ws?.scrollTop ?? 0) + 60 - bounds.minY }
+      : { x: ws?.scrollLeft ?? 0, y: ws?.scrollTop ?? 0 };
+    store.mergeWorkspace(parsed.file, offset);
   }
 
   return (

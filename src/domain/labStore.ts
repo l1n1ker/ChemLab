@@ -9,7 +9,7 @@ import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
 import { newId } from './ids';
-import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceSettings } from './workspaceFile';
+import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceFile, type WorkspaceSettings } from './workspaceFile';
 import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
 import type { Reaction } from './data/reactions';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
@@ -575,6 +575,58 @@ export class LabStore {
       reactionOutcome: null,
     });
     return true;
+  }
+
+  /**
+   * FR-36 (v0.53): задание добавляется к столу, а не заменяет его —
+   * несколько заданий могут сосуществовать в одной рабочей области.
+   * ID всех объектов перемапливаются (повторный старт одного задания
+   * не конфликтует с предыдущим); содержимое сдвигается на offset —
+   * App передаёт смещение в текущую видимую область.
+   */
+  mergeWorkspace(file: WorkspaceFile, offset: Vec2): void {
+    const atomIdMap = new Map<string, string>();
+    const atoms = { ...this.state.atoms };
+    for (const [oldId, atom] of Object.entries(file.atoms)) {
+      const id = newId();
+      atomIdMap.set(oldId, id);
+      atoms[id] = {
+        ...atom,
+        id,
+        position: { x: atom.position.x + offset.x, y: atom.position.y + offset.y },
+      };
+    }
+    const bonds = { ...this.state.bonds };
+    for (const bond of Object.values(file.bonds)) {
+      const id = newId();
+      bonds[id] = {
+        ...bond,
+        id,
+        atomIds: [
+          atomIdMap.get(bond.atomIds[0]) ?? bond.atomIds[0],
+          atomIdMap.get(bond.atomIds[1]) ?? bond.atomIds[1],
+        ],
+      };
+    }
+    const zones = [
+      ...this.state.zones,
+      ...file.zones.map((zone) => ({
+        ...zone,
+        id: newId(),
+        x: zone.x + offset.x,
+        y: zone.y + offset.y,
+      })),
+    ];
+    const notes = [
+      ...this.state.notes,
+      ...file.notes.map((note) => ({
+        ...note,
+        id: newId(),
+        x: note.x + offset.x,
+        y: note.y + offset.y,
+      })),
+    ];
+    this.setState({ ...this.state, atoms, bonds, zones, notes });
   }
 
   clearReactionOutcome(): void {
