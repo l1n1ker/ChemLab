@@ -11,6 +11,7 @@ import { freeValence } from '../domain/validation';
 import { Formula } from '../graph/format';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 import { t } from '../i18n/ru';
+import { IconFlask, IconLoad, IconMissions, IconNote, IconSave } from '../icons';
 import { AtomCardContent } from './AtomCard';
 import { BondLayer } from './BondLayer';
 import { elementColor } from './elementColors';
@@ -38,11 +39,16 @@ interface WorkspaceCanvasProps {
   layoutId: string;
   onOpenShop: () => void;
   onInspect: (moleculeId: string) => void;
+  /** v0.45: файл рабочего пространства и задания — иконки в тулбаре (FR-23/FR-36). */
+  onSave: () => void;
+  onLoadFile: (file: File) => void;
+  onOpenMissions: () => void;
 }
 
-export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, onInspect }: WorkspaceCanvasProps) {
+export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, onInspect, onSave, onLoadFile, onOpenMissions }: WorkspaceCanvasProps) {
   const [bondDrag, setBondDrag] = useState<{ fromId: string; x: number; y: number } | null>(null);
   const [atomCardId, setAtomCardId] = useState<string | null>(null);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
   const [bondMenuId, setBondMenuId] = useState<string | null>(null);
   const [menuMoleculeId, setMenuMoleculeId] = useState<string | null>(null);
   const bondDragRef = useRef(bondDrag);
@@ -120,6 +126,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
 
   return (
     <section aria-label={t('workspace.title')} className="flex min-h-0 flex-1 flex-col">
+      {/* v0.45: тулбар — «Реактивы» текстом, широкое поле формулы, далее иконки с разделителями */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 px-4 py-2 dark:border-slate-700">
         <button
           type="button"
@@ -135,20 +142,64 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           type="button"
           aria-label={t('zone.add')}
           title={t('zone.add')}
-          className="flex items-center justify-center rounded-md border border-dashed border-emerald-600 px-2.5 py-1.5 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-500 dark:hover:bg-slate-800"
+          className="rounded-md border border-dashed border-emerald-600 p-2 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-500 dark:hover:bg-slate-800"
           onClick={() => store.addZone()}
         >
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-            <path d="M6 2h4M7 2v4.2L3.2 12a2 2 0 0 0 1.8 2.8h6a2 2 0 0 0 1.8-2.8L9 6.2V2" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
+          <IconFlask />
         </button>
+        <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
         {/* FR-35: добавить текстовую карточку */}
         <button
           type="button"
-          className="rounded-md border border-slate-300 px-2.5 py-1.5 text-sm text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+          aria-label={t('note.add')}
+          title={t('note.add')}
+          className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
           onClick={() => store.addNote({ x: 60 + state.notes.length * 20, y: 60 })}
         >
-          {t('note.add')}
+          <IconNote />
+        </button>
+        <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
+        {/* FR-23: сохранить/загрузить стол (спущены из шапки, v0.45) */}
+        <button
+          type="button"
+          aria-label={t('file.save')}
+          title={t('file.save')}
+          className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+          onClick={onSave}
+        >
+          <IconSave />
+        </button>
+        <button
+          type="button"
+          aria-label={t('file.load')}
+          title={t('file.load')}
+          className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+          onClick={() => fileInputRef.current?.click()}
+        >
+          <IconLoad />
+        </button>
+        <input
+          ref={fileInputRef}
+          data-testid="workspace-file-input"
+          type="file"
+          accept="application/json,.json"
+          className="hidden"
+          onChange={(e) => {
+            const file = e.target.files?.[0];
+            if (file) onLoadFile(file);
+            e.target.value = '';
+          }}
+        />
+        <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
+        {/* FR-36: панель заданий (спущена из шапки, v0.45) */}
+        <button
+          type="button"
+          aria-label={t('mission.open')}
+          title={t('mission.open')}
+          className="rounded-md border border-emerald-300 p-2 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-300 dark:hover:bg-emerald-900/30"
+          onClick={onOpenMissions}
+        >
+          <IconMissions />
         </button>
       </div>
 

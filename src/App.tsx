@@ -11,6 +11,7 @@ import { AboutModal } from './graph/AboutModal';
 import { MissionPanel } from './graph/MissionPanel';
 import { t } from './i18n/ru';
 import { readStoredTheme, setStoredTheme } from './theme';
+import { IconInfo } from './icons';
 import { ThemeSwitcher } from './ThemeSwitcher';
 import { AtomCardContent } from './workspace/AtomCard';
 import { getLayout } from './workspace/layouts';
@@ -50,7 +51,6 @@ export function App() {
   const [infoSymbol, setInfoSymbol] = useState<string | null>(null);
 
   const workspaceEl = useRef<HTMLDivElement | null>(null);
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
   const [fileError, setFileError] = useState(false);
   const inspected = molecules.find((m) => m.id === inspectedId) ?? null;
 
@@ -107,53 +107,21 @@ export function App() {
 
   return (
     <div className="flex h-screen flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-      <header className="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800">
+      {/* v0.45: шапка — название слева, справа иконки «О проекте» и тема */}
+      <header className="flex items-center justify-between border-b border-slate-200 px-4 py-2 dark:border-slate-800">
         <h1 className="text-lg font-bold">{t('app.title')}</h1>
-        <div className="flex items-center gap-2">
-          {/* FR-23: файл рабочего пространства */}
-          <button
-            type="button"
-            className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
-            onClick={handleSave}
-          >
-            {t('file.save')}
-          </button>
-          <button
-            type="button"
-            className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
-            onClick={() => fileInputRef.current?.click()}
-          >
-            {t('file.load')}
-          </button>
-          <input
-            ref={fileInputRef}
-            data-testid="workspace-file-input"
-            type="file"
-            accept="application/json,.json"
-            className="hidden"
-            onChange={(e) => {
-              const file = e.target.files?.[0];
-              if (file) void handleFile(file);
-              e.target.value = '';
-            }}
-          />
-          {/* FR-36: панель заданий */}
-          <button
-            type="button"
-            className="rounded-md border border-emerald-300 px-3 py-1 text-sm text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-300 dark:hover:bg-emerald-900/30"
-            onClick={() => setMissionOpen((v) => !v)}
-          >
-            {t('mission.open')}
-          </button>
+        <div className="flex items-center gap-1">
           {/* FR-37: лицензии и атрибуции */}
           <button
             type="button"
-            className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
+            aria-label={t('about.open')}
+            title={t('about.open')}
+            className="rounded-md p-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
             onClick={() => setAboutOpen(true)}
           >
-            {t('about.open')}
+            <IconInfo />
           </button>
-          {/* FR-38: выбор темы — справа вверху */}
+          {/* FR-38 (v0.45): тумблер темы */}
           <ThemeSwitcher />
         </div>
       </header>
@@ -174,6 +142,9 @@ export function App() {
           }}
           onOpenShop={() => setShopOpen(true)}
           onInspect={setInspectedId}
+          onSave={handleSave}
+          onLoadFile={(file) => void handleFile(file)}
+          onOpenMissions={() => setMissionOpen((v) => !v)}
         />
       </main>
 

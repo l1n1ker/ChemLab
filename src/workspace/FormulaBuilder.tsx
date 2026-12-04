@@ -7,6 +7,7 @@ import { formatFormulaInput } from '../domain/formulaFormat';
 import { lookupSubstances, type LookupResult } from '../domain/formulaSearch';
 import type { Substance } from '../domain/types';
 import { Formula } from '../graph/format';
+import { IconBuild } from '../icons';
 import { t } from '../i18n/ru';
 
 /**
@@ -46,7 +47,7 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
         value={query}
         aria-label={t('builder.submit')}
         placeholder={t('builder.placeholder')}
-        className="w-56 rounded-md border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900 focus:border-sky-400 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+        className="w-80 rounded-md border border-slate-300 bg-white px-2 py-1.5 text-sm text-slate-900 focus:border-sky-400 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         onChange={(e) => {
           // FR-25 (v0.30): живой шаблон — химическая запись по мере ввода.
           setQuery(formatFormulaInput(e.target.value));
@@ -58,10 +59,12 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
       />
       <button
         type="button"
-        className="rounded-md bg-sky-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-sky-500"
+        aria-label={t('builder.submit')}
+        title={t('builder.submit')}
+        className="rounded-md bg-sky-600 p-2 text-white hover:bg-sky-500"
         onClick={submit}
       >
-        {t('builder.submit')}
+        <IconBuild />
       </button>
 
       {outcome?.status === 'isomers' && (

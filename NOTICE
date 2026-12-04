@@ -11,6 +11,10 @@ Runtime-зависимости:
 - React, React DOM (https://react.dev) — MIT
 - three.js (https://threejs.org) — MIT
 
+Графические ресурсы:
+- Tabler Icons (https://tabler.io/icons) — MIT © Paweł Kuna;
+  инлайн-SVG иконок тулбара и шапки в src/icons.tsx (v0.45).
+
 Инструменты сборки и тестирования (devDependencies):
 - Vite, @vitejs/plugin-react (https://vite.dev) — MIT
 - TypeScript (https://www.typescriptlang.org) — Apache-2.0

@@ -729,11 +729,11 @@ describe('FR-38: тема оформления', () => {
     stubMatchMedia(false);
   });
 
-  it('переключатель справа вверху: три режима, по умолчанию — системная', () => {
+  it('тумблер в шапке: стартовая тема — по prefers-color-scheme (v0.45)', () => {
     stubMatchMedia(false);
     render(<App />);
-    const group = screen.getByRole('group', { name: 'Тема оформления' });
-    expect(within(group).getByRole('button', { name: 'Системная' })).toHaveAttribute('aria-pressed', 'true');
+    // Светлая системная → тумблер предлагает перейти на тёмную.
+    expect(screen.getByRole('button', { name: 'Тёмная' })).toBeInTheDocument();
     expect(document.documentElement.classList.contains('dark')).toBe(false);
   });
 

@@ -12,7 +12,6 @@ export const ru = {
   'theme.label': 'Тема оформления',
   'theme.light': 'Светлая',
   'theme.dark': 'Тёмная',
-  'theme.system': 'Системная',
 
 
   'workspace.title': 'Рабочий стол',

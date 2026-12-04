@@ -5,12 +5,14 @@
 import { useEffect, useState } from 'react';
 
 /**
- * FR-38: тема оформления — светлая/тёмная/системная.
- * Режим хранится в localStorage (NFR-3), класс `dark` — на <html>;
- * «Системная» следует за prefers-color-scheme и слушает его изменения.
+ * FR-38 (v0.45): тема оформления — тумблер светлая/тёмная.
+ * При первом запуске — по prefers-color-scheme ОС; выбор хранится
+ * в localStorage (NFR-3), класс `dark` — на <html>.
+ * Файлы рабочего пространства со значением 'system' (FR-23, ≤ v0.44)
+ * резолвятся в текущую системную тему при загрузке.
  */
 
-export type ThemeMode = 'light' | 'dark' | 'system';
+export type ThemeMode = 'light' | 'dark';
 
 const STORAGE_KEY = 'chemlab.theme';
 
@@ -21,30 +23,31 @@ function systemPrefersDark(): boolean {
 export function readStoredTheme(): ThemeMode {
   try {
     const value = localStorage.getItem(STORAGE_KEY);
-    if (value === 'light' || value === 'dark' || value === 'system') return value;
+    if (value === 'light' || value === 'dark') return value;
+    if (value === 'system') return systemPrefersDark() ? 'dark' : 'light';
   } catch {
     // localStorage недоступен — работаем с дефолтом.
   }
-  return 'system';
+  return systemPrefersDark() ? 'dark' : 'light';
 }
 
 export function applyTheme(mode: ThemeMode): void {
-  const dark = mode === 'dark' || (mode === 'system' && systemPrefersDark());
-  document.documentElement.classList.toggle('dark', dark);
+  document.documentElement.classList.toggle('dark', mode === 'dark');
 }
 
-/** Событие смены темы — синхронизация переключателя при установке темы извне (FR-23). */
+/** Событие смены темы — синхронизация тумблера при установке темы извне (FR-23). */
 export const THEME_CHANGED = 'chemlab:theme-changed';
 
 /** Установить тему извне (загрузка файла рабочего пространства, FR-23). */
-export function setStoredTheme(mode: ThemeMode): void {
+export function setStoredTheme(mode: ThemeMode | 'system'): void {
+  const resolved: ThemeMode = mode === 'system' ? (systemPrefersDark() ? 'dark' : 'light') : mode;
   try {
-    localStorage.setItem(STORAGE_KEY, mode);
+    localStorage.setItem(STORAGE_KEY, resolved);
   } catch {
     // игнорируем — тема просто не сохранится между сессиями
   }
-  applyTheme(mode);
-  window.dispatchEvent(new CustomEvent(THEME_CHANGED, { detail: mode }));
+  applyTheme(resolved);
+  window.dispatchEvent(new CustomEvent(THEME_CHANGED, { detail: resolved }));
 }
 
 export function useTheme(): { mode: ThemeMode; setMode: (mode: ThemeMode) => void } {
@@ -52,14 +55,9 @@ export function useTheme(): { mode: ThemeMode; setMode: (mode: ThemeMode) => voi
 
   useEffect(() => {
     applyTheme(mode);
-    if (mode !== 'system') return;
-    const media = window.matchMedia('(prefers-color-scheme: dark)');
-    const onChange = () => applyTheme('system');
-    media.addEventListener('change', onChange);
-    return () => media.removeEventListener('change', onChange);
   }, [mode]);
 
-  // FR-23: тема, пришедшая из файла рабочего пространства, отражается в переключателе.
+  // FR-23: тема, пришедшая из файла рабочего пространства, отражается в тумблере.
   useEffect(() => {
     const onExternal = (e: Event) => setModeState((e as CustomEvent<ThemeMode>).detail);
     window.addEventListener(THEME_CHANGED, onExternal);
