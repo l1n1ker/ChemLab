@@ -1279,3 +1279,29 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     expect(within(panel).getByText('Органическая химия')).toBeInTheDocument();
   });
 });
+
+describe('FR-40 (v0.47): панорамирование стола жестом', () => {
+  it('зажатая мышь на пустом месте + перемещение сдвигает видимую область', () => {
+    render(<App />);
+    const ws = screen.getByTestId('workspace');
+    fireEvent.pointerDown(ws, { button: 0, pointerId: 1, clientX: 300, clientY: 300 });
+    fireEvent.pointerMove(ws, { pointerId: 1, clientX: 250, clientY: 260 });
+    fireEvent.pointerUp(ws, { pointerId: 1, clientX: 250, clientY: 260 });
+    expect(ws.scrollLeft).toBe(50);
+    expect(ws.scrollTop).toBe(40);
+  });
+
+  it('жест на атоме — перетаскивание атома, пан не запускается', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['O']);
+    const atom = atomNodes(container)[0];
+    const ws = screen.getByTestId('workspace');
+    fireEvent.pointerDown(atom, { button: 0, pointerId: 2, clientX: 100, clientY: 100 });
+    fireEvent.pointerMove(atom, { pointerId: 2, clientX: 60, clientY: 60 });
+    fireEvent.pointerUp(atom, { pointerId: 2, clientX: 60, clientY: 60 });
+    expect(ws.scrollLeft).toBe(0);
+    expect(ws.scrollTop).toBe(0);
+  });
+});
+

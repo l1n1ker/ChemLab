@@ -49,6 +49,10 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   const [bondDrag, setBondDrag] = useState<{ fromId: string; x: number; y: number } | null>(null);
   const [atomCardId, setAtomCardId] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  // FR-40 (v0.47): панорамирование стола жестом (мышь/тач на пустом месте).
+  const panRef = useRef<{ id: number; x: number; y: number; left: number; top: number; moved: boolean } | null>(null);
+  const suppressClickRef = useRef(false);
+  const [panning, setPanning] = useState(false);
   const [bondMenuId, setBondMenuId] = useState<string | null>(null);
   const [menuMoleculeId, setMenuMoleculeId] = useState<string | null>(null);
   const bondDragRef = useRef(bondDrag);
@@ -209,8 +213,56 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           innerRef(el);
         }}
         data-testid="workspace"
-        className="relative min-h-0 flex-1 overflow-auto bg-white dark:bg-slate-900"
+        className={`relative min-h-0 flex-1 overflow-auto bg-white dark:bg-slate-900 ${panning ? 'cursor-grabbing' : 'cursor-grab'}`}
+        onPointerDown={(e) => {
+          // FR-40 (v0.47): пан жестом — только с пустого места стола.
+          if (e.button !== 0) return;
+          const target = e.target as HTMLElement;
+          if (
+            target.closest(
+              'button, input, textarea, a, [data-atom-id], [data-note-id], [data-bond-id], [data-atom-card], [data-bond-menu], [data-molecule-menu], [data-molecule-label], [data-testid="reaction-zone"]',
+            )
+          ) {
+            return;
+          }
+          const el = e.currentTarget;
+          panRef.current = {
+            id: e.pointerId,
+            x: e.clientX,
+            y: e.clientY,
+            left: el.scrollLeft,
+            top: el.scrollTop,
+            moved: false,
+          };
+          el.setPointerCapture?.(e.pointerId);
+        }}
+        onPointerMove={(e) => {
+          const pan = panRef.current;
+          if (!pan || pan.id !== e.pointerId) return;
+          const dx = e.clientX - pan.x;
+          const dy = e.clientY - pan.y;
+          if (!pan.moved && Math.hypot(dx, dy) < 4) return; // порог против клика
+          pan.moved = true;
+          setPanning(true);
+          e.currentTarget.scrollLeft = pan.left - dx;
+          e.currentTarget.scrollTop = pan.top - dy;
+        }}
+        onPointerUp={(e) => {
+          if (panRef.current?.moved) suppressClickRef.current = true;
+          panRef.current = null;
+          setPanning(false);
+          e.currentTarget.releasePointerCapture?.(e.pointerId);
+        }}
+        onPointerCancel={() => {
+          panRef.current = null;
+          setPanning(false);
+        }}
         onClick={(e) => {
+          // После пана клик не считается «кликом по пустому месту» (FR-40).
+          if (suppressClickRef.current) {
+            suppressClickRef.current = false;
+            return;
+          }
           const target = e.target as HTMLElement;
           if (
             !target.closest('[data-atom-id]') &&
