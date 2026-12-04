@@ -7,7 +7,6 @@ import { ELEMENTS } from '../domain/data/elements';
 import { PERIODIC_TABLE, type ElementCategory, type PeriodicEntry } from '../domain/data/periodicTable';
 import { fmt } from '../graph/format';
 import { t } from '../i18n/ru';
-import { AtomCardContent } from './AtomCard';
 import { elementColor } from './elementColors';
 import type { TableLayout } from './layouts';
 
@@ -20,6 +19,8 @@ import type { TableLayout } from './layouts';
 interface AtomsTabProps {
   layout: TableLayout;
   onAdd: (symbol: string) => void;
+  /** v0.44: наведение на ячейку — карточка в правой информационной области модалки. */
+  onHover: (symbol: string | null) => void;
 }
 
 interface Filters {
@@ -38,14 +39,12 @@ function isActive(entry: PeriodicEntry): boolean {
   return entry.symbol in ELEMENTS;
 }
 
-export function AtomsTab({ layout, onAdd }: AtomsTabProps) {
+export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
   const [filters, setFilters] = useState<Filters>(INITIAL_FILTERS);
   const [search, setSearch] = useState('');
   const [rowSel, setRowSel] = useState<number | null>(null);
   const [colSel, setColSel] = useState<number | null>(null);
   const [rejectedHint, setRejectedHint] = useState(false);
-  // v0.42: карточка элемента по наведению (FR-33); ℹ остаётся для клавиатуры/тача.
-  const [hoverSymbol, setHoverSymbol] = useState<string | null>(null);
 
   function matches(entry: PeriodicEntry): boolean {
     if (filters.category !== 'any' && entry.category !== filters.category) return false;
@@ -176,9 +175,6 @@ export function AtomsTab({ layout, onAdd }: AtomsTabProps) {
               const active = isActive(entry);
               const matched = matches(entry);
               const dimmed = !matched;
-              // v0.43: поповер открывается в сторону свободного края модалки.
-              const flipX = col > 9;
-              const flipY = row >= 6;
               return (
                 <div
                   key={entry.number}
@@ -203,10 +199,10 @@ export function AtomsTab({ layout, onAdd }: AtomsTabProps) {
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' && active && !dimmed) onAdd(entry.symbol);
                   }}
-                  onMouseEnter={() => setHoverSymbol(entry.symbol)}
-                  onMouseLeave={() => setHoverSymbol(null)}
-                  onFocus={() => setHoverSymbol(entry.symbol)}
-                  onBlur={() => setHoverSymbol(null)}
+                  onMouseEnter={() => onHover(entry.symbol)}
+                  onMouseLeave={() => onHover(null)}
+                  onFocus={() => onHover(entry.symbol)}
+                  onBlur={() => onHover(null)}
                 >
                   {/* v0.42: ячейка как на учебном плакате — номер, символ, название, масса */}
                   <span className="absolute left-1 top-0.5 text-[8px]">{entry.number}</span>
@@ -217,15 +213,6 @@ export function AtomsTab({ layout, onAdd }: AtomsTabProps) {
                   <span className="text-[8px] leading-tight">
                     {ELEMENTS[entry.symbol] ? fmt(ELEMENTS[entry.symbol].atomicMass, 3) : ''}
                   </span>
-                  {hoverSymbol === entry.symbol && (
-                    <div
-                      data-atom-hovercard={entry.symbol}
-                      className={`absolute z-50 ${flipX ? 'right-0' : 'left-0'} ${flipY ? 'bottom-full pb-1' : 'top-full pt-1'}`}
-                      onClick={(e) => e.stopPropagation()}
-                    >
-                      <AtomCardContent symbol={entry.symbol} layoutId={layout.id} />
-                    </div>
-                  )}
                 </div>
               );
             })}

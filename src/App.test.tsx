@@ -34,7 +34,7 @@ function createBond(from: HTMLElement, to: HTMLElement) {
 }
 
 async function openShop(user: ReturnType<typeof userEvent.setup>) {
-  await user.click(screen.getByRole('button', { name: 'Магазин' }));
+  await user.click(screen.getByRole('button', { name: 'Реактивы' }));
   return screen.getByRole('dialog');
 }
 
@@ -364,12 +364,12 @@ describe('FR-33: карточка атома', () => {
     await openShop(user);
     await user.hover(cell('Na'));
 
-    const info = screen.getByRole('dialog').querySelector('[data-atom-hovercard="Na"]')!;
+    const info = screen.getByRole('dialog').querySelector('[data-shop-info="element"]')!;
     expect(info.textContent).toContain('Натрий');
     expect(info.textContent).toContain('металл');
 
     await user.unhover(cell('Na'));
-    expect(screen.getByRole('dialog').querySelector('[data-atom-hovercard="Na"]')).toBeNull();
+    expect(screen.getByRole('dialog').querySelector('[data-shop-info="element"]')).toBeNull();
   });
 });
 
@@ -431,7 +431,7 @@ describe('DR-4: ионная связь (UI, v0.11 — через меню св�
 describe('v0.12: быстрое клонирование без магазина', () => {
   it('пустой стол подсказывает про магазин (актуальный текст)', () => {
     render(<App />);
-    expect(screen.getByText(/Нажмите «Магазин»/)).toBeInTheDocument();
+    expect(screen.getByText(/Нажмите «Реактивы»/)).toBeInTheDocument();
   });
 
   it('FR-1: кнопка «+» на атоме добавляет его копию', async () => {

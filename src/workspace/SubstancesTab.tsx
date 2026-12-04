@@ -17,6 +17,8 @@ import { t } from '../i18n/ru';
 
 interface SubstancesTabProps {
   onAdd: (substanceId: string) => void;
+  /** v0.44: наведение на строку — описание вещества в правой информационной области. */
+  onHover: (substanceId: string | null) => void;
 }
 
 const CLASS_KEYS: SubstanceClass[] = ['simple', 'oxide', 'acid', 'base', 'salt'];
@@ -25,7 +27,7 @@ const CATALOG_ELEMENTS = [
   ...new Set(SUBSTANCES.flatMap((s) => s.structure.atoms.map((a) => a.element))),
 ].sort();
 
-export function SubstancesTab({ onAdd }: SubstancesTabProps) {
+export function SubstancesTab({ onAdd, onHover }: SubstancesTabProps) {
   const [classFilter, setClassFilter] = useState<'any' | SubstanceClass>('any');
   const [elementFilter, setElementFilter] = useState<'any' | string>('any');
   const [stateFilter, setStateFilter] = useState<'any' | 'solid' | 'liquid' | 'gas'>('any');
@@ -118,6 +120,10 @@ export function SubstancesTab({ onAdd }: SubstancesTabProps) {
               type="button"
               data-substance-card={substance.id}
               onClick={() => onAdd(substance.id)}
+              onMouseEnter={() => onHover(substance.id)}
+              onMouseLeave={() => onHover(null)}
+              onFocus={() => onHover(substance.id)}
+              onBlur={() => onHover(null)}
               className="flex items-center justify-between gap-2 rounded-md bg-white px-2.5 py-1.5 text-left ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-800 dark:ring-0 dark:hover:bg-slate-700"
             >
               <span className="min-w-0">

@@ -14,9 +14,6 @@ export const ru = {
   'theme.dark': 'Тёмная',
   'theme.system': 'Системная',
 
-  'palette.title': 'Магазин атомов',
-  'palette.hint': 'Перетащите атом на стол или кликните по нему',
-  'palette.substances': 'Готовые вещества',
 
   'workspace.title': 'Рабочий стол',
   'builder.placeholder': 'Формула или название: H2O, H₂SO₄…',
@@ -34,7 +31,7 @@ export const ru = {
   'bond.menu.covalent': 'Ковалентная',
   'bond.menu.ionic': 'Ионная',
   'bond.menu.delete': 'Удалить связь',
-  'workspace.empty': 'Стол пуст. Нажмите «Магазин», чтобы взять атомы или готовые вещества.',
+  'workspace.empty': 'Стол пуст. Нажмите «Реактивы», чтобы взять атомы или готовые вещества.',
   'atom.clone': 'Добавить копию атома',
   'molecule.clone': 'Добавить копию молекулы',
 
@@ -81,7 +78,7 @@ export const ru = {
   'converter.molecules': 'Число молекул',
   'converter.volume': 'Объём (н.у.), л',
 
-  'shop.open': 'Магазин',
+  'shop.open': 'Реактивы',
   'file.save': 'Сохранить стол',
   'file.load': 'Загрузить стол',
   'file.error': 'Файл не похож на рабочее пространство ChemLab',
@@ -93,9 +90,9 @@ export const ru = {
   'molecule.delete': 'Удалить молекулу',
   'shop.tab.atoms': 'Атомы',
   'shop.tab.substances': 'Вещества',
-  'shop.cart': 'Корзина',
-  'shop.cart.empty': 'Корзина пуста — кликайте по ячейкам таблицы',
-  'shop.cart.clear': 'Очистить корзину',
+  'shop.cart': 'Поднос',
+  'shop.cart.empty': 'Поднос пуст — кликайте по ячейкам таблицы или строкам веществ',
+  'shop.cart.clear': 'Очистить поднос',
   'shop.done': 'Готово',
   'shop.close': 'Закрыть',
   'shop.layout.mendeleev': 'Менделеевская',
@@ -108,6 +105,7 @@ export const ru = {
   'shop.filter.reset': 'Сбросить фильтры',
   'shop.substances.empty': 'Ничего не найдено — сбросьте фильтры',
   'shop.tag.filterHint': 'Нажмите, чтобы отфильтровать по этому тегу',
+  'shop.info.empty': 'Наведите на элемент или вещество — здесь появится описание',
   'shop.filter.matches': 'Совпадений: {count}',
   'shop.filter.rejected': 'Элемент не соответствует фильтру',
   'shop.filter.class': 'Класс',
