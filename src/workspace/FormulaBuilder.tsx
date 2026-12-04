@@ -41,7 +41,7 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
+    <div className="relative flex items-center gap-2">
       <input
         type="text"
         value={query}
@@ -67,8 +67,13 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
         <IconBuild />
       </button>
 
+      {/* Исход поиска — выпадающая подсказка под полем, тулбар не раздувается */}
       {outcome?.status === 'isomers' && (
-        <div role="dialog" aria-label={t('builder.isomers')} className="flex basis-full flex-wrap items-center gap-2 pt-1">
+        <div
+          role="dialog"
+          aria-label={t('builder.isomers')}
+          className="absolute left-0 top-full z-20 mt-1 flex max-w-md flex-wrap items-center gap-2 rounded-lg bg-white p-2 shadow-xl ring-1 ring-slate-300 dark:bg-slate-800 dark:ring-slate-600"
+        >
           <span className="text-xs text-slate-500 dark:text-slate-400">{t('builder.isomers')}</span>
           {outcome.substances.map((substance) => (
             <button
@@ -94,7 +99,10 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
       )}
 
       {outcome?.status === 'notFound' && (
-        <p role="alert" className="basis-full pt-1 text-xs text-amber-700 dark:text-amber-300">
+        <p
+          role="alert"
+          className="absolute left-0 top-full z-20 mt-1 max-w-md rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800 shadow-xl ring-1 ring-amber-300 dark:bg-amber-900/40 dark:text-amber-200 dark:ring-amber-700"
+        >
           {t('builder.notFound')}
         </p>
       )}
