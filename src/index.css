@@ -7,6 +7,21 @@
 /* FR-38: тёмная тема включается классом .dark на <html> (Tailwind v4). */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* NFR-6 (v0.50): контрастный указатель — системный белый теряется на светлом фоне.
+   Чёрная стрелка с белой обводкой видна в обеих темах; специальные курсоры
+   (text, grab, grabbing, pointer) переопределяют это правило. */
+:root {
+  --cursor-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M4 2l16 8-7 1.5L9.5 19z' fill='%23000' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2, default;
+}
+body {
+  cursor: var(--cursor-arrow);
+}
+button,
+a,
+[role="button"] {
+  cursor: var(--cursor-arrow);
+}
+
 /* NFR-6: каретка ввода контрастна фону в обеих темах (не наследуем белую). */
 input,
 textarea {
