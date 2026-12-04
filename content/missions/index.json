@@ -331,7 +331,7 @@
         },
         {
           "id": "os-ch1-ex55",
-          "title": "Consider the results of the archery contest shown in this figure.",
+          "title": "Рассмотрите результаты стрелкового конкурса, показанные на этой схеме.",
           "file": "ch01/ex-55.json",
           "exercise": "1.55"
         },
@@ -608,7 +608,7 @@
       "tasks": [
         {
           "id": "os-ch2-ex1",
-          "title": "In the following drawing, the green spheres represent atoms of a certain element",
+          "title": "На приведённом рисунке зелёные сферы обозначают атомы определённого элемента, а ",
           "file": "ch02/ex-1.json",
           "exercise": "2.1"
         },
@@ -776,13 +776,13 @@
         },
         {
           "id": "os-ch2-ex29",
-          "title": "Write the molecular and empirical formulas of the following compounds:",
+          "title": "Напишите молекулярные и эмпирические формулы следующих соединений:",
           "file": "ch02/ex-29.json",
           "exercise": "2.29"
         },
         {
           "id": "os-ch2-ex30",
-          "title": "Write the molecular and empirical formulas of the following compounds:",
+          "title": "Напишите молекулярные и эмпирические формулы следующих соединений:",
           "file": "ch02/ex-30.json",
           "exercise": "2.30"
         },
@@ -800,7 +800,7 @@
         },
         {
           "id": "os-ch2-ex33",
-          "title": "Write the empirical formulas for the following compounds:",
+          "title": "Напишите эмпирические формулы для следующих соединений:",
           "file": "ch02/ex-33.json",
           "exercise": "2.33"
         },
@@ -999,19 +999,19 @@
         },
         {
           "id": "os-ch3-ex4",
-          "title": "Determine the molecular mass of the following compounds:",
+          "title": "Определите молярную массу следующих соединений:",
           "file": "ch03/ex-4.json",
           "exercise": "3.4"
         },
         {
           "id": "os-ch3-ex5",
-          "title": "Determine the molecular mass of the following compounds:",
+          "title": "Определите молярную массу следующих соединений:",
           "file": "ch03/ex-5.json",
           "exercise": "3.5"
         },
         {
           "id": "os-ch3-ex6",
-          "title": "Which molecule has a molecular mass of 28.05 amu?",
+          "title": "Какая молекула имеет молярную массу 28,05 а.е.м.?",
           "file": "ch03/ex-6.json",
           "exercise": "3.6"
         },
@@ -1510,7 +1510,7 @@
         },
         {
           "id": "os-ch4-ex8",
-          "title": "Fill in the blank with a single chemical formula for a covalent compound that wi",
+          "title": "Заполните пропуск одной химической формулой ковалентного соединения, которая ура",
           "file": "ch04/ex-8.json",
           "exercise": "4.8"
         },
@@ -1714,7 +1714,7 @@
         },
         {
           "id": "os-ch4-ex42",
-          "title": "Write the balanced equation, then outline the steps necessary to determine the i",
+          "title": "Напишите уравнение реакции, а затем опишите шаги, необходимые для определения ин",
           "file": "ch04/ex-42.json",
           "exercise": "4.42"
         },
@@ -1726,7 +1726,7 @@
         },
         {
           "id": "os-ch4-ex44",
-          "title": "Write the balanced equation, then outline the steps necessary to determine the i",
+          "title": "Напишите уравнение реакции, а затем опишите шаги, необходимые для определения ин",
           "file": "ch04/ex-44.json",
           "exercise": "4.44"
         },
@@ -1912,7 +1912,7 @@
         },
         {
           "id": "os-ch4-ex75",
-          "title": "How many molecules of the sweetener saccharin can be prepared from 30 C atoms, 2",
+          "title": "Сколько молекул подсластителя сакarina можно получить из 30 атомов углерода (C),",
           "file": "ch04/ex-75.json",
           "exercise": "4.75"
         },
@@ -2014,7 +2014,7 @@
         },
         {
           "id": "os-ch4-ex92",
-          "title": "What mass of Ca(OH)2 will react with 25.0 g of butanoic to form the preservative",
+          "title": "Какая масса Ca(OH)₂ прореагирует с 25,0 г бутановой кислоты для образования конс",
           "file": "ch04/ex-92.json",
           "exercise": "4.92"
         },
@@ -2742,7 +2742,7 @@
         },
         {
           "id": "os-ch6-ex30",
-          "title": "The spectra of hydrogen and of calcium are shown here.",
+          "title": "Здесь представлены спектры водорода и кальция. Что вызывает появление линий в эт",
           "file": "ch06/ex-30.json",
           "exercise": "6.30"
         },
@@ -2808,7 +2808,7 @@
         },
         {
           "id": "os-ch6-ex41",
-          "title": "Consider the orbitals shown here in outline.",
+          "title": "Рассмотрите орбитали, показанные здесь пунктиром.",
           "file": "ch06/ex-41.json",
           "exercise": "6.41"
         },
@@ -3241,7 +3241,7 @@
         },
         {
           "id": "os-ch7-ex26",
-          "title": "In the Lewis structures listed here, M and X represent various elements in the t",
+          "title": "В приведённых ниже структурных формулах M и X обозначают различные элементы трет",
           "file": "ch07/ex-26.json",
           "exercise": "7.26"
         },
@@ -3319,7 +3319,7 @@
         },
         {
           "id": "os-ch7-ex39",
-          "title": "The arrangement of atoms in several biologically important molecules is given he",
+          "title": "Здесь приведены схемы расположения атомов в нескольких биологически важных молек",
           "file": "ch07/ex-39.json",
           "exercise": "7.39"
         },
@@ -3349,13 +3349,13 @@
         },
         {
           "id": "os-ch7-ex44",
-          "title": "Write resonance forms that describe the distribution of electrons in each of the",
+          "title": "Напишите резонансные структуры, описывающие распределение электронов в каждом из",
           "file": "ch07/ex-44.json",
           "exercise": "7.44"
         },
         {
           "id": "os-ch7-ex45",
-          "title": "Write resonance forms that describe the distribution of electrons in each of the",
+          "title": "Напишите резонансные структуры, описывающие распределение электронов в каждом из",
           "file": "ch07/ex-45.json",
           "exercise": "7.45"
         },
@@ -3373,7 +3373,7 @@
         },
         {
           "id": "os-ch7-ex48",
-          "title": "In terms of the bonds present, explain why acetic acid, CH3CO2H, contains two di",
+          "title": "Что касается связей, объясните, почему уксусная кислота, CH3CO2H, содержит два р",
           "file": "ch07/ex-48.json",
           "exercise": "7.48"
         },
@@ -3457,7 +3457,7 @@
         },
         {
           "id": "os-ch7-ex62",
-          "title": "Which of the following structures would we expect for nitrous acid? Determine th",
+          "title": "Какая из следующих структур ожидается для азотистой кислоты? Определите формальн",
           "file": "ch07/ex-62.json",
           "exercise": "7.62"
         },
@@ -3487,7 +3487,7 @@
         },
         {
           "id": "os-ch7-ex67",
-          "title": "When a molecule can form two different structures, the structure with the strong",
+          "title": "Когда молекула может образовывать две различные структуры, структура с более про",
           "file": "ch07/ex-67.json",
           "exercise": "7.67"
         },
@@ -3523,13 +3523,13 @@
         },
         {
           "id": "os-ch7-ex73",
-          "title": "Complete the following Lewis structure by adding bonds (not atoms), and then ind",
+          "title": "Завершите следующую структурную формулу, добавив связи (не атомы), и затем укажи",
           "file": "ch07/ex-73.json",
           "exercise": "7.73"
         },
         {
           "id": "os-ch7-ex74",
-          "title": "Use the bond energy to calculate an approximate value of ΔH for the following re",
+          "title": "Используйте энергию связи для расчета приблизительного значения ΔH для следующей",
           "file": "ch07/ex-74.json",
           "exercise": "7.74"
         },
@@ -3872,7 +3872,7 @@
         },
         {
           "id": "os-ch8-ex14",
-          "title": "Methionine, CH3SCH2CH2CH(NH2)CO2H, is an amino acid found in proteins. The Lewis",
+          "title": "Метионин, CH3SCH2CH2CH(NH2)CO2H, — это аминокислота, содержащаяся в белках. Ниже",
           "file": "ch08/ex-14.json",
           "exercise": "8.14"
         },
@@ -3902,13 +3902,13 @@
         },
         {
           "id": "os-ch8-ex19",
-          "title": "Strike-anywhere matches contain a layer of KClO3 and a layer of P4S3. The heat p",
+          "title": "Спички «ударь-где-угодно» содержат слой KClO3 и слой P4S3. Тепло, выделяемое при",
           "file": "ch08/ex-19.json",
           "exercise": "8.19"
         },
         {
           "id": "os-ch8-ex20",
-          "title": "Identify the hybridization of each carbon atom in the following molecule. (The a",
+          "title": "Определите гибридизацию каждого атома углерода в следующей молекуле. (Расположен",
           "file": "ch08/ex-20.json",
           "exercise": "8.20"
         },
@@ -3968,7 +3968,7 @@
         },
         {
           "id": "os-ch8-ex30",
-          "title": "For each of the following structures, determine the hybridization requested and ",
+          "title": "Для каждой из следующих структур определите требуемую гибридизацию и будут ли эл",
           "file": "ch08/ex-30.json",
           "exercise": "8.30"
         },
@@ -4173,25 +4173,25 @@
         },
         {
           "id": "os-ch9-ex13",
-          "title": "The pressure of a sample of gas is measured at sea level with a closed-end manom",
+          "title": "Давление образца газа измеряется на уровне моря с помощью закрытого манометра. Ж",
           "file": "ch09/ex-13.json",
           "exercise": "9.13"
         },
         {
           "id": "os-ch9-ex14",
-          "title": "The pressure of a sample of gas is measured with an open-end manometer, partiall",
+          "title": "Давление образца газа измеряется с помощью открытого манометра, частично показан",
           "file": "ch09/ex-14.json",
           "exercise": "9.14"
         },
         {
           "id": "os-ch9-ex15",
-          "title": "The pressure of a sample of gas is measured at sea level with an open-end mercur",
+          "title": "Давление образца газа измеряется на уровне моря с помощью открытого ртутного ман",
           "file": "ch09/ex-15.json",
           "exercise": "9.15"
         },
         {
           "id": "os-ch9-ex16",
-          "title": "The pressure of a sample of gas is measured at sea level with an open-end mercur",
+          "title": "Давление образца газа измеряется на уровне моря с помощью открытого ртутного ман",
           "file": "ch09/ex-16.json",
           "exercise": "9.16"
         },
@@ -4281,7 +4281,7 @@
         },
         {
           "id": "os-ch9-ex31",
-          "title": "A weather balloon contains 8.80 moles of helium at a pressure of 0.992 atm and a",
+          "title": "Метеорологический шарик содержит 8,80 моль гелия при давлении 0,992 атм и темпер",
           "file": "ch09/ex-31.json",
           "exercise": "9.31"
         },
@@ -4689,13 +4689,13 @@
         },
         {
           "id": "os-ch9-ex99",
-          "title": "Graphs showing the behavior of several different gases follow. Which of these ga",
+          "title": "Ниже приведены графики, показывающие поведение нескольких различных газов. Какие",
           "file": "ch09/ex-99.json",
           "exercise": "9.99"
         },
         {
           "id": "os-ch9-ex100",
-          "title": "Explain why the plot of PV for CO2 differs from that of an ideal gas.",
+          "title": "Объясните, почему график зависимости PV для CO₂ отличается от графика идеального",
           "file": "ch09/ex-100.json",
           "exercise": "9.100"
         },
@@ -4840,13 +4840,13 @@
         },
         {
           "id": "os-ch10-ex18",
-          "title": "Under certain conditions, molecules of acetic acid, CH3COOH, form “dimers,” pair",
+          "title": "При определённых условиях молекулы уксусной кислоты, CH3COOH, образуют «димеры» ",
           "file": "ch10/ex-18.json",
           "exercise": "10.18"
         },
         {
           "id": "os-ch10-ex19",
-          "title": "Proteins are chains of amino acids that can form in a variety of arrangements, o",
+          "title": "Белки представляют собой цепи аминокислот, которые могут образовываться в различ",
           "file": "ch10/ex-19.json",
           "exercise": "10.19"
         },
@@ -4864,19 +4864,19 @@
         },
         {
           "id": "os-ch10-ex22",
-          "title": "The test tubes shown here contain equal amounts of the specified motor oils. Ide",
+          "title": "В пробирках, показанных здесь, содержится равное количество указанных моторных м",
           "file": "ch10/ex-22.json",
           "exercise": "10.22"
         },
         {
           "id": "os-ch10-ex23",
-          "title": "Although steel is denser than water, a steel needle or paper clip placed careful",
+          "title": "Хотя сталь плотнее воды, стальной иглу или скрепку, осторожно положенную вдоль н",
           "file": "ch10/ex-23.json",
           "exercise": "10.23"
         },
         {
           "id": "os-ch10-ex24",
-          "title": "The surface tension and viscosity values for diethyl ether, acetone, ethanol, an",
+          "title": "Здесь приведены значения поверхностного натяжения и вязкости для диэтилового эфи",
           "file": "ch10/ex-24.json",
           "exercise": "10.24"
         },
@@ -5110,7 +5110,7 @@
         },
         {
           "id": "os-ch10-ex63",
-          "title": "Elemental carbon has one gas phase, one liquid phase, and two different solid ph",
+          "title": "Элементарный углерод имеет одну газовую фазу, одну жидкую фазу и две различные т",
           "file": "ch10/ex-63.json",
           "exercise": "10.63"
         },
@@ -5435,7 +5435,7 @@
         },
         {
           "id": "os-ch11-ex11",
-          "title": "Consider the solutions presented:",
+          "title": "Рассмотрим представленные растворы:",
           "file": "ch11/ex-11.json",
           "exercise": "11.11"
         },
@@ -6090,7 +6090,7 @@
         },
         {
           "id": "os-ch12-ex44",
-          "title": "There are two molecules with the formula C3H6. Propene, CH3CH=CH2,CH3CH=CH2, is ",
+          "title": "Существует две молекулы с формулой C3H6. Пропен, CH3CH=CH2, является мономером п",
           "file": "ch12/ex-44.json",
           "exercise": "12.44"
         },
@@ -6120,7 +6120,7 @@
         },
         {
           "id": "os-ch12-ex49",
-          "title": "For the past 10 years, the unsaturated hydrocarbon 1,3-butadiene (CH2=CH–CH=CH2)",
+          "title": "За последние 10 лет ненасыщенный углеводород 1,3-бутадиен (CH2=CH–CH=CH2) занима",
           "file": "ch12/ex-49.json",
           "exercise": "12.49"
         },
@@ -6300,25 +6300,25 @@
         },
         {
           "id": "os-ch12-ex79",
-          "title": "For each of the following pairs of reaction diagrams, identify which of the pair",
+          "title": "Для каждой из следующих пар схем реакций определите, какая из них катализируется",
           "file": "ch12/ex-79.json",
           "exercise": "12.79"
         },
         {
           "id": "os-ch12-ex80",
-          "title": "For each of the following pairs of reaction diagrams, identify which of the pair",
+          "title": "Для каждой из следующих пар схем реакций определите, какая из пар катализируется",
           "file": "ch12/ex-80.json",
           "exercise": "12.80"
         },
         {
           "id": "os-ch12-ex81",
-          "title": "For each of the following reaction diagrams, estimate the activation energy (Ea)",
+          "title": "Для каждого из следующих схем реакций оцените энергию активации (Ea) реакции:",
           "file": "ch12/ex-81.json",
           "exercise": "12.81"
         },
         {
           "id": "os-ch12-ex82",
-          "title": "For each of the following reaction diagrams, estimate the activation energy (Ea)",
+          "title": "Для каждого из следующих схем реакций оцените энергию активации (Ea) реакции:",
           "file": "ch12/ex-82.json",
           "exercise": "12.82"
         },
@@ -6817,7 +6817,7 @@
         },
         {
           "id": "os-ch13-ex80",
-          "title": "Butane exists as two isomers, n−butane and isobutane.",
+          "title": "Бутан существует в виде двух изомеров: н-бутана и изобутана.",
           "file": "ch13/ex-80.json",
           "exercise": "13.80"
         },
@@ -8428,7 +8428,7 @@
         },
         {
           "id": "os-ch16-ex55",
-          "title": "Acetic acid, CH3CO2H, can form a dimer, (CH3CO2H)2, in the gas phase.",
+          "title": "Уксусная кислота, CH3CO2H, может образовывать димер, (CH3CO2H)2, в газовой фазе:",
           "file": "ch16/ex-55.json",
           "exercise": "16.55"
         },
@@ -9836,13 +9836,13 @@
         },
         {
           "id": "os-ch20-ex6",
-          "title": "Explain why these two molecules are not isomers:",
+          "title": "Объясните, почему эти две молекулы не являются изомерами:",
           "file": "ch20/ex-6.json",
           "exercise": "20.6"
         },
         {
           "id": "os-ch20-ex7",
-          "title": "Explain why these two molecules are not isomers:",
+          "title": "Объясните, почему эти две молекулы не являются изомерами:",
           "file": "ch20/ex-7.json",
           "exercise": "20.7"
         },
@@ -9866,13 +9866,13 @@
         },
         {
           "id": "os-ch20-ex11",
-          "title": "Give the complete IUPAC name for each of the following compounds:",
+          "title": "Назовите по полной номенклатуре IUPAC каждое из следующих соединений:",
           "file": "ch20/ex-11.json",
           "exercise": "20.11"
         },
         {
           "id": "os-ch20-ex12",
-          "title": "Give the complete IUPAC name for each of the following compounds:",
+          "title": "Дайте полные названия по IUPAC для каждого из следующих соединений:",
           "file": "ch20/ex-12.json",
           "exercise": "20.12"
         },
@@ -9902,7 +9902,7 @@
         },
         {
           "id": "os-ch20-ex17",
-          "title": "Isooctane is the common name of the isomer of C8H18 used as the standard of 100 ",
+          "title": "Изооктан — это тривиальное название изомера C8H18, используемого в качестве этал",
           "file": "ch20/ex-17.json",
           "exercise": "20.17"
         },
@@ -9992,13 +9992,13 @@
         },
         {
           "id": "os-ch20-ex32",
-          "title": "Give the complete IUPAC name for each of the following compounds:",
+          "title": "Назовите каждое из следующих соединений полным IUPAC-названием:",
           "file": "ch20/ex-32.json",
           "exercise": "20.32"
         },
         {
           "id": "os-ch20-ex33",
-          "title": "Give the complete IUPAC name and the common name for each of the following compo",
+          "title": "Укажите полные названия по ИЮПАК и обычные названия для каждого из следующих сое",
           "file": "ch20/ex-33.json",
           "exercise": "20.33"
         },
@@ -10040,19 +10040,19 @@
         },
         {
           "id": "os-ch20-ex40",
-          "title": "Order the following molecules from least to most oxidized, based on the marked c",
+          "title": "Расположите следующие молекулы в порядке возрастания степени окисления отмеченно",
           "file": "ch20/ex-40.json",
           "exercise": "20.40"
         },
         {
           "id": "os-ch20-ex41",
-          "title": "Predict the products of oxidizing the molecules shown in this problem. In each c",
+          "title": "Предскажите продукты окисления молекул, показанных в данной задаче. В каждом слу",
           "file": "ch20/ex-41.json",
           "exercise": "20.41"
         },
         {
           "id": "os-ch20-ex42",
-          "title": "Predict the products of reducing the following molecules. In each case, identify",
+          "title": "Предскажите продукты восстановления следующих молекул. В каждом случае определит",
           "file": "ch20/ex-42.json",
           "exercise": "20.42"
         },

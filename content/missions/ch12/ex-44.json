@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThere are two molecules with the formula C3H6. Propene, CH3CH=CH2,CH3CH=CH2, is the monomer of the polymer polypropylene, which is used for indoor-outdoor carpets. Cyclopropane is used as an anesthetic:\nWhen heated to 499 °C, cyclopropane rearranges (isomerizes) and forms propene with a rate constant of\n5.95 ×× 10−4 s−1. What is the half-life of this reaction? What fraction of the cyclopropane remains after 0.75 h at 499 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСуществует две молекулы с формулой C3H6. Пропен, CH3CH=CH2, является мономером полимера полипропилена, который используется для производства ковров для помещений и улицы. Циклопропан применяется в качестве анестетика: при нагревании до 499 °C циклопропан перестраивается (изомеризуется) с образованием пропена со скоростью реакции 5,95 ×× 10−4 с−1. Каков период полураспада этой реакции? Какая доля циклопропана останется через 0,75 ч при 499 °C?\n\nИсточник: OpenStax Chemistry 2e, упр. 12.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "image": "ch12/ex-44.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch12-ex44",
     "topic": "Кинетика",
-    "prompt": "There are two molecules with the formula C3H6. Propene, CH3CH=CH2,CH3CH=CH2, is the monomer of the polymer polypropylene, which is used for ",
+    "prompt": "Существует две молекулы с формулой C3H6. Пропен, CH3CH=CH2, является мономером полимера полипропилена, который используется для производства",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.44"
     },
-    "attribution": "Оригинал упр. 12.44 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following structures, determine the hybridization requested and whether the electrons will be delocalized:\n(a) Hybridization of each carbon\n(b) Hybridization of sulfur\n(c) All atoms\n\nИсточник: OpenStax Chemistry 2e, упр. 8.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДля каждой из следующих структур определите требуемую гибридизацию и будут ли электроны делокализованы:\n(a) Гибридизация каждого атома углерода\n(b) Гибридизация серы\n(c) Все атомы\n\nИсточник: OpenStax Chemistry 2e, упр. 8.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
       "image": "ch08/ex-30.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch8-ex30",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "For each of the following structures, determine the hybridization requested and whether the electrons will be delocalized:",
+    "prompt": "Для каждой из следующих структур определите требуемую гибридизацию и будут ли электроны делокализованы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.30"
     },
-    "attribution": "Оригинал упр. 8.30 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

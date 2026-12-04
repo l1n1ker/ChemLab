@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhen a molecule can form two different structures, the structure with the stronger bonds is usually the more stable form. Use bond energies to predict the correct structure of the hydroxylamine molecule:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКогда молекула может образовывать две различные структуры, структура с более прочными связями обычно является более стабильной формой. Используйте энергии связей для предсказания правильной структуры молекулы гидроксиламина:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.67, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "image": "ch07/ex-67.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch7-ex67",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "When a molecule can form two different structures, the structure with the stronger bonds is usually the more stable form. Use bond energies ",
+    "prompt": "Когда молекула может образовывать две различные структуры, структура с более прочными связями обычно является более стабильной формой. Испол",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.67"
     },
-    "attribution": "Оригинал упр. 7.67 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.67 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

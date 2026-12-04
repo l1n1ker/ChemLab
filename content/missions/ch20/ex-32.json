@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the complete IUPAC name for each of the following compounds:\n(a)\n(b)\n(c)\n\nИсточник: OpenStax Chemistry 2e, упр. 20.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНазовите каждое из следующих соединений полным IUPAC-названием:\n(a)\n(b)\n(c)\n\nИсточник: OpenStax Chemistry 2e, упр. 20.32, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
       "image": "ch20/ex-32.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch20-ex32",
     "topic": "Органическая химия",
-    "prompt": "Give the complete IUPAC name for each of the following compounds:",
+    "prompt": "Назовите каждое из следующих соединений полным IUPAC-названием:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.32"
     },
-    "attribution": "Оригинал упр. 20.32 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.32 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

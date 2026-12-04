@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the molecular and empirical formulas of the following compounds:\n(a)\n(b)\n(c)\n(d)\n\nИсточник: OpenStax Chemistry 2e, упр. 2.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите молекулярные и эмпирические формулы следующих соединений:\n(a)\n(b)\n(c)\n(d)\n\nИсточник: OpenStax Chemistry 2e, упр. 2.29, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
       "image": "ch02/ex-29.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch2-ex29",
     "topic": "Атомы, молекулы и ионы",
-    "prompt": "Write the molecular and empirical formulas of the following compounds:",
+    "prompt": "Напишите молекулярные и эмпирические формулы следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
       "exercise": "2.29"
     },
-    "attribution": "Оригинал упр. 2.29 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 2.29 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

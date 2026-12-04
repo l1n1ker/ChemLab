@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nExplain why the plot of PV for CO2 differs from that of an ideal gas.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.100, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОбъясните, почему график зависимости PV для CO₂ отличается от графика идеального газа.\n\nИсточник: OpenStax Chemistry 2e, упр. 9.100, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "image": "ch09/ex-100.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch9-ex100",
     "topic": "Газы",
-    "prompt": "Explain why the plot of PV for CO2 differs from that of an ideal gas.",
+    "prompt": "Объясните, почему график зависимости PV для CO₂ отличается от графика идеального газа.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.100"
     },
-    "attribution": "Оригинал упр. 9.100 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.100 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

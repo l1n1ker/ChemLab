@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich of the following structures would we expect for nitrous acid? Determine the formal charges:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакая из следующих структур ожидается для азотистой кислоты? Определите формальные заряды:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.62, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "image": "ch07/ex-62.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch7-ex62",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Which of the following structures would we expect for nitrous acid? Determine the formal charges:",
+    "prompt": "Какая из следующих структур ожидается для азотистой кислоты? Определите формальные заряды:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.62"
     },
-    "attribution": "Оригинал упр. 7.62 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.62 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

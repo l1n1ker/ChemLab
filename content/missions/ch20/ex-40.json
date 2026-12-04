@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOrder the following molecules from least to most oxidized, based on the marked carbon atom:\n\nИсточник: OpenStax Chemistry 2e, упр. 20.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРасположите следующие молекулы в порядке возрастания степени окисления отмеченного атома углерода:\n\nИсточник: OpenStax Chemistry 2e, упр. 20.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
       "image": "ch20/ex-40.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch20-ex40",
     "topic": "Органическая химия",
-    "prompt": "Order the following molecules from least to most oxidized, based on the marked carbon atom:",
+    "prompt": "Расположите следующие молекулы в порядке возрастания степени окисления отмеченного атома углерода:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.40"
     },
-    "attribution": "Оригинал упр. 20.40 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.40 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

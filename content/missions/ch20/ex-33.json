@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the complete IUPAC name and the common name for each of the following compounds:\n(a)\n(b)\n(c)\n\nИсточник: OpenStax Chemistry 2e, упр. 20.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУкажите полные названия по ИЮПАК и обычные названия для каждого из следующих соединений:\n(a)\n(b)\n(c)\n\nИсточник: OpenStax Chemistry 2e, упр. 20.33, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
       "image": "ch20/ex-33.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch20-ex33",
     "topic": "Органическая химия",
-    "prompt": "Give the complete IUPAC name and the common name for each of the following compounds:",
+    "prompt": "Укажите полные названия по ИЮПАК и обычные названия для каждого из следующих соединений:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
       "exercise": "20.33"
     },
-    "attribution": "Оригинал упр. 20.33 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 20.33 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

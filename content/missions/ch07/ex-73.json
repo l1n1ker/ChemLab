@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nComplete the following Lewis structure by adding bonds (not atoms), and then indicate the longest bond:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗавершите следующую структурную формулу, добавив связи (не атомы), и затем укажите самую длинную связь:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.73, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "image": "ch07/ex-73.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch7-ex73",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Complete the following Lewis structure by adding bonds (not atoms), and then indicate the longest bond:",
+    "prompt": "Завершите следующую структурную формулу, добавив связи (не атомы), и затем укажите самую длинную связь:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.73"
     },
-    "attribution": "Оригинал упр. 7.73 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.73 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nElemental carbon has one gas phase, one liquid phase, and two different solid phases, as shown in the phase diagram:\n(a) On the phase diagram, label the gas and liquid regions.\n(b) Graphite is the most stable phase of carbon at normal conditions. On the phase diagram, label the graphite phase.\n(c) If graphite at normal conditions is heated to 2500 K while the pressure is increased to 1010 Pa, it is converted into diamond. Label the diamond phase.\n(d) Circle each triple point on the phase diagram.\n(e) In what phase does carbon exist at 5000 K and 108 Pa?\n(f) If the temperature of a sample of carbon increases from 3000 K to 5000 K at a constant pressure of 106 Pa, which phase transition occurs, if any?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЭлементарный углерод имеет одну газовую фазу, одну жидкую фазу и две различные твердые фазы, как показано на фазовой диаграмме:\n(a) На фазовой диаграмме обозначьте газовую и жидкую области.\n(b) Графит является наиболее стабильной фазой углерода при нормальных условиях. На фазовой диаграмме обозначьте графитовую фазу.\n(c) Если графит при нормальных условиях нагревают до 2500 К, а давление повышают до 1010 Па, он переходит в алмаз. Обозначьте алмазную фазу.\n(d) Окружите каждую тройную точку на фазовой диаграмме.\n(e) В какой фазе существует углерод при 5000 К и 108 Па?\n(f) Если температура образца углерода повышается с 3000 К до 5000 К при постоянном давлении 106 Па, какая фазовая переход происходит (если он имеет место)?\n\nИсточник: OpenStax Chemistry 2e, упр. 10.63, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "image": "ch10/ex-63.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch10-ex63",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "Elemental carbon has one gas phase, one liquid phase, and two different solid phases, as shown in the phase diagram:",
+    "prompt": "Элементарный углерод имеет одну газовую фазу, одну жидкую фазу и две различные твердые фазы, как показано на фазовой диаграмме:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.63"
     },
-    "attribution": "Оригинал упр. 10.63 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.63 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

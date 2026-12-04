@@ -91,7 +91,7 @@ function parseExercisesWithImages(html) {
 
 /** Версия архива ресурсов со страницы (для прямых ссылок на оригиналы). */
 function archiveVersion(html) {
-  const m = html.match(/\/apps\/archive\/([^/]+)\/resources\//);
+  const m = html.match(/\/apps\/archive\/(\d{8}\.\d+)\/resources\//);
   return m?.[1] ?? null;
 }
 

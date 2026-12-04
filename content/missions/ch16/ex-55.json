@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAcetic acid, CH3CO2H, can form a dimer, (CH3CO2H)2, in the gas phase.\n2CH3CO2H(g)⟶(CH3CO2H)2(g)2CH3CO2H(g)⟶(CH3CO2H)2(g)\nThe dimer is held together by two hydrogen bonds with a total strength of 66.5 kJ per mole of dimer.\nAt 25 °C, the equilibrium constant for the dimerization is 1.3 ×× 103 (pressure in atm). What is ΔS° for the reaction?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nУксусная кислота, CH3CO2H, может образовывать димер, (CH3CO2H)2, в газовой фазе:\n2CH3CO2H(г) ⟶ (CH3CO2H)2(г)\nДимер удерживается двумя водородными связями с общей энергией 66,5 кДж на моль димера.\nПри 25 °C константа равновесия для димеризации составляет 1,3 × 10³ (давление в атм). Чему равен ΔS° для реакции?\n\nИсточник: OpenStax Chemistry 2e, упр. 16.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/16-exercises",
       "image": "ch16/ex-55.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch16-ex55",
     "topic": "Термодинамика",
-    "prompt": "Acetic acid, CH3CO2H, can form a dimer, (CH3CO2H)2, in the gas phase.",
+    "prompt": "Уксусная кислота, CH3CO2H, может образовывать димер, (CH3CO2H)2, в газовой фазе:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/16-exercises",
       "exercise": "16.55"
     },
-    "attribution": "Оригинал упр. 16.55 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 16.55 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe test tubes shown here contain equal amounts of the specified motor oils. Identical metal spheres were dropped at the same time into each of the tubes, and a brief moment later, the spheres had fallen to the heights indicated in the illustration.\nRank the motor oils in order of increasing viscosity, and explain your reasoning:\n\nИсточник: OpenStax Chemistry 2e, упр. 10.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nВ пробирках, показанных здесь, содержится равное количество указанных моторных масел. Одновременно в каждую из трубок были опущены одинаковые металлические шарики, и спустя мгновение шарики достигли высот, указанных на иллюстрации. Расположите моторные масла в порядке возрастания вязкости и объясните свое обоснование:\n\nИсточник: OpenStax Chemistry 2e, упр. 10.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
       "image": "ch10/ex-22.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch10-ex22",
     "topic": "Жидкости и твёрдые тела",
-    "prompt": "The test tubes shown here contain equal amounts of the specified motor oils. Identical metal spheres were dropped at the same time into each",
+    "prompt": "В пробирках, показанных здесь, содержится равное количество указанных моторных масел. Одновременно в каждую из трубок были опущены одинаковы",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
       "exercise": "10.22"
     },
-    "attribution": "Оригинал упр. 10.22 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 10.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

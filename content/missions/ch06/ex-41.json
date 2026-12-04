@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the orbitals shown here in outline.\n(a) What is the maximum number of electrons contained in an orbital of type (x)? Of type (y)? Of type (z)?\n(b) How many orbitals of type (x) are found in a shell with n = 2? How many of type (y)? How many of type (z)?\n(c) Write a set of quantum numbers for an electron in an orbital of type (x) in a shell with n = 4. Of an orbital of type (y) in a shell with n = 2. Of an orbital of type (z) in a shell with n = 3.\n(d) What is the smallest possible n value for an orbital of type (x)? Of type (y)? Of type (z)?\n(e) What are the possible l and ml values for an orbital of type (x)? Of type (y)? Of type (z)?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрите орбитали, показанные здесь пунктиром.\n(a) Каково максимальное количество электронов, содержащихся в орбитали типа (x)? Типа (y)? Типа (z)?\n(b) Сколько орбиталей типа (x) содержится в оболочке с n = 2? Сколько типа (y)? Сколько типа (z)?\n(c) Запишите набор квантовых чисел для электрона в орбитали типа (x) в оболочке с n = 4. Для орбитали типа (y) в оболочке с n = 2. Для орбитали типа (z) в оболочке с n = 3.\n(d) Каково наименьшее возможное значение n для орбитали типа (x)? Типа (y)? Типа (z)?\n(e) Какие возможные значения l и ml для орбитали типа (x)? Типа (y)? Типа (z)?\n\nИсточник: OpenStax Chemistry 2e, упр. 6.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "image": "ch06/ex-41.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch6-ex41",
     "topic": "Электронное строение и периодичность",
-    "prompt": "Consider the orbitals shown here in outline.",
+    "prompt": "Рассмотрите орбитали, показанные здесь пунктиром.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.41"
     },
-    "attribution": "Оригинал упр. 6.41 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.41 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

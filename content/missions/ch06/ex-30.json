@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe spectra of hydrogen and of calcium are shown here.\nWhat causes the lines in these spectra? Why are the colors of the lines different? Suggest a reason for the observation that the spectrum of calcium is more complicated than the spectrum of hydrogen.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗдесь представлены спектры водорода и кальция. Что вызывает появление линий в этих спектрах? Почему цвета линий различны? Предложите объяснение тому факту, что спектр кальция более сложен, чем спектр водорода.\n\nИсточник: OpenStax Chemistry 2e, упр. 6.30, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/6-exercises",
       "image": "ch06/ex-30.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch6-ex30",
     "topic": "Электронное строение и периодичность",
-    "prompt": "The spectra of hydrogen and of calcium are shown here.",
+    "prompt": "Здесь представлены спектры водорода и кальция. Что вызывает появление линий в этих спектрах? Почему цвета линий различны? Предложите объясне",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/6-exercises",
       "exercise": "6.30"
     },
-    "attribution": "Оригинал упр. 6.30 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 6.30 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

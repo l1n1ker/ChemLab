@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite resonance forms that describe the distribution of electrons in each of these molecules or ions.\n(a) sulfur dioxide, SO2\n(b) carbonate ion, CO32−CO32−\n(c) hydrogen carbonate ion, HCO3−HCO3− (C is bonded to an OH group and two O atoms)\n(d) pyridine:\n(e) the allyl ion:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите резонансные структуры, описывающие распределение электронов в каждом из следующих молекул или ионов.\n(a) диоксид серы, SO2\n(b) карбонат-ион, CO32−\n(c) гидрокарбонат-ион, HCO3− (C связан с группой OH и двумя атомами O)\n(d) пиридин:\n(e) аллил-ион:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.45, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "image": "ch07/ex-45.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch7-ex45",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Write resonance forms that describe the distribution of electrons in each of these molecules or ions.",
+    "prompt": "Напишите резонансные структуры, описывающие распределение электронов в каждом из следующих молекул или ионов.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.45"
     },
-    "attribution": "Оригинал упр. 7.45 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.45 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

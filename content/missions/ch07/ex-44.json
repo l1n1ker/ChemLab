@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite resonance forms that describe the distribution of electrons in each of these molecules or ions.\n(a) selenium dioxide, OSeO\n(b) nitrate ion, NO3−NO3−\n(c) nitric acid, HNO3 (N is bonded to an OH group and two O atoms)\n(d) benzene, C6H6:\n(e) the formate ion:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите резонансные структуры, описывающие распределение электронов в каждом из этих молекул или ионов.\n(a) селенилдиоксид, OSeO\n(b) нитрат-ион, NO3−\n(c) азотная кислота, HNO3 (N связан с группой OH и двумя атомами O)\n(d) бензол, C6H6:\n(e) формат-ион:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.44, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
       "image": "ch07/ex-44.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch7-ex44",
     "topic": "Химическая связь и геометрия молекул",
-    "prompt": "Write resonance forms that describe the distribution of electrons in each of these molecules or ions.",
+    "prompt": "Напишите резонансные структуры, описывающие распределение электронов в каждом из этих молекул или ионов.",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
       "exercise": "7.44"
     },
-    "attribution": "Оригинал упр. 7.44 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 7.44 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

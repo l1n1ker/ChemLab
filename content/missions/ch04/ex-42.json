@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the balanced equation, then outline the steps necessary to determine the information requested in each of the following:\n(a) The number of moles and the mass of chlorine, Cl2, required to react with 10.0 g of sodium metal, Na, to produce sodium chloride, NaCl.\n(b) The number of moles and the mass of oxygen formed by the decomposition of 1.252 g of mercury(II) oxide.\n(c) The number of moles and the mass of sodium nitrate, NaNO3, required to produce 128 g of oxygen. (NaNO2 is the other product.)\n(d) The number of moles and the mass of carbon dioxide formed by the combustion of 20.0 kg of carbon in an excess of oxygen.\n(e) The number of moles and the mass of copper(II) carbonate needed to produce 1.500 kg of copper(II) oxide. (CO2 is the other product.)\n(f)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНапишите уравнение реакции, а затем опишите шаги, необходимые для определения информации, запрашиваемой в каждом из следующих случаев:\n(a) Количество молей и масса хлора, Cl₂, необходимых для реакции с 10,0 г натрия, Na, с образованием хлорида натрия, NaCl.\n(b) Количество молей и масса кислорода, образующегося при разложении 1,252 г оксида ртути(II).\n(c) Количество молей и масса нитрата натрия, NaNO₃, необходимых для получения 128 г кислорода (другим продуктом является NaNO₂).\n(d) Количество молей и масса углекислого газа, образующегося при сгорании 20,0 кг углерода в избытке кислорода.\n(e) Количество молей и масса карбоната меди(II), необходимого для получения 1,500 кг оксида меди(II). (CO₂ — другой продукт.)\n(f)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "image": "ch04/ex-42.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch4-ex42",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "Write the balanced equation, then outline the steps necessary to determine the information requested in each of the following:",
+    "prompt": "Напишите уравнение реакции, а затем опишите шаги, необходимые для определения информации, запрашиваемой в каждом из следующих случаев:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.42"
     },
-    "attribution": "Оригинал упр. 4.42 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.42 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

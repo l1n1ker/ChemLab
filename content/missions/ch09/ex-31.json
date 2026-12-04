@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nA weather balloon contains 8.80 moles of helium at a pressure of 0.992 atm and a temperature of 25 °C at ground level. What is the volume of the balloon under these conditions?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nМетеорологический шарик содержит 8,80 моль гелия при давлении 0,992 атм и температуре 25 °C на уровне земли. Каков объём шарика в этих условиях?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.31, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "image": "ch09/ex-31.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch9-ex31",
     "topic": "Газы",
-    "prompt": "A weather balloon contains 8.80 moles of helium at a pressure of 0.992 atm and a temperature of 25 °C at ground level. What is the volume of",
+    "prompt": "Метеорологический шарик содержит 8,80 моль гелия при давлении 0,992 атм и температуре 25 °C на уровне земли. Каков объём шарика в этих услов",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.31"
     },
-    "attribution": "Оригинал упр. 9.31 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.31 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

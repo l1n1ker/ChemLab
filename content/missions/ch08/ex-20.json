@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the hybridization of each carbon atom in the following molecule. (The arrangement of atoms is given; you need to determine how many bonds connect each pair of atoms.)\n\nИсточник: OpenStax Chemistry 2e, упр. 8.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nОпределите гибридизацию каждого атома углерода в следующей молекуле. (Расположение атомов дано; вам необходимо определить, сколько связей соединяет каждую пару атомов.)\n\nИсточник: OpenStax Chemistry 2e, упр. 8.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
       "image": "ch08/ex-20.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch8-ex20",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Identify the hybridization of each carbon atom in the following molecule. (The arrangement of atoms is given; you need to determine how many",
+    "prompt": "Определите гибридизацию каждого атома углерода в следующей молекуле. (Расположение атомов дано; вам необходимо определить, сколько связей со",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.20"
     },
-    "attribution": "Оригинал упр. 8.20 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.20 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

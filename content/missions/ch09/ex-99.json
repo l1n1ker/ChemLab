@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGraphs showing the behavior of several different gases follow. Which of these gases exhibit behavior significantly different from that expected for ideal gases?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nНиже приведены графики, показывающие поведение нескольких различных газов. Какие из этих газов проявляют поведение, существенно отличающееся от того, которое ожидается для идеальных газов?\n\nИсточник: OpenStax Chemistry 2e, упр. 9.99, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "image": "ch09/ex-99.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch9-ex99",
     "topic": "Газы",
-    "prompt": "Graphs showing the behavior of several different gases follow. Which of these gases exhibit behavior significantly different from that expec",
+    "prompt": "Ниже приведены графики, показывающие поведение нескольких различных газов. Какие из этих газов проявляют поведение, существенно отличающееся",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.99"
     },
-    "attribution": "Оригинал упр. 9.99 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.99 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

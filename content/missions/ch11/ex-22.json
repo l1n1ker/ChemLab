@@ -11,7 +11,8 @@
       "x": 60,
       "y": 60,
       "width": 320,
-      "height": 228
+      "height": 448,
+      "image": "ch11/ex-22-fig.jpg"
     }
   ],
   "settings": {},
@@ -26,6 +27,6 @@
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.22"
     },
-    "attribution": "Машинный перевод (адаптация) упр. 11.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.22 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0; рис. — там же"
   }
 }

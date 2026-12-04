@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nHow many molecules of the sweetener saccharin can be prepared from 30 C atoms, 25 H atoms, 12 O atoms, 8 S atoms, and 14 N atoms?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСколько молекул подсластителя сакarina можно получить из 30 атомов углерода (C), 25 атомов водорода (H), 12 атомов кислорода (O), 8 атомов серы (S) и 14 атомов азота (N)?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.75, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "image": "ch04/ex-75.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch4-ex75",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "How many molecules of the sweetener saccharin can be prepared from 30 C atoms, 25 H atoms, 12 O atoms, 8 S atoms, and 14 N atoms?",
+    "prompt": "Сколько молекул подсластителя сакarina можно получить из 30 атомов углерода (C), 25 атомов водорода (H), 12 атомов кислорода (O), 8 атомов с",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.75"
     },
-    "attribution": "Оригинал упр. 4.75 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.75 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

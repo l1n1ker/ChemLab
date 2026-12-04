@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe pressure of a sample of gas is measured at sea level with a closed-end manometer. The liquid in the manometer is mercury. Determine the pressure of the gas in:\n(a) torr\n(b) Pa\n(c) bar\n\nИсточник: OpenStax Chemistry 2e, упр. 9.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nДавление образца газа измеряется на уровне моря с помощью закрытого манометра. Жидкостью в манометре является ртуть. Определите давление газа в:\n(a) торр\n(b) Па\n(c) бар\n\nИсточник: OpenStax Chemistry 2e, упр. 9.13, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
       "image": "ch09/ex-13.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch9-ex13",
     "topic": "Газы",
-    "prompt": "The pressure of a sample of gas is measured at sea level with a closed-end manometer. The liquid in the manometer is mercury. Determine the ",
+    "prompt": "Давление образца газа измеряется на уровне моря с помощью закрытого манометра. Жидкостью в манометре является ртуть. Определите давление газ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
       "exercise": "9.13"
     },
-    "attribution": "Оригинал упр. 9.13 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 9.13 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

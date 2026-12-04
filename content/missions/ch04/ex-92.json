@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhat mass of Ca(OH)2 will react with 25.0 g of butanoic to form the preservative calcium butanoate according to the equation?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.92, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nКакая масса Ca(OH)₂ прореагирует с 25,0 г бутановой кислоты для образования консерванта кальций-бутаноата согласно уравнению реакции?\n\nИсточник: OpenStax Chemistry 2e, упр. 4.92, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
       "image": "ch04/ex-92.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch4-ex92",
     "topic": "Стехиометрия химических реакций",
-    "prompt": "What mass of Ca(OH)2 will react with 25.0 g of butanoic to form the preservative calcium butanoate according to the equation?",
+    "prompt": "Какая масса Ca(OH)₂ прореагирует с 25,0 г бутановой кислоты для образования консерванта кальций-бутаноата согласно уравнению реакции?",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
       "exercise": "4.92"
     },
-    "attribution": "Оригинал упр. 4.92 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 4.92 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

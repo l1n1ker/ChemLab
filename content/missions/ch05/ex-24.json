@@ -11,7 +11,8 @@
       "x": 60,
       "y": 60,
       "width": 320,
-      "height": 162
+      "height": 382,
+      "image": "ch05/ex-24-fig.jpg"
     }
   ],
   "settings": {},
@@ -26,6 +27,6 @@
       "url": "https://openstax.org/books/chemistry-2e/pages/5-exercises",
       "exercise": "5.24"
     },
-    "attribution": "Машинный перевод (адаптация) упр. 5.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 5.24 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0; рис. — там же"
   }
 }

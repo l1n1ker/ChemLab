@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the solutions presented:\n(a) Which of the following sketches best represents the ions in a solution of Fe(NO3)3(aq)?\n(b) Write a balanced chemical equation showing the products of the dissolution of Fe(NO3)3.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nРассмотрим представленные растворы:\n(a) Какой из следующих набросков лучше всего представляет ионы в растворе Fe(NO3)3(водн)?\n(b) Составьте уравнение химической реакции, показывающее продукты растворения Fe(NO3)3.\n\nИсточник: OpenStax Chemistry 2e, упр. 11.11, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/11-exercises",
       "image": "ch11/ex-11.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch11-ex11",
     "topic": "Растворы и коллоиды",
-    "prompt": "Consider the solutions presented:",
+    "prompt": "Рассмотрим представленные растворы:",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/11-exercises",
       "exercise": "11.11"
     },
-    "attribution": "Оригинал упр. 11.11 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 11.11 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor the past 10 years, the unsaturated hydrocarbon 1,3-butadiene (CH2=CH–CH=CH2)(CH2=CH–CH=CH2) has ranked 38th among the top 50 industrial chemicals. It is used primarily for the manufacture of synthetic rubber. An isomer exists also as cyclobutene:\nThe isomerization of cyclobutene to butadiene is first-order and the rate constant has been measured as 2.0 ×× 10−4 s−1 at 150 °C in a 0.53-L flask. Determine the partial pressure of cyclobutene and its concentration after 30.0 minutes if an isomerization reaction is carried out at 150 °C with an initial pressure of 55 torr.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nЗа последние 10 лет ненасыщенный углеводород 1,3-бутадиен (CH2=CH–CH=CH2) занимал 38-е место среди 50 ведущих промышленных химикатов. Он используется преимущественно для производства синтетического каучука. Изомером является также циклобутен:\nИзомеризация циклобутена в бутадиен является реакцией первого порядка, и константа скорости была измерена как 2,0 ×× 10−4 с−1 при 150 °C в колбе объёмом 0,53 л. Определите парциальное давление циклобутена и его концентрацию через 30,0 минут, если реакция изомеризации проводится при 150 °C с начальным давлением 55 торр.\n\nИсточник: OpenStax Chemistry 2e, упр. 12.49, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
       "image": "ch12/ex-49.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch12-ex49",
     "topic": "Кинетика",
-    "prompt": "For the past 10 years, the unsaturated hydrocarbon 1,3-butadiene (CH2=CH–CH=CH2)(CH2=CH–CH=CH2) has ranked 38th among the top 50 industrial ",
+    "prompt": "За последние 10 лет ненасыщенный углеводород 1,3-бутадиен (CH2=CH–CH=CH2) занимал 38-е место среди 50 ведущих промышленных химикатов. Он исп",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
       "exercise": "12.49"
     },
-    "attribution": "Оригинал упр. 12.49 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 12.49 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }

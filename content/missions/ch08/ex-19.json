@@ -7,7 +7,7 @@
   "notes": [
     {
       "id": "task-note",
-      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nStrike-anywhere matches contain a layer of KClO3 and a layer of P4S3. The heat produced by the friction of striking the match causes these two compounds to react vigorously, which sets fire to the wooden stem of the match. KClO3 contains the ClO3−ClO3− ion. P4S3 is an unusual molecule with the skeletal structure.\n(a) Write Lewis structures for P4S3 and the ClO3–ClO3– ion.\n(b) Describe the geometry about the P atoms, the S atom, and the Cl atom in these species.\n(c) Assign a hybridization to the P atoms, the S atom, and the Cl atom in these species.\n(d) Determine the oxidation states and formal charge of the atoms in P4S3 and the ClO3–ClO3– ion.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "text": "ЗАДАНИЕ (машинный перевод — сверяйтесь с оригиналом по ссылке источника).\n\nСпички «ударь-где-угодно» содержат слой KClO3 и слой P4S3. Тепло, выделяемое при трении спички о коробку, вызывает бурную реакцию этих двух соединений, что приводит к воспламенению деревянного стержня спички. KClO3 содержит ион ClO3−. P4S3 — необычная молекула со скелетной структурой.\n(a) Напишите структурные формулы для P4S3 и иона ClO3−.\n(b) Опишите геометрию вокруг атомов P, S и Cl в этих частицах.\n(c) Назначьте гибридизацию атомам P, S и Cl в этих частицах.\n(d) Определите степени окисления и формальные заряды атомов в P4S3 и ионе ClO3−.\n\nИсточник: OpenStax Chemistry 2e, упр. 8.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
       "image": "ch08/ex-19.jpg",
       "x": 60,
       "y": 60,
@@ -19,14 +19,14 @@
   "mission": {
     "id": "os-ch8-ex19",
     "topic": "Теории ковалентной связи (углублённо)",
-    "prompt": "Strike-anywhere matches contain a layer of KClO3 and a layer of P4S3. The heat produced by the friction of striking the match causes these t",
+    "prompt": "Спички «ударь-где-угодно» содержат слой KClO3 и слой P4S3. Тепло, выделяемое при трении спички о коробку, вызывает бурную реакцию этих двух ",
     "license": "CC BY 4.0",
-    "translated": false,
+    "translated": "machine",
     "source": {
       "name": "OpenStax Chemistry 2e",
       "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
       "exercise": "8.19"
     },
-    "attribution": "Оригинал упр. 8.19 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+    "attribution": "Машинный перевод (адаптация) упр. 8.19 из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
   }
 }
