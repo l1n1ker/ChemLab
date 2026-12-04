@@ -112,7 +112,6 @@ export const ru = {
   'shop.filter.rejected': 'Элемент не соответствует фильтру',
   'shop.filter.class': 'Класс',
   'shop.filter.containsElement': 'Содержит элемент',
-  'shop.elementInfo': 'Карточка элемента',
 
   'atomcard.number': '№',
   'atomcard.mass': 'Ar',

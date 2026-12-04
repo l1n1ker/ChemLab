@@ -358,15 +358,18 @@ describe('FR-33: карточка атома', () => {
     expect(card.textContent).toContain('1');
   });
 
-  it('иконка ℹ в таблице открывает карточку элемента', async () => {
+  it('наведение на ячейку таблицы открывает карточку элемента (v0.43)', async () => {
     const user = userEvent.setup();
-    const { container } = render(<App />);
+    render(<App />);
     await openShop(user);
-    await user.click(screen.getByRole('button', { name: 'Карточка элемента: Натрий' }));
+    await user.hover(cell('Na'));
 
-    const info = container.querySelector('[data-atom-card]')!;
+    const info = screen.getByRole('dialog').querySelector('[data-atom-hovercard="Na"]')!;
     expect(info.textContent).toContain('Натрий');
     expect(info.textContent).toContain('металл');
+
+    await user.unhover(cell('Na'));
+    expect(screen.getByRole('dialog').querySelector('[data-atom-hovercard="Na"]')).toBeNull();
   });
 });
 

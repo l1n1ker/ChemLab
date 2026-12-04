@@ -20,7 +20,6 @@ import type { TableLayout } from './layouts';
 interface AtomsTabProps {
   layout: TableLayout;
   onAdd: (symbol: string) => void;
-  onInfo: (symbol: string) => void;
 }
 
 interface Filters {
@@ -39,7 +38,7 @@ function isActive(entry: PeriodicEntry): boolean {
   return entry.symbol in ELEMENTS;
 }
 
-export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
+export function AtomsTab({ layout, onAdd }: AtomsTabProps) {
   const [filters, setFilters] = useState<Filters>(INITIAL_FILTERS);
   const [search, setSearch] = useState('');
   const [rowSel, setRowSel] = useState<number | null>(null);
@@ -177,6 +176,9 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
               const active = isActive(entry);
               const matched = matches(entry);
               const dimmed = !matched;
+              // v0.43: поповер открывается в сторону свободного края модалки.
+              const flipX = col > 9;
+              const flipY = row >= 6;
               return (
                 <div
                   key={entry.number}
@@ -203,6 +205,8 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
                   }}
                   onMouseEnter={() => setHoverSymbol(entry.symbol)}
                   onMouseLeave={() => setHoverSymbol(null)}
+                  onFocus={() => setHoverSymbol(entry.symbol)}
+                  onBlur={() => setHoverSymbol(null)}
                 >
                   {/* v0.42: ячейка как на учебном плакате — номер, символ, название, масса */}
                   <span className="absolute left-1 top-0.5 text-[8px]">{entry.number}</span>
@@ -213,22 +217,10 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
                   <span className="text-[8px] leading-tight">
                     {ELEMENTS[entry.symbol] ? fmt(ELEMENTS[entry.symbol].atomicMass, 3) : ''}
                   </span>
-                  {active && (
-                    <button
-                      type="button"
-                      aria-label={`${t('shop.elementInfo')}: ${entry.name}`}
-                      className="absolute right-0.5 top-0.5 rounded-full bg-white/70 px-1 text-[9px] font-bold text-slate-700 hover:bg-white"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onInfo(entry.symbol);
-                      }}
-                    >
-                      ℹ
-                    </button>
-                  )}
                   {hoverSymbol === entry.symbol && (
                     <div
-                      className="absolute left-0 top-full z-50 pt-1"
+                      data-atom-hovercard={entry.symbol}
+                      className={`absolute z-50 ${flipX ? 'right-0' : 'left-0'} ${flipY ? 'bottom-full pb-1' : 'top-full pt-1'}`}
                       onClick={(e) => e.stopPropagation()}
                     >
                       <AtomCardContent symbol={entry.symbol} layoutId={layout.id} />

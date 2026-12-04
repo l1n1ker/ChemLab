@@ -183,7 +183,6 @@ export function App() {
         layout={getLayout(layoutId)}
         onLayoutChange={setLayoutId}
         onDone={handleCartDone}
-        onElementInfo={setInfoSymbol}
       />
 
       <ResultModal

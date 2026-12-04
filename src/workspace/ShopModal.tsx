@@ -27,14 +27,13 @@ interface ShopModalProps {
   layout: TableLayout;
   onLayoutChange: (layoutId: string) => void;
   onDone: (cart: CartEntry[]) => void;
-  onElementInfo: (symbol: string) => void;
 }
 
 function cartKey(entry: CartEntry): string {
   return `${entry.kind}:${entry.id}`;
 }
 
-export function ShopModal({ open, onClose, layout, onLayoutChange, onDone, onElementInfo }: ShopModalProps) {
+export function ShopModal({ open, onClose, layout, onLayoutChange, onDone }: ShopModalProps) {
   const [tab, setTab] = useState<'atoms' | 'substances'>('atoms');
   const [cart, setCart] = useState<CartEntry[]>([]);
 
@@ -132,7 +131,7 @@ export function ShopModal({ open, onClose, layout, onLayoutChange, onDone, onEle
 
         <div className="min-h-0 flex-1 overflow-y-auto p-4">
           {tab === 'atoms' ? (
-            <AtomsTab layout={layout} onAdd={(symbol) => addToCart({ kind: 'element', id: symbol })} onInfo={onElementInfo} />
+            <AtomsTab layout={layout} onAdd={(symbol) => addToCart({ kind: 'element', id: symbol })} />
           ) : (
             <SubstancesTab onAdd={(id) => addToCart({ kind: 'substance', id })} />
           )}
