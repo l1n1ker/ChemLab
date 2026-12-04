@@ -1255,6 +1255,22 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     expect(note.value).toContain('CC BY 4.0');
   });
 
+  it('v0.55: карточка задания с иллюстрацией — img из статики репозитория (FR-35)', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Задания' }));
+    const panel = screen.getByRole('complementary', { name: 'Задания' });
+    const summary = within(panel).getByText('Основные идеи химии');
+    await user.click(summary);
+    const group = summary.closest('details')!;
+    await user.click(within(group as HTMLElement).getAllByRole('button')[0]);
+
+    await waitFor(() => expect(container.querySelector('[data-note-id] img')).not.toBeNull());
+    const img = container.querySelector('[data-note-id] img') as HTMLImageElement;
+    expect(img.getAttribute('src')).toBe('/missions/ch01/fig-1-6.jpg');
+  });
+
   it('v0.53: старт задания добавляет содержимое в видимую область, не двигая стол', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

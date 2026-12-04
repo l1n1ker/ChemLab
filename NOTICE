@@ -40,7 +40,9 @@ Runtime-зависимости:
 - OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.,
   https://openstax.org/details/books/chemistry-2e) — CC BY 4.0;
   снапшот фрагмента в content/sources/openstax/, адаптированные переводы
-  задач — в content/missions/ (каждая задача несёт поле attribution).
+  задач — в content/missions/ (каждая задача несёт поле attribution);
+  рисунки заданий (v0.55) — в public/missions/ (fig-1-6.jpg — Figure 1.6
+  из раздела 1.2, openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter).
 
 Заимствованного кода на данный момент нет; вся химия и UI —
 собственная реализация по SPEC.md.

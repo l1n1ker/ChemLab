@@ -663,6 +663,15 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 ✕
               </button>
             </div>
+            {/* FR-35 (v0.55): иллюстрация задания — статика репозитория, над текстом */}
+            {note.image && (
+              <img
+                src={`${import.meta.env.BASE_URL}${note.image}`}
+                alt=""
+                draggable={false}
+                className="max-h-[45%] w-full shrink-0 object-contain px-2 pt-1"
+              />
+            )}
             <textarea
               value={note.text}
               placeholder={t('note.placeholder')}
