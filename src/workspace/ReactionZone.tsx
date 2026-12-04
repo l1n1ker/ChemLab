@@ -15,6 +15,7 @@ import type { ReactionReportEntry, RunResult } from '../domain/reactionEngine';
 import { getSubstance } from '../domain/data/substances';
 import { fmt, Formula } from '../graph/format';
 import { t } from '../i18n/ru';
+import { IconGripVertical } from '../icons';
 
 /**
  * FR-13…17: зоны-явления на столе (v0.22).
@@ -175,10 +176,11 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
     >
       <div
         data-testid="reaction-zone-header"
-        className="pointer-events-auto flex cursor-move items-center gap-2 px-2 py-1"
+        className="pointer-events-auto flex cursor-move items-center gap-2 rounded-t-[9px] border-b border-dashed border-emerald-600/60 bg-emerald-100/80 px-2 py-1 dark:border-emerald-700/60 dark:bg-emerald-900/40"
         style={{ touchAction: 'none' }}
         onPointerDown={onHeaderPointerDown}
       >
+        <IconGripVertical size={14} className="shrink-0 text-emerald-700/70 dark:text-emerald-500/70" />
         <input
           type="text"
           value={zone.title}
