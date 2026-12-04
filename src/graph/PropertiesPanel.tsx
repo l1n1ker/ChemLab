@@ -97,6 +97,12 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
         )}
       </dl>
 
+      {substance?.propertiesSource === 'pubchem' && (
+        <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">
+          {t('properties.source.pubchem')}
+        </p>
+      )}
+
       <h3 className="mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
         {t('properties.composition')}
       </h3>

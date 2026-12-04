@@ -4,6 +4,7 @@
 
 import type { BondKind, BondOrder, Substance } from '../types';
 import { ELEMENTS } from './elements';
+import { SUBSTANCE_FACTS } from './substanceFacts.generated';
 
 /**
  * Каталог веществ (SPEC.md 7.2) — 99 записей с дополнением v0.40.
@@ -981,11 +982,21 @@ const SEEDS: SubstanceSeed[] = [
   },
 ];
 
-/** Каталог веществ: displayFormula заполнена канонической школьной записью (FR-6, v0.26). */
-export const SUBSTANCES: Substance[] = SEEDS.map((seed) => ({
-  ...seed,
-  displayFormula: seed.displayFormula ?? seed.formula,
-}));
+/**
+ * Каталог веществ: displayFormula заполнена канонической школьной записью (FR-6, v0.26).
+ * Свойства: кураторские из SEEDS; при их отсутствии — fallback на снапшот
+ * PubChem с пометкой источника (v0.41, P1; фильтры типа 2 — в генераторе).
+ */
+export const SUBSTANCES: Substance[] = SEEDS.map((seed) => {
+  const facts = SUBSTANCE_FACTS[seed.id];
+  const properties = seed.properties ?? facts?.properties;
+  return {
+    ...seed,
+    displayFormula: seed.displayFormula ?? seed.formula,
+    ...(properties ? { properties } : {}),
+    ...(properties && !seed.properties ? { propertiesSource: 'pubchem' as const } : {}),
+  };
+});
 
 export function getSubstance(id: string): Substance {
   const substance = SUBSTANCES.find((s) => s.id === id);

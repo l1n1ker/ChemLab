@@ -69,6 +69,21 @@ function parseOurStructures() {
   return structures;
 }
 
+/** Агрегатное состояние при н.у. из substances.ts — для санитарных фильтров. */
+function parseStates() {
+  const source = readFileSync(SUBSTANCES_TS, 'utf-8');
+  const states = {};
+  const idRe = /id: '([a-z0-9]+)'/g;
+  let m;
+  while ((m = idRe.exec(source))) {
+    const nextId = source.indexOf("id: '", m.index + 1);
+    const rest = source.slice(m.index, nextId === -1 ? undefined : nextId);
+    const st = rest.match(/stateAtSTP: '(gas|liquid|solid)'/);
+    states[m[1]] = st ? st[1] : undefined;
+  }
+  return states;
+}
+
 /** Кураторские свойства из substances.ts — для сверки со снапшотом. */
 function parseCuratedProperties() {
   const source = readFileSync(SUBSTANCES_TS, 'utf-8');
@@ -247,6 +262,7 @@ function alignByElementOrder(our, snap) {
 const map = JSON.parse(readFileSync(MAP_FILE, 'utf-8'));
 const structures = parseOurStructures();
 const curated = parseCuratedProperties();
+const states = parseStates();
 const facts = {};
 let warnings = 0;
 
@@ -284,6 +300,20 @@ for (const entry of map) {
 
   const coords = snap.coords3d ? mapping.map((snapIndex) => snap.coords3d[snapIndex]) : null;
   const viewProps = extractViewProperties(entry.cid);
+  // Санитарные фильтры извлекателя PUG View (TR-7, тип 2, v0.41):
+  // mp > bp — физически невозможно, экстрактор взял не ту строку → mp отбрасываем;
+  // плотность газа в г/см³ — не та единица → отбрасываем.
+  if (viewProps.mp !== undefined && viewProps.bp !== undefined && viewProps.mp > viewProps.bp) {
+    delete viewProps.mp;
+    console.log(`WARN: ${entry.id} — mp > bp в снапшоте, mp отброшена (тип 2)`);
+    warnings += 1;
+  }
+  if (states[entry.id] === 'gas' && viewProps.densityUnit === 'g/cm3') {
+    delete viewProps.density;
+    delete viewProps.densityUnit;
+    console.log(`WARN: ${entry.id} — плотность газа в г/см³, отброшена (тип 2)`);
+    warnings += 1;
+  }
   const ourProps = curated[entry.id] ?? {};
   for (const note of [
     diff('mp', ourProps.mp, viewProps.mp, 2),

@@ -82,6 +82,8 @@ export interface Substance {
     /** Единица плотности: г/см³ для жидкостей и твёрдых, г/л для газов. */
     densityUnit?: 'g/cm3' | 'g/L';
   };
+  /** v0.41: свойства из снапшота PubChem (некураторские) — UI помечает источник (P1). */
+  propertiesSource?: 'pubchem';
   structure: {
     atoms: StructureAtom[];
     bonds: StructureBond[];

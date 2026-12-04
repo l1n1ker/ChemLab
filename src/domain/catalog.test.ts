@@ -14,6 +14,16 @@ import { SUBSTANCES } from './data/substances';
  */
 
 describe('Каталог веществ (SPEC.md 7.2): контрактные инварианты', () => {
+  it('fallback свойств из снапшота PubChem (v0.41): помечены источником, кураторские не подменяются', () => {
+    const ethanol = SUBSTANCES.find((s) => s.id === 'c2h5oh')!;
+    expect(ethanol.propertiesSource).toBe('pubchem');
+    expect(ethanol.properties?.bp).toBeCloseTo(78.24, 1);
+    // Кураторские значения не подменяются снапшотом (TR-7).
+    const nacl = SUBSTANCES.find((s) => s.id === 'nacl')!;
+    expect(nacl.propertiesSource).toBeUndefined();
+    expect(nacl.properties?.density).toBe(2.17);
+  });
+
   it('id записей уникальны; обязательные поля заполнены', () => {
     const ids = SUBSTANCES.map((s) => s.id);
     expect(new Set(ids).size).toBe(ids.length);
