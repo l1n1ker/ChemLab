@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nAlthough steel is denser than water, a steel needle or paper clip placed carefully lengthwise on the surface of still water can be made to float. Explain at a molecular level how this is possible.\nFigure\n10.67\n(credit: Cory Zanker)\n\nИсточник: OpenStax Chemistry 2e, упр. 10.23, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "image": "ch10/ex-23.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 468
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex23",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Although steel is denser than water, a steel needle or paper clip placed carefully lengthwise on the surface of still water can be made to f",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.23"
+    },
+    "attribution": "Оригинал упр. 10.23 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

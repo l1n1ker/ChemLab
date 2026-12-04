@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe test tubes shown here contain equal amounts of the specified motor oils. Identical metal spheres were dropped at the same time into each of the tubes, and a brief moment later, the spheres had fallen to the heights indicated in the illustration.\nRank the motor oils in order of increasing viscosity, and explain your reasoning:\n\nИсточник: OpenStax Chemistry 2e, упр. 10.22, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "image": "ch10/ex-22.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 424
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex22",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "The test tubes shown here contain equal amounts of the specified motor oils. Identical metal spheres were dropped at the same time into each",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.22"
+    },
+    "attribution": "Оригинал упр. 10.22 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

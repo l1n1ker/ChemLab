@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn the following drawing, the green spheres represent atoms of a certain element. The blue spheres represent atoms of another element. If the spheres of different elements touch, they are part of a single unit of a compound. The following chemical change represented by these spheres may violate one of the ideas of Dalton’s atomic theory. Which one?\n\nИсточник: OpenStax Chemistry 2e, упр. 2.1, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "image": "ch02/ex-1.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 402
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch2-ex1",
+    "topic": "Атомы, молекулы и ионы",
+    "prompt": "In the following drawing, the green spheres represent atoms of a certain element. The blue spheres represent atoms of another element. If th",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-exercises",
+      "exercise": "2.1"
+    },
+    "attribution": "Оригинал упр. 2.1 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

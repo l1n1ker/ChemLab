@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nUse the bond energy to calculate an approximate value of ΔH for the following reaction. Which is the more stable form of FNO2?\n\nИсточник: OpenStax Chemistry 2e, упр. 7.74, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "image": "ch07/ex-74.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 402
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex74",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "Use the bond energy to calculate an approximate value of ΔH for the following reaction. Which is the more stable form of FNO2?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.74"
+    },
+    "attribution": "Оригинал упр. 7.74 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

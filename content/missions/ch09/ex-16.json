@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe pressure of a sample of gas is measured at sea level with an open-end mercury manometer. Assuming atmospheric pressure is 760 mm Hg, determine the pressure of the gas in:\n(a) mm Hg\n(b) atm\n(c) kPa\n\nИсточник: OpenStax Chemistry 2e, упр. 9.16, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "image": "ch09/ex-16.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 468
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch9-ex16",
+    "topic": "Газы",
+    "prompt": "The pressure of a sample of gas is measured at sea level with an open-end mercury manometer. Assuming atmospheric pressure is 760 mm Hg, det",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-exercises",
+      "exercise": "9.16"
+    },
+    "attribution": "Оригинал упр. 9.16 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

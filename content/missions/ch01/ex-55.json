@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nConsider the results of the archery contest shown in this figure.\n(a) Which archer is most precise?\n(b) Which archer is most accurate?\n(c) Who is both least precise and least accurate?\n\nИсточник: OpenStax Chemistry 2e, упр. 1.55, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "image": "ch01/ex-55.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 468
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch1-ex55",
+    "topic": "Основные идеи химии",
+    "prompt": "Consider the results of the archery contest shown in this figure.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-exercises",
+      "exercise": "1.55"
+    },
+    "attribution": "Оригинал упр. 1.55 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIdentify the hybridization of each carbon atom in the following molecule. (The arrangement of atoms is given; you need to determine how many bonds connect each pair of atoms.)\n\nИсточник: OpenStax Chemistry 2e, упр. 8.20, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "image": "ch08/ex-20.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 402
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch8-ex20",
+    "topic": "Теории ковалентной связи (углублённо)",
+    "prompt": "Identify the hybridization of each carbon atom in the following molecule. (The arrangement of atoms is given; you need to determine how many",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/8-exercises",
+      "exercise": "8.20"
+    },
+    "attribution": "Оригинал упр. 8.20 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nProteins are chains of amino acids that can form in a variety of arrangements, one of which is a helix. What kind of IMF is responsible for holding the protein strand in this shape? On the protein image, show the locations of the IMFs that hold the protein together:\n\nИсточник: OpenStax Chemistry 2e, упр. 10.19, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "image": "ch10/ex-19.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 402
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex19",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "Proteins are chains of amino acids that can form in a variety of arrangements, one of which is a helix. What kind of IMF is responsible for ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.19"
+    },
+    "attribution": "Оригинал упр. 10.19 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

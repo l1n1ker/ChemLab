@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nGive the complete IUPAC name for each of the following compounds:\n(a) (CH3)2CHF\n(b) CH3CHClCHClCH3\n(c)\n(d) CH3CH2CH=CHCH3CH3CH2CH=CHCH3\n(e)\n(f) (CH3)3CCH2C≡CH(CH3)3CCH2C≡CH\n\nИсточник: OpenStax Chemistry 2e, упр. 20.12, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "image": "ch20/ex-12.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 534
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex12",
+    "topic": "Органическая химия",
+    "prompt": "Give the complete IUPAC name for each of the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.12"
+    },
+    "attribution": "Оригинал упр. 20.12 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

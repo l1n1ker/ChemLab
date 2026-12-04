@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nFor each of the following pairs of reaction diagrams, identify which of the pairs is catalyzed:\n(a)\n(b)\n\nИсточник: OpenStax Chemistry 2e, упр. 12.80, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "image": "ch12/ex-80.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 446
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch12-ex80",
+    "topic": "Кинетика",
+    "prompt": "For each of the following pairs of reaction diagrams, identify which of the pairs is catalyzed:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-exercises",
+      "exercise": "12.80"
+    },
+    "attribution": "Оригинал упр. 12.80 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

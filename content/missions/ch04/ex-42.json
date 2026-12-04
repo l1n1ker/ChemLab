@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWrite the balanced equation, then outline the steps necessary to determine the information requested in each of the following:\n(a) The number of moles and the mass of chlorine, Cl2, required to react with 10.0 g of sodium metal, Na, to produce sodium chloride, NaCl.\n(b) The number of moles and the mass of oxygen formed by the decomposition of 1.252 g of mercury(II) oxide.\n(c) The number of moles and the mass of sodium nitrate, NaNO3, required to produce 128 g of oxygen. (NaNO2 is the other product.)\n(d) The number of moles and the mass of carbon dioxide formed by the combustion of 20.0 kg of carbon in an excess of oxygen.\n(e) The number of moles and the mass of copper(II) carbonate needed to produce 1.500 kg of copper(II) oxide. (CO2 is the other product.)\n(f)\n\nИсточник: OpenStax Chemistry 2e, упр. 4.42, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "image": "ch04/ex-42.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 534
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch4-ex42",
+    "topic": "Стехиометрия химических реакций",
+    "prompt": "Write the balanced equation, then outline the steps necessary to determine the information requested in each of the following:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-exercises",
+      "exercise": "4.42"
+    },
+    "attribution": "Оригинал упр. 4.42 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

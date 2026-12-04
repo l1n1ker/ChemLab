@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn terms of the bonds present, explain why acetic acid, CH3CO2H, contains two distinct types of carbon-oxygen bonds, whereas the acetate ion, formed by loss of a hydrogen ion from acetic acid, only contains one type of carbon-oxygen bond. The skeleton structures of these species are shown:\n\nИсточник: OpenStax Chemistry 2e, упр. 7.48, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "image": "ch07/ex-48.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 402
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex48",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "In terms of the bonds present, explain why acetic acid, CH3CO2H, contains two distinct types of carbon-oxygen bonds, whereas the acetate ion",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.48"
+    },
+    "attribution": "Оригинал упр. 7.48 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

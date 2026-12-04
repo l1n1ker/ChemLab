@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nPredict the products of oxidizing the molecules shown in this problem. In each case, identify the product that will result from the minimal increase in oxidation state for the highlighted carbon atom:\n(a)\n(b)\n(c)\n\nИсточник: OpenStax Chemistry 2e, упр. 20.41, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "image": "ch20/ex-41.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 468
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex41",
+    "topic": "Органическая химия",
+    "prompt": "Predict the products of oxidizing the molecules shown in this problem. In each case, identify the product that will result from the minimal ",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.41"
+    },
+    "attribution": "Оригинал упр. 20.41 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

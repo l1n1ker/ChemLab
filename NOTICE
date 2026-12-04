@@ -22,6 +22,8 @@ Runtime-зависимости:
 - Vitest (https://vitest.dev) — MIT
 - jsdom (https://github.com/jsdom/jsdom) — MIT
 - Testing Library (@testing-library/react, jest-dom, user-event) — MIT
+- sharp (https://sharp.pixelplumbing.com) — Apache-2.0; сжатие рисунков
+  заданий в tools/fetchMissionImages.mjs (dev-time, TR-7)
 
 Данные (снапшоты в репозитории, NFR-4):
 - komed3/periodic-table (https://github.com/komed3/periodic-table) — MIT;

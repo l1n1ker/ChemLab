@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nIn the Lewis structures listed here, M and X represent various elements in the third period of the periodic table. Write the formula of each compound using the chemical symbols of each element:\n(a)\n(b)\n(c)\n(d)\n\nИсточник: OpenStax Chemistry 2e, упр. 7.26, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "image": "ch07/ex-26.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 490
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch7-ex26",
+    "topic": "Химическая связь и геометрия молекул",
+    "prompt": "In the Lewis structures listed here, M and X represent various elements in the third period of the periodic table. Write the formula of each",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-exercises",
+      "exercise": "7.26"
+    },
+    "attribution": "Оригинал упр. 7.26 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

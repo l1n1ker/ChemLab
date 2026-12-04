@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nOrder the following molecules from least to most oxidized, based on the marked carbon atom:\n\nИсточник: OpenStax Chemistry 2e, упр. 20.40, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "image": "ch20/ex-40.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 402
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch20-ex40",
+    "topic": "Органическая химия",
+    "prompt": "Order the following molecules from least to most oxidized, based on the marked carbon atom:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-exercises",
+      "exercise": "20.40"
+    },
+    "attribution": "Оригинал упр. 20.40 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

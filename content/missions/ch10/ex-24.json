@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nThe surface tension and viscosity values for diethyl ether, acetone, ethanol, and ethylene glycol are shown here.\n(a) Explain their differences in viscosity in terms of the size and shape of their molecules and their IMFs.\n(b) Explain their differences in surface tension in terms of the size and shape of their molecules and their IMFs:\n\nИсточник: OpenStax Chemistry 2e, упр. 10.24, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "image": "ch10/ex-24.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 446
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch10-ex24",
+    "topic": "Жидкости и твёрдые тела",
+    "prompt": "The surface tension and viscosity values for diethyl ether, acetone, ethanol, and ethylene glycol are shown here.",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-exercises",
+      "exercise": "10.24"
+    },
+    "attribution": "Оригинал упр. 10.24 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

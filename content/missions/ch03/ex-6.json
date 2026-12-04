@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nWhich molecule has a molecular mass of 28.05 amu?\n(a)\n(b)\n(c)\n\nИсточник: OpenStax Chemistry 2e, упр. 3.6, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "image": "ch03/ex-6.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 468
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex6",
+    "topic": "Состав веществ и растворы",
+    "prompt": "Which molecule has a molecular mass of 28.05 amu?",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.6"
+    },
+    "attribution": "Оригинал упр. 3.6 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}

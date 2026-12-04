@@ -1,0 +1,32 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {},
+  "bonds": {},
+  "zones": [],
+  "notes": [
+    {
+      "id": "task-note",
+      "text": "ЗАДАНИЕ (пока на языке оригинала — перевод появится позже).\n\nDetermine the molecular mass of the following compounds:\n(a)\n(b)\n(c)\n(d)\n\nИсточник: OpenStax Chemistry 2e, упр. 3.4, CC BY 4.0\nhttps://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "image": "ch03/ex-4.jpg",
+      "x": 60,
+      "y": 60,
+      "width": 360,
+      "height": 490
+    }
+  ],
+  "settings": {},
+  "mission": {
+    "id": "os-ch3-ex4",
+    "topic": "Состав веществ и растворы",
+    "prompt": "Determine the molecular mass of the following compounds:",
+    "license": "CC BY 4.0",
+    "translated": false,
+    "source": {
+      "name": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-exercises",
+      "exercise": "3.4"
+    },
+    "attribution": "Оригинал упр. 3.4 и рис. из OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.), CC BY 4.0"
+  }
+}
