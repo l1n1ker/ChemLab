@@ -239,7 +239,24 @@ export class LabStore {
     const zones = this.state.zones.map((z) =>
       z.id === zoneId ? { ...z, x: z.x + delta.x, y: z.y + delta.y } : z,
     );
-    this.setState({ ...this.state, atoms, zones });
+    // Призраки израсходованных реагентов (v0.23) — часть содержимого зоны:
+    // переносятся вместе с ней, иначе пунктирный след отстаёт.
+    const ghost = this.state.ghosts[zoneId];
+    const ghosts = ghost
+      ? {
+          ...this.state.ghosts,
+          [zoneId]: {
+            ...ghost,
+            atoms: Object.fromEntries(
+              Object.entries(ghost.atoms).map(([id, atom]) => [
+                id,
+                { ...atom, position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y } },
+              ]),
+            ),
+          },
+        }
+      : this.state.ghosts;
+    this.setState({ ...this.state, atoms, zones, ghosts });
   }
 
   /** FR-13 (v0.22): изменение размера зоны. */

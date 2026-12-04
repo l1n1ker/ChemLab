@@ -344,6 +344,20 @@ describe('FR-13/FR-17 (v0.23): призраки реагентов и возвр
     // 6 атомов продуктов + 6 атомов бывших призраков.
     expect(Object.keys(state.atoms)).toHaveLength(12);
   });
+
+  it('перенос зоны сдвигает и призраков реагентов (FR-13, v0.22)', () => {
+    const { lab, zoneId } = labWithRun();
+    const before = Object.values(lab.getSnapshot().ghosts[zoneId].atoms).map((a) => ({ ...a.position }));
+    lab.moveZoneBy(zoneId, { x: 40, y: 25 });
+    const after = Object.values(lab.getSnapshot().ghosts[zoneId].atoms).map((a) => a.position);
+    expect(after).toHaveLength(before.length);
+    for (let i = 0; i < after.length; i++) {
+      expect(after[i]).toEqual({ x: before[i].x + 40, y: before[i].y + 25 });
+    }
+    // Возврат после переноса восстанавливает реагенты на новом месте зоны.
+    expect(lab.revertReaction(zoneId)).toBe(true);
+    expect(Object.keys(lab.getSnapshot().atoms)).toHaveLength(6);
+  });
 });
 
 describe('FR-39: разложить на реагенты (обратная библиотечная реакция)', () => {
