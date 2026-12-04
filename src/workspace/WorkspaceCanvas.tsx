@@ -222,7 +222,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           innerRef(el);
         }}
         data-testid="workspace"
-        className={`relative min-h-0 flex-1 overflow-auto bg-white dark:bg-slate-900 ${panning ? 'cursor-grabbing' : 'cursor-grab'}`}
+        className={`relative min-h-0 flex-1 overflow-auto bg-white dark:bg-slate-900 ${panning ? 'canvas-panning' : 'canvas-pan'}`}
         onPointerDown={(e) => {
           // FR-40 (v0.47): пан жестом — только с пустого места стола.
           if (e.button !== 0) return;
