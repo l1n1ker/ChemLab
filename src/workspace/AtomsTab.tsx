@@ -5,7 +5,9 @@
 import { useState } from 'react';
 import { ELEMENTS } from '../domain/data/elements';
 import { PERIODIC_TABLE, type ElementCategory, type PeriodicEntry } from '../domain/data/periodicTable';
+import { fmt } from '../graph/format';
 import { t } from '../i18n/ru';
+import { AtomCardContent } from './AtomCard';
 import { elementColor } from './elementColors';
 import type { TableLayout } from './layouts';
 
@@ -25,14 +27,12 @@ interface Filters {
   category: 'any' | ElementCategory;
   state: 'any' | 'solid' | 'liquid' | 'gas';
   valence: 'any' | '1' | '2' | '3' | '4';
-  availability: 'any' | 'available' | 'locked';
 }
 
 const INITIAL_FILTERS: Filters = {
   category: 'any',
   state: 'any',
   valence: 'any',
-  availability: 'any',
 };
 
 function isActive(entry: PeriodicEntry): boolean {
@@ -45,12 +45,12 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
   const [rowSel, setRowSel] = useState<number | null>(null);
   const [colSel, setColSel] = useState<number | null>(null);
   const [rejectedHint, setRejectedHint] = useState(false);
+  // v0.42: карточка элемента по наведению (FR-33); ℹ остаётся для клавиатуры/тача.
+  const [hoverSymbol, setHoverSymbol] = useState<string | null>(null);
 
   function matches(entry: PeriodicEntry): boolean {
     if (filters.category !== 'any' && entry.category !== filters.category) return false;
     if (filters.state !== 'any' && entry.stateAtSTP !== filters.state) return false;
-    if (filters.availability === 'available' && !isActive(entry)) return false;
-    if (filters.availability === 'locked' && isActive(entry)) return false;
     if (filters.valence !== 'any') {
       const element = ELEMENTS[entry.symbol];
       if (!element || !element.valences.includes(Number(filters.valence))) return false;
@@ -119,16 +119,6 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
             <option key={v} value={v}>{v}</option>
           ))}
         </select>
-        <select
-          aria-label={t('shop.filter.availability')}
-          value={filters.availability}
-          onChange={(e) => setFilters({ ...filters, availability: e.target.value as Filters['availability'] })}
-          className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
-        >
-          <option value="any">{t('shop.filter.availability')}: {t('shop.filter.any')}</option>
-          <option value="available">{t('shop.filter.available')}</option>
-          <option value="locked">{t('shop.filter.locked')}</option>
-        </select>
         <span className="text-slate-500 dark:text-slate-400">{t('shop.filter.matches', { count: activeMatches })}</span>
         <button
           type="button"
@@ -150,7 +140,7 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
 
       <div
         className="grid gap-1"
-        style={{ gridTemplateColumns: 'auto repeat(18, minmax(40px, 1fr))' }}
+        style={{ gridTemplateColumns: 'auto repeat(18, minmax(52px, 1fr))' }}
       >
         {/* Заголовки колонок — клик выделяет колонку (FR-29) */}
         <span />
@@ -195,9 +185,9 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
                   aria-disabled={!active || dimmed}
                   data-element-cell={entry.symbol}
                   data-dimmed={dimmed || undefined}
-                  title={active ? entry.name : `${entry.name} — ${t('shop.locked')}`}
+                  title={entry.name}
                   style={{ gridColumn: col + 1, backgroundColor: elementColor(entry) }}
-                  className={`relative flex min-h-11 cursor-pointer flex-col items-center justify-center rounded px-0.5 text-slate-900 transition-opacity ${
+                  className={`relative flex min-h-14 cursor-pointer flex-col items-center justify-start rounded px-0.5 pt-3 text-slate-900 transition-opacity ${
                     !active || dimmed ? 'opacity-25' : ''
                   } ${!active ? 'cursor-not-allowed' : ''}`}
                   onClick={() => {
@@ -211,9 +201,18 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' && active && !dimmed) onAdd(entry.symbol);
                   }}
+                  onMouseEnter={() => setHoverSymbol(entry.symbol)}
+                  onMouseLeave={() => setHoverSymbol(null)}
                 >
+                  {/* v0.42: ячейка как на учебном плакате — номер, символ, название, масса */}
                   <span className="absolute left-1 top-0.5 text-[8px]">{entry.number}</span>
-                  <span className="text-sm font-bold">{entry.symbol}</span>
+                  <span className="text-sm font-bold leading-none">{entry.symbol}</span>
+                  <span className="w-full truncate px-0.5 text-center text-[8px] leading-tight">
+                    {entry.name}
+                  </span>
+                  <span className="text-[8px] leading-tight">
+                    {ELEMENTS[entry.symbol] ? fmt(ELEMENTS[entry.symbol].atomicMass, 3) : ''}
+                  </span>
                   {active && (
                     <button
                       type="button"
@@ -226,6 +225,14 @@ export function AtomsTab({ layout, onAdd, onInfo }: AtomsTabProps) {
                     >
                       ℹ
                     </button>
+                  )}
+                  {hoverSymbol === entry.symbol && (
+                    <div
+                      className="absolute left-0 top-full z-50 pt-1"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <AtomCardContent symbol={entry.symbol} layoutId={layout.id} />
+                    </div>
                   )}
                 </div>
               );

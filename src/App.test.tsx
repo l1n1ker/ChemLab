@@ -216,21 +216,28 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
     expect(menu.textContent).toContain('18,015');
   });
 
-  it('фильтр «кислота»: ярки только кислоты; поиск OH2 находит воду', async () => {
+  it('фильтр «кислота»: в списке только кислоты; поиск OH2 находит воду; тег применяет фильтр (v0.42)', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
 
+    // Реальная фильтрация (v0.42): несовпадающие строки удаляются из списка.
     await user.selectOptions(screen.getByLabelText('Класс'), 'acid');
-    expect(card('hcl').dataset.dimmed).toBeUndefined();
-    expect(card('h2s').dataset.dimmed).toBeUndefined();
-    expect(card('h2o').dataset.dimmed).toBe('true');
+    expect(card('hcl')).toBeInTheDocument();
+    expect(card('h2s')).toBeInTheDocument();
+    expect(screen.getByRole('dialog').querySelector('[data-substance-card="h2o"]')).toBeNull();
 
     await user.selectOptions(screen.getByLabelText('Класс'), 'any');
     await user.type(screen.getByPlaceholderText('Поиск: символ, название, формула'), 'OH2');
-    expect(card('h2o').dataset.dimmed).toBeUndefined();
-    expect(card('h2o2').dataset.dimmed).toBe('true');
+    expect(card('h2o')).toBeInTheDocument();
+    expect(screen.getByRole('dialog').querySelector('[data-substance-card="h2o2"]')).toBeNull();
+
+    // Кликабельный тег (v0.42): нажатие тега состояния применяет фильтр.
+    await user.clear(screen.getByPlaceholderText('Поиск: символ, название, формула'));
+    await user.click(within(card('h2o')).getByRole('button', { name: 'жидкость' }));
+    expect(screen.getByLabelText('Состояние при н.у.')).toHaveValue('liquid');
+    expect(screen.getByRole('dialog').querySelector('[data-substance-card="h2"]')).toBeNull();
   });
 });
 
