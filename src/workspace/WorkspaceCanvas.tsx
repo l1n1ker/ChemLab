@@ -663,10 +663,11 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 ✕
               </button>
             </div>
-            {/* FR-35 (v0.55): иллюстрация задания — статика репозитория, над текстом */}
+            {/* FR-35 (v0.55/v0.56): иллюстрация задания над текстом;
+                data-URI — встроена (офлайн), иначе — путь статики */}
             {note.image && (
               <img
-                src={`${import.meta.env.BASE_URL}${note.image}`}
+                src={note.image.startsWith('data:') ? note.image : `${import.meta.env.BASE_URL}${note.image}`}
                 alt=""
                 draggable={false}
                 className="max-h-[45%] w-full shrink-0 object-contain px-2 pt-1"

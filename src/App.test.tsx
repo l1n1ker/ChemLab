@@ -1255,7 +1255,7 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     expect(note.value).toContain('CC BY 4.0');
   });
 
-  it('v0.55: карточка задания с иллюстрацией — img из статики репозитория (FR-35)', async () => {
+  it('v0.56: иллюстрация задания встраивается data-URI — сохранённый стол самодостаточен (FR-35)', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
 
@@ -1268,7 +1268,8 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
 
     await waitFor(() => expect(container.querySelector('[data-note-id] img')).not.toBeNull());
     const img = container.querySelector('[data-note-id] img') as HTMLImageElement;
-    expect(img.getAttribute('src')).toBe('/missions/ch01/fig-1-6.jpg');
+    // Картинка — data-URI: сохранённый файл стола несёт её в себе (офлайн).
+    expect(img.getAttribute('src')).toMatch(/^data:image\/(jpeg|png);base64,/);
   });
 
   it('v0.53: старт задания добавляет содержимое в видимую область, не двигая стол', async () => {

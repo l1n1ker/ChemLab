@@ -36,6 +36,16 @@ const indexFiles = import.meta.glob('../content/missions/index.json', {
 
 const MISSION_TREE: MissionTree = JSON.parse(indexFiles['../content/missions/index.json']);
 
+/**
+ * FR-35/FR-36 (v0.56): иллюстрации заданий — исходники в
+ * content/missions/assets/; при старте задания встраиваются в карточку
+ * data-URI (ленивый чанк), поэтому сохранённый стол самодостаточен офлайн.
+ */
+const missionImages = import.meta.glob('../content/missions/assets/**/*.{jpg,jpeg,png,svg}', {
+  query: '?inline',
+  import: 'default',
+}) as Record<string, () => Promise<string>>;
+
 export function App() {
   const [store] = useState(() => new LabStore());
   const state = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
@@ -139,6 +149,13 @@ export function App() {
     const raw = await load();
     const parsed = parseWorkspace(raw);
     if (!parsed.ok || !parsed.file.mission) return;
+    // v0.56: иллюстрации встраиваются data-URI — сохранённый стол самодостаточен.
+    for (const note of parsed.file.notes) {
+      if (note.image && !note.image.startsWith('data:')) {
+        const loadImage = missionImages[`../content/missions/assets/${note.image}`];
+        if (loadImage) note.image = await loadImage();
+      }
+    }
     const ws = workspaceEl.current;
     const bounds = contentBounds(parsed.file);
     const offset = bounds
