@@ -75,8 +75,13 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   }
 
   function toLocal(clientX: number, clientY: number) {
-    const rect = localRef.current?.getBoundingClientRect();
-    return { x: clientX - (rect?.left ?? 0), y: clientY - (rect?.top ?? 0) };
+    const el = localRef.current;
+    const rect = el?.getBoundingClientRect();
+    // Координаты холста = клиентские − позиция контейнера + его прокрутка.
+    return {
+      x: clientX - (rect?.left ?? 0) + (el?.scrollLeft ?? 0),
+      y: clientY - (rect?.top ?? 0) + (el?.scrollTop ?? 0),
+    };
   }
 
   // Перемещение: указатель на атоме; связная группа движется как единая молекула.
