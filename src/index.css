@@ -6,3 +6,12 @@
 
 /* FR-38: тёмная тема включается классом .dark на <html> (Tailwind v4). */
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* FR-40 (v0.48): слабая точечная сетка холста — видно панорамирование и прокрутку. */
+.canvas-dots {
+  background-image: radial-gradient(circle, rgb(100 116 139 / 0.28) 1px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+.dark .canvas-dots {
+  background-image: radial-gradient(circle, rgb(148 163 184 / 0.3) 1px, transparent 1.5px);
+}

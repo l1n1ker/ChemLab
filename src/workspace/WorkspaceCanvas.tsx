@@ -277,8 +277,9 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           }
         }}
       >
-        {/* v0.23: стол безразмерен вправо и вниз — большой холст со скроллом */}
-        <div className="relative" style={{ width: CANVAS_WIDTH, height: CANVAS_HEIGHT }}>
+        {/* v0.23: стол безразмерен вправо и вниз — большой холст со скроллом;
+            v0.48: точечная сетка фона — видно панорамирование (FR-40) */}
+        <div className="canvas-dots relative" style={{ width: CANVAS_WIDTH, height: CANVAS_HEIGHT }}>
         {Object.keys(state.atoms).length === 0 && (
           <p className="sticky top-1/2 flex h-0 items-center justify-center text-slate-400 dark:text-slate-500">
             {t('workspace.empty')}

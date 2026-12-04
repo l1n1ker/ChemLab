@@ -1291,6 +1291,13 @@ describe('FR-40 (v0.47): панорамирование стола жестом'
     expect(ws.scrollTop).toBe(40);
   });
 
+  it('фон холста — точечная сетка, движется вместе с содержимым (v0.48)', () => {
+    render(<App />);
+    const ws = screen.getByTestId('workspace');
+    const canvas = ws.querySelector('.canvas-dots');
+    expect(canvas).not.toBeNull();
+  });
+
   it('жест на атоме — перетаскивание атома, пан не запускается', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
