@@ -14,7 +14,6 @@ import { readStoredTheme, setStoredTheme } from './theme';
 import { IconInfo } from './icons';
 import { ThemeSwitcher } from './ThemeSwitcher';
 import { AtomCardContent } from './workspace/AtomCard';
-import { getLayout } from './workspace/layouts';
 import { placeCart } from './domain/placement';
 import { ShopModal, type CartEntry } from './workspace/ShopModal';
 import { WorkspaceCanvas } from './workspace/WorkspaceCanvas';
@@ -45,8 +44,8 @@ export function App() {
   const [shopOpen, setShopOpen] = useState(false);
   const [missionOpen, setMissionOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
-  // FR-30: выбор раскладки запоминается в пределах сессии.
-  const [layoutId, setLayoutId] = useState('mendeleev');
+  // FR-30 (v0.46): единая менделеевская раскладка с двойной нумерацией групп.
+  const layoutId = 'mendeleev';
   const [inspectedId, setInspectedId] = useState<string | null>(null);
   const [infoSymbol, setInfoSymbol] = useState<string | null>(null);
 
@@ -56,7 +55,7 @@ export function App() {
 
   // FR-23: сохранить стол в файл рабочего пространства (JSON, со скачиванием).
   function handleSave() {
-    const json = store.exportState({ layout: layoutId, theme: readStoredTheme() });
+    const json = store.exportState({ theme: readStoredTheme() });
     const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
     const anchor = document.createElement('a');
     anchor.href = url;
@@ -75,8 +74,8 @@ export function App() {
     }
     setFileError(false);
     store.importState(text);
-    const { layout, theme } = parsed.file.settings;
-    if (layout) setLayoutId(layout);
+    // FR-30 (v0.46): настройка раскладки в файле игнорируется.
+    const { theme } = parsed.file.settings;
     if (theme) setStoredTheme(theme);
   }
 
@@ -151,8 +150,6 @@ export function App() {
       <ShopModal
         open={shopOpen}
         onClose={() => setShopOpen(false)}
-        layout={getLayout(layoutId)}
-        onLayoutChange={setLayoutId}
         onDone={handleCartDone}
       />
 

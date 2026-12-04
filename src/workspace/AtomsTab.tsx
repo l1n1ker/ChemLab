@@ -140,6 +140,22 @@ export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
         className="grid gap-1"
         style={{ gridTemplateColumns: 'auto repeat(18, minmax(52px, 1fr))' }}
       >
+        {/* v0.46: двойная нумерация групп — строка IUPAC (1–18) над школьной (FR-30) */}
+        <span />
+        {Array.from({ length: 18 }, (_, i) => i + 1).map((num) => (
+          <button
+            key={`iupac-${num}`}
+            type="button"
+            aria-pressed={colSel === num}
+            onClick={() => setColSel(colSel === num ? null : num)}
+            className={`rounded px-0.5 py-0.5 text-center text-[9px] font-semibold ${
+              colSel === num ? 'bg-sky-600 text-white' : 'text-slate-400 hover:bg-slate-200 dark:text-slate-500 dark:hover:bg-slate-800'
+            }`}
+          >
+            {num}
+          </button>
+        ))}
+
         {/* Заголовки колонок — клик выделяет колонку (FR-29) */}
         <span />
         {layout.columnLabels.map((label, i) => (

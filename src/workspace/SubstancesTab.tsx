@@ -27,6 +27,9 @@ const CATALOG_ELEMENTS = [
   ...new Set(SUBSTANCES.flatMap((s) => s.structure.atoms.map((a) => a.element))),
 ].sort();
 
+/** v0.46: ширина чипа формулы — по самой длинной формуле каталога. */
+const FORMULA_CH = Math.max(...SUBSTANCES.map((s) => s.displayFormula.length));
+
 export function SubstancesTab({ onAdd, onHover }: SubstancesTabProps) {
   const [classFilter, setClassFilter] = useState<'any' | SubstanceClass>('any');
   const [elementFilter, setElementFilter] = useState<'any' | string>('any');
@@ -126,11 +129,14 @@ export function SubstancesTab({ onAdd, onHover }: SubstancesTabProps) {
               onBlur={() => onHover(null)}
               className="flex items-center justify-between gap-2 rounded-md bg-white px-2.5 py-1.5 text-left ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-800 dark:ring-0 dark:hover:bg-slate-700"
             >
-              <span className="min-w-0">
-                <span className="mr-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
+              <span className="flex min-w-0 items-center gap-2">
+                <span
+                  className="inline-block shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-sm font-semibold text-slate-900 dark:bg-slate-700 dark:text-slate-100"
+                  style={{ width: `${FORMULA_CH}ch` }}
+                >
                   <Formula formula={substance.displayFormula} />
                 </span>
-                <span className="text-xs text-slate-600 dark:text-slate-300">{substance.name}</span>
+                <span className="truncate text-xs text-slate-600 dark:text-slate-300">{substance.name}</span>
               </span>
               <span className="flex shrink-0 gap-1 text-[10px]">
                 {substance.class && (

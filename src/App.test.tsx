@@ -173,20 +173,23 @@ describe('FR-29: фильтры и поиск таблицы', () => {
   });
 });
 
-describe('FR-30: раскладки таблицы', () => {
-  it('переключение Менделеевская → IUPAC без закрытия, фильтры сохраняются', async () => {
+describe('FR-30 (v0.46): единая таблица с двойной нумерацией групп', () => {
+  it('строки IUPAC (1–18) и школьная (I A…VIII B) видны одновременно; клик по IUPAC-заголовку выделяет колонку, фильтры сохраняются', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
 
+    // Обе строки заголовков присутствуют одновременно, переключателя нет.
     expect(screen.getByRole('button', { name: 'VII A' })).toBeInTheDocument();
-    await user.selectOptions(screen.getByLabelText('Категория'), 'nonmetal');
-
-    await user.click(screen.getByRole('button', { name: 'IUPAC' }));
-
-    expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: '17' })).toBeInTheDocument();
-    expect(screen.getByText('Совпадений: 17')).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'IUPAC' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Менделеевская' })).toBeNull();
+
+    await user.selectOptions(screen.getByLabelText('Категория'), 'nonmetal');
+    // Клик по IUPAC-заголовку «17» выделяет колонку галогенов.
+    await user.click(screen.getByRole('button', { name: '17' }));
+    expect(cell('Cl').dataset.dimmed).toBeUndefined();
+    expect(cell('O').dataset.dimmed).toBe('true');
   });
 });
 

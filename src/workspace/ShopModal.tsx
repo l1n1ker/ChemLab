@@ -8,7 +8,7 @@ import { fmt, Formula } from '../graph/format';
 import { KbBlock } from '../graph/KbBlock';
 import { t } from '../i18n/ru';
 import { AtomCardContent } from './AtomCard';
-import { getLayout, type TableLayout } from './layouts';
+import { getLayout } from './layouts';
 import { AtomsTab } from './AtomsTab';
 import { SubstancesTab } from './SubstancesTab';
 
@@ -28,8 +28,6 @@ export interface CartEntry {
 interface ShopModalProps {
   open: boolean;
   onClose: () => void;
-  layout: TableLayout;
-  onLayoutChange: (layoutId: string) => void;
   onDone: (cart: CartEntry[]) => void;
 }
 
@@ -97,7 +95,9 @@ function SubstanceInfo({ id }: { id: string }) {
   );
 }
 
-export function ShopModal({ open, onClose, layout, onLayoutChange, onDone }: ShopModalProps) {
+export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
+  // FR-30 (v0.46): единая менделеевская раскладка, двойная нумерация групп.
+  const layout = getLayout('mendeleev');
   const [tab, setTab] = useState<'atoms' | 'substances'>('atoms');
   const [cart, setCart] = useState<CartEntry[]>([]);
   const [info, setInfo] = useState<HoverInfo>(null);
@@ -140,7 +140,7 @@ export function ShopModal({ open, onClose, layout, onLayoutChange, onDone }: Sho
       <div
         role="dialog"
         aria-label={t('shop.open')}
-        className="flex h-[90vh] w-[min(1240px,97vw)] flex-col rounded-xl bg-white shadow-2xl dark:bg-slate-900"
+        className="flex h-[90vh] w-[min(1400px,98vw)] flex-col rounded-xl bg-white shadow-2xl dark:bg-slate-900"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-4 border-b border-slate-200 px-4 py-2 dark:border-slate-700">
@@ -159,27 +159,6 @@ export function ShopModal({ open, onClose, layout, onLayoutChange, onDone }: Sho
               </button>
             ))}
           </div>
-
-          {tab === 'atoms' && (
-            <div className="flex gap-1" aria-label="layout">
-              {/* FR-30: два варианта → сегментный переключатель */}
-              {(['mendeleev', 'iupac'] as const).map((id) => {
-                const l = getLayout(id);
-                return (
-                  <button
-                    key={id}
-                    aria-pressed={layout.id === id}
-                    onClick={() => onLayoutChange(id)}
-                    className={`rounded-md px-3 py-1.5 text-xs font-semibold ${
-                      layout.id === id ? 'bg-violet-500 text-white' : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
-                    }`}
-                  >
-                    {t(l.nameKey)}
-                  </button>
-                );
-              })}
-            </div>
-          )}
 
           <button
             type="button"
