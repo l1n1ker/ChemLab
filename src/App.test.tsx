@@ -1255,6 +1255,31 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     expect(note.value).toContain('CC BY 4.0');
   });
 
+  it('v0.52: после старта задания видимая область центрируется на содержимом', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Задания' }));
+    const panel = screen.getByRole('complementary', { name: 'Задания' });
+    await user.click(within(panel).getByText('Основные идеи химии'));
+    const group = within(panel).getByText('Основные идеи химии').closest('details')!;
+    await user.click(within(group as HTMLElement).getAllByRole('button')[0]);
+
+    await waitFor(() =>
+      expect(container.querySelector('[data-note-id]')).not.toBeNull(),
+    );
+    const note = container.querySelector('[data-note-id]') as HTMLElement;
+    const nx = parseFloat(note.style.left);
+    const ny = parseFloat(note.style.top);
+    const nw = parseFloat(note.style.width);
+    const nh = parseFloat(note.style.height);
+
+    // В jsdom clientWidth/clientHeight равны 0: scroll = центр рамки содержимого.
+    const ws = screen.getByTestId('workspace');
+    expect(ws.scrollLeft).toBeCloseTo(nx + nw / 2);
+    expect(ws.scrollTop).toBeCloseTo(ny + nh / 2);
+  });
+
   it('v0.39: переключатель «По классам» пересобирает дерево в разрезе классов', async () => {
     const user = userEvent.setup();
     render(<App />);

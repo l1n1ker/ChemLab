@@ -64,6 +64,33 @@ export function App() {
     URL.revokeObjectURL(url);
   }
 
+  // FR-23 (v0.52): после загрузки файла/задания видимая область
+  // центрируется на загруженном содержимом; координаты не меняются.
+  function scrollToContent() {
+    const ws = workspaceEl.current;
+    if (!ws) return;
+    const s = store.getSnapshot();
+    const xs: number[] = [];
+    const ys: number[] = [];
+    for (const atom of Object.values(s.atoms)) {
+      xs.push(atom.position.x);
+      ys.push(atom.position.y);
+    }
+    for (const zone of s.zones) {
+      xs.push(zone.x, zone.x + zone.width);
+      ys.push(zone.y, zone.y + zone.height);
+    }
+    for (const note of s.notes) {
+      xs.push(note.x, note.x + note.width);
+      ys.push(note.y, note.y + note.height);
+    }
+    if (xs.length === 0) return;
+    const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
+    const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+    ws.scrollLeft = cx - ws.clientWidth / 2;
+    ws.scrollTop = cy - ws.clientHeight / 2;
+  }
+
   // FR-23: загрузить файл — стол заменяется, настройки применяются (FR-30/FR-38).
   async function handleFile(file: File) {
     const text = await file.text();
@@ -74,6 +101,7 @@ export function App() {
     }
     setFileError(false);
     store.importState(text);
+    scrollToContent();
     // FR-30 (v0.46): настройка раскладки в файле игнорируется.
     const { theme } = parsed.file.settings;
     if (theme) setStoredTheme(theme);
@@ -107,6 +135,7 @@ export function App() {
     const parsed = parseWorkspace(raw);
     if (!parsed.ok || !parsed.file.mission) return;
     store.importState(raw);
+    scrollToContent();
   }
 
   return (
