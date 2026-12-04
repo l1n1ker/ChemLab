@@ -138,6 +138,7 @@ export const ru = {
   'zone.revert': 'Вернуть реагенты',
   'zone.input': 'Реагенты',
   'zone.output': 'Продукты',
+  'minimap.title': 'Миникарта стола',
   'molecule.menu.title': 'Свойства вещества',
   'molecule.decompose': 'Разложить на реагенты',
   'molecule.decompose.unavailable': 'Библиотека не знает, как получить это вещество',

@@ -16,6 +16,7 @@ import { AtomCardContent } from './AtomCard';
 import { BondLayer } from './BondLayer';
 import { elementColor } from './elementColors';
 import { FormulaBuilder } from './FormulaBuilder';
+import { Minimap } from './Minimap';
 import { MoleculeMenu } from './MoleculeMenu';
 import { ReactionZone } from './ReactionZone';
 
@@ -152,7 +153,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   }
 
   return (
-    <section aria-label={t('workspace.title')} className="flex min-h-0 min-w-0 flex-1 flex-col">
+    <section aria-label={t('workspace.title')} className="relative flex min-h-0 min-w-0 flex-1 flex-col">
       {/* v0.45: тулбар — «Реактивы» текстом, широкое поле формулы, далее иконки с разделителями */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 px-4 py-2 dark:border-slate-700">
         <button
@@ -700,6 +701,14 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
         <ReactionZone store={store} state={state} molecules={molecules} />
         </div>
       </div>
+
+      {/* FR-41 (v0.54): миникарта — вне скролл-контейнера, не уезжает с прокруткой */}
+      <Minimap
+        state={state}
+        canvasWidth={CANVAS_WIDTH}
+        canvasHeight={CANVAS_HEIGHT}
+        scrollEl={() => localRef.current}
+      />
     </section>
   );
 }

@@ -1338,3 +1338,35 @@ describe('FR-40 (v0.47): панорамирование стола жестом'
   });
 });
 
+describe('FR-41 (v0.54): миникарта стола', () => {
+  it('показывает атомы и зоны в правильных относительных позициях + рамку видимой области', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['O']);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+
+    const map = container.querySelector('[data-minimap]') as HTMLElement;
+    expect(map).not.toBeNull();
+
+    // Атом — точка на карте; масштаб линейный (180 / 4000).
+    const circle = map.querySelector('circle')!;
+    const atom = atomNodes(container)[0] as HTMLElement;
+    const ax = parseFloat(atom.style.left);
+    expect(parseFloat(circle.getAttribute('cx')!)).toBeCloseTo((ax * 180) / 4000, 1);
+
+    // Один контурный прямоугольник зоны + рамка видимой области.
+    expect(map.querySelectorAll('rect')).toHaveLength(2);
+    expect(map.querySelector('[data-testid="minimap-viewport"]')).not.toBeNull();
+  });
+
+  it('клик по миникарте центрирует видимую область на точке холста', () => {
+    const { container } = render(<App />);
+    const map = container.querySelector('[data-minimap]') as HTMLElement;
+    const ws = screen.getByTestId('workspace');
+    // jsdom: rect карты = (0,0), clientWidth = 0 → scroll = координата холста.
+    // clientX=90 → 90 / (180/4000) = 2000; clientY=67.5 → 67.5 / (135/3000) = 1500.
+    fireEvent.pointerDown(map, { clientX: 90, clientY: 67.5 });
+    expect(ws.scrollLeft).toBe(2000);
+    expect(ws.scrollTop).toBe(1500);
+  });
+});
