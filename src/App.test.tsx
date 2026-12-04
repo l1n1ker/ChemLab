@@ -1298,6 +1298,19 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
     await waitFor(() => expect(container.querySelectorAll('[data-note-id]')).toHaveLength(2));
   });
 
+  it('v0.57: номер упражнения источника перед названием задания', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Задания' }));
+    const panel = screen.getByRole('complementary', { name: 'Задания' });
+    await user.click(within(panel).getByText('Основные идеи химии'));
+    const group = within(panel).getByText('Основные идеи химии').closest('details')!;
+    const first = within(group as HTMLElement).getAllByRole('button')[0];
+    // «1.1. Опишите, как можно…» — номер упражнения OpenStax.
+    expect(first.textContent).toMatch(/^1\.1\./);
+  });
+
   it('v0.39: переключатель «По классам» пересобирает дерево в разрезе классов', async () => {
     const user = userEvent.setup();
     render(<App />);

@@ -39,6 +39,8 @@ export interface MissionTreeTask {
   title: string;
   /** Путь к файлу задания относительно content/missions/. */
   file: string;
+  /** Номер упражнения в первоисточнике (v0.57), отображается перед названием. */
+  exercise?: string;
 }
 
 export interface MissionTreeTopic {

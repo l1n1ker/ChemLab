@@ -29,14 +29,18 @@ function TopicGroup({ topic, onStartTask }: { topic: MissionTreeTopic; onStartTa
       <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
         {topic.title}
       </summary>
-      <ul className="mt-1 space-y-1 pl-2">
+      {/* v0.57: компактные текстовые ссылки с номером упражнения источника */}
+      <ul className="mt-1 pl-2">
         {topic.tasks.map((item) => (
           <li key={item.id}>
             <button
               type="button"
-              className="w-full rounded-md border border-slate-200 px-3 py-2 text-left text-sm text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+              className="w-full rounded px-2 py-0.5 text-left text-sm text-slate-800 hover:bg-slate-100 hover:underline dark:text-slate-200 dark:hover:bg-slate-800"
               onClick={() => onStartTask(item.file)}
             >
+              {item.exercise && (
+                <span className="font-semibold text-emerald-700 dark:text-emerald-400">{item.exercise}.</span>
+              )}{' '}
               {item.title}
             </button>
           </li>
@@ -61,7 +65,7 @@ export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelP
     <aside
       aria-label={t('mission.open')}
       aria-hidden={!open}
-      className={`fixed inset-y-0 right-0 z-40 flex w-96 flex-col border-l border-slate-200 bg-white shadow-2xl transition-transform duration-200 dark:border-slate-700 dark:bg-slate-900 ${
+      className={`fixed inset-y-0 right-0 z-40 flex w-[30rem] max-w-[92vw] flex-col border-l border-slate-200 bg-white shadow-2xl transition-transform duration-200 dark:border-slate-700 dark:bg-slate-900 ${
         open ? 'translate-x-0' : 'pointer-events-none invisible translate-x-full'
       }`}
     >
