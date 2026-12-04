@@ -180,13 +180,13 @@ export class LabStore {
   }
 
   /** FR-13 (v0.22): добавить зону-явление; новые зоны каскадом вниз. */
-  addZone(): string {
+  addZone(origin: Vec2 = { x: 40, y: 380 }): string {
     const index = this.state.zones.length;
     const zone: ReactionZone = {
       id: newId(),
       title: '',
-      x: 40 + index * 40,
-      y: 380 + index * 40,
+      x: origin.x + index * 40,
+      y: origin.y + index * 40,
       width: ZONE_DEFAULT_WIDTH,
       height: ZONE_DEFAULT_HEIGHT,
     };

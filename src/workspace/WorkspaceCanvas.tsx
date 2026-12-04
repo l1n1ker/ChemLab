@@ -131,10 +131,19 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
   const cardAtom = atomCardId ? state.atoms[atomCardId] : null;
 
   // FR-25: конструктор по формуле размещает молекулу на свободное место.
+  /** v0.51: начало координат текущей видимой области (новые объекты — на экране). */
+  function scrollOrigin() {
+    return {
+      left: localRef.current?.scrollLeft ?? 0,
+      top: localRef.current?.scrollTop ?? 0,
+    };
+  }
+
   function handleBuild(substanceId: string) {
     const occupied = Object.values(state.atoms).map((a) => a.position);
     const [position] = placeCart([{ width: 200 }], occupied, localRef.current?.clientWidth || 800);
-    store.addSubstance(substanceId, position);
+    const origin = scrollOrigin();
+    store.addSubstance(substanceId, { x: position.x + origin.left, y: position.y + origin.top });
   }
 
   return (
@@ -156,7 +165,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           aria-label={t('zone.add')}
           title={t('zone.add')}
           className="rounded-md border border-dashed border-emerald-600 p-2 text-emerald-700 hover:bg-emerald-50 dark:border-emerald-700 dark:text-emerald-500 dark:hover:bg-slate-800"
-          onClick={() => store.addZone()}
+          onClick={() => store.addZone({ x: scrollOrigin().left + 40, y: scrollOrigin().top + 40 })}
         >
           <IconFlask />
         </button>
@@ -167,7 +176,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           aria-label={t('note.add')}
           title={t('note.add')}
           className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
-          onClick={() => store.addNote({ x: 60 + state.notes.length * 20, y: 60 })}
+          onClick={() => store.addNote({ x: scrollOrigin().left + 60 + state.notes.length * 20, y: scrollOrigin().top + 60 })}
         >
           <IconNote />
         </button>
