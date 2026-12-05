@@ -48,3 +48,52 @@ textarea {
 .dark .canvas-dots {
   background-image: radial-gradient(circle, rgb(148 163 184 / 0.3) 1px, transparent 1.5px);
 }
+
+/* FR-42 (v0.58): настройки визуала — переменные (дефолты; живые значения
+   выставляет visualSettings.ts) и варьируемые части оформления. */
+:root {
+  --vs-atom-size: 48px;
+  --vs-atom-font: 16px;
+  --vs-ctrl-size: 16px;
+  --vs-note: #f59e0b;
+  --vs-zone: #059669;
+}
+
+/* Карточка-заметка (FR-35) — акцент из --vs-note. */
+.note-card {
+  background-color: color-mix(in srgb, var(--vs-note) 12%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--vs-note) 40%, transparent);
+}
+.dark .note-card {
+  background-color: color-mix(in srgb, var(--vs-note) 22%, transparent);
+}
+.note-header {
+  background-color: color-mix(in srgb, var(--vs-note) 22%, transparent);
+}
+.note-resize {
+  background-color: color-mix(in srgb, var(--vs-note) 45%, transparent);
+}
+.note-resize:hover {
+  background-color: color-mix(in srgb, var(--vs-note) 60%, transparent);
+}
+
+/* Зона реакции (FR-13) — акцент из --vs-zone. */
+.zone-card {
+  border-color: color-mix(in srgb, var(--vs-zone) 60%, transparent);
+}
+.zone-header {
+  background-color: color-mix(in srgb, var(--vs-zone) 14%, transparent);
+  border-bottom: 1px dashed color-mix(in srgb, var(--vs-zone) 50%, transparent);
+}
+.zone-label {
+  color: color-mix(in srgb, var(--vs-zone) 85%, #334155);
+}
+.dark .zone-label {
+  color: color-mix(in srgb, var(--vs-zone) 70%, #e2e8f0);
+}
+.zone-divider {
+  border-color: color-mix(in srgb, var(--vs-zone) 40%, transparent);
+}
+.zone-resize {
+  background-color: color-mix(in srgb, var(--vs-zone) 55%, transparent);
+}

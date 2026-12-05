@@ -7,8 +7,11 @@ import type { PeriodicEntry } from '../domain/data/periodicTable';
 /**
  * Школьная окраска групп (FR-28, v0.12): единая для таблицы магазина
  * и атомов на столе. CPK остаётся в 3D-инспекторе.
+ * FR-42 (v0.58): overrides — переопределения цвета по символу элемента.
  */
-export function elementColor(entry: PeriodicEntry): string {
+export function elementColor(entry: PeriodicEntry, overrides?: Record<string, string>): string {
+  const override = overrides?.[entry.symbol];
+  if (override) return override;
   if (entry.fRow) return '#fbcfe8';
   if (entry.iupacGroup === 1 && entry.number > 1) return '#fecaca';
   if (entry.iupacGroup === 2) return '#fed7aa';

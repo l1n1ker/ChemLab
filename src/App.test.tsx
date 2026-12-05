@@ -6,6 +6,7 @@ import { fireEvent, render, screen, waitFor, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it } from 'vitest';
 import { App } from './App';
+import { resetVisualSettings } from './visualSettings';
 
 /** Критерии приёмки FR-1…FR-8 и FR-28…FR-34 (SPEC.md, раздел 5) как тест-кейсы. */
 
@@ -1398,5 +1399,38 @@ describe('FR-41 (v0.54): миникарта стола', () => {
     fireEvent.pointerDown(map, { clientX: 90, clientY: 67.5 });
     expect(ws.scrollLeft).toBe(2000);
     expect(ws.scrollTop).toBe(1500);
+  });
+});
+
+describe('FR-42 (v0.58): настройки визуала', () => {
+  afterEach(() => resetVisualSettings());
+
+  it('размер атома применяется мгновенно через CSS-переменную', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['O']);
+
+    await user.click(screen.getByRole('button', { name: 'Настройки визуала' }));
+    const slider = screen.getByRole('slider', { name: 'Размер атома' });
+    fireEvent.change(slider, { target: { value: '64' } });
+
+    expect(document.documentElement.style.getPropertyValue('--vs-atom-size')).toBe('64px');
+    const atom = atomNodes(container)[0];
+    expect(atom.style.width).toBe('var(--vs-atom-size)');
+  });
+
+  it('переопределение цвета элемента перекрашивает атом; сброс возвращает палитру', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await takeAtoms(user, ['O']);
+    const before = atomNodes(container)[0].style.backgroundColor;
+
+    await user.click(screen.getByRole('button', { name: 'Настройки визуала' }));
+    const color = screen.getByLabelText('Цвет элемента O');
+    fireEvent.change(color, { target: { value: '#ff0000' } });
+    expect(atomNodes(container)[0].style.backgroundColor).toBe('rgb(255, 0, 0)');
+
+    await user.click(screen.getByRole('button', { name: 'Сбросить' }));
+    expect(atomNodes(container)[0].style.backgroundColor).toBe(before);
   });
 });

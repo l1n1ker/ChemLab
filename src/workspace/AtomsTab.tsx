@@ -7,6 +7,7 @@ import { ELEMENTS } from '../domain/data/elements';
 import { PERIODIC_TABLE, type ElementCategory, type PeriodicEntry } from '../domain/data/periodicTable';
 import { fmt } from '../graph/format';
 import { t } from '../i18n/ru';
+import { useVisualSettings } from '../visualSettings';
 import { elementColor } from './elementColors';
 import type { TableLayout } from './layouts';
 
@@ -41,6 +42,8 @@ function isActive(entry: PeriodicEntry): boolean {
 
 export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
   const [filters, setFilters] = useState<Filters>(INITIAL_FILTERS);
+  // FR-42 (v0.58): переопределения палитры из настроек визуала.
+  const vs = useVisualSettings();
   const [search, setSearch] = useState('');
   const [rowSel, setRowSel] = useState<number | null>(null);
   const [colSel, setColSel] = useState<number | null>(null);
@@ -200,7 +203,7 @@ export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
                   data-element-cell={entry.symbol}
                   data-dimmed={dimmed || undefined}
                   title={entry.name}
-                  style={{ gridColumn: col + 1, backgroundColor: elementColor(entry) }}
+                  style={{ gridColumn: col + 1, backgroundColor: elementColor(entry, vs.elementColors) }}
                   className={`relative flex min-h-14 cursor-pointer flex-col items-center justify-start rounded px-0.5 pt-3 text-slate-900 transition-opacity ${
                     !active || dimmed ? 'opacity-25' : ''
                   } ${!active ? 'cursor-not-allowed' : ''}`}

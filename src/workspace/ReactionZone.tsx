@@ -171,16 +171,16 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
   return (
     <div
       data-testid="reaction-zone"
-      className="pointer-events-none absolute rounded-xl border-2 border-dashed border-emerald-600/60 dark:border-emerald-700/60"
+      className="zone-card pointer-events-none absolute rounded-xl border-2 border-dashed"
       style={{ left: zone.x, top: zone.y, width: zone.width, height: zone.height }}
     >
       <div
         data-testid="reaction-zone-header"
-        className="pointer-events-auto flex cursor-move items-center gap-2 rounded-t-[9px] border-b border-dashed border-emerald-600/60 bg-emerald-100/80 px-2 py-1 dark:border-emerald-700/60 dark:bg-emerald-900/40"
+        className="zone-header pointer-events-auto flex cursor-move items-center gap-2 rounded-t-[9px] px-2 py-1"
         style={{ touchAction: 'none' }}
         onPointerDown={onHeaderPointerDown}
       >
-        <IconGripVertical size={14} className="shrink-0 text-emerald-700/70 dark:text-emerald-500/70" />
+        <IconGripVertical size={14} className="zone-label shrink-0" />
         <input
           type="text"
           value={zone.title}
@@ -241,20 +241,20 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
       </div>
 
       {/* Подписи областей: вход слева, результат справа */}
-      <span className="absolute left-2 text-[10px] font-semibold uppercase tracking-wide text-emerald-700/70 dark:text-emerald-500/70" style={{ top: 36 }}>
+      <span className="zone-label absolute left-2 text-[10px] font-semibold uppercase tracking-wide" style={{ top: 36 }}>
         {t('zone.input')}
       </span>
-      <span className="absolute text-[10px] font-semibold uppercase tracking-wide text-emerald-700/70 dark:text-emerald-500/70" style={{ left: zone.width / 2 + 8, top: 36 }}>
+      <span className="zone-label absolute text-[10px] font-semibold uppercase tracking-wide" style={{ left: zone.width / 2 + 8, top: 36 }}>
         {t('zone.output')}
       </span>
       <div
-        className="absolute top-8 bottom-1 border-l border-dashed border-emerald-600/40 dark:border-emerald-700/40"
+        className="zone-divider absolute top-8 bottom-1 border-l border-dashed"
         style={{ left: zone.width / 2 }}
       />
 
       <span
         data-testid="reaction-zone-resize"
-        className="pointer-events-auto absolute bottom-0 right-0 h-4 w-4 cursor-nwse-resize rounded-tl-md bg-emerald-700/60"
+        className="zone-resize pointer-events-auto absolute bottom-0 right-0 h-4 w-4 cursor-nwse-resize rounded-tl-md"
         style={{ touchAction: 'none' }}
         onPointerDown={onResizePointerDown}
       />

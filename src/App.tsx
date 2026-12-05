@@ -11,7 +11,8 @@ import { AboutModal } from './graph/AboutModal';
 import { MissionPanel } from './graph/MissionPanel';
 import { t } from './i18n/ru';
 import { readStoredTheme, setStoredTheme } from './theme';
-import { IconInfo } from './icons';
+import { IconInfo, IconSettings } from './icons';
+import { SettingsModal } from './graph/SettingsModal';
 import { ThemeSwitcher } from './ThemeSwitcher';
 import { AtomCardContent } from './workspace/AtomCard';
 import { placeCart } from './domain/placement';
@@ -54,6 +55,8 @@ export function App() {
   const [shopOpen, setShopOpen] = useState(false);
   const [missionOpen, setMissionOpen] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
+  // FR-42 (v0.58): настройки визуала.
+  const [settingsOpen, setSettingsOpen] = useState(false);
   // FR-30 (v0.46): единая менделеевская раскладка с двойной нумерацией групп.
   const layoutId = 'mendeleev';
   const [inspectedId, setInspectedId] = useState<string | null>(null);
@@ -180,6 +183,16 @@ export function App() {
           >
             <IconInfo />
           </button>
+          {/* FR-42 (v0.58): настройки визуала */}
+          <button
+            type="button"
+            aria-label={t('settings.open')}
+            title={t('settings.open')}
+            className="rounded-md p-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+            onClick={() => setSettingsOpen(true)}
+          >
+            <IconSettings />
+          </button>
           {/* FR-38 (v0.45): тумблер темы */}
           <ThemeSwitcher />
         </div>
@@ -231,6 +244,9 @@ export function App() {
       />
 
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
+
+      {/* FR-42 (v0.58): окно настроек визуала */}
+      {settingsOpen && <SettingsModal onClose={() => setSettingsOpen(false)} />}
 
       {/* FR-33: карточка элемента из магазина (иконка ℹ) */}
       {infoSymbol && (

@@ -12,6 +12,7 @@ import { Formula } from '../graph/format';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 import { t } from '../i18n/ru';
 import { IconFlask, IconLoad, IconMissions, IconNote, IconSave } from '../icons';
+import { useVisualSettings } from '../visualSettings';
 import { AtomCardContent } from './AtomCard';
 import { BondLayer } from './BondLayer';
 import { elementColor } from './elementColors';
@@ -70,6 +71,8 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
 
   const localRef = useRef<HTMLDivElement | null>(null);
   const molecules = deriveMolecules(state);
+  // FR-42 (v0.58): переопределения палитры элементов из настроек визуала.
+  const vs = useVisualSettings();
 
   function moleculeOf(atomId: string) {
     return molecules.find((m) => m.atomIds.includes(atomId)) ?? null;
@@ -336,8 +339,14 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
             <div
               key={atom.id}
               data-ghost-atom={atom.id}
-              className="pointer-events-none absolute flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-dashed border-slate-300 text-base font-bold text-slate-400 select-none dark:border-slate-600 dark:text-slate-500"
-              style={{ left: atom.position.x, top: atom.position.y }}
+              className="pointer-events-none absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-dashed border-slate-300 font-bold text-slate-400 select-none dark:border-slate-600 dark:text-slate-500"
+              style={{
+                left: atom.position.x,
+                top: atom.position.y,
+                width: 'var(--vs-atom-size)',
+                height: 'var(--vs-atom-size)',
+                fontSize: 'var(--vs-atom-font)',
+              }}
             >
               {atom.element}
             </div>
@@ -376,11 +385,15 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
               data-element={atom.element}
               role="button"
               tabIndex={0}
-              className="absolute flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 cursor-grab items-center justify-center rounded-full border-2 border-slate-400 text-base font-bold text-slate-900 select-none dark:border-slate-600"
+              className="absolute flex -translate-x-1/2 -translate-y-1/2 cursor-grab items-center justify-center rounded-full border-2 border-slate-400 font-bold text-slate-900 select-none dark:border-slate-600"
               style={{
                 left: atom.position.x,
                 top: atom.position.y,
-                backgroundColor: elementColor(getPeriodicEntry(atom.element)),
+                // FR-42 (v0.58): размеры — из настроек визуала (CSS-переменные).
+                width: 'var(--vs-atom-size)',
+                height: 'var(--vs-atom-size)',
+                fontSize: 'var(--vs-atom-font)',
+                backgroundColor: elementColor(getPeriodicEntry(atom.element), vs.elementColors),
                 touchAction: 'none',
               }}
               onPointerDown={(e) => onAtomPointerDown(e, atom.id)}
@@ -395,7 +408,14 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
             >
               {element.symbol}
               {/* FR-3: свободные валентности */}
-              <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-slate-700 text-[10px] font-semibold text-slate-100">
+              <span
+                className="absolute -top-1 -right-1 flex items-center justify-center rounded-full bg-slate-700 font-semibold text-slate-100"
+                style={{
+                  width: 'var(--vs-ctrl-size)',
+                  height: 'var(--vs-ctrl-size)',
+                  fontSize: 'calc(var(--vs-ctrl-size) * 0.62)',
+                }}
+              >
                 {freeValence(atom, state.bonds)}
               </span>
               {/* FR-4: ручка связи */}
@@ -404,8 +424,8 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 tabIndex={0}
                 aria-label={t('workspace.bondHandle')}
                 title={t('workspace.bondHandle')}
-                className="absolute -right-2 top-1/2 h-4 w-4 -translate-y-1/2 cursor-crosshair rounded-full border border-slate-400 bg-slate-600 hover:bg-sky-400"
-                style={{ touchAction: 'none' }}
+                className="absolute -right-2 top-1/2 -translate-y-1/2 cursor-crosshair rounded-full border border-slate-400 bg-slate-600 hover:bg-sky-400"
+                style={{ touchAction: 'none', width: 'var(--vs-ctrl-size)', height: 'var(--vs-ctrl-size)' }}
                 onPointerDown={(e) => onHandlePointerDown(e, atom.id)}
               />
               {/* FR-1 (v0.12): копия атома без магазина */}
@@ -414,7 +434,12 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 tabIndex={0}
                 aria-label={t('atom.clone')}
                 title={t('atom.clone')}
-                className="absolute -bottom-1 -left-1 flex h-4 w-4 items-center justify-center rounded-full border border-slate-400 bg-emerald-600 text-[10px] font-bold text-white hover:bg-emerald-500"
+                className="absolute -bottom-1 -left-1 flex items-center justify-center rounded-full border border-slate-400 bg-emerald-600 font-bold text-white hover:bg-emerald-500"
+                style={{
+                  width: 'var(--vs-ctrl-size)',
+                  height: 'var(--vs-ctrl-size)',
+                  fontSize: 'calc(var(--vs-ctrl-size) * 0.62)',
+                }}
                 onClick={(e) => {
                   e.stopPropagation();
                   store.addAtom(atom.element, {
@@ -432,7 +457,12 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
                 tabIndex={0}
                 aria-label={t('atom.delete')}
                 title={t('atom.delete')}
-                className="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full border border-slate-400 bg-red-700 text-[10px] font-bold text-white hover:bg-red-600"
+                className="absolute -bottom-1 -right-1 flex items-center justify-center rounded-full border border-slate-400 bg-red-700 font-bold text-white hover:bg-red-600"
+                style={{
+                  width: 'var(--vs-ctrl-size)',
+                  height: 'var(--vs-ctrl-size)',
+                  fontSize: 'calc(var(--vs-ctrl-size) * 0.62)',
+                }}
                 onClick={(e) => {
                   e.stopPropagation();
                   store.removeAtom(atom.id);
@@ -629,12 +659,12 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           <div
             key={note.id}
             data-note-id={note.id}
-            className="absolute flex flex-col rounded-lg bg-amber-50 text-slate-800 shadow-sm ring-1 ring-amber-300 dark:bg-amber-900/30 dark:text-amber-100 dark:ring-amber-700"
+            className="note-card absolute flex flex-col rounded-lg text-slate-800 shadow-sm dark:text-amber-100"
             style={{ left: note.x, top: note.y, width: note.width, height: note.height }}
           >
             <div
               data-note-header
-              className="flex h-6 cursor-grab items-center justify-end rounded-t-lg bg-amber-100/80 px-1 dark:bg-amber-800/40"
+              className="note-header flex h-6 cursor-grab items-center justify-end rounded-t-lg px-1"
               onPointerDown={(e) => {
                 e.stopPropagation();
                 const drag = { lastX: e.clientX, lastY: e.clientY };
@@ -685,7 +715,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
               role="button"
               aria-label={t('note.resize')}
               title={t('note.resize')}
-              className="absolute bottom-0 right-0 h-3 w-3 cursor-nwse-resize rounded-tl-md bg-amber-300 hover:bg-amber-400 dark:bg-amber-700"
+              className="note-resize absolute bottom-0 right-0 h-3 w-3 cursor-nwse-resize rounded-tl-md"
               onPointerDown={(e) => {
                 e.stopPropagation();
                 const start = { x: e.clientX, y: e.clientY, w: note.width, h: note.height };
