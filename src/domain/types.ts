@@ -86,6 +86,8 @@ export interface Substance {
   };
   /** v0.41: свойства из снапшота PubChem (некураторские) — UI помечает источник (P1). */
   propertiesSource?: 'pubchem';
+  /** TR-8 (v0.65): запись получена из LLM-конвейера и ждёт сверки по справочнику (P1). UI помечает «на сверке». */
+  unverified?: boolean;
   structure: {
     atoms: StructureAtom[];
     bonds: StructureBond[];
