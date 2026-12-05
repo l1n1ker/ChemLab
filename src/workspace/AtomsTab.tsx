@@ -22,6 +22,8 @@ interface AtomsTabProps {
   onAdd: (symbol: string) => void;
   /** v0.44: наведение на ячейку — карточка в правой информационной области модалки. */
   onHover: (symbol: string | null) => void;
+  /** v0.63: показанная в инфо-области ячейка подсвечивается (липкая область). */
+  shownSymbol: string | null;
 }
 
 interface Filters {
@@ -40,7 +42,7 @@ function isActive(entry: PeriodicEntry): boolean {
   return entry.symbol in ELEMENTS;
 }
 
-export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
+export function AtomsTab({ layout, onAdd, onHover, shownSymbol }: AtomsTabProps) {
   const [filters, setFilters] = useState<Filters>(INITIAL_FILTERS);
   // FR-42 (v0.58): переопределения палитры из настроек визуала.
   const vs = useVisualSettings();
@@ -206,7 +208,10 @@ export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
                   style={{ gridColumn: col + 1, backgroundColor: elementColor(entry, vs.groupColors) }}
                   className={`relative flex min-h-14 cursor-pointer flex-col items-center justify-start rounded px-0.5 pt-3 text-slate-900 transition-opacity ${
                     !active || dimmed ? 'opacity-25' : ''
-                  } ${!active ? 'cursor-not-allowed' : ''}`}
+                  } ${!active ? 'cursor-not-allowed' : ''} ${
+                    // v0.63: показанная в инфо-области ячейка подсвечена.
+                    entry.symbol === shownSymbol ? 'ring-2 ring-sky-600' : ''
+                  }`}
                   onClick={() => {
                     if (!active) return;
                     if (dimmed) {
@@ -219,9 +224,7 @@ export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
                     if (e.key === 'Enter' && active && !dimmed) onAdd(entry.symbol);
                   }}
                   onMouseEnter={() => onHover(entry.symbol)}
-                  onMouseLeave={() => onHover(null)}
                   onFocus={() => onHover(entry.symbol)}
-                  onBlur={() => onHover(null)}
                 >
                   {/* v0.42: ячейка как на учебном плакате — номер, символ, название, масса */}
                   <span className="absolute left-1 top-0.5 text-[8px]">{entry.number}</span>

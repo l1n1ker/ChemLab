@@ -111,6 +111,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setCart([]);
+        setInfo(null);
         onClose();
       }
     };
@@ -121,6 +122,16 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
   if (!open) return null;
 
   const addToCart = (entry: CartEntry) => setCart((prev) => [...prev, entry]);
+  // v0.63: инфо-область липкая; сброс при смене вкладки и закрытии.
+  const switchTab = (next: typeof tab) => {
+    setTab(next);
+    setInfo(null);
+  };
+  const close = () => {
+    setCart([]);
+    setInfo(null);
+    onClose();
+  };
   const decrement = (key: string) =>
     setCart((prev) => {
       const index = prev.findIndex((e) => cartKey(e) === key);
@@ -135,10 +146,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
   return (
     <div
       className="fixed inset-0 z-40 flex items-center justify-center bg-black/60"
-      onClick={() => {
-        setCart([]);
-        onClose();
-      }}
+      onClick={close}
     >
       <div
         role="dialog"
@@ -158,7 +166,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                 key={tabId}
                 role="tab"
                 aria-selected={tab === tabId}
-                onClick={() => setTab(tabId)}
+                onClick={() => switchTab(tabId)}
                 className={`rounded-md px-3 py-1.5 text-sm font-semibold ${
                   tab === tabId ? 'bg-sky-500 text-white' : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
                 }`}
@@ -172,10 +180,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
             type="button"
             aria-label={t('shop.close')}
             className="ml-auto rounded-md bg-slate-200 px-3 py-1.5 text-sm text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-            onClick={() => {
-              setCart([]);
-              onClose();
-            }}
+            onClick={close}
           >
             ✕
           </button>
@@ -188,11 +193,13 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                 layout={layout}
                 onAdd={(symbol) => addToCart({ kind: 'element', id: symbol })}
                 onHover={(symbol) => setInfo(symbol ? { kind: 'element', id: symbol } : null)}
+                shownSymbol={info?.kind === 'element' ? info.id : null}
               />
             ) : (
               <SubstancesTab
                 onAdd={(id) => addToCart({ kind: 'substance', id })}
                 onHover={(id) => setInfo(id ? { kind: 'substance', id } : null)}
+                shownId={info?.kind === 'substance' ? info.id : null}
               />
             )}
           </div>

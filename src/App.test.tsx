@@ -362,18 +362,26 @@ describe('FR-33: карточка атома', () => {
     expect(card.textContent).toContain('1');
   });
 
-  it('наведение на ячейку таблицы открывает карточку элемента (v0.43)', async () => {
+  it('наведение на ячейку таблицы открывает карточку элемента (v0.43); область липкая (v0.63)', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
     await user.hover(cell('Na'));
 
-    const info = screen.getByRole('dialog').querySelector('[data-shop-info="element"]')!;
-    expect(info.textContent).toContain('Натрий');
-    expect(info.textContent).toContain('металл');
+    const info = () => screen.getByRole('dialog').querySelector('[data-shop-info="element"]');
+    expect(info()!.textContent).toContain('Натрий');
+    expect(info()!.textContent).toContain('металл');
 
+    // v0.63: уход курсора карточку не гасит — до неё можно довести указатель.
     await user.unhover(cell('Na'));
-    expect(screen.getByRole('dialog').querySelector('[data-shop-info="element"]')).toBeNull();
+    expect(info()!.textContent).toContain('Натрий');
+    expect(cell('Na').className).toContain('ring-sky-600');
+
+    // Наведение на другую ячейку переключает карточку и подсветку.
+    await user.hover(cell('Cl'));
+    expect(info()!.textContent).toContain('Хлор');
+    expect(cell('Cl').className).toContain('ring-sky-600');
+    expect(cell('Na').className).not.toContain('ring-sky-600');
   });
 });
 
