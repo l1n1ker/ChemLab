@@ -8,11 +8,13 @@ import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
 import { Inspector3D } from '../inspector3d/Inspector3D';
 import { PropertiesPanel } from './PropertiesPanel';
+import { useDraggable } from './useDraggable';
 
 /**
  * FR-34: модалка «Просмотр результата» — полное описание (FR-6)
  * и интерактивная 3D-модель (FR-9…11) в одном окне.
  * Read-only (P3): редактирование связей — только на 2D-столе.
+ * FR-43 (v0.60): перетаскивается за заголовок.
  */
 
 interface ResultModalProps {
@@ -23,6 +25,7 @@ interface ResultModalProps {
 }
 
 export function ResultModal({ molecule, state, onClose, onDismantle }: ResultModalProps) {
+  const { dragStyle, onHeaderPointerDown } = useDraggable();
   useEffect(() => {
     if (!molecule) return;
     const onKey = (e: KeyboardEvent) => {
@@ -43,9 +46,14 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
         role="dialog"
         aria-label={t('result.title')}
         className="flex max-h-[90vh] w-[min(900px,95vw)] flex-col rounded-xl bg-white shadow-2xl dark:bg-slate-900"
+        style={dragStyle}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between border-b border-slate-200 px-4 py-2 dark:border-slate-700">
+        <div
+          data-modal-header
+          className="flex cursor-move items-center justify-between border-b border-slate-200 px-4 py-2 select-none dark:border-slate-700"
+          onPointerDown={onHeaderPointerDown}
+        >
           <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
             {t('result.title')}
           </h2>

@@ -1451,3 +1451,27 @@ describe('FR-42 (v0.58): настройки визуала', () => {
     expect(root.getPropertyValue('--vs-bond')).toBe('#654321');
   });
 });
+
+describe('FR-43 (v0.60): перетаскиваемые модальные окна', () => {
+  it('модалка перемещается за заголовок; жест на кнопке заголовка — не перенос', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'О проекте' }));
+    const dialog = screen.getByRole('dialog', { name: 'О проекте' });
+    const header = dialog.querySelector('[data-modal-header]') as HTMLElement;
+
+    // Перенос за заголовок: transform со смещением.
+    fireEvent.pointerDown(header, { clientX: 100, clientY: 100 });
+    fireEvent.pointerMove(window, { clientX: 160, clientY: 130 });
+    fireEvent.pointerUp(window);
+    expect(dialog.style.transform).toBe('translate(60px, 30px)');
+
+    // Жест, начатый на кнопке закрытия, перенос не стартует.
+    const closeButton = within(dialog).getByRole('button', { name: 'Закрыть' });
+    fireEvent.pointerDown(closeButton, { clientX: 100, clientY: 100 });
+    fireEvent.pointerMove(window, { clientX: 220, clientY: 200 });
+    fireEvent.pointerUp(window);
+    expect(dialog.style.transform).toBe('translate(60px, 30px)');
+  });
+});

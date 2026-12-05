@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import { getSubstance } from '../domain/data/substances';
 import { fmt, Formula } from '../graph/format';
 import { KbBlock } from '../graph/KbBlock';
+import { useDraggable } from '../graph/useDraggable';
 import { t } from '../i18n/ru';
 import { AtomCardContent } from './AtomCard';
 import { getLayout } from './layouts';
@@ -101,6 +102,8 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
   const [tab, setTab] = useState<'atoms' | 'substances'>('atoms');
   const [cart, setCart] = useState<CartEntry[]>([]);
   const [info, setInfo] = useState<HoverInfo>(null);
+  // FR-43 (v0.60): модалка перетаскивается за заголовок.
+  const { dragStyle, onHeaderPointerDown } = useDraggable();
 
   // Esc — отмена и очистка подноса (FR-28).
   useEffect(() => {
@@ -141,9 +144,14 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
         role="dialog"
         aria-label={t('shop.open')}
         className="flex h-[90vh] w-[min(1400px,98vw)] flex-col rounded-xl bg-white shadow-2xl dark:bg-slate-900"
+        style={dragStyle}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center gap-4 border-b border-slate-200 px-4 py-2 dark:border-slate-700">
+        <div
+          data-modal-header
+          className="flex cursor-move items-center gap-4 border-b border-slate-200 px-4 py-2 select-none dark:border-slate-700"
+          onPointerDown={onHeaderPointerDown}
+        >
           <div role="tablist" className="flex gap-1">
             {(['atoms', 'substances'] as const).map((tabId) => (
               <button

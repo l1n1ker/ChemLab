@@ -4,13 +4,16 @@
 
 import { useEffect } from 'react';
 import { t } from '../i18n/ru';
+import { useDraggable } from './useDraggable';
 
 /**
  * FR-37 (v0.38): экран «О проекте» — лицензии и полные атрибуции
  * (двухуровневая атрибуция: строка источника в карточке задачи + здесь).
+ * FR-43 (v0.60): перетаскивается за заголовок.
  */
 
 export function AboutModal({ onClose }: { onClose: () => void }) {
+  const { dragStyle, onHeaderPointerDown } = useDraggable();
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -25,9 +28,14 @@ export function AboutModal({ onClose }: { onClose: () => void }) {
         role="dialog"
         aria-label={t('about.open')}
         className="flex max-h-[80vh] w-[min(560px,92vw)] flex-col rounded-xl bg-white shadow-2xl dark:bg-slate-900"
+        style={dragStyle}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between border-b border-slate-200 px-4 py-2 dark:border-slate-700">
+        <div
+          data-modal-header
+          className="flex cursor-move items-center justify-between border-b border-slate-200 px-4 py-2 select-none dark:border-slate-700"
+          onPointerDown={onHeaderPointerDown}
+        >
           <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
             {t('about.open')}
           </h2>

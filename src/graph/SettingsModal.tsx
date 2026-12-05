@@ -12,6 +12,7 @@ import {
   useVisualSettings,
 } from '../visualSettings';
 import { ELEMENT_COLOR_GROUPS, type ElementColorGroup } from '../workspace/elementColors';
+import { useDraggable } from './useDraggable';
 
 /**
  * FR-42 (v0.58): окно настроек визуала — живые параметры оформления
@@ -83,6 +84,8 @@ function ColorRow({
 export function SettingsModal({ onClose }: { onClose: () => void }) {
   const vs = useVisualSettings();
   const [copied, setCopied] = useState(false);
+  // FR-43 (v0.60): модалка перетаскивается за заголовок.
+  const { dragStyle, onHeaderPointerDown } = useDraggable();
 
   function copyJson() {
     const json = JSON.stringify(getVisualSettings(), null, 1);
@@ -101,8 +104,14 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="flex max-h-[85vh] w-full max-w-2xl flex-col rounded-xl bg-white p-5 shadow-2xl dark:bg-slate-900">
-        <h2 className="text-base font-bold text-slate-900 dark:text-slate-100">{t('settings.open')}</h2>
+      <div className="flex max-h-[85vh] w-full max-w-2xl flex-col rounded-xl bg-white p-5 shadow-2xl dark:bg-slate-900" style={dragStyle}>
+        <h2
+          data-modal-header
+          className="cursor-move text-base font-bold text-slate-900 select-none dark:text-slate-100"
+          onPointerDown={onHeaderPointerDown}
+        >
+          {t('settings.open')}
+        </h2>
 
         <div className="mt-4 min-h-0 flex-1 space-y-5 overflow-y-auto pr-1">
           <section>
