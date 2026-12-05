@@ -147,10 +147,11 @@ function sameCounts(a, b) {
   return true;
 }
 
-/** Цикл в графе связей (SPEC.md TBD: циклы не поддержаны). */
+/** Цикл в графе связей — только по ковалентным (SPEC TBD); ионные связи металл-анион структурного кольца не образуют (конвенция каталога, см. CaCO3). */
 function hasCycle(atomCount, bonds) {
   const adj = Array.from({ length: atomCount }, () => []);
   for (const b of bonds) {
+    if (b.kind === 'ionic') continue;
     adj[b.atoms[0]].push(b.atoms[1]);
     adj[b.atoms[1]].push(b.atoms[0]);
   }
