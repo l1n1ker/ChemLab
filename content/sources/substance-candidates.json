@@ -1,7 +1,7 @@
 {
  "kind": "substance-candidates",
  "model": "qwen3.5:9b-q4_K_M",
- "updated": "2026-12-05T17:38:31.624Z",
+ "updated": "2026-12-05T18:38:03.824Z",
  "candidates": {
   "Hg": {
    "formula": "Hg",
@@ -18,7 +18,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex86",
@@ -41,7 +40,12 @@
     "os-ch9-ex15",
     "os-ch9-ex16",
     "os-ch9-ex65"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23931,
+    "status": "verified-formula"
+   }
   },
   "Au": {
    "formula": "Au",
@@ -58,7 +62,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex27",
@@ -75,7 +78,12 @@
     "os-ch2-ex42",
     "os-ch2-ex9",
     "os-ch4-ex15"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23985,
+    "status": "verified-formula"
+   }
   },
   "CS2": {
    "formula": "CS2",
@@ -115,7 +123,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex47",
@@ -132,7 +139,12 @@
     "os-ch7-ex109",
     "os-ch7-ex95",
     "os-ch7-ex99"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6348,
+    "status": "verified-structure"
+   }
   },
   "CCl4": {
    "formula": "CCl4",
@@ -194,7 +206,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex38",
@@ -209,7 +220,12 @@
     "os-ch4-ex65",
     "os-ch5-ex69",
     "os-ch7-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5943,
+    "status": "verified-structure"
+   }
   },
   "PCl3": {
    "formula": "PCl3",
@@ -260,7 +276,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex54",
@@ -275,7 +290,12 @@
     "os-ch7-ex93",
     "os-ch7-ex97",
     "os-ch7-ex99"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24387,
+    "status": "verified-structure"
+   }
   },
   "HClO4": {
    "formula": "HClO4",
@@ -436,7 +456,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex16",
@@ -451,7 +470,12 @@
     "os-ch14-ex91",
     "os-ch16-ex51",
     "os-ch9-ex89"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25517,
+    "status": "verified-structure"
+   }
   },
   "P": {
    "formula": "P",
@@ -468,7 +492,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex88",
@@ -482,7 +505,12 @@
     "os-ch7-ex21",
     "os-ch7-ex5",
     "os-ch7-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5462309,
+    "status": "verified-formula"
+   }
   },
   "PCl5": {
    "formula": "PCl5",
@@ -555,7 +583,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex54",
@@ -569,7 +596,12 @@
     "os-ch7-ex72",
     "os-ch7-ex91",
     "os-ch8-ex12"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24819,
+    "status": "verified-structure"
+   }
   },
   "C3H8": {
    "formula": "C3H8",
@@ -696,7 +728,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex11",
@@ -710,7 +741,12 @@
     "os-ch5-ex86",
     "os-ch8-ex16",
     "os-ch9-ex59"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6334,
+    "status": "verified-structure"
+   }
   },
   "HNO2": {
    "formula": "HNO2",
@@ -846,7 +882,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex5",
@@ -859,7 +894,12 @@
     "os-ch17-ex38",
     "os-ch19-ex13",
     "os-ch19-ex26"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 935,
+    "status": "verified-formula"
+   }
   },
   "Sn": {
    "formula": "Sn",
@@ -876,7 +916,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex24",
@@ -889,7 +928,12 @@
     "os-ch6-ex83",
     "os-ch7-ex4",
     "os-ch7-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5352426,
+    "status": "verified-formula"
+   }
   },
   "B": {
    "formula": "B",
@@ -906,7 +950,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch12-ex5",
@@ -919,7 +962,12 @@
     "os-ch4-ex85",
     "os-ch6-ex69",
     "os-ch7-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5462311,
+    "status": "verified-formula"
+   }
   },
   "Cr": {
    "formula": "Cr",
@@ -936,7 +984,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex77",
@@ -949,7 +996,12 @@
     "os-ch4-ex71",
     "os-ch5-ex70",
     "os-ch5-ex82"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23976,
+    "status": "verified-formula"
+   }
   },
   "Mn": {
    "formula": "Mn",
@@ -965,7 +1017,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex100",
@@ -978,7 +1029,12 @@
     "os-ch17-ex22",
     "os-ch19-ex19",
     "os-ch5-ex57"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23930,
+    "status": "verified-formula"
+   }
   },
   "PH3": {
    "formula": "PH3",
@@ -1029,7 +1085,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex16",
@@ -1042,7 +1097,12 @@
     "os-ch18-ex67",
     "os-ch18-ex68",
     "os-ch18-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24404,
+    "status": "verified-structure"
+   }
   },
   "Sr": {
    "formula": "Sr",
@@ -1059,7 +1119,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex27",
@@ -1071,7 +1130,12 @@
     "os-ch7-ex6",
     "os-ch7-ex8",
     "os-ch7-ex9"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5359327,
+    "status": "verified-formula"
+   }
   },
   "CCl2F2": {
    "formula": "CCl2F2",
@@ -1132,7 +1196,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch11-ex15",
@@ -1144,7 +1207,12 @@
     "os-ch9-ex43",
     "os-ch9-ex49",
     "os-ch9-ex67"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6391,
+    "status": "verified-structure"
+   }
   },
   "AgBr": {
    "formula": "AgBr",
@@ -1173,7 +1241,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex103",
@@ -1185,7 +1252,12 @@
     "os-ch15-ex74",
     "os-ch16-ex39",
     "os-ch4-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 66199,
+    "status": "verified-formula"
+   }
   },
   "Se": {
    "formula": "Se",
@@ -1202,7 +1274,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex41",
@@ -1213,7 +1284,12 @@
     "os-ch7-ex16",
     "os-ch7-ex20",
     "os-ch7-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6326970,
+    "status": "verified-formula"
+   }
   },
   "Cd": {
    "formula": "Cd",
@@ -1229,7 +1305,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex87",
@@ -1240,7 +1315,12 @@
     "os-ch2-ex38",
     "os-ch2-ex41",
     "os-ch7-ex4"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23973,
+    "status": "verified-formula"
+   }
   },
   "Ag2SO4": {
    "formula": "Ag2SO4",
@@ -1352,7 +1432,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex79",
@@ -1362,7 +1441,12 @@
     "os-ch2-ex38",
     "os-ch5-ex66",
     "os-ch6-ex62"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 104730,
+    "status": "verified-formula"
+   }
   },
   "N2O4": {
    "formula": "N2O4",
@@ -1507,7 +1591,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex53",
@@ -1517,7 +1600,12 @@
     "os-ch4-ex18",
     "os-ch4-ex4",
     "os-ch5-ex75"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24193,
+    "status": "verified-structure"
+   }
   },
   "C3H6": {
    "formula": "C3H6",
@@ -1622,7 +1710,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch20-ex27",
@@ -1632,7 +1719,12 @@
     "os-ch3-ex31",
     "os-ch8-ex16",
     "os-ch9-ex54"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8252,
+    "status": "verified-structure"
+   }
   },
   "N2O": {
    "formula": "N2O",
@@ -1722,7 +1814,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex102",
@@ -1732,7 +1823,12 @@
     "os-ch15-ex7",
     "os-ch15-ex94",
     "os-ch4-ex9"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 84512,
+    "status": "verified-formula"
+   }
   },
   "LiOH": {
    "formula": "LiOH",
@@ -1799,7 +1895,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex15",
@@ -1809,7 +1904,12 @@
     "os-ch6-ex75",
     "os-ch6-ex8",
     "os-ch6-ex82"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5357696,
+    "status": "verified-formula"
+   }
   },
   "He": {
    "formula": "He",
@@ -1825,7 +1925,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch16-ex12",
@@ -1835,7 +1934,12 @@
     "os-ch9-ex103",
     "os-ch9-ex44",
     "os-ch9-ex81"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23987,
+    "status": "verified-formula"
+   }
   },
   "KF": {
    "formula": "KF",
@@ -1864,7 +1968,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex51",
@@ -1874,7 +1977,12 @@
     "os-ch7-ex77",
     "os-ch7-ex82",
     "os-ch7-ex84"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 522689,
+    "status": "verified-formula"
+   }
   },
   "PbCl2": {
    "formula": "PbCl2",
@@ -1914,7 +2022,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex9",
@@ -1924,7 +2031,12 @@
     "os-ch15-ex8",
     "os-ch16-ex21",
     "os-ch16-ex57"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24459,
+    "status": "verified-formula"
+   }
   },
   "TiO2": {
    "formula": "TiO2",
@@ -1964,7 +2076,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex25",
@@ -1973,7 +2084,12 @@
     "os-ch4-ex4",
     "os-ch4-ex59",
     "os-ch5-ex75"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 26042,
+    "status": "verified-structure"
+   }
   },
   "Ti": {
    "formula": "Ti",
@@ -1990,7 +2106,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex93",
@@ -1999,7 +2114,12 @@
     "os-ch19-ex2",
     "os-ch2-ex3",
     "os-ch6-ex64"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23963,
+    "status": "verified-formula"
+   }
   },
   "Ag2S": {
    "formula": "Ag2S",
@@ -2039,7 +2159,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex29",
@@ -2048,7 +2167,12 @@
     "os-ch2-ex48",
     "os-ch2-ex55",
     "os-ch4-ex4"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 166738,
+    "status": "verified-formula"
+   }
   },
   "NaF": {
    "formula": "NaF",
@@ -2077,7 +2201,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex49",
@@ -2086,7 +2209,12 @@
     "os-ch4-ex9",
     "os-ch7-ex76",
     "os-ch7-ex84"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5235,
+    "status": "verified-formula"
+   }
   },
   "CHCl3": {
    "formula": "CHCl3",
@@ -2148,7 +2276,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch11-ex20",
@@ -2157,7 +2284,12 @@
     "os-ch12-ex29",
     "os-ch3-ex1",
     "os-ch3-ex2"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6212,
+    "status": "verified-structure"
+   }
   },
   "S2Cl2": {
    "formula": "S2Cl2",
@@ -2338,7 +2470,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex111",
@@ -2347,7 +2478,12 @@
     "os-ch7-ex31",
     "os-ch7-ex94",
     "os-ch7-ex98"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 123324,
+    "status": "verified-structure"
+   }
   },
   "N2O3": {
    "formula": "N2O3",
@@ -2447,7 +2583,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex1",
@@ -2456,7 +2591,12 @@
     "os-ch15-ex27",
     "os-ch15-ex28",
     "os-ch15-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24563,
+    "status": "verified-formula"
+   }
   },
   "PbI2": {
    "formula": "PbI2",
@@ -2496,7 +2636,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex103",
@@ -2505,7 +2644,12 @@
     "os-ch15-ex16",
     "os-ch15-ex29",
     "os-ch16-ex40"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24931,
+    "status": "verified-formula"
+   }
   },
   "HgO": {
    "formula": "HgO",
@@ -2534,7 +2678,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex17",
@@ -2542,7 +2685,12 @@
     "os-ch4-ex42",
     "os-ch5-ex56",
     "os-ch9-ex65"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 30856,
+    "status": "verified-structure"
+   }
   },
   "CsCl": {
    "formula": "CsCl",
@@ -2571,7 +2719,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex94",
@@ -2579,7 +2726,12 @@
     "os-ch18-ex15",
     "os-ch2-ex46",
     "os-ch2-ex51"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24293,
+    "status": "verified-formula"
+   }
   },
   "Hg2Cl2": {
    "formula": "Hg2Cl2",
@@ -2667,7 +2819,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex43",
@@ -2675,7 +2826,12 @@
     "os-ch16-ex33",
     "os-ch4-ex34",
     "os-ch4-ex40"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 165914,
+    "status": "verified-formula"
+   }
   },
   "ZnS": {
    "formula": "ZnS",
@@ -2704,7 +2860,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex103",
@@ -2712,7 +2867,12 @@
     "os-ch4-ex35",
     "os-ch4-ex38",
     "os-ch5-ex64"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9833931,
+    "status": "verified-formula"
+   }
   },
   "HgCl2": {
    "formula": "HgCl2",
@@ -2752,7 +2912,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch11-ex69",
@@ -2760,7 +2919,12 @@
     "os-ch18-ex9",
     "os-ch4-ex81",
     "os-ch5-ex65"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24085,
+    "status": "verified-structure"
+   }
   },
   "Cs": {
    "formula": "Cs",
@@ -2777,7 +2941,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch6-ex70",
@@ -2785,7 +2948,12 @@
     "os-ch6-ex9",
     "os-ch7-ex18",
     "os-ch7-ex5"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5354618,
+    "status": "verified-formula"
+   }
   },
   "ClF3": {
    "formula": "ClF3",
@@ -2836,7 +3004,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch12-ex3",
@@ -2844,7 +3011,12 @@
     "os-ch7-ex30",
     "os-ch7-ex54",
     "os-ch7-ex66"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24637,
+    "status": "verified-structure"
+   }
   },
   "XeF2": {
    "formula": "XeF2",
@@ -2883,7 +3055,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex111",
@@ -2891,7 +3062,12 @@
     "os-ch18-ex113",
     "os-ch7-ex34",
     "os-ch7-ex97"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83674,
+    "status": "verified-structure"
+   }
   },
   "Cl2CO": {
    "formula": "Cl2CO",
@@ -2941,7 +3117,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch12-ex75",
@@ -2949,7 +3124,12 @@
     "os-ch7-ex37",
     "os-ch7-ex95",
     "os-ch8-ex27"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6371,
+    "status": "verified-structure"
+   }
   },
   "SF6": {
    "formula": "SF6",
@@ -3033,7 +3213,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex93",
@@ -3041,7 +3220,12 @@
     "os-ch7-ex91",
     "os-ch8-ex12",
     "os-ch9-ex103"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 17358,
+    "status": "verified-structure"
+   }
   },
   "Xe": {
    "formula": "Xe",
@@ -3057,7 +3241,6 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex114",
@@ -3065,7 +3248,12 @@
     "os-ch18-ex116",
     "os-ch8-ex17",
     "os-ch9-ex79"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23991,
+    "status": "verified-formula"
+   }
   },
   "HOCl": {
    "formula": "HOCl",
@@ -3105,7 +3293,6 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex49",
@@ -3113,7 +3300,12 @@
     "os-ch14-ex43",
     "os-ch14-ex53",
     "os-ch14-ex60"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24341,
+    "status": "verified-structure"
+   }
   },
   "K2S": {
    "formula": "K2S",
@@ -3153,14 +3345,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex4",
     "os-ch2-ex51",
     "os-ch7-ex81",
     "os-ch7-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 162263,
+    "status": "verified-formula"
+   }
   },
   "ICl3": {
    "formula": "ICl3",
@@ -3211,14 +3407,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex109",
     "os-ch2-ex52",
     "os-ch7-ex94",
     "os-ch7-ex98"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 70076,
+    "status": "verified-structure"
+   }
   },
   "Cr2O3": {
    "formula": "Cr2O3",
@@ -3382,14 +3582,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch11-ex52",
     "os-ch3-ex15",
     "os-ch4-ex53",
     "os-ch7-ex39"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 1176,
+    "status": "verified-structure"
+   }
   },
   "CuI": {
    "formula": "CuI",
@@ -3418,14 +3622,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex6",
     "os-ch3-ex77",
     "os-ch4-ex48",
     "os-ch4-ex57"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6432705,
+    "status": "verified-formula"
+   }
   },
   "Pt": {
    "formula": "Pt",
@@ -3442,14 +3650,18 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex76",
     "os-ch17-ex37",
     "os-ch19-ex26",
     "os-ch4-ex3"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23939,
+    "status": "verified-formula"
+   }
   },
   "Pb(OH)2": {
    "formula": "Pb(OH)2",
@@ -3520,97 +3732,6 @@
     "os-ch4-ex4"
    ]
   },
-  "Fe3O4": {
-   "formula": "Fe3O4",
-   "displayFormula": "Fe3O4",
-   "name": "оксид железа(II,III)",
-   "name_en": "iron(II,III) oxide",
-   "class": "oxide",
-   "stateAtSTP": "solid",
-   "structure": {
-    "atoms": [
-     {
-      "element": "Fe"
-     },
-     {
-      "element": "Fe"
-     },
-     {
-      "element": "Fe"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "O"
-     }
-    ],
-    "bonds": [
-     {
-      "atoms": [
-       0,
-       3
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       4
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       2,
-       5
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       0,
-       6
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       3
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       2,
-       4
-      ],
-      "order": 2,
-      "kind": "covalent"
-     }
-    ]
-   },
-   "unverified": true,
-   "source": "llm-draft",
-   "exercises": [
-    "os-ch19-ex25",
-    "os-ch19-ex8",
-    "os-ch4-ex4",
-    "os-ch9-ex66"
-   ]
-  },
   "BrOH": {
    "formula": "BrOH",
    "displayFormula": "HBrO",
@@ -3649,14 +3770,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex38",
     "os-ch14-ex43",
     "os-ch4-ex18",
     "os-ch4-ex39"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83547,
+    "status": "verified-structure"
+   }
   },
   "BaF2": {
    "formula": "BaF2",
@@ -3696,14 +3821,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex103",
     "os-ch15-ex17",
     "os-ch15-ex26",
     "os-ch4-ex22"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62670,
+    "status": "verified-formula"
+   }
   },
   "Ag2O": {
    "formula": "Ag2O",
@@ -3743,14 +3872,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch20-ex28",
     "os-ch4-ex44",
     "os-ch4-ex50",
     "os-ch5-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9794626,
+    "status": "verified-formula"
+   }
   },
   "CoO": {
    "formula": "CoO",
@@ -3779,14 +3912,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex68",
     "os-ch16-ex40",
     "os-ch19-ex16",
     "os-ch5-ex66"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14786,
+    "status": "verified-formula"
+   }
   },
   "HCN": {
    "formula": "HCN",
@@ -3826,14 +3963,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex60",
     "os-ch14-ex9",
     "os-ch18-ex47",
     "os-ch5-ex69"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 768,
+    "status": "verified-structure"
+   }
   },
   "Be": {
    "formula": "Be",
@@ -3850,14 +3991,18 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex92",
     "os-ch21-ex43",
     "os-ch7-ex52",
     "os-ch7-ex53"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5460467,
+    "status": "verified-formula"
+   }
   },
   "SiH4": {
    "formula": "SiH4",
@@ -3918,14 +4063,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex11",
     "os-ch10-ex16",
     "os-ch18-ex35",
     "os-ch18-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23953,
+    "status": "verified-structure"
+   }
   },
   "C2H5Cl": {
    "formula": "C2H5Cl",
@@ -3942,22 +4091,22 @@
       "element": "C"
      },
      {
-      "element": "H"
-     },
-     {
-      "element": "H"
-     },
-     {
-      "element": "H"
-     },
-     {
-      "element": "H"
-     },
-     {
-      "element": "H"
-     },
-     {
       "element": "Cl"
+     },
+     {
+      "element": "H"
+     },
+     {
+      "element": "H"
+     },
+     {
+      "element": "H"
+     },
+     {
+      "element": "H"
+     },
+     {
+      "element": "H"
      }
     ],
     "bonds": [
@@ -3966,67 +4115,63 @@
        0,
        1
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
-       0,
+       1,
        2
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        3
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        4
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        5
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        6
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        7
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex13",
     "os-ch10-ex21",
     "os-ch10-ex49",
     "os-ch20-ex19"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "status": "verified-formula"
+   }
   },
   "CH3NH2": {
    "formula": "CH5N",
@@ -4109,14 +4254,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex37",
     "os-ch14-ex82",
     "os-ch15-ex97",
     "os-ch20-ex59"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6329,
+    "status": "verified-structure"
+   }
   },
   "TlCl": {
    "formula": "TlCl",
@@ -4145,14 +4294,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex16",
     "os-ch15-ex17",
     "os-ch15-ex26",
     "os-ch15-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24642,
+    "status": "verified-formula"
+   }
   },
   "SnCl4": {
    "formula": "SnCl4",
@@ -4214,14 +4367,18 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch16-ex21",
     "os-ch16-ex41",
     "os-ch16-ex43",
     "os-ch18-ex101"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24287,
+    "status": "verified-structure"
+   }
   },
   "XeO3": {
    "formula": "XeO3",
@@ -4365,13 +4522,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex19",
     "os-ch6-ex69",
     "os-ch6-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6327182,
+    "status": "verified-formula"
+   }
   },
   "Ne": {
    "formula": "Ne",
@@ -4387,13 +4548,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex10",
     "os-ch2-ex37",
     "os-ch9-ex85"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23935,
+    "status": "verified-formula"
+   }
   },
   "In": {
    "formula": "In",
@@ -4410,13 +4575,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex28",
     "os-ch2-ex38",
     "os-ch7-ex6"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5359967,
+    "status": "verified-formula"
+   }
   },
   "Ge": {
    "formula": "Ge",
@@ -4433,13 +4602,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex41",
     "os-ch7-ex16",
     "os-ch7-ex18"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6326954,
+    "status": "verified-formula"
+   }
   },
   "NCl3": {
    "formula": "NCl3",
@@ -4490,13 +4663,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex62",
     "os-ch2-ex45",
     "os-ch2-ex56"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 61437,
+    "status": "verified-structure"
+   }
   },
   "ICl": {
    "formula": "ICl",
@@ -4525,13 +4702,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch16-ex42",
     "os-ch16-ex44",
     "os-ch2-ex45"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24640,
+    "status": "verified-structure"
+   }
   },
   "SiCl4": {
    "formula": "SiCl4",
@@ -4593,13 +4774,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex46",
     "os-ch5-ex68",
     "os-ch7-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24816,
+    "status": "verified-structure"
+   }
   },
   "NF3": {
    "formula": "NF3",
@@ -4650,13 +4835,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex59",
     "os-ch18-ex60",
     "os-ch2-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24553,
+    "status": "verified-structure"
+   }
   },
   "IBr": {
    "formula": "IBr",
@@ -4685,13 +4874,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch16-ex41",
     "os-ch16-ex43",
     "os-ch2-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82238,
+    "status": "verified-structure"
+   }
   },
   "ClO2": {
    "formula": "ClO2",
@@ -4788,13 +4981,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex16",
     "os-ch19-ex25",
     "os-ch2-ex57"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14915,
+    "status": "verified-structure"
+   }
   },
   "NaNO2": {
    "formula": "NaNO2",
@@ -4967,13 +5164,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex14",
     "os-ch20-ex47",
     "os-ch3-ex13"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 180,
+    "status": "verified-structure"
+   }
   },
   "LiCl": {
    "formula": "LiCl",
@@ -5002,13 +5203,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex17",
     "os-ch3-ex19",
     "os-ch7-ex80"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 433294,
+    "status": "verified-formula"
+   }
   },
   "Zr": {
    "formula": "Zr",
@@ -5025,13 +5230,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch17-ex14",
     "os-ch19-ex7",
     "os-ch3-ex23"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23995,
+    "status": "verified-formula"
+   }
   },
   "NaCN": {
    "formula": "NaCN",
@@ -5071,13 +5280,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex80",
     "os-ch19-ex23",
     "os-ch3-ex51"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8929,
+    "status": "verified-structure"
+   }
   },
   "POCl3": {
    "formula": "POCl3",
@@ -5139,13 +5352,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex72",
     "os-ch4-ex3",
     "os-ch7-ex96"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24813,
+    "status": "verified-structure"
+   }
   },
   "SiF4": {
    "formula": "SiF4",
@@ -5207,13 +5424,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex35",
     "os-ch4-ex9",
     "os-ch5-ex69"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24556,
+    "status": "verified-structure"
+   }
   },
   "HClO3": {
    "formula": "HClO3",
@@ -5310,13 +5531,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch4-ex25",
     "os-ch7-ex77",
     "os-ch7-ex82"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 73975,
+    "status": "verified-formula"
+   }
   },
   "Sb": {
    "formula": "Sb",
@@ -5333,13 +5558,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch5-ex63",
     "os-ch6-ex83",
     "os-ch7-ex18"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5354495,
+    "status": "verified-formula"
+   }
   },
   "SbCl3": {
    "formula": "SbCl3",
@@ -5390,13 +5619,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex85",
     "os-ch16-ex56",
     "os-ch5-ex63"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24814,
+    "status": "verified-structure"
+   }
   },
   "B2H6": {
    "formula": "B2H6",
@@ -5513,13 +5746,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex91",
     "os-ch15-ex26",
     "os-ch6-ex63"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5359464,
+    "status": "verified-formula"
+   }
   },
   "As": {
    "formula": "As",
@@ -5536,13 +5773,17 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex17",
     "os-ch7-ex18",
     "os-ch7-ex9"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5359596,
+    "status": "verified-formula"
+   }
   },
   "SF2": {
    "formula": "SF2",
@@ -5582,13 +5823,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex28",
     "os-ch7-ex94",
     "os-ch7-ex98"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 139605,
+    "status": "verified-structure"
+   }
   },
   "LiF": {
    "formula": "LiF",
@@ -5617,13 +5862,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex76",
     "os-ch7-ex79",
     "os-ch7-ex80"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 224478,
+    "status": "verified-formula"
+   }
   },
   "MgF2": {
    "formula": "MgF2",
@@ -5663,13 +5912,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex101",
     "os-ch7-ex77",
     "os-ch7-ex82"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24546,
+    "status": "verified-formula"
+   }
   },
   "HBeH": {
    "formula": "H2Be",
@@ -5777,13 +6030,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex105",
     "os-ch7-ex93",
     "os-ch7-ex97"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 123311,
+    "status": "verified-structure"
+   }
   },
   "XeO2F2": {
    "formula": "XeO2F2",
@@ -5880,13 +6137,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex94",
     "os-ch15-ex102",
     "os-ch15-ex99"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 87809,
+    "status": "verified-formula"
+   }
   },
   "SO2Cl2": {
    "formula": "SO2Cl2",
@@ -5948,13 +6209,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch12-ex33",
     "os-ch13-ex20",
     "os-ch18-ex96"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24648,
+    "status": "verified-structure"
+   }
   },
   "BrCl": {
    "formula": "BrCl",
@@ -5983,13 +6248,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex26",
     "os-ch13-ex66",
     "os-ch16-ex40"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 61697,
+    "status": "verified-structure"
+   }
   },
   "(CH3)3N": {
    "formula": "(CH3)3N",
@@ -6138,13 +6407,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch14-ex39",
     "os-ch14-ex54",
     "os-ch14-ex60"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 1146,
+    "status": "verified-structure"
+   }
   },
   "Si(OH)4": {
    "formula": "Si(OH)4",
@@ -6386,13 +6659,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex27",
     "os-ch17-ex6",
     "os-ch19-ex17"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 73965,
+    "status": "verified-structure"
+   }
   },
   "Cu2S": {
    "formula": "Cu2S",
@@ -6432,13 +6709,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch16-ex29",
     "os-ch16-ex34",
     "os-ch16-ex65"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10130093,
+    "status": "verified-formula"
+   }
   },
   "OF2": {
    "formula": "OF2",
@@ -6478,13 +6759,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch16-ex41",
     "os-ch16-ex43",
     "os-ch18-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24547,
+    "status": "verified-structure"
+   }
   },
   "P2H4": {
    "formula": "P2H4",
@@ -6556,13 +6841,17 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex67",
     "os-ch18-ex68",
     "os-ch18-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 139283,
+    "status": "verified-structure"
+   }
   },
   "XeOF4": {
    "formula": "XeOF4",
@@ -6658,12 +6947,16 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex88",
     "os-ch5-ex62"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23937,
+    "status": "verified-formula"
+   }
   },
   "BeCl2": {
    "formula": "BeCl2",
@@ -6747,12 +7040,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex52",
     "os-ch4-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 533,
+    "status": "verified-structure"
+   }
   },
   "MgSe": {
    "formula": "MgSe",
@@ -6781,12 +7078,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex53",
     "os-ch7-ex80"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 73969,
+    "status": "verified-formula"
+   }
   },
   "K3P": {
    "formula": "K3P",
@@ -6837,12 +7138,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex55",
     "os-ch4-ex19"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 139047338,
+    "status": "verified-formula"
+   }
   },
   "Mg3N2": {
    "formula": "Mg3N2",
@@ -7105,12 +7410,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch2-ex61",
     "os-ch4-ex23"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24611,
+    "status": "verified-formula"
+   }
   },
   "C2H4Cl2": {
    "formula": "C2H4Cl2",
@@ -7204,12 +7513,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch3-ex40",
     "os-ch4-ex74"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6365,
+    "status": "verified-structure"
+   }
   },
   "CoCl2": {
    "formula": "CoCl2",
@@ -7249,12 +7562,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex39",
     "os-ch3-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24288,
+    "status": "verified-formula"
+   }
   },
   "K2CrO4": {
    "formula": "K2CrO4",
@@ -7376,41 +7693,52 @@
        0,
        2
       ],
-      "order": 3,
-      "kind": "covalent"
+      "order": 1,
+      "kind": "ionic"
      },
      {
       "atoms": [
-       1,
-       2
-      ],
-      "order": 3,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
+       0,
        3
       ],
-      "order": 3,
-      "kind": "covalent"
+      "order": 1,
+      "kind": "ionic"
      },
      {
       "atoms": [
        0,
        4
       ],
-      "order": 3,
-      "kind": "covalent"
+      "order": 1,
+      "kind": "ionic"
+     },
+     {
+      "atoms": [
+       1,
+       2
+      ],
+      "order": 1,
+      "kind": "ionic"
+     },
+     {
+      "atoms": [
+       1,
+       3
+      ],
+      "order": 1,
+      "kind": "ionic"
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex25",
     "os-ch4-ex4"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "status": "verified-formula"
+   }
   },
   "CaBr2": {
    "formula": "CaBr2",
@@ -7450,12 +7778,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch4-ex13",
     "os-ch4-ex78"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5360316,
+    "status": "verified-formula"
+   }
   },
   "LiNO3": {
    "formula": "LiNO3",
@@ -7562,12 +7894,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch4-ex17",
     "os-ch7-ex44"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24007,
+    "status": "verified-structure"
+   }
   },
   "KNO2": {
    "formula": "KNO2",
@@ -7652,12 +7988,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex98",
     "os-ch4-ex18"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24758,
+    "status": "verified-formula"
+   }
   },
   "NiCl2": {
    "formula": "NiCl2",
@@ -7697,12 +8037,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex44",
     "os-ch4-ex20"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24385,
+    "status": "verified-formula"
+   }
   },
   "NaBr": {
    "formula": "NaBr",
@@ -7731,12 +8075,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex54",
     "os-ch4-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 253881,
+    "status": "verified-formula"
+   }
   },
   "BaCO3": {
    "formula": "BaCO3",
@@ -7932,12 +8280,16 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex88",
     "os-ch4-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5360835,
+    "status": "verified-formula"
+   }
   },
   "Zn(CN)2": {
    "formula": "Zn(CN)2",
@@ -8089,12 +8441,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch11-ex25",
     "os-ch4-ex56"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 313,
+    "status": "verified-structure"
+   }
   },
   "B2O3": {
    "formula": "B2O3",
@@ -8311,12 +8667,16 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch6-ex80",
     "os-ch9-ex35"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23968,
+    "status": "verified-formula"
+   }
   },
   "SeF6": {
    "formula": "SeF6",
@@ -8400,12 +8760,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex31",
     "os-ch7-ex54"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24558,
+    "status": "verified-structure"
+   }
   },
   "H3CCCH": {
    "formula": "C3H4",
@@ -8488,12 +8852,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex105",
     "os-ch7-ex36"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6335,
+    "status": "verified-structure"
+   }
   },
   "CF4": {
    "formula": "CF4",
@@ -8555,12 +8923,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex51",
     "os-ch7-ex92"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6393,
+    "status": "verified-structure"
+   }
   },
   "SF4": {
    "formula": "SF4",
@@ -8622,12 +8994,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex96",
     "os-ch7-ex71"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24555,
+    "status": "verified-structure"
+   }
   },
   "FNO2": {
    "formula": "FNO2",
@@ -8712,12 +9088,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch7-ex77",
     "os-ch7-ex82"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25953,
+    "status": "verified-formula"
+   }
   },
   "CdS": {
    "formula": "CdS",
@@ -8746,12 +9126,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex87",
     "os-ch17-ex31"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14783,
+    "status": "verified-formula"
+   }
   },
   "TlI": {
    "formula": "TlI",
@@ -8780,12 +9164,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex91",
     "os-ch10-ex99"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62679,
+    "status": "verified-formula"
+   }
   },
   "RbI": {
    "formula": "RbI",
@@ -8814,12 +9202,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch10-ex96",
     "os-ch14-ex69"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 3423208,
+    "status": "verified-formula"
+   }
   },
   "CH2Cl2": {
    "formula": "CH2Cl2",
@@ -8880,12 +9272,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch11-ex33",
     "os-ch11-ex39"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6344,
+    "status": "verified-structure"
+   }
   },
   "CuCl": {
    "formula": "CuCl",
@@ -8914,12 +9310,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex9",
     "os-ch15-ex102"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62652,
+    "status": "verified-formula"
+   }
   },
   "CH3Cl": {
    "formula": "CH3Cl",
@@ -8980,12 +9380,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch13-ex15",
     "os-ch20-ex19"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6327,
+    "status": "verified-structure"
+   }
   },
   "Hg2I2": {
    "formula": "Hg2I2",
@@ -9148,12 +9552,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex102",
     "os-ch15-ex14"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24831,
+    "status": "verified-formula"
+   }
   },
   "Cd(OH)2": {
    "formula": "Cd(OH)2",
@@ -9215,12 +9623,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch15-ex16",
     "os-ch18-ex82"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10313210,
+    "status": "verified-structure"
+   }
   },
   "AgCN": {
    "formula": "AgCN",
@@ -9383,12 +9795,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex52",
     "os-ch18-ex54"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 3033859,
+    "status": "verified-formula"
+   }
   },
   "N2F4": {
    "formula": "N2F4",
@@ -9538,12 +9954,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex59",
     "os-ch18-ex60"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9321,
+    "status": "verified-structure"
+   }
   },
   "CsOH": {
    "formula": "CsOH",
@@ -9583,12 +10003,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex66",
     "os-ch19-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62750,
+    "status": "verified-structure"
+   }
   },
   "IF3": {
    "formula": "IF3",
@@ -9639,12 +10063,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch18-ex104",
     "os-ch18-ex105"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 13932268,
+    "status": "verified-structure"
+   }
   },
   "La": {
    "formula": "La",
@@ -9660,67 +10088,16 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex16",
     "os-ch19-ex3"
-   ]
-  },
-  "CO3^2-": {
-   "formula": "CO3",
-   "displayFormula": "CO3^{2-}",
-   "name": "карбонат-ион",
-   "name_en": "carbonate",
-   "class": "salt",
-   "structure": {
-    "atoms": [
-     {
-      "element": "C"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "O"
-     }
-    ],
-    "bonds": [
-     {
-      "atoms": [
-       0,
-       1
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       0,
-       2
-      ],
-      "order": 2,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       0,
-       3
-      ],
-      "order": 2,
-      "kind": "covalent"
-     }
-    ]
-   },
-   "unverified": true,
-   "source": "llm-draft",
-   "exercises": [
-    "os-ch19-ex28",
-    "os-ch19-ex34"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23926,
+    "status": "verified-formula"
+   }
   },
   "[MnCl6]4-": {
    "formula": "MnCl2",
@@ -9760,12 +10137,16 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch19-ex41",
     "os-ch19-ex43"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10313134,
+    "status": "verified-formula"
+   }
   },
   "C4H9Cl": {
    "formula": "C4H9Cl",
@@ -9970,11 +10351,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex24"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 16747781,
+    "status": "verified-formula"
+   }
   },
   "Bi": {
    "formula": "Bi",
@@ -9991,11 +10376,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "llm-draft",
    "exercises": [
     "os-ch1-ex50"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5359367,
+    "status": "verified-formula"
+   }
   },
   "16O": {
    "formula": "O",
@@ -10032,11 +10421,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23989,
+    "status": "verified-formula"
+   }
   },
   "Am": {
    "formula": "Am",
@@ -10052,11 +10445,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23966,
+    "status": "verified-formula"
+   }
   },
   "Rh": {
    "formula": "Rh",
@@ -10072,11 +10469,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23948,
+    "status": "verified-formula"
+   }
   },
   "Eu": {
    "formula": "Eu",
@@ -10092,11 +10493,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex38"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23981,
+    "status": "verified-formula"
+   }
   },
   "Tb": {
    "formula": "Tb",
@@ -10112,11 +10517,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex38"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23958,
+    "status": "verified-formula"
+   }
   },
   "Re": {
    "formula": "Re",
@@ -10132,11 +10541,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex38"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23947,
+    "status": "verified-formula"
+   }
   },
   "CrCl3": {
    "formula": "CrCl3",
@@ -10186,11 +10599,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex46"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24808,
+    "status": "verified-formula"
+   }
   },
   "Sr(H2PO4)2": {
    "formula": "Sr(H2PO4)2",
@@ -10361,11 +10778,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 13848442,
+    "status": "verified-structure"
+   }
   },
   "Mg(C2H3O2)2": {
    "formula": "Mg(C2H3O2)2",
@@ -10536,11 +10957,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex48"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8896,
+    "status": "verified-structure"
+   }
   },
   "N2Cl4": {
    "formula": "N2Cl4",
@@ -10610,11 +11035,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex48"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 71413990,
+    "status": "verified-structure"
+   }
   },
   "AlF3": {
    "formula": "AlF3",
@@ -10664,11 +11093,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex51"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 2124,
+    "status": "verified-formula"
+   }
   },
   "Rb2O": {
    "formula": "Rb2O",
@@ -10707,11 +11140,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10154361,
+    "status": "verified-formula"
+   }
   },
   "BCl3": {
    "formula": "BCl3",
@@ -10760,11 +11197,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25135,
+    "status": "verified-structure"
+   }
   },
   "RbBr": {
    "formula": "RbBr",
@@ -10792,11 +11233,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex53"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 4670918,
+    "status": "verified-formula"
+   }
   },
   "AlBr3": {
    "formula": "AlBr3",
@@ -10846,11 +11291,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex53"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24409,
+    "status": "verified-structure"
+   }
   },
   "NaClO4": {
    "formula": "NaClO4",
@@ -10922,11 +11371,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex54"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 522606,
+    "status": "verified-structure"
+   }
   },
   "Na2SO3": {
    "formula": "Na2SO3",
@@ -10998,11 +11451,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex54"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24437,
+    "status": "verified-structure"
+   }
   },
   "SnF4": {
    "formula": "SnF4",
@@ -11063,11 +11520,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex56"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 134654,
+    "status": "verified-formula"
+   }
   },
   "MoO3": {
    "formula": "MoO3",
@@ -11117,11 +11578,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch2-ex58"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14802,
+    "status": "verified-structure"
+   }
   },
   "Cu2(OH)2CO3": {
    "formula": "Cu2(OH)2CO3",
@@ -11237,11 +11702,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex14"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25503,
+    "status": "verified-structure"
+   }
   },
   "C2HBrClF3": {
    "formula": "C2HBrClF3",
@@ -11334,11 +11803,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex15"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 3562,
+    "status": "verified-structure"
+   }
   },
   "C6H13NO2": {
    "formula": "C6H13NO2",
@@ -11585,11 +12058,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex20"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6106,
+    "status": "verified-structure"
+   }
   },
   "Al2S3": {
    "formula": "Al2S3",
@@ -11650,11 +12127,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 159369,
+    "status": "verified-formula"
+   }
   },
   "Na2PO3F": {
    "formula": "Na2PO3F",
@@ -11737,11 +12218,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex30"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24266,
+    "status": "verified-structure"
+   }
   },
   "HN3": {
    "formula": "HN3",
@@ -11790,11 +12275,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex34"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24530,
+    "status": "verified-structure"
+   }
   },
   "(NH4)2Cr2O7": {
    "formula": "(NH4)2Cr2O7",
@@ -12009,11 +12498,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex3"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24600,
+    "status": "verified-structure"
+   }
   },
   "PtCl4": {
    "formula": "PtCl4",
@@ -12074,11 +12567,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex3"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 26031,
+    "status": "verified-formula"
+   }
   },
   "NaI": {
    "formula": "NaI",
@@ -12106,11 +12603,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5238,
+    "status": "verified-formula"
+   }
   },
   "GdCl3": {
    "formula": "GdCl3",
@@ -12160,11 +12661,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 61486,
+    "status": "verified-formula"
+   }
   },
   "In2S3": {
    "formula": "In2S3",
@@ -12225,11 +12730,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex17"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 160966,
+    "status": "verified-formula"
+   }
   },
   "ClNO2": {
    "formula": "ClNO2",
@@ -12257,32 +12766,33 @@
        0,
        1
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        2
       ],
-      "order": 2,
-      "kind": "covalent"
+      "order": 2
      },
      {
       "atoms": [
        1,
        3
       ],
-      "order": 2,
-      "kind": "covalent"
+      "order": 1
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex18"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "status": "verified-formula",
+    "detail": "заряд-разделённая запись нитро-группы"
+   }
   },
   "Na2S": {
    "formula": "Na2S",
@@ -12321,11 +12831,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex19"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14804,
+    "status": "verified-formula"
+   }
   },
   "K2S4O6": {
    "formula": "K2S4O6",
@@ -12463,11 +12977,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex20"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 61701,
+    "status": "verified-structure"
+   }
   },
   "Sr(NO3)2": {
    "formula": "Sr(NO3)2",
@@ -12572,11 +13090,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex21"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24848,
+    "status": "verified-structure"
+   }
   },
   "LiHCO3": {
    "formula": "LiHCO3",
@@ -12648,11 +13170,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex31"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23678576,
+    "status": "verified-structure"
+   }
   },
   "Ca(C2H5CO2)2": {
    "formula": "Ca(C2H5CO2)2",
@@ -12889,11 +13415,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex32"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 19999,
+    "status": "verified-structure"
+   }
   },
   "GaCl3": {
    "formula": "GaCl3",
@@ -12943,11 +13473,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 26010,
+    "status": "verified-structure"
+   }
   },
   "KCN": {
    "formula": "KCN",
@@ -12986,11 +13520,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex49"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9032,
+    "status": "verified-structure"
+   }
   },
   "Li3N": {
    "formula": "Li3N",
@@ -13170,11 +13708,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex73"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 92043144,
+    "status": "verified-structure"
+   }
   },
   "AlPO4": {
    "formula": "AlPO4",
@@ -13262,11 +13804,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 64655,
+    "status": "verified-structure"
+   }
   },
   "BaC2O4": {
    "formula": "BaC2O4",
@@ -13357,11 +13903,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex11"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 68201,
+    "status": "verified-structure"
+   }
   },
   "Pb3(OH)2(CO3)2": {
    "formula": "Pb3(OH)2(CO3)2",
@@ -13532,11 +14082,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex59"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14834,
+    "status": "verified-structure"
+   }
   },
   "UO2(C2O4)": {
    "formula": "UO2(C2O4)",
@@ -13649,11 +14203,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex73"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 87135135,
+    "status": "verified-formula"
+   }
   },
   "Hg(NO3)2": {
    "formula": "Hg(NO3)2",
@@ -13758,11 +14316,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex81"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24864,
+    "status": "verified-structure"
+   }
   },
   "GaBr3": {
    "formula": "GaBr3",
@@ -13812,11 +14374,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83477,
+    "status": "verified-structure"
+   }
   },
   "C2O4H2": {
    "formula": "C2O4H2",
@@ -13910,11 +14476,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex89"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 971,
+    "status": "verified-structure"
+   }
   },
   "WCl6": {
    "formula": "WCl6",
@@ -13997,11 +14567,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex95"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83301,
+    "status": "verified-structure"
+   }
   },
   "W": {
    "formula": "W",
@@ -14017,11 +14591,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch4-ex95"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23964,
+    "status": "verified-formula"
+   }
   },
   "OsO4": {
    "formula": "OsO4",
@@ -14082,11 +14660,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch5-ex62"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 30318,
+    "status": "verified-structure"
+   }
   },
   "SnO": {
    "formula": "SnO",
@@ -14114,11 +14696,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch5-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 88989,
+    "status": "verified-formula"
+   }
   },
   "Kr": {
    "formula": "Kr",
@@ -14134,11 +14720,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch6-ex79"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 66380,
+    "status": "verified-formula"
+   }
   },
   "Fe2(SO4)3": {
    "formula": "Fe2(SO4)3",
@@ -14347,11 +14937,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex2"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24826,
+    "status": "verified-structure"
+   }
   },
   "(NH4)3PO4": {
    "formula": "(NH4)3PO4",
@@ -14577,11 +15171,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex10"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 159282,
+    "status": "verified-structure"
+   }
   },
   "MgS": {
    "formula": "MgS",
@@ -14609,11 +15207,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82824,
+    "status": "verified-formula"
+   }
   },
   "P2": {
    "formula": "P2",
@@ -14641,11 +15243,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex27"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5460700,
+    "status": "verified-structure"
+   }
   },
   "HNNH": {
    "formula": "HNNH",
@@ -14694,11 +15300,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex28"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 123195,
+    "status": "verified-structure"
+   }
   },
   "AsF3": {
    "formula": "AsF3",
@@ -14747,11 +15357,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24571,
+    "status": "verified-structure"
+   }
   },
   "ClCN": {
    "formula": "ClCN",
@@ -14789,11 +15403,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10477,
+    "status": "verified-structure"
+   }
   },
   "Cl2BBCl2": {
    "formula": "Cl2BBCl2",
@@ -14863,11 +15481,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex31"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 139548,
+    "status": "verified-structure"
+   }
   },
   "SbH3": {
    "formula": "SbH3",
@@ -14916,11 +15538,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex34"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9359,
+    "status": "verified-structure"
+   }
   },
   "HCCCCH": {
    "formula": "HCCCCH",
@@ -14991,11 +15617,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex36"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9997,
+    "status": "verified-structure"
+   }
   },
   "C3H7NO3": {
    "formula": "C3H7NO3",
@@ -15154,11 +15784,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex39"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5951,
+    "status": "verified-structure"
+   }
   },
   "C3H4O3": {
    "formula": "C3H4O3",
@@ -15274,11 +15908,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex39"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 1060,
+    "status": "verified-structure"
+   }
   },
   "CH3I": {
    "formula": "CH3I",
@@ -15338,11 +15976,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex65"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6328,
+    "status": "verified-structure"
+   }
   },
   "Li2O": {
    "formula": "Li2O",
@@ -15381,11 +16023,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex80"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 166630,
+    "status": "verified-formula"
+   }
   },
   "Li2Se": {
    "formula": "Li2Se",
@@ -15424,11 +16070,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex80"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82935,
+    "status": "verified-formula"
+   }
   },
   "BaS": {
    "formula": "BaS",
@@ -15456,11 +16106,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex81"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6857597,
+    "status": "verified-formula"
+   }
   },
   "CaS": {
    "formula": "CaS",
@@ -15488,11 +16142,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10197613,
+    "status": "verified-formula"
+   }
   },
   "Cs2S": {
    "formula": "Cs2S",
@@ -15531,11 +16189,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14496896,
+    "status": "verified-formula"
+   }
   },
   "Cl2SO": {
    "formula": "Cl2SO",
@@ -15584,11 +16246,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex95"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24386,
+    "status": "verified-structure"
+   }
   },
   "IOF5": {
    "formula": "IOF5",
@@ -15669,11 +16335,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex96"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23237529,
+    "status": "verified-structure"
+   }
   },
   "Cl2SeO": {
    "formula": "Cl2SeO",
@@ -15722,11 +16392,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex96"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24647,
+    "status": "verified-structure"
+   }
   },
   "F2SO": {
    "formula": "F2SO",
@@ -15775,11 +16449,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch7-ex96"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24548,
+    "status": "verified-structure"
+   }
   },
   "H3CCN": {
    "formula": "H3CCN",
@@ -15850,11 +16528,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch8-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6342,
+    "status": "verified-structure"
+   }
   },
   "H2C=C=CH2": {
    "formula": "C3H4",
@@ -15936,11 +16618,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch8-ex26"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 6335,
+    "status": "verified-formula"
+   }
   },
   "K4[O3POPO3]": {
    "formula": "K4P2O7",
@@ -16089,11 +16775,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch8-ex28"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23740,
+    "status": "verified-structure"
+   }
   },
   "Li2": {
    "formula": "Li2",
@@ -16121,11 +16811,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch8-ex41"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 139759,
+    "status": "verified-structure"
+   }
   },
   "CH3CH2F": {
    "formula": "CH3CH2F",
@@ -16218,11 +16912,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch9-ex43"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9620,
+    "status": "verified-structure"
+   }
   },
   "CH2F2": {
    "formula": "CH2F2",
@@ -16282,11 +16980,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch9-ex67"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6345,
+    "status": "verified-structure"
+   }
   },
   "UF6": {
    "formula": "UF6",
@@ -16368,11 +17070,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch9-ex86"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24560,
+    "status": "verified-structure"
+   }
   },
   "NH4F": {
    "formula": "NH4F",
@@ -16444,11 +17150,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch10-ex68"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25516,
+    "status": "verified-structure"
+   }
   },
   "MnO": {
    "formula": "MnO",
@@ -16476,11 +17186,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch10-ex97"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14940,
+    "status": "verified-formula"
+   }
   },
   "Pd": {
    "formula": "Pd",
@@ -16496,11 +17210,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch11-ex8"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23938,
+    "status": "verified-formula"
+   }
   },
   "C2H5SH": {
    "formula": "C2H5SH",
@@ -16604,11 +17322,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch11-ex18"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 1068,
+    "status": "verified-formula"
+   }
   },
   "Na3PO4": {
    "formula": "Na3PO4",
@@ -16702,11 +17424,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch11-ex54"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24243,
+    "status": "verified-structure"
+   }
   },
   "CdI2": {
    "formula": "CdI2",
@@ -16745,11 +17471,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch11-ex58"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24635,
+    "status": "verified-formula"
+   }
   },
   "CH3CH=CH2": {
    "formula": "C3H6",
@@ -16853,11 +17583,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch12-ex44"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8252,
+    "status": "verified-structure"
+   }
   },
   "CF2ClCFCl2": {
    "formula": "CF2ClCFCl2",
@@ -16950,11 +17684,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch11-ex15"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6428,
+    "status": "verified-structure"
+   }
   },
   "C3H5N3O9": {
    "formula": "C3H5N3O9",
@@ -17179,11 +17917,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch12-ex48"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 4510,
+    "status": "verified-structure"
+   }
   },
   "CH2=CH–CH=CH2": {
    "formula": "C4H6",
@@ -17298,11 +18040,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch12-ex49"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 7845,
+    "status": "verified-structure"
+   }
   },
   "NaClO3": {
    "formula": "NaClO3",
@@ -17363,11 +18109,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch12-ex57"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 516902,
+    "status": "verified-structure"
+   }
   },
   "CH3CHO": {
    "formula": "CH3CHO",
@@ -17449,11 +18199,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch12-ex59"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 6354,
+    "status": "verified-formula"
+   }
   },
   "N₂O₂": {
    "formula": "N2O2",
@@ -17671,11 +18425,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch13-ex10"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 165803,
+    "status": "verified-structure"
+   }
   },
   "KI3": {
    "formula": "KI3",
@@ -17725,11 +18483,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch13-ex12"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 105053,
+    "status": "verified-structure"
+   }
   },
   "BaSO3": {
    "formula": "BaSO3",
@@ -17798,11 +18560,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch13-ex15"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6096951,
+    "status": "verified-structure"
+   }
   },
   "HOCN": {
    "formula": "HOCN",
@@ -17883,11 +18649,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch13-ex76"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5460602,
+    "status": "verified-structure"
+   }
   },
   "Cl2O": {
    "formula": "Cl2O",
@@ -17926,11 +18696,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch13-ex77"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24646,
+    "status": "verified-structure"
+   }
   },
   "H2Te": {
    "formula": "H2Te",
@@ -17968,11 +18742,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex40"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 21765,
+    "status": "verified-structure"
+   }
   },
   "NaHSeO3": {
    "formula": "NaHSeO3",
@@ -18044,11 +18822,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex43"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23669629,
+    "status": "verified-structure"
+   }
   },
   "HOI": {
    "formula": "HOI",
@@ -18086,11 +18868,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex43"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 123340,
+    "status": "verified-structure"
+   }
   },
   "CH3CH(OH)CO2H": {
    "formula": "CH3CH(OH)CO2H",
@@ -18227,11 +19013,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex63"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 612,
+    "status": "verified-structure"
+   }
   },
   "KHCO2": {
    "formula": "KHCO2",
@@ -18292,11 +19082,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex69"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 2735122,
+    "status": "verified-structure"
+   }
   },
   "CH3NH3Br": {
    "formula": "CH3NH3Br",
@@ -18401,11 +19195,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex69"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 13000536,
+    "status": "verified-formula"
+   }
   },
   "NH4Br": {
    "formula": "NH4Br",
@@ -18477,11 +19275,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch14-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25514,
+    "status": "verified-structure"
+   }
   },
   "Pb(OH)Cl": {
    "formula": "Pb(OH)Cl",
@@ -18531,11 +19333,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex2"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 44149696,
+    "status": "verified-structure"
+   }
   },
   "Ca3(AsO4)2": {
    "formula": "Ca3(AsO4)2",
@@ -18700,11 +19506,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex2"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24501,
+    "status": "verified-structure"
+   }
   },
   "PbS": {
    "formula": "PbS",
@@ -18732,11 +19542,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex4"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14819,
+    "status": "verified-formula"
+   }
   },
   "CoSO3": {
    "formula": "CoSO3",
@@ -18805,11 +19619,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex6"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 18760923,
+    "status": "verified-structure"
+   }
   },
   "PbCO3": {
    "formula": "PbCO3",
@@ -18878,11 +19696,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex6"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 11727,
+    "status": "verified-structure"
+   }
   },
   "Tl2S": {
    "formula": "Tl2S",
@@ -18921,11 +19743,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex6"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 159376,
+    "status": "verified-formula"
+   }
   },
   "Sr3(PO4)2": {
    "formula": "Sr3(PO4)2",
@@ -19090,11 +19916,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex8"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 159737,
+    "status": "verified-structure"
+   }
   },
   "SrSO4": {
    "formula": "SrSO4",
@@ -19174,11 +20004,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex8"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 3084026,
+    "status": "verified-structure"
+   }
   },
   "LaF3": {
    "formula": "LaF3",
@@ -19228,117 +20062,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex9"
-   ]
-  },
-  "BaSiF6": {
-   "formula": "BaSiF6",
-   "displayFormula": "BaSiF6",
-   "name": "Гексафторосиликат бария",
-   "class": "salt",
-   "stateAtSTP": "solid",
-   "structure": {
-    "atoms": [
-     {
-      "element": "Ba"
-     },
-     {
-      "element": "Si"
-     },
-     {
-      "element": "F"
-     },
-     {
-      "element": "F"
-     },
-     {
-      "element": "F"
-     },
-     {
-      "element": "F"
-     },
-     {
-      "element": "F"
-     },
-     {
-      "element": "F"
-     }
-    ],
-    "bonds": [
-     {
-      "atoms": [
-       1,
-       2
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       3
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       4
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       5
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       6
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       7
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       0,
-       2
-      ],
-      "order": 1,
-      "kind": "ionic"
-     },
-     {
-      "atoms": [
-       0,
-       3
-      ],
-      "order": 1,
-      "kind": "ionic"
-     }
-    ]
-   },
-   "unverified": true,
-   "source": "manual-draft",
-   "exercises": [
-    "os-ch15-ex10"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83675,
+    "status": "verified-formula"
+   }
   },
   "BaSeO4": {
    "formula": "BaSeO4",
@@ -19418,11 +20150,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex11"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 134655,
+    "status": "verified-structure"
+   }
   },
   "La2(MoO4)3": {
    "formula": "La2(MoO4)3",
@@ -19631,11 +20367,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex11"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 22184344,
+    "status": "verified-structure"
+   }
   },
   "KHC4H4O6": {
    "formula": "KHC4H4O6",
@@ -19817,11 +20557,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex13"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23681127,
+    "status": "verified-structure"
+   }
   },
   "CaI2": {
    "formula": "CaI2",
@@ -19860,11 +20604,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5462722,
+    "status": "verified-formula"
+   }
   },
   "TlNO3": {
    "formula": "TlNO3",
@@ -19925,11 +20673,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex17"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24937,
+    "status": "verified-structure"
+   }
   },
   "MgC2O4": {
    "formula": "MgC2O4",
@@ -20020,11 +20772,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex17"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 68353,
+    "status": "verified-structure"
+   }
   },
   "PbF2": {
    "formula": "PbF2",
@@ -20063,11 +20819,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex28"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24549,
+    "status": "verified-formula"
+   }
   },
   "InF3": {
    "formula": "InF3",
@@ -20117,11 +20877,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex28"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82212,
+    "status": "verified-formula"
+   }
   },
   "Co(OH)2": {
    "formula": "Co(OH)2",
@@ -20182,11 +20946,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10129900,
+    "status": "verified-structure"
+   }
   },
   "Pb3(PO4)2": {
    "formula": "Pb3(PO4)2",
@@ -20351,11 +21119,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24009,
+    "status": "verified-structure"
+   }
   },
   "SrCrO4": {
    "formula": "SrCrO4",
@@ -20435,11 +21207,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24599,
+    "status": "verified-structure"
+   }
   },
   "CaC2O4": {
    "formula": "CaC2O4",
@@ -20530,11 +21306,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex48"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 33005,
+    "status": "verified-structure"
+   }
   },
   "La(IO3)3": {
    "formula": "La(IO3)3",
@@ -20683,11 +21463,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex53"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 15794045,
+    "status": "verified-structure"
+   }
   },
   "Cu(IO3)2": {
    "formula": "Cu(IO3)2",
@@ -20792,11 +21576,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex53"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9801829,
+    "status": "verified-structure"
+   }
   },
   "SrCO3": {
    "formula": "SrCO3",
@@ -20865,11 +21653,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex59"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 15407,
+    "status": "verified-structure"
+   }
   },
   "SnI2": {
    "formula": "SnI2",
@@ -20908,11 +21700,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex77"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25138,
+    "status": "verified-formula"
+   }
   },
   "SbF5": {
    "formula": "SbF5",
@@ -20983,11 +21779,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex77"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24557,
+    "status": "verified-structure"
+   }
   },
   "Tl(OH)3": {
    "formula": "Tl(OH)3",
@@ -21070,11 +21870,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex96"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 20466441,
+    "status": "verified-structure"
+   }
   },
   "CoBr2": {
    "formula": "CoBr2",
@@ -21113,11 +21917,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch15-ex98"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24610,
+    "status": "verified-formula"
+   }
   },
   "PbO2": {
    "formula": "PbO2",
@@ -21156,11 +21964,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex4"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14793,
+    "status": "verified-formula"
+   }
   },
   "Cu(OH)": {
    "formula": "Cu(OH)",
@@ -21199,11 +22011,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex6"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9855444,
+    "status": "verified-structure"
+   }
   },
   "CuNO3": {
    "formula": "CuNO3",
@@ -21264,11 +22080,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex11"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10154057,
+    "status": "verified-structure"
+   }
   },
   "Fe(NO3)2": {
    "formula": "Fe(NO3)2",
@@ -21373,11 +22193,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex21"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9815404,
+    "status": "verified-structure"
+   }
   },
   "HgS": {
    "formula": "HgS",
@@ -21405,11 +22229,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62402,
+    "status": "verified-formula"
+   }
   },
   "Ni(NO3)2": {
    "formula": "Ni(NO3)2",
@@ -21514,11 +22342,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex29"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25736,
+    "status": "verified-structure"
+   }
   },
   "LiH": {
    "formula": "LiH",
@@ -21545,11 +22377,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex45"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62714,
+    "status": "verified-formula"
+   }
   },
   "CrBr3": {
    "formula": "CrBr3",
@@ -21599,11 +22435,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex45"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5155129,
+    "status": "verified-formula"
+   }
   },
   "Zn(NO3)2": {
    "formula": "Zn(NO3)2",
@@ -21708,11 +22548,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch17-ex49"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24518,
+    "status": "verified-structure"
+   }
   },
   "Hg2(NO3)2": {
    "formula": "Hg2(NO3)2",
@@ -21828,11 +22672,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex8"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 12724919,
+    "status": "verified-formula"
+   }
   },
   "SnO2": {
    "formula": "SnO2",
@@ -21871,11 +22719,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 16747781,
+    "status": "verified-formula"
+   }
   },
   "H3B": {
    "formula": "H3B",
@@ -21924,11 +22776,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex30"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6331,
+    "status": "verified-structure"
+   }
   },
   "BBr3": {
    "formula": "BBr3",
@@ -21977,11 +22833,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex30"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25134,
+    "status": "verified-structure"
+   }
   },
   "SiCl3H": {
    "formula": "SiCl3H",
@@ -22041,11 +22901,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex35"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24811,
+    "status": "verified-structure"
+   }
   },
   "SiCl2F2": {
    "formula": "SiCl2F2",
@@ -22105,11 +22969,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex35"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 13751620,
+    "status": "verified-structure"
+   }
   },
   "TeO2": {
    "formula": "TeO2",
@@ -22148,11 +23016,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62638,
+    "status": "verified-structure"
+   }
   },
   "Sb2S3": {
    "formula": "Sb2S3",
@@ -22213,11 +23085,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 16685273,
+    "status": "verified-formula"
+   }
   },
   "GeF4": {
    "formula": "GeF4",
@@ -22277,11 +23153,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82215,
+    "status": "verified-structure"
+   }
   },
   "GeH4": {
    "formula": "GeH4",
@@ -22341,11 +23221,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex37"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23984,
+    "status": "verified-structure"
+   }
   },
   "Cl2O7": {
    "formula": "Cl2O7",
@@ -22450,11 +23334,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex46"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 123272,
+    "status": "verified-structure"
+   }
   },
   "AsCl3": {
    "formula": "AsCl3",
@@ -22503,11 +23391,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex47"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24570,
+    "status": "verified-structure"
+   }
   },
   "KH": {
    "formula": "KH",
@@ -22534,11 +23426,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex55"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82127,
+    "status": "verified-formula"
+   }
   },
   "AsF5": {
    "formula": "AsF5",
@@ -22609,11 +23505,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex65"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 82223,
+    "status": "verified-structure"
+   }
   },
   "PH4I": {
    "formula": "PH4I",
@@ -22685,11 +23585,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 166618,
+    "status": "verified-structure"
+   }
   },
   "PBr3": {
    "formula": "PBr3",
@@ -22738,11 +23642,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex70"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24614,
+    "status": "verified-structure"
+   }
   },
   "H3PO2": {
    "formula": "H3PO2",
@@ -22813,11 +23721,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex74"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 4124402,
+    "status": "verified-structure"
+   }
   },
   "POF3": {
    "formula": "POF3",
@@ -22877,11 +23789,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex75"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83516,
+    "status": "verified-structure"
+   }
   },
   "NaH2PO3": {
    "formula": "NaH2PO3",
@@ -22964,11 +23880,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex77"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 23708894,
+    "status": "verified-formula"
+   }
   },
   "Na3P": {
    "formula": "Na3P",
@@ -23017,11 +23937,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex77"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 61547,
+    "status": "verified-formula"
+   }
   },
   "Na4P2O7": {
    "formula": "Na4P2O7",
@@ -23170,11 +24094,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex77"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24403,
+    "status": "verified-structure"
+   }
   },
   "Fr": {
    "formula": "Fr",
@@ -23190,11 +24118,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex79"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 6328145,
+    "status": "verified-formula"
+   }
   },
   "ZnCO3": {
    "formula": "ZnCO3",
@@ -23263,131 +24195,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex81"
-   ]
-  },
-  "Na[Al(OH)4]": {
-   "formula": "NaAl(OH)4",
-   "displayFormula": "Na[Al(OH)4]",
-   "name": "Тетрагидроксоалуминат натрия",
-   "class": "salt",
-   "stateAtSTP": "solid",
-   "structure": {
-    "atoms": [
-     {
-      "element": "Na"
-     },
-     {
-      "element": "Al"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "H"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "H"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "H"
-     },
-     {
-      "element": "O"
-     },
-     {
-      "element": "H"
-     }
-    ],
-    "bonds": [
-     {
-      "atoms": [
-       1,
-       2
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       2,
-       3
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       4
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       4,
-       5
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       6
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       6,
-       7
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       1,
-       8
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       8,
-       9
-      ],
-      "order": 1,
-      "kind": "covalent"
-     },
-     {
-      "atoms": [
-       0,
-       2
-      ],
-      "order": 1,
-      "kind": "ionic"
-     }
-    ]
-   },
-   "unverified": true,
-   "source": "manual-draft",
-   "exercises": [
-    "os-ch18-ex83"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 19005,
+    "status": "verified-structure"
+   }
   },
   "Cs2CO3": {
    "formula": "Cs2CO3",
@@ -23459,11 +24275,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex85"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 10796,
+    "status": "verified-structure"
+   }
   },
   "H2SeO4": {
    "formula": "H2SeO4",
@@ -23545,11 +24365,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex89"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 1089,
+    "status": "verified-structure"
+   }
   },
   "KHS": {
    "formula": "KHS",
@@ -23588,11 +24412,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex93"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 102109,
+    "status": "verified-structure"
+   }
   },
   "SrCl2": {
    "formula": "SrCl2",
@@ -23631,11 +24459,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex102"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 5362485,
+    "status": "verified-formula"
+   }
   },
   "HBrO3": {
    "formula": "HBrO3",
@@ -23695,11 +24527,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex103"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24445,
+    "status": "verified-structure"
+   }
   },
   "BrF3": {
    "formula": "BrF3",
@@ -23748,11 +24584,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex107"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24594,
+    "status": "verified-structure"
+   }
   },
   "PBr5": {
    "formula": "PBr5",
@@ -23823,11 +24663,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex107"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 62678,
+    "status": "verified-structure"
+   }
   },
   "H5IO6": {
    "formula": "H5IO6",
@@ -23965,11 +24809,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex109"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 25289,
+    "status": "verified-structure"
+   }
   },
   "KrF2": {
    "formula": "KrF2",
@@ -24007,11 +24855,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex114"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83721,
+    "status": "verified-structure"
+   }
   },
   "NaMnO4": {
    "formula": "NaMnO4",
@@ -24083,11 +24935,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex116"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23673458,
+    "status": "verified-structure"
+   }
   },
   "Sc": {
    "formula": "Sc",
@@ -24103,11 +24959,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex1"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23952,
+    "status": "verified-formula"
+   }
   },
   "Ru": {
    "formula": "Ru",
@@ -24123,11 +24983,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex1"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23950,
+    "status": "verified-formula"
+   }
   },
   "Sm": {
    "formula": "Sm",
@@ -24143,11 +25007,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex3"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23951,
+    "status": "verified-formula"
+   }
   },
   "Lu": {
    "formula": "Lu",
@@ -24163,11 +25031,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex3"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23929,
+    "status": "verified-formula"
+   }
   },
   "La2O3": {
    "formula": "La2O3",
@@ -24228,11 +25100,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex5"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 150906,
+    "status": "verified-formula"
+   }
   },
   "Nb": {
    "formula": "Nb",
@@ -24248,11 +25124,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex7"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23936,
+    "status": "verified-formula"
+   }
   },
   "Mo": {
    "formula": "Mo",
@@ -24268,11 +25148,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex7"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23932,
+    "status": "verified-formula"
+   }
   },
   "CaSiO3": {
    "formula": "CaSiO3",
@@ -24341,11 +25225,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex8"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 26370,
+    "status": "verified-structure"
+   }
   },
   "Mn2O7": {
    "formula": "Mn2O7",
@@ -24449,11 +25337,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex10"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 13879826,
+    "status": "verified-formula"
+   }
   },
   "HMnO4": {
    "formula": "HMnO4",
@@ -24524,11 +25416,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex10"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 422689,
+    "status": "verified-structure"
+   }
   },
   "VCl4": {
    "formula": "VCl4",
@@ -24588,11 +25484,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24273,
+    "status": "verified-structure"
+   }
   },
   "V": {
    "formula": "V",
@@ -24608,11 +25508,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex16"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23990,
+    "status": "verified-formula"
+   }
   },
   "Mn2O3": {
    "formula": "Mn2O3",
@@ -24673,11 +25577,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex17"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14824,
+    "status": "verified-formula"
+   }
   },
   "Cr2(SO4)3": {
    "formula": "Cr2(SO4)3",
@@ -24886,11 +25794,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex19"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24930,
+    "status": "verified-structure"
+   }
   },
   "CrO": {
    "formula": "CrO",
@@ -24918,11 +25830,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex19"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 3037052,
+    "status": "verified-formula"
+   }
   },
   "FeCO3": {
    "formula": "FeCO3",
@@ -24991,11 +25907,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex21"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 11248,
+    "status": "verified-structure"
+   }
   },
   "Co2O3": {
    "formula": "Co2O3",
@@ -25056,11 +25976,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex22"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 4110762,
+    "status": "verified-formula"
+   }
   },
   "NiO": {
    "formula": "NiO",
@@ -25088,11 +26012,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 14805,
+    "status": "verified-formula"
+   }
   },
   "Cu2O": {
    "formula": "Cu2O",
@@ -25131,11 +26059,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex25"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 18346908,
+    "status": "verified-formula"
+   }
   },
   "C2H8N2": {
    "formula": "C2H8N2",
@@ -25272,11 +26204,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex26"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 3301,
+    "status": "verified-structure"
+   }
   },
   "P(CH3)3": {
    "formula": "P(CH3)3",
@@ -25423,11 +26359,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch19-ex44"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 68983,
+    "status": "verified-structure"
+   }
   },
   "C6H10": {
    "formula": "C6H10",
@@ -25491,128 +26431,116 @@
        0,
        1
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        2
       ],
-      "order": 3,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        2,
        3
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 3
      },
      {
       "atoms": [
        3,
        4
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        4,
        5
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        6
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        7
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        8
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        9
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        10
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        4,
        11
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        4,
        12
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        5,
        13
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        5,
        14
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        5,
        15
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex9"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "status": "verified-formula"
+   }
   },
   "C7H12": {
    "formula": "C7H12",
@@ -25685,152 +26613,137 @@
        0,
        1
       ],
-      "order": 3,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        1,
        2
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 3
      },
      {
       "atoms": [
        2,
        3
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        3,
        4
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        4,
        5
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        5,
        6
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        7
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        8
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        0,
        9
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        3,
        10
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        3,
        11
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        4,
        12
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        4,
        13
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        5,
        14
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        5,
        15
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        6,
        16
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        6,
        17
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      },
      {
       "atoms": [
        6,
        18
       ],
-      "order": 1,
-      "kind": "covalent"
+      "order": 1
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex10"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "status": "verified-formula"
+   }
   },
   "C4H8Br2": {
    "formula": "C4H8Br2",
@@ -25989,11 +26902,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex11"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8056,
+    "status": "verified-structure"
+   }
   },
   "C4H8Cl2": {
    "formula": "C4H8Cl2",
@@ -26152,11 +27069,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex12"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 24233,
+    "status": "verified-structure"
+   }
   },
   "C9H16": {
    "formula": "C9H16",
@@ -26436,11 +27357,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex12"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 141725,
+    "status": "verified-formula"
+   }
   },
   "C6H11Cl": {
    "formula": "C6H11Cl",
@@ -26643,11 +27568,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex15"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 10952,
+    "status": "verified-formula"
+   }
   },
   "C2F4": {
    "formula": "C2F4",
@@ -26718,11 +27647,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex24"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8301,
+    "status": "verified-structure"
+   }
   },
   "C3H7Br": {
    "formula": "C3H7Br",
@@ -26848,11 +27781,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex27"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 7840,
+    "status": "verified-structure"
+   }
   },
   "C8H18O": {
    "formula": "C8H18O",
@@ -27154,11 +28091,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex36"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 957,
+    "status": "verified-structure"
+   }
   },
   "C7H16O": {
    "formula": "C7H16O",
@@ -27427,11 +28368,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex36"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 8129,
+    "status": "verified-formula"
+   }
   },
   "C7H13Br": {
    "formula": "C7H13Br",
@@ -27667,11 +28612,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex46"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 16992,
+    "status": "verified-formula"
+   }
   },
   "C9H20": {
    "formula": "C9H20",
@@ -27995,11 +28944,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex46"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 8141,
+    "status": "verified-structure"
+   }
   },
   "CH3CH2COOC2H5": {
    "formula": "CH3CH2COOC2H5",
@@ -28191,11 +29144,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex50"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 7991,
+    "status": "verified-formula"
+   }
   },
   "(CH3)3NH": {
    "formula": "C3H9N",
@@ -28343,11 +29300,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex55"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 1146,
+    "status": "verified-structure"
+   }
   },
   "CH3NH3+Cl-": {
    "formula": "CH3NH3Cl",
@@ -28452,11 +29413,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex59"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 11637,
+    "status": "verified-structure"
+   }
   },
   "name:radium": {
    "formula": "Ra",
@@ -28472,11 +29437,15 @@
     ],
     "bonds": []
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch9-ex44"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 9877911,
+    "status": "verified-formula"
+   }
   },
   "name:silicon tetraiodide": {
    "formula": "SiI4",
@@ -28536,11 +29505,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex40"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 83498,
+    "status": "verified-structure"
+   }
   },
   "name:silane": {
    "formula": "SiH4",
@@ -28600,11 +29573,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex40"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23953,
+    "status": "verified-structure"
+   }
   },
   "name:sodium bromate": {
    "formula": "NaBrO3",
@@ -28665,11 +29642,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex107"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23668195,
+    "status": "verified-structure"
+   }
   },
   "name:potassium perchlorate": {
    "formula": "KClO4",
@@ -28741,11 +29722,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex107"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 516900,
+    "status": "verified-structure"
+   }
   },
   "name:potassium hypochlorite": {
    "formula": "KClO",
@@ -28784,11 +29769,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch18-ex107"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 23665762,
+    "status": "verified-structure"
+   }
   },
   "name:ethyl acetate": {
    "formula": "CH3COOC2H5",
@@ -28947,11 +29936,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex52"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 6590,
+    "status": "verified-formula"
+   }
   },
   "name:ethylammonium chloride": {
    "formula": "C2H8NCl",
@@ -29089,11 +30082,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch20-ex60"
-   ]
+   ],
+   "verification": {
+    "source": "manual-review",
+    "cid": 10473,
+    "status": "verified-formula"
+   }
   },
   "C17H35CO2Na": {
    "formula": "C17H35CO2Na",
@@ -29715,11 +30712,15 @@
      }
     ]
    },
-   "unverified": true,
    "source": "manual-draft",
    "exercises": [
     "os-ch3-ex15"
-   ]
+   ],
+   "verification": {
+    "source": "pubchem",
+    "cid": 2724691,
+    "status": "verified-structure"
+   }
   }
  },
  "rejected": {
@@ -33326,6 +34327,30 @@
    "exercises": [
     "os-ch19-ex14"
    ]
+  },
+  "CO3^2-": {
+   "name_ru": "карбонат-ион",
+   "formula": "CO3^2-",
+   "reason": "ион (ошибка kind на этапе извлечения)",
+   "exercises": []
+  },
+  "Fe3O4": {
+   "name_ru": "оксид железа(II,III)",
+   "formula": "Fe3O4",
+   "reason": "смешанный оксид (кристалл), молекулярной структуры нет",
+   "exercises": []
+  },
+  "BaSiF6": {
+   "name_ru": "гексафторосиликат бария",
+   "formula": "BaSiF6",
+   "reason": "координационный анион SiF6²⁻ (гипервалентный Si, не поддерживается)",
+   "exercises": []
+  },
+  "Na[Al(OH)4]": {
+   "name_ru": "тетрагидроксоалуминат натрия",
+   "formula": "NaAl(OH)4",
+   "reason": "координационный анион Al(OH)4⁻ (не поддерживается)",
+   "exercises": []
   }
  }
 }

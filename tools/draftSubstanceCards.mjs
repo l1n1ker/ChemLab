@@ -84,7 +84,7 @@ function loadElementSymbols() {
 function loadMaxValences() {
   const src = readFileSync(ELEMENTS_SRC, 'utf-8');
   const maxes = new Map();
-  const re = /"([A-Z][a-z]?)":\s*\{[^}]*"valences":\s*\[([^\]]*)\]/g;
+  const re = /^ {2}([A-Z][a-z]?): \{[^}]*valences: \[([^\]]*)\]/gm;
   let m;
   while ((m = re.exec(src)) !== null) {
     const nums = m[2].split(',').map((s) => Number(s.trim())).filter((n) => n > 0);

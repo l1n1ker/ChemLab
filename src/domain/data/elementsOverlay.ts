@@ -25,7 +25,9 @@ export const ELEMENT_OVERLAY: Record<string, { valences: number[]; cpkColor: str
   Si: { valences: [4], cpkColor: '#F0C8A0' },
   P: { valences: [3, 5], cpkColor: '#FF8000' },
   S: { valences: [2, 4, 6], cpkColor: '#FFFF30' },
-  Cl: { valences: [1], cpkColor: '#1FF01F' },
+  // v0.68: высшие валентности галогенов (каталог TR-8: ClF3, Cl2O7, BrF3,
+  // HBrO3, H5IO6, IOF5, йодаты) — степени окисления до +7 справочны (P1).
+  Cl: { valences: [1, 3, 5, 7], cpkColor: '#1FF01F' },
   K: { valences: [1], cpkColor: '#8F40D4' },
   Ca: { valences: [2], cpkColor: '#3DFF00' },
   Mn: { valences: [2, 4, 7], cpkColor: '#9C7AC7' },
@@ -34,12 +36,16 @@ export const ELEMENT_OVERLAY: Record<string, { valences: number[]; cpkColor: str
   Ni: { valences: [2], cpkColor: '#50D050' },
   Cu: { valences: [1, 2], cpkColor: '#C88033' },
   Zn: { valences: [2], cpkColor: '#7D80B0' },
-  Br: { valences: [1], cpkColor: '#A62929' },
+  Br: { valences: [1, 3, 5], cpkColor: '#A62929' },
   Ag: { valences: [1], cpkColor: '#C0C0C0' },
   Sn: { valences: [2, 4], cpkColor: '#668080' },
-  I: { valences: [1], cpkColor: '#940094' },
+  I: { valences: [1, 3, 5, 7], cpkColor: '#940094' },
   Ba: { valences: [2], cpkColor: '#00C900' },
   Pb: { valences: [2, 4], cpkColor: '#323961' },
+  // v0.67: у Xe и Kr есть устойчивые соединения (XeF4, XeO4, KrF2…) — вошли
+  // в каталог по TR-8; допущение «благородные газы без соединений» снято.
+  Kr: { valences: [2], cpkColor: '#5CB8D1' },
+  Xe: { valences: [2, 4, 6, 8], cpkColor: '#429EB0' },
 };
 
 /**
@@ -56,8 +62,7 @@ export const CPK_COLORS: Record<string, string> = {
   K: '#8F40D4', Ca: '#3DFF00', Sc: '#E6E6E6', Ti: '#BFC2C7', V: '#A6A6AB',
   Cr: '#8A99C7', Mn: '#9C7AC7', Fe: '#E06633', Co: '#F090A0', Ni: '#50D050',
   Cu: '#C88033', Zn: '#7D80B0', Ga: '#C28F8F', Ge: '#668F8F', As: '#BD80E1',
-  Se: '#FFA100', Br: '#A62929', Kr: '#5CB8D1',
-  Rb: '#702EB0', Sr: '#00FF00', Y: '#94FFFF', Zr: '#94E0E0', Nb: '#73C2C9',
+  Se: '#FFA100', Br: '#A62929', Kr: '#5CB8D1',  Rb: '#702EB0', Sr: '#00FF00', Y: '#94FFFF', Zr: '#94E0E0', Nb: '#73C2C9',
   Mo: '#54B5B5', Tc: '#59C6C6', Ru: '#8F8FE7', Rh: '#0A7D8C', Pd: '#006985',
   Ag: '#C0C0C0', Cd: '#FFD98F', In: '#A67573', Sn: '#668080', Sb: '#9E63B5',
   Te: '#D47A00', I: '#940094', Xe: '#429EB0',

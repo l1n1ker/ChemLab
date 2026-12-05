@@ -5,7 +5,16 @@
 import { describe, expect, it } from 'vitest';
 import { buildMoleculeFromSubstance } from './builder';
 import { SUBSTANCES } from './data/substances';
+import { SUBSTANCE_CANDIDATES } from './data/substancesCandidates.generated';
 import type { Vec2 } from './types';
+
+/**
+ * Гарантии качества раскладки — для кураторского каталога (база п. 7.2).
+ * Кандидаты TR-8 (v0.66) — схематичные структуры: как для 3D (R2), для них
+ * действует эвристическая раскладка без гарантий отсутствия пересечений.
+ */
+const CANDIDATE_IDS = new Set(SUBSTANCE_CANDIDATES.map((s) => s.id));
+const BASE_SUBSTANCES = SUBSTANCES.filter((s) => !CANDIDATE_IDS.has(s.id));
 
 /** Строгое пересечение отрезков (коллинеарные/касающиеся не считаем). */
 function segmentsCross(a: Vec2, b: Vec2, c: Vec2, d: Vec2): boolean {
@@ -25,7 +34,7 @@ function build(substanceId: string) {
 
 describe('FR-2 (v0.21): древовидная раскладка молекул на столе', () => {
   it('ни у одного вещества каталога связи не пересекаются', () => {
-    for (const substance of SUBSTANCES) {
+    for (const substance of BASE_SUBSTANCES) {
       const { atoms, bonds } = build(substance.id);
       const pos = new Map(atoms.map((a) => [a.id, a.position]));
       for (let i = 0; i < bonds.length; i++) {
@@ -47,7 +56,7 @@ describe('FR-2 (v0.21): древовидная раскладка молекул
   });
 
   it('атомы не слипаются: минимальное расстояние ≥ 30 px на всём каталоге', () => {
-    for (const substance of SUBSTANCES) {
+    for (const substance of BASE_SUBSTANCES) {
       const { atoms } = build(substance.id);
       for (let i = 0; i < atoms.length; i++) {
         for (let j = i + 1; j < atoms.length; j++) {

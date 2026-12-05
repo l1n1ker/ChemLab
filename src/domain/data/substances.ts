@@ -5,6 +5,7 @@
 import type { BondKind, BondOrder, Substance } from '../types';
 import { ELEMENTS } from './elements';
 import { SUBSTANCE_FACTS } from './substanceFacts.generated';
+import { SUBSTANCE_CANDIDATES } from './substancesCandidates.generated';
 
 /**
  * Каталог веществ (SPEC.md 7.2) — 99 записей с дополнением v0.40.
@@ -987,16 +988,20 @@ const SEEDS: SubstanceSeed[] = [
  * Свойства: кураторские из SEEDS; при их отсутствии — fallback на снапшот
  * PubChem с пометкой источника (v0.41, P1; фильтры типа 2 — в генераторе).
  */
-export const SUBSTANCES: Substance[] = SEEDS.map((seed) => {
-  const facts = SUBSTANCE_FACTS[seed.id];
-  const properties = seed.properties ?? facts?.properties;
-  return {
-    ...seed,
-    displayFormula: seed.displayFormula ?? seed.formula,
-    ...(properties ? { properties } : {}),
-    ...(properties && !seed.properties ? { propertiesSource: 'pubchem' as const } : {}),
-  };
-});
+export const SUBSTANCES: Substance[] = [
+  ...SEEDS.map((seed) => {
+    const facts = SUBSTANCE_FACTS[seed.id];
+    const properties = seed.properties ?? facts?.properties;
+    return {
+      ...seed,
+      displayFormula: seed.displayFormula ?? seed.formula,
+      ...(properties ? { properties } : {}),
+      ...(properties && !seed.properties ? { propertiesSource: 'pubchem' as const } : {}),
+    };
+  }),
+  // TR-8 (v0.66): кандидаты из заданий, свёрнутые с PubChem; unverified — «на сверке» (P1).
+  ...SUBSTANCE_CANDIDATES,
+];
 
 export function getSubstance(id: string): Substance {
   const substance = SUBSTANCES.find((s) => s.id === id);

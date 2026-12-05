@@ -103,6 +103,12 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
         </p>
       )}
 
+      {substance?.unverified && (
+        <p className="mt-1 text-xs font-medium text-amber-500 dark:text-amber-400">
+          {t('properties.unverified')}
+        </p>
+      )}
+
       <h3 className="mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
         {t('properties.composition')}
       </h3>

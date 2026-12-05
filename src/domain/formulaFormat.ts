@@ -2,23 +2,30 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { PERIODIC_TABLE } from './data/periodicTable';
-import { SUBSTANCES } from './data/substances';
-
 /**
  * FR-25 (v0.30): живой шаблон ввода формулы. Как бы ни была набрана формула,
  * поле приводит её к химической записи: символ элемента — заглавная (+ строчная),
  * цифры — нижними индексами. Ввод названия (кириллица) не изменяется.
  * Неоднозначность токенизации (CO₂ vs Co₂) разрешается в пользу разбора,
- * где больше токенов встречаются в каталоге (P1: не угадываем — при сомнении
- * выбирается разбор с веществами каталога, а не «умная» догадка).
+ * где больше токенов встречаются в кураторском каталоге (P1: не угадываем).
  */
+
+import { PERIODIC_TABLE } from './data/periodicTable';
+import { SUBSTANCES } from './data/substances';
+import { SUBSTANCE_CANDIDATES } from './data/substancesCandidates.generated';
 
 const SYMBOLS = new Set(PERIODIC_TABLE.map((e) => e.symbol));
 
-/** Элементы, встречающиеся в веществах каталога, — приоритет при неоднозначности. */
+/**
+ * Элементы кураторского каталога (база п. 7.2) — приоритет при неоднозначности.
+ * Кандидаты TR-8 в приоритет не входят: они вторичны (v0.66), иначе редкий
+ * элемент-кандидат (например U) менял бы устоявшийся разбор ('cuo' → CUO
+ * вместо CuO — CO₂ vs Co₂ правило P1).
+ */
+const CANDIDATE_IDS = new Set(SUBSTANCE_CANDIDATES.map((s) => s.id));
 const CATALOG_ELEMENTS = new Set(
-  SUBSTANCES.flatMap((s) => s.structure.atoms.map((a) => a.element)),
+  SUBSTANCES.filter((s) => !CANDIDATE_IDS.has(s.id))
+    .flatMap((s) => s.structure.atoms.map((a) => a.element)),
 );
 
 const SUBSCRIPT = ['₀', '₁', '₂', '₃', '₄', '₅', '₆', '₇', '₈', '₉'];

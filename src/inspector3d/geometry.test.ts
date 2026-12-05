@@ -7,6 +7,9 @@ import type { AtomInstance, Bond, BondOrder } from '../domain/types';
 import { computeGeometry } from './geometry';
 import { SUBSTANCES } from '../domain/data/substances';
 import { SUBSTANCE_FACTS } from '../domain/data/substanceFacts.generated';
+import { SUBSTANCE_CANDIDATES } from '../domain/data/substancesCandidates.generated';
+
+const CANDIDATE_IDS = new Set(SUBSTANCE_CANDIDATES.map((s) => s.id));
 
 let seq = 0;
 function atom(element: string): AtomInstance {
@@ -174,7 +177,9 @@ describe('TR-7: 3D-геометрия из конформеров PubChem (сн�
   it('все вещества покрыты фактами снапшота, кроме p2o5 (P4O10 у PubChem, P1); ионные — честно без 3D', () => {
     // v0.41: снапшоты сняты для 104 из 105 веществ; p2o5 — осознанно без
     // снапшота (PubChem хранит реальную P4O10, школьная схема — P2O5).
-    const withoutSnapshot = new Set(['p2o5']);
+    // v0.66: кандидаты TR-8 не покрываются снапшотом — без свойств и без
+    // конформера по умолчанию (P1: нет данных, а не выдуманные).
+    const withoutSnapshot = new Set(['p2o5', ...CANDIDATE_IDS]);
     for (const substance of SUBSTANCES) {
       if (withoutSnapshot.has(substance.id)) continue;
       expect(SUBSTANCE_FACTS[substance.id], substance.id).toBeDefined();

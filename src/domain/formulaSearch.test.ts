@@ -59,7 +59,8 @@ describe('lookupSubstances (FR-25): поиск по каталогу', () => {
   });
 
   it('неизвестная формула → честный отказ (P1)', () => {
-    expect(lookupSubstances('XeF4').status).toBe('notFound');
+    // v0.66: XeF4 вошёл в каталог (TR-8); неизвестный пример заменён на NeF2.
+    expect(lookupSubstances('NeF2').status).toBe('notFound');
     expect(lookupSubstances('').status).toBe('notFound');
   });
 

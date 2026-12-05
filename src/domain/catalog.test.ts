@@ -41,12 +41,20 @@ describe('Каталог веществ (SPEC.md 7.2): контрактные и
     const tolerated = new Set(['co']);
     for (const s of SUBSTANCES) {
       if (tolerated.has(s.id)) continue;
-      const used = new Array(s.structure.atoms.length).fill(0);
+      // Занято ковалентно: ионные связи — контакт с противоионом, а не
+      // ковалентная валентность (конвенция каталога: NH4Cl — N занят 4 связями
+      // H, ионный контакт N···Cl валентность N не расходует).
+      // Атом без ковалентных связей (металл в ионной модели) проверяется по
+      // ионным связям (NaCl: Na — 1 ≤ I; CaCO3: Ca — 2 ≤ II).
+      const covalent = new Array(s.structure.atoms.length).fill(0);
+      const ionic = new Array(s.structure.atoms.length).fill(0);
       for (const b of s.structure.bonds) {
+        const target = b.kind === 'ionic' ? ionic : covalent;
         const weight = b.kind === 'ionic' ? 1 : b.order;
-        used[b.atoms[0]] += weight;
-        used[b.atoms[1]] += weight;
+        target[b.atoms[0]] += weight;
+        target[b.atoms[1]] += weight;
       }
+      const used = covalent.map((v, i) => (v > 0 ? v : ionic[i]));
       s.structure.atoms.forEach((a, i) => {
         const element = ELEMENTS[a.element];
         expect(element, `${s.id}: элемент ${a.element} не в справочнике`).toBeDefined();

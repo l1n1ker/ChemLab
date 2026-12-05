@@ -828,7 +828,7 @@ describe('FR-25/FR-27 / US-7: конструктор по формуле', () =>
   it('нет в каталоге → честный отказ (P1), стол не меняется', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
-    await buildByFormula(user, 'XeF4');
+    await buildByFormula(user, 'NeF2');
     expect(screen.getByRole('alert').textContent).toContain('не выдумываем');
     expect(atomNodes(container)).toHaveLength(0);
   });

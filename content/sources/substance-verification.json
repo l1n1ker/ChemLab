@@ -1,0 +1,2555 @@
+{
+ "kind": "substance-verification",
+ "updated": "2026-12-05T18:38:03.824Z",
+ "results": {
+  "Hg": {
+   "status": "verified-formula",
+   "cid": 23931,
+   "name": "ртуть",
+   "via": "mercury"
+  },
+  "Au": {
+   "status": "verified-formula",
+   "cid": 23985,
+   "name": "золото",
+   "via": "gold"
+  },
+  "CS2": {
+   "status": "verified-structure",
+   "cid": 6348,
+   "name": "сероуглерод",
+   "via": "carbon disulfide"
+  },
+  "CCl4": {
+   "status": "verified-structure",
+   "cid": 5943,
+   "name": "тетрахлорид углерода",
+   "via": "carbon tetrachloride"
+  },
+  "PCl3": {
+   "status": "verified-structure",
+   "cid": 24387,
+   "name": "трихлорид фосфора",
+   "via": "phosphorus trichloride"
+  },
+  "HClO4": {
+   "status": "conflict",
+   "cid": 24247,
+   "name": "перхлорная кислота",
+   "via": "perchloric acid",
+   "detail": "наши: Cl-H:1x1 Cl-O:3x1 Cl-O:1x3; pubchem: Cl-O:1x1 Cl-O:2x3 H-O:1x1"
+  },
+  "NH4Cl": {
+   "status": "verified-structure",
+   "cid": 25517,
+   "name": "хлорид аммония",
+   "via": "ammonium chloride"
+  },
+  "P": {
+   "status": "verified-formula",
+   "cid": 5462309,
+   "name": "фосфор",
+   "via": "phosphorus"
+  },
+  "PCl5": {
+   "status": "verified-structure",
+   "cid": 24819,
+   "name": "хлорид фосфора(V)",
+   "via": "phosphorus pentachloride"
+  },
+  "C3H8": {
+   "status": "verified-structure",
+   "cid": 6334,
+   "name": "пропан",
+   "via": "propane"
+  },
+  "HNO2": {
+   "status": "conflict",
+   "cid": 24529,
+   "name": "азотистая кислота",
+   "via": "nitrous acid",
+   "detail": "наши: H-N:1x1 N-O:1x1 N-O:2x1; pubchem: N-O:1x1 H-O:1x1 N-O:2x1"
+  },
+  "ClNO": {
+   "status": "conflict",
+   "cid": 17601,
+   "name": "хлорнитрил",
+   "via": "formula:Cl1N1O1",
+   "detail": "наши: Cl-N:1x1 N-O:3x1; pubchem: Cl-N:1x1 N-O:2x1"
+  },
+  "Ni": {
+   "status": "verified-formula",
+   "cid": 935,
+   "name": "никель",
+   "via": "nickel"
+  },
+  "Sn": {
+   "status": "verified-formula",
+   "cid": 5352426,
+   "name": "олово",
+   "via": "tin"
+  },
+  "B": {
+   "status": "verified-formula",
+   "cid": 5462311,
+   "name": "бор",
+   "via": "boron"
+  },
+  "Cr": {
+   "status": "verified-formula",
+   "cid": 23976,
+   "name": "хром",
+   "via": "chromium"
+  },
+  "Mn": {
+   "status": "verified-formula",
+   "cid": 23930,
+   "name": "марганец",
+   "via": "manganese"
+  },
+  "PH3": {
+   "status": "verified-structure",
+   "cid": 24404,
+   "name": "фосфин",
+   "via": "phosphine"
+  },
+  "Sr": {
+   "status": "verified-formula",
+   "cid": 5359327,
+   "name": "стронций",
+   "via": "strontium"
+  },
+  "CCl2F2": {
+   "status": "verified-structure",
+   "cid": 6391,
+   "name": "дихлордифторметан",
+   "via": "Freon-12"
+  },
+  "AgBr": {
+   "status": "verified-formula",
+   "cid": 66199,
+   "name": "бромид серебра",
+   "via": "silver bromide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Se": {
+   "status": "verified-formula",
+   "cid": 6326970,
+   "name": "селен",
+   "via": "selenium"
+  },
+  "Cd": {
+   "status": "verified-formula",
+   "cid": 23973,
+   "name": "кадмий",
+   "via": "cadmium"
+  },
+  "Ag2SO4": {
+   "status": "conflict",
+   "cid": 159865,
+   "name": "сульфат серебра",
+   "via": "silver sulfate",
+   "detail": "наши: O-S:2x4; pubchem: O-S:1x2 O-S:2x2"
+  },
+  "Co": {
+   "status": "verified-formula",
+   "cid": 104730,
+   "name": "кобальт",
+   "via": "cobalt"
+  },
+  "N2O4": {
+   "status": "conflict",
+   "cid": 25352,
+   "name": "тетраоксид диазота",
+   "via": "dinitrogen tetroxide",
+   "detail": "наши: N-N:2x1 N-O:2x4; pubchem: N-O:1x2 N-O:2x2 N-N:1x1"
+  },
+  "TiCl4": {
+   "status": "verified-structure",
+   "cid": 24193,
+   "name": "хлорид титана(IV)",
+   "via": "formula:Cl4Ti1"
+  },
+  "C3H6": {
+   "status": "verified-structure",
+   "cid": 8252,
+   "name": "пропилен",
+   "via": "propene"
+  },
+  "N2O": {
+   "status": "conflict",
+   "cid": 948,
+   "name": "оксид азота(II)",
+   "via": "dinitrogen monoxide",
+   "detail": "наши: N-N:2x1 N-O:3x1; pubchem: N-O:1x1 N-N:3x1"
+  },
+  "CaF2": {
+   "status": "verified-formula",
+   "cid": 84512,
+   "name": "фторид кальция",
+   "via": "calcium fluoride"
+  },
+  "LiOH": {
+   "status": "conflict",
+   "cid": 3939,
+   "name": "гидроксид лития",
+   "via": "lithium hydroxide",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "Rb": {
+   "status": "verified-formula",
+   "cid": 5357696,
+   "name": "рубидий",
+   "via": "rubidium"
+  },
+  "He": {
+   "status": "verified-formula",
+   "cid": 23987,
+   "name": "гелий",
+   "via": "helium"
+  },
+  "KF": {
+   "status": "verified-formula",
+   "cid": 522689,
+   "name": "фторид калия",
+   "via": "potassium fluoride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "PbCl2": {
+   "status": "verified-formula",
+   "cid": 24459,
+   "name": "хлорид свинца(II)",
+   "via": "lead(II) chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "TiO2": {
+   "status": "verified-structure",
+   "cid": 26042,
+   "name": "диоксид титана",
+   "via": "titanium dioxide"
+  },
+  "Ti": {
+   "status": "verified-formula",
+   "cid": 23963,
+   "name": "титан",
+   "via": "titanium"
+  },
+  "Ag2S": {
+   "status": "verified-formula",
+   "cid": 166738,
+   "name": "сульфид серебра",
+   "via": "silver sulfide"
+  },
+  "NaF": {
+   "status": "verified-formula",
+   "cid": 5235,
+   "name": "фторид натрия",
+   "via": "sodium fluoride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "CHCl3": {
+   "status": "verified-structure",
+   "cid": 6212,
+   "name": "трихлорметан",
+   "via": "formula:C1H1Cl3"
+  },
+  "S2Cl2": {
+   "status": "conflict",
+   "cid": 24807,
+   "name": "дисульфид серы",
+   "via": "disulfur dichloride",
+   "detail": "наши: S-S:2x1 Cl-S:1x2; pubchem: Cl-S:1x2 S-S:1x1"
+  },
+  "BF3": {
+   "status": "conflict",
+   "cid": 6356,
+   "name": "трифторид бора",
+   "via": "boron trifluoride",
+   "detail": "наши: B-F:3x3; pubchem: B-F:1x3"
+  },
+  "XeF4": {
+   "status": "verified-structure",
+   "cid": 123324,
+   "name": "тетрафторид ксенона",
+   "via": "xenon tetrafluoride"
+  },
+  "N2O3": {
+   "status": "conflict",
+   "cid": 61526,
+   "name": "дiazотриоксид азота",
+   "via": "dinitrogen trioxide",
+   "detail": "наши: N-N:2x1 N-O:1x3; pubchem: N-O:1x1 N-O:2x2 N-N:1x1"
+  },
+  "AgI": {
+   "status": "verified-formula",
+   "cid": 24563,
+   "name": "йодид серебра(I)",
+   "via": "silver iodide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "PbI2": {
+   "status": "verified-formula",
+   "cid": 24931,
+   "name": "йодид свинца(II)",
+   "via": "lead(II) iodide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "HgO": {
+   "status": "verified-structure",
+   "cid": 30856,
+   "name": "оксид ртути(II)",
+   "via": "formula:Hg1O1"
+  },
+  "CsCl": {
+   "status": "verified-formula",
+   "cid": 24293,
+   "name": "хлорид цезия",
+   "via": "cesium chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Hg2Cl2": {
+   "status": "conflict",
+   "cid": 24956,
+   "name": "хлорид ртути(I)",
+   "via": "mercury(I) chloride",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "CuS": {
+   "status": "verified-formula",
+   "cid": 165914,
+   "name": "сульфид меди(II)",
+   "via": "copper(II) sulfide"
+  },
+  "ZnS": {
+   "status": "verified-formula",
+   "cid": 9833931,
+   "name": "сульфид цинка",
+   "via": "zinc sulfide"
+  },
+  "HgCl2": {
+   "status": "verified-structure",
+   "cid": 24085,
+   "name": "хлорид ртути(II)",
+   "via": "mercury(II) chloride"
+  },
+  "Cs": {
+   "status": "verified-formula",
+   "cid": 5354618,
+   "name": "цезий",
+   "via": "cesium"
+  },
+  "ClF3": {
+   "status": "verified-structure",
+   "cid": 24637,
+   "name": "трифторид хлора",
+   "via": "chlorine trifluoride"
+  },
+  "XeF2": {
+   "status": "verified-structure",
+   "cid": 83674,
+   "name": "фторид ксенона(II)",
+   "via": "xenon difluoride"
+  },
+  "Cl2CO": {
+   "status": "verified-structure",
+   "cid": 6371,
+   "name": "фосген",
+   "via": "phosgene"
+  },
+  "SF6": {
+   "status": "verified-structure",
+   "cid": 17358,
+   "name": "фторид серы(VI)",
+   "via": "sulfur hexafluoride"
+  },
+  "Xe": {
+   "status": "verified-formula",
+   "cid": 23991,
+   "name": "ксенон",
+   "via": "xenon"
+  },
+  "HOCl": {
+   "status": "verified-structure",
+   "cid": 24341,
+   "name": "хлорноватистая кислота",
+   "via": "hypochlorous acid"
+  },
+  "K2S": {
+   "status": "verified-formula",
+   "cid": 162263,
+   "name": "сульфид калия",
+   "via": "potassium sulfide"
+  },
+  "ICl3": {
+   "status": "verified-structure",
+   "cid": 70076,
+   "name": "трихлорид иода",
+   "via": "iodine trichloride"
+  },
+  "Cr2O3": {
+   "status": "conflict",
+   "cid": 517277,
+   "name": "оксид хрома(III)",
+   "via": "chromium(III) oxide",
+   "detail": "наши: Cr-O:3x4; pubchem: Cr-O:1x2 Cr-O:2x2"
+  },
+  "CO(NH2)2": {
+   "status": "verified-structure",
+   "cid": 1176,
+   "name": "мочевина",
+   "via": "urea"
+  },
+  "CuI": {
+   "status": "verified-formula",
+   "cid": 6432705,
+   "name": "йодид меди(I)",
+   "via": "copper(I) iodide"
+  },
+  "Pt": {
+   "status": "verified-formula",
+   "cid": 23939,
+   "name": "платина",
+   "via": "platinum"
+  },
+  "Pb(OH)2": {
+   "status": "conflict",
+   "cid": 9859601,
+   "name": "гидроксид свинца(II)",
+   "via": "lead(II) hydroxide",
+   "detail": "наши: O-Pb:2x2 H-O:1x2; pubchem: H-O:1x2"
+  },
+  "BrOH": {
+   "status": "verified-structure",
+   "cid": 83547,
+   "name": "гипобромистая кислота",
+   "via": "hypobromous acid"
+  },
+  "BaF2": {
+   "status": "verified-formula",
+   "cid": 62670,
+   "name": "фторид бария",
+   "via": "barium fluoride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Ag2O": {
+   "status": "verified-formula",
+   "cid": 9794626,
+   "name": "оксид серебра(I)",
+   "via": "formula:Ag2O1"
+  },
+  "CoO": {
+   "status": "verified-formula",
+   "cid": 14786,
+   "name": "оксид кобальта(II)",
+   "via": "Cobalt(II) oxide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "HCN": {
+   "status": "verified-structure",
+   "cid": 768,
+   "name": "цианид водорода",
+   "via": "hydrogen cyanide"
+  },
+  "Be": {
+   "status": "verified-formula",
+   "cid": 5460467,
+   "name": "бериллий",
+   "via": "beryllium"
+  },
+  "SiH4": {
+   "status": "verified-structure",
+   "cid": 23953,
+   "name": "кремний(IV)гидрид",
+   "via": "silane"
+  },
+  "C2H5Cl": {
+   "status": "verified-structure",
+   "cid": 6337,
+   "name": "хлорэтан",
+   "via": "chloroethane"
+  },
+  "CH3NH2": {
+   "status": "verified-structure",
+   "cid": 6329,
+   "name": "метиламин",
+   "via": "methylamine"
+  },
+  "TlCl": {
+   "status": "verified-formula",
+   "cid": 24642,
+   "name": "хлорид таллия(I)",
+   "via": "thallium(I) chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "SnCl4": {
+   "status": "verified-structure",
+   "cid": 24287,
+   "name": "тетрахлорид олова",
+   "via": "tin(IV) chloride"
+  },
+  "XeO3": {
+   "status": "conflict",
+   "cid": 160341644,
+   "name": "оксид ксенона(VI)",
+   "via": "formula:O3Xe1",
+   "detail": "наши: O-Xe:2x3; pubchem: O-O:1x1 O-O:2x1"
+  },
+  "XeO4": {
+   "status": "not-found",
+   "name": "тетроксид ксенона"
+  },
+  "Te": {
+   "status": "verified-formula",
+   "cid": 6327182,
+   "name": "теллур",
+   "via": "tellurium"
+  },
+  "Ne": {
+   "status": "verified-formula",
+   "cid": 23935,
+   "name": "неон",
+   "via": "neon"
+  },
+  "In": {
+   "status": "verified-formula",
+   "cid": 5359967,
+   "name": "индий",
+   "via": "indium"
+  },
+  "Ge": {
+   "status": "verified-formula",
+   "cid": 6326954,
+   "name": "германий",
+   "via": "germanium"
+  },
+  "NCl3": {
+   "status": "verified-structure",
+   "cid": 61437,
+   "name": "хлорид азота(III)",
+   "via": "nitrogen trichloride"
+  },
+  "ICl": {
+   "status": "verified-structure",
+   "cid": 24640,
+   "name": "хлорид иода",
+   "via": "iodine monochloride"
+  },
+  "SiCl4": {
+   "status": "verified-structure",
+   "cid": 24816,
+   "name": "тетрахлорид кремния",
+   "via": "silicon tetrachloride"
+  },
+  "NF3": {
+   "status": "verified-structure",
+   "cid": 24553,
+   "name": "трифторид азота",
+   "via": "nitrogen trifluoride"
+  },
+  "IBr": {
+   "status": "verified-structure",
+   "cid": 82238,
+   "name": "иодистый бром",
+   "via": "iodine monobromide"
+  },
+  "ClO2": {
+   "status": "conflict",
+   "cid": 24870,
+   "name": "диоксид хлора",
+   "via": "chlorine dioxide",
+   "detail": "наши: Cl-O:2x2; pubchem: Cl-O:1x1 Cl-O:2x1"
+  },
+  "CrO3": {
+   "status": "verified-structure",
+   "cid": 14915,
+   "name": "хромовый ангидрид",
+   "via": "chromium(VI) oxide"
+  },
+  "NaNO2": {
+   "status": "conflict",
+   "cid": 23668193,
+   "name": "нитрит натрия",
+   "via": "sodium nitrite",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "CH3COCH3": {
+   "status": "verified-structure",
+   "cid": 180,
+   "name": "ацетон",
+   "via": "acetone"
+  },
+  "LiCl": {
+   "status": "verified-formula",
+   "cid": 433294,
+   "name": "хлорид лития",
+   "via": "lithium chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Zr": {
+   "status": "verified-formula",
+   "cid": 23995,
+   "name": "цирконий",
+   "via": "zirconium"
+  },
+  "NaCN": {
+   "status": "verified-structure",
+   "cid": 8929,
+   "name": "цианид натрия",
+   "via": "sodium cyanide",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "POCl3": {
+   "status": "verified-structure",
+   "cid": 24813,
+   "name": "оксихлорид фосфора(V)",
+   "via": "phosphoryl chloride"
+  },
+  "SiF4": {
+   "status": "verified-structure",
+   "cid": 24556,
+   "name": "тетрафторид кремния",
+   "via": "silicon tetrafluoride"
+  },
+  "HClO3": {
+   "status": "conflict",
+   "cid": 19654,
+   "name": "хлорноватая кислота",
+   "via": "chloric acid",
+   "detail": "наши: Cl-H:1x1 Cl-O:1x2 Cl-O:2x1; pubchem: Cl-O:1x1 Cl-O:2x2 H-O:1x1"
+  },
+  "SrO": {
+   "status": "verified-formula",
+   "cid": 73975,
+   "name": "оксид стронция",
+   "via": "strontium oxide"
+  },
+  "Sb": {
+   "status": "verified-formula",
+   "cid": 5354495,
+   "name": "антимон",
+   "via": "Antimony"
+  },
+  "SbCl3": {
+   "status": "verified-structure",
+   "cid": 24814,
+   "name": "хлорид антимоноватый (III)",
+   "via": "Antimony trichloride"
+  },
+  "B2H6": {
+   "status": "conflict",
+   "cid": 12544637,
+   "name": "диборан",
+   "via": "diborane",
+   "detail": "наши: B-B:3x1 B-H:1x6; pubchem: B-H:1x6"
+  },
+  "Tl": {
+   "status": "verified-formula",
+   "cid": 5359464,
+   "name": "таллий",
+   "via": "thallium"
+  },
+  "As": {
+   "status": "verified-formula",
+   "cid": 5359596,
+   "name": "арсен",
+   "via": "Arsenic"
+  },
+  "SF2": {
+   "status": "verified-structure",
+   "cid": 139605,
+   "name": "дисульфид фтора",
+   "via": "sulfur difluoride"
+  },
+  "LiF": {
+   "status": "verified-formula",
+   "cid": 224478,
+   "name": "фторид лития",
+   "via": "lithium fluoride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "MgF2": {
+   "status": "verified-formula",
+   "cid": 24546,
+   "name": "дифторид магния",
+   "via": "magnesium difluoride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "HBeH": {
+   "status": "conflict",
+   "cid": 139073,
+   "name": "гидрид бериллия",
+   "via": "beryllium hydride",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "SeF4": {
+   "status": "verified-structure",
+   "cid": 123311,
+   "name": "тетрафторид селена(IV)",
+   "via": "selenium tetrafluoride"
+  },
+  "XeO2F2": {
+   "status": "formula-mismatch",
+   "cid": 83674,
+   "name": "дифтороксенон",
+   "via": "difluoroxenon",
+   "ours": "F2O2Xe1",
+   "theirs": "F2Xe1"
+  },
+  "MnS": {
+   "status": "verified-formula",
+   "cid": 87809,
+   "name": "сульфид марганца(II)",
+   "via": "manganese(II) sulfide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "SO2Cl2": {
+   "status": "verified-structure",
+   "cid": 24648,
+   "name": "хлорид сульфурил",
+   "via": "sulphuryl chloride"
+  },
+  "BrCl": {
+   "status": "verified-structure",
+   "cid": 61697,
+   "name": "бромистый хлор",
+   "via": "formula:Br1Cl1"
+  },
+  "(CH3)3N": {
+   "status": "verified-structure",
+   "cid": 1146,
+   "name": "триметиламин",
+   "via": "trimethylamine"
+  },
+  "Si(OH)4": {
+   "status": "conflict",
+   "cid": 14942,
+   "name": "кремниевая кислота",
+   "via": "silicon hydroxide",
+   "detail": "наши: O-Si:2x4 H-O:1x4; pubchem: O-Si:1x4 H-O:1x4"
+  },
+  "MnCO3": {
+   "status": "conflict",
+   "cid": 11726,
+   "name": "карбонат марганца(II)",
+   "via": "manganese(II) carbonate",
+   "detail": "наши: C-Mn:2x1 C-O:2x3; pubchem: C-O:1x2 C-O:2x1"
+  },
+  "Mn(OH)2": {
+   "status": "verified-structure",
+   "cid": 73965,
+   "name": "гидроксид марганца(II)",
+   "via": "manganese(II) hydroxide"
+  },
+  "Cu2S": {
+   "status": "verified-formula",
+   "cid": 10130093,
+   "name": "сульфид меди(I)",
+   "via": "copper(I) sulfide"
+  },
+  "OF2": {
+   "status": "verified-structure",
+   "cid": 24547,
+   "name": "фторид кислорода(II)",
+   "via": "oxygen difluoride"
+  },
+  "P2H4": {
+   "status": "verified-structure",
+   "cid": 139283,
+   "name": "дифосфан",
+   "via": "Diphosphane"
+  },
+  "XeOF4": {
+   "status": "not-found",
+   "name": "оксофторид ксенона(V)"
+  },
+  "Os": {
+   "status": "verified-formula",
+   "cid": 23937,
+   "name": "осмий",
+   "via": "osmium"
+  },
+  "BeCl2": {
+   "status": "conflict",
+   "cid": 24588,
+   "name": "хлорид бериллия",
+   "via": "beryllium chloride",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "H2Se": {
+   "status": "verified-structure",
+   "cid": 533,
+   "name": "селеноводород",
+   "via": "hydrogen selenide"
+  },
+  "MgSe": {
+   "status": "verified-formula",
+   "cid": 73969,
+   "name": "селенид магния",
+   "via": "magnesium selenide"
+  },
+  "K3P": {
+   "status": "verified-formula",
+   "cid": 139047338,
+   "name": "фосфид калия",
+   "via": "formula:K3P1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Mg3N2": {
+   "status": "conflict",
+   "cid": 3673438,
+   "name": "нитрид магния",
+   "via": "formula:Mg3N2",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "NiCO3": {
+   "status": "conflict",
+   "cid": 18746,
+   "name": "карбонат никеля(II)",
+   "via": "nickel(II) carbonate",
+   "detail": "наши: C-Ni:2x1 C-O:2x3; pubchem: C-O:1x2 C-O:2x1"
+  },
+  "V2O5": {
+   "status": "conflict",
+   "cid": 14814,
+   "name": "оксид ванадия(V)",
+   "via": "vanadium(V) oxide",
+   "detail": "наши: O-V:2x6; pubchem: O-V:1x2 O-V:2x4"
+  },
+  "CuBr2": {
+   "status": "verified-formula",
+   "cid": 24611,
+   "name": "бромид меди(II)",
+   "via": "copper(II) bromide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "C2H4Cl2": {
+   "status": "verified-structure",
+   "cid": 6365,
+   "name": "дихлорэтан",
+   "via": "dichloroethane"
+  },
+  "CoCl2": {
+   "status": "verified-formula",
+   "cid": 24288,
+   "name": "хлорид кобальта(II)",
+   "via": "cobalt(II) chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "K2CrO4": {
+   "status": "conflict",
+   "cid": 24597,
+   "name": "хромат калия",
+   "via": "potassium chromate",
+   "detail": "наши: Cr-O:2x4; pubchem: Cr-O:1x2 Cr-O:2x2"
+  },
+  "Sc2O3": {
+   "status": "verified-formula",
+   "cid": 134661,
+   "name": "оксид скандия(III)",
+   "via": "scandium(III) oxide",
+   "detail": "у PubChem нет графа связей (ионное)"
+  },
+  "CaBr2": {
+   "status": "verified-formula",
+   "cid": 5360316,
+   "name": "бромид кальция",
+   "via": "calcium bromide"
+  },
+  "LiNO3": {
+   "status": "conflict",
+   "cid": 10129889,
+   "name": "нитрат лития",
+   "via": "lithium nitrate",
+   "detail": "наши: N-O:1x1 N-O:2x2; pubchem: N-O:1x2 N-O:2x1"
+  },
+  "SeO2": {
+   "status": "verified-structure",
+   "cid": 24007,
+   "name": "оксид селена(IV)",
+   "via": "selenium dioxide"
+  },
+  "KNO2": {
+   "status": "conflict",
+   "cid": 516910,
+   "name": "нитрит калия",
+   "via": "potassium nitrite",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "NaH": {
+   "status": "verified-formula",
+   "cid": 24758,
+   "name": "гидрид натрия",
+   "via": "sodium hydride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "NiCl2": {
+   "status": "verified-formula",
+   "cid": 24385,
+   "name": "хлорид никеля(II)",
+   "via": "nickel(II) chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "NaBr": {
+   "status": "verified-formula",
+   "cid": 253881,
+   "name": "бромид натрия",
+   "via": "sodium bromide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "BaCO3": {
+   "status": "conflict",
+   "cid": 10563,
+   "name": "карбонат бария",
+   "via": "barium carbonate",
+   "detail": "наши: Ba-C:1x1 C-O:3x1 C-O:1x2; pubchem: C-O:1x2 C-O:2x1"
+  },
+  "MgCO3": {
+   "status": "conflict",
+   "cid": 11029,
+   "name": "карбонат магния",
+   "via": "magnesium carbonate",
+   "detail": "наши: C-Mg:2x1 C-O:2x3; pubchem: C-O:1x2 C-O:2x1"
+  },
+  "BaO2": {
+   "status": "conflict",
+   "cid": 14773,
+   "name": "пероксид бария",
+   "via": "barium peroxide",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "Ga": {
+   "status": "verified-formula",
+   "cid": 5360835,
+   "name": "галлий",
+   "via": "gallium"
+  },
+  "Zn(CN)2": {
+   "status": "conflict",
+   "cid": 2734669,
+   "name": "цианид цинка",
+   "via": "zinc cyanide",
+   "detail": "наши: C-Zn:2x2 C-N:1x2; pubchem: C-N:3x2"
+  },
+  "NaN3": {
+   "status": "conflict",
+   "cid": 33557,
+   "name": "азидат натрия",
+   "via": "sodium azide",
+   "detail": "наши: N-N:2x1 N-N:1x1; pubchem: N-N:2x2"
+  },
+  "name:hydrochloric acid": {
+   "status": "verified-structure",
+   "cid": 313,
+   "name": "соляная кислота",
+   "via": "hydrochloric acid"
+  },
+  "B2O3": {
+   "status": "conflict",
+   "cid": 518682,
+   "name": "оксид бора(III)",
+   "via": "boron trioxide",
+   "detail": "наши: B-O:2x3 O-O:2x1; pubchem: B-O:1x2 B-O:2x2"
+  },
+  "Ba(SCN)2": {
+   "status": "conflict",
+   "cid": 164928,
+   "name": "тиоцианат бария",
+   "via": "barium thiocyanate",
+   "detail": "наши: C-S:2x2 C-N:2x2; pubchem: C-S:1x2 C-N:3x2"
+  },
+  "CaC2": {
+   "status": "not-found",
+   "name": "карбид кальция"
+  },
+  "Ar": {
+   "status": "verified-formula",
+   "cid": 23968,
+   "name": "аргон",
+   "via": "Argon"
+  },
+  "SeF6": {
+   "status": "verified-structure",
+   "cid": 24558,
+   "name": "гексафторид селена",
+   "via": "selenium hexafluoride"
+  },
+  "H3CCCH": {
+   "status": "verified-structure",
+   "cid": 6335,
+   "name": "пропин",
+   "via": "propyne"
+  },
+  "CF4": {
+   "status": "verified-structure",
+   "cid": 6393,
+   "name": "тетрафторид углерода",
+   "via": "carbon tetrafluoride"
+  },
+  "SF4": {
+   "status": "verified-structure",
+   "cid": 24555,
+   "name": "фторид серы (IV)",
+   "via": "sulfur tetrafluoride"
+  },
+  "FNO2": {
+   "status": "formula-mismatch",
+   "cid": 24553,
+   "name": "фторид азота(V)",
+   "via": "nitrogen fluoride",
+   "ours": "F1N1O2",
+   "theirs": "F3N1"
+  },
+  "CsF": {
+   "status": "verified-formula",
+   "cid": 25953,
+   "name": "фторид цезия",
+   "via": "caesium fluoride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "CdS": {
+   "status": "verified-formula",
+   "cid": 14783,
+   "name": "сульфид кадмия",
+   "via": "cadmium sulfide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "TlI": {
+   "status": "verified-formula",
+   "cid": 62679,
+   "name": "йодид таллия(I)",
+   "via": "thallium iodide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "RbI": {
+   "status": "verified-formula",
+   "cid": 3423208,
+   "name": "йодид рубидия",
+   "via": "rubidium iodide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "CH2Cl2": {
+   "status": "verified-structure",
+   "cid": 6344,
+   "name": "дихлорметан",
+   "via": "dichloromethane"
+  },
+  "CuCl": {
+   "status": "verified-formula",
+   "cid": 62652,
+   "name": "хлорид меди(I)",
+   "via": "copper(I) chloride",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "CH3Cl": {
+   "status": "verified-structure",
+   "cid": 6327,
+   "name": "хлорметан",
+   "via": "chloromethane"
+  },
+  "Hg2I2": {
+   "status": "formula-mismatch",
+   "cid": 24541,
+   "name": "йодид ртути(I)",
+   "via": "mercury(I) iodide",
+   "ours": "Hg2I2",
+   "theirs": "Hg1I1"
+  },
+  "Sn(OH)2": {
+   "status": "conflict",
+   "cid": 9793862,
+   "name": "гидроксид олова(II)",
+   "via": "formula:H2O2Sn1",
+   "detail": "наши: O-Sn:2x2 H-O:1x2; pubchem: H-O:1x2"
+  },
+  "PbBr2": {
+   "status": "verified-formula",
+   "cid": 24831,
+   "name": "бромид свинца(II)",
+   "via": "lead(II) bromide",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Cd(OH)2": {
+   "status": "verified-structure",
+   "cid": 10313210,
+   "name": "гидроксид кадмия",
+   "via": "cadmium hydroxide"
+  },
+  "AgCN": {
+   "status": "conflict",
+   "cid": 10475,
+   "name": "цианид серебра",
+   "via": "silver cyanide",
+   "detail": "у PubChem ароматические/нестандартные связи"
+  },
+  "HBrO4": {
+   "status": "conflict",
+   "cid": 192513,
+   "name": "первокислота бромоводородная",
+   "via": "perbromic acid",
+   "detail": "наши: Br-H:1x1 Br-O:1x4; pubchem: Br-O:1x1 Br-O:2x3 H-O:1x1"
+  },
+  "CaH2": {
+   "status": "verified-formula",
+   "cid": 3033859,
+   "name": "гидрид кальция",
+   "via": "calcium hydride"
+  },
+  "N2F4": {
+   "status": "conflict",
+   "cid": 24845,
+   "name": "тетрафтордизотаз",
+   "via": "formula:F4N2",
+   "detail": "наши: N-N:2x1 F-N:1x4; pubchem: F-N:1x4 N-N:1x1"
+  },
+  "NH2-NH2": {
+   "status": "verified-structure",
+   "cid": 9321,
+   "name": "гидразин",
+   "via": "hydrazine"
+  },
+  "CsOH": {
+   "status": "verified-structure",
+   "cid": 62750,
+   "name": "гидроксид цезия",
+   "via": "Cesium hydroxide",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "IF3": {
+   "status": "verified-structure",
+   "cid": 13932268,
+   "name": "йод трифторид",
+   "via": "formula:F3I1"
+  },
+  "La": {
+   "status": "verified-formula",
+   "cid": 23926,
+   "name": "лантан",
+   "via": "lanthanum"
+  },
+  "[MnCl6]4-": {
+   "status": "verified-formula",
+   "cid": 10313134,
+   "name": "хлорид марганца(II)",
+   "via": "formula:Cl2Mn1"
+  },
+  "C4H9Cl": {
+   "status": "conflict",
+   "cid": 10554,
+   "name": "1-хлор-2-метилпропан",
+   "via": "1-chloro-2-methylpropane",
+   "detail": "наши: C-C:1x3 C-Cl:1x1 C-H:1x6 Cl-H:1x3; pubchem: C-Cl:1x1 C-C:1x3 C-H:1x9"
+  },
+  "name:tin oxide": {
+   "status": "verified-formula",
+   "cid": 16747781,
+   "name": "оксид олова(IV)",
+   "via": "formula:O2Sn1",
+   "detail": "у PubChem нет графа связей (ионное)"
+  },
+  "Bi": {
+   "status": "verified-formula",
+   "cid": 5359367,
+   "name": "висмут",
+   "via": "bismuth"
+  },
+  "16O": {
+   "status": "formula-mismatch",
+   "cid": 977,
+   "name": "кислород",
+   "via": "oxygen-16",
+   "ours": "O1",
+   "theirs": "O2"
+  },
+  "U": {
+   "status": "verified-formula",
+   "cid": 23989,
+   "name": "Уран",
+   "via": "formula:U1"
+  },
+  "Am": {
+   "status": "verified-formula",
+   "cid": 23966,
+   "name": "Америций",
+   "via": "formula:Am1"
+  },
+  "Rh": {
+   "status": "verified-formula",
+   "cid": 23948,
+   "name": "Родий",
+   "via": "formula:Rh1"
+  },
+  "Eu": {
+   "status": "verified-formula",
+   "cid": 23981,
+   "name": "Европий",
+   "via": "formula:Eu1"
+  },
+  "Tb": {
+   "status": "verified-formula",
+   "cid": 23958,
+   "name": "Тербий",
+   "via": "formula:Tb1"
+  },
+  "Re": {
+   "status": "verified-formula",
+   "cid": 23947,
+   "name": "Рений",
+   "via": "formula:Re1"
+  },
+  "CrCl3": {
+   "status": "verified-formula",
+   "cid": 24808,
+   "name": "Хлорид хрома(III)",
+   "via": "formula:Cl3Cr1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Sr(H2PO4)2": {
+   "status": "verified-structure",
+   "cid": 13848442,
+   "name": "Дигидрофосфат стронция",
+   "via": "formula:H4O8P2Sr1"
+  },
+  "Mg(C2H3O2)2": {
+   "status": "verified-structure",
+   "cid": 8896,
+   "name": "Ацетат магния",
+   "via": "formula:C4H6Mg1O4"
+  },
+  "N2Cl4": {
+   "status": "verified-structure",
+   "cid": 71413990,
+   "name": "Тетрахлорид азота",
+   "via": "formula:Cl4N2"
+  },
+  "AlF3": {
+   "status": "verified-formula",
+   "cid": 2124,
+   "name": "Фторид алюминия",
+   "via": "formula:Al1F3",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Rb2O": {
+   "status": "verified-formula",
+   "cid": 10154361,
+   "name": "Оксид рубидия",
+   "via": "formula:O1Rb2"
+  },
+  "BCl3": {
+   "status": "verified-structure",
+   "cid": 25135,
+   "name": "Хлорид бора",
+   "via": "formula:B1Cl3"
+  },
+  "RbBr": {
+   "status": "verified-formula",
+   "cid": 4670918,
+   "name": "Бромид рубидия",
+   "via": "formula:Br1Rb1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "AlBr3": {
+   "status": "verified-structure",
+   "cid": 24409,
+   "name": "Бромид алюминия",
+   "via": "formula:Al1Br3"
+  },
+  "NaClO4": {
+   "status": "verified-structure",
+   "cid": 522606,
+   "name": "Перхлорат натрия",
+   "via": "formula:Cl1Na1O4",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "Na2SO3": {
+   "status": "verified-structure",
+   "cid": 24437,
+   "name": "Сульфит натрия",
+   "via": "formula:Na2O3S1"
+  },
+  "SnF4": {
+   "status": "verified-formula",
+   "cid": 134654,
+   "name": "Фторид олова(IV)",
+   "via": "formula:F4Sn1"
+  },
+  "MoO3": {
+   "status": "verified-structure",
+   "cid": 14802,
+   "name": "Оксид молибдена(VI)",
+   "via": "formula:Mo1O3"
+  },
+  "Cu2(OH)2CO3": {
+   "status": "verified-structure",
+   "cid": 25503,
+   "name": "Гидроксокарбонат меди(II) (малахит)",
+   "via": "formula:C1H2Cu2O5"
+  },
+  "C2HBrClF3": {
+   "status": "verified-structure",
+   "cid": 3562,
+   "name": "Галотан",
+   "via": "formula:C2H1Br1Cl1F3"
+  },
+  "C6H13NO2": {
+   "status": "verified-structure",
+   "cid": 6106,
+   "name": "Лейцин",
+   "via": "formula:C6H13N1O2"
+  },
+  "Al2S3": {
+   "status": "verified-formula",
+   "cid": 159369,
+   "name": "Сульфид алюминия",
+   "via": "formula:Al2S3"
+  },
+  "Na2PO3F": {
+   "status": "verified-structure",
+   "cid": 24266,
+   "name": "Монофторфосфат натрия",
+   "via": "formula:F1Na2O3P1"
+  },
+  "HN3": {
+   "status": "verified-structure",
+   "cid": 24530,
+   "name": "Азотистая кислота (гидразойная)",
+   "via": "formula:H1N3"
+  },
+  "(NH4)2Cr2O7": {
+   "status": "verified-structure",
+   "cid": 24600,
+   "name": "Дихромат аммония",
+   "via": "formula:H8Cr2N2O7"
+  },
+  "PtCl4": {
+   "status": "verified-formula",
+   "cid": 26031,
+   "name": "Хлорид платины(IV)",
+   "via": "formula:Cl4Pt1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "NaI": {
+   "status": "verified-formula",
+   "cid": 5238,
+   "name": "Иодид натрия",
+   "via": "formula:I1Na1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "GdCl3": {
+   "status": "verified-formula",
+   "cid": 61486,
+   "name": "Хлорид гадолиния",
+   "via": "formula:Cl3Gd1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "In2S3": {
+   "status": "verified-formula",
+   "cid": 160966,
+   "name": "Сульфид индия(III)",
+   "via": "formula:In2S3"
+  },
+  "ClNO2": {
+   "status": "verified-formula",
+   "cid": 15431084,
+   "name": "Хлорид нитроила",
+   "via": "formula:Cl1N1O2",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "Na2S": {
+   "status": "verified-formula",
+   "cid": 14804,
+   "name": "Сульфид натрия",
+   "via": "formula:Na2S1"
+  },
+  "K2S4O6": {
+   "status": "verified-structure",
+   "cid": 61701,
+   "name": "Тетратионат калия",
+   "via": "formula:K2O6S4"
+  },
+  "Sr(NO3)2": {
+   "status": "verified-structure",
+   "cid": 24848,
+   "name": "Нитрат стронция",
+   "via": "formula:N2O6Sr1"
+  },
+  "LiHCO3": {
+   "status": "verified-structure",
+   "cid": 23678576,
+   "name": "Гидрокарбонат лития",
+   "via": "formula:C1H1Li1O3",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "Ca(C2H5CO2)2": {
+   "status": "verified-structure",
+   "cid": 19999,
+   "name": "Пропионат кальция",
+   "via": "formula:C6H10Ca1O4"
+  },
+  "GaCl3": {
+   "status": "verified-structure",
+   "cid": 26010,
+   "name": "Хлорид галлия",
+   "via": "formula:Cl3Ga1"
+  },
+  "KCN": {
+   "status": "verified-structure",
+   "cid": 9032,
+   "name": "Цианид калия",
+   "via": "formula:C1K1N1",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "Li3N": {
+   "status": "not-found",
+   "name": "Нитрид лития"
+  },
+  "UO2(NO3)2": {
+   "status": "verified-structure",
+   "cid": 92043144,
+   "name": "Нитрат уранила",
+   "via": "formula:N2O8U1"
+  },
+  "AlPO4": {
+   "status": "verified-structure",
+   "cid": 64655,
+   "name": "Фосфат алюминия",
+   "via": "formula:Al1O4P1"
+  },
+  "BaC2O4": {
+   "status": "verified-structure",
+   "cid": 68201,
+   "name": "Оксалат бария",
+   "via": "formula:C2Ba1O4"
+  },
+  "Pb3(OH)2(CO3)2": {
+   "status": "verified-structure",
+   "cid": 14834,
+   "name": "Белый свинец (гидроксокарбонат свинца)",
+   "via": "formula:C2H2O8Pb3"
+  },
+  "UO2(C2O4)": {
+   "status": "verified-formula",
+   "cid": 87135135,
+   "name": "Оксалат уранила",
+   "via": "formula:C2O6U1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "Hg(NO3)2": {
+   "status": "verified-structure",
+   "cid": 24864,
+   "name": "Нитрат ртути(II)",
+   "via": "formula:Hg1N2O6"
+  },
+  "GaBr3": {
+   "status": "verified-structure",
+   "cid": 83477,
+   "name": "Бромид галлия",
+   "via": "formula:Br3Ga1"
+  },
+  "C2O4H2": {
+   "status": "verified-structure",
+   "cid": 971,
+   "name": "Оксаловая (щавелевая) кислота",
+   "via": "formula:C2H2O4"
+  },
+  "WCl6": {
+   "status": "verified-structure",
+   "cid": 83301,
+   "name": "Хлорид вольфрама(VI)",
+   "via": "formula:Cl6W1"
+  },
+  "W": {
+   "status": "verified-formula",
+   "cid": 23964,
+   "name": "Вольфрам",
+   "via": "formula:W1"
+  },
+  "OsO4": {
+   "status": "verified-structure",
+   "cid": 30318,
+   "name": "Тетраоксид осмия",
+   "via": "formula:O4Os1"
+  },
+  "SnO": {
+   "status": "verified-formula",
+   "cid": 88989,
+   "name": "Оксид олова(II)",
+   "via": "formula:O1Sn1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Kr": {
+   "status": "verified-formula",
+   "cid": 66380,
+   "name": "Криптон",
+   "via": "formula:Kr1"
+  },
+  "Fe2(SO4)3": {
+   "status": "verified-structure",
+   "cid": 24826,
+   "name": "Сульфат железа(III)",
+   "via": "formula:Fe2O12S3"
+  },
+  "(NH4)3PO4": {
+   "status": "verified-structure",
+   "cid": 159282,
+   "name": "Фосфат аммония",
+   "via": "formula:H12N3O4P1"
+  },
+  "MgS": {
+   "status": "verified-formula",
+   "cid": 82824,
+   "name": "Сульфид магния",
+   "via": "formula:Mg1S1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "P2": {
+   "status": "verified-structure",
+   "cid": 5460700,
+   "name": "Двухатомный фосфор (P2)",
+   "via": "formula:P2"
+  },
+  "HNNH": {
+   "status": "verified-structure",
+   "cid": 123195,
+   "name": "Диазен (диимид)",
+   "via": "formula:H2N2"
+  },
+  "AsF3": {
+   "status": "verified-structure",
+   "cid": 24571,
+   "name": "Фторид мышьяка(III)",
+   "via": "formula:As1F3"
+  },
+  "ClCN": {
+   "status": "verified-structure",
+   "cid": 10477,
+   "name": "Хлорциан (цианогенхлорид)",
+   "via": "formula:C1Cl1N1"
+  },
+  "Cl2BBCl2": {
+   "status": "verified-structure",
+   "cid": 139548,
+   "name": "Тетрахлорид дибора",
+   "via": "formula:B2Cl4"
+  },
+  "SbH3": {
+   "status": "verified-structure",
+   "cid": 9359,
+   "name": "Стибин",
+   "via": "formula:H3Sb1"
+  },
+  "HCCCCH": {
+   "status": "verified-structure",
+   "cid": 9997,
+   "name": "Диацетилен",
+   "via": "formula:C4H2"
+  },
+  "C3H7NO3": {
+   "status": "verified-structure",
+   "cid": 5951,
+   "name": "Серин",
+   "via": "formula:C3H7N1O3"
+  },
+  "C3H4O3": {
+   "status": "verified-structure",
+   "cid": 1060,
+   "name": "Пирувовая (пировиноградная) кислота",
+   "via": "formula:C3H4O3"
+  },
+  "CH3I": {
+   "status": "verified-structure",
+   "cid": 6328,
+   "name": "Иодметан",
+   "via": "formula:C1H3I1"
+  },
+  "Li2O": {
+   "status": "verified-formula",
+   "cid": 166630,
+   "name": "Оксид лития",
+   "via": "formula:Li2O1"
+  },
+  "Li2Se": {
+   "status": "verified-formula",
+   "cid": 82935,
+   "name": "Селенид лития",
+   "via": "formula:Li2Se1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "BaS": {
+   "status": "verified-formula",
+   "cid": 6857597,
+   "name": "Сульфид бария",
+   "via": "formula:Ba1S1"
+  },
+  "CaS": {
+   "status": "verified-formula",
+   "cid": 10197613,
+   "name": "Сульфид кальция",
+   "via": "formula:Ca1S1"
+  },
+  "Cs2S": {
+   "status": "verified-formula",
+   "cid": 14496896,
+   "name": "Сульфид цезия",
+   "via": "formula:Cs2S1"
+  },
+  "Cl2SO": {
+   "status": "verified-structure",
+   "cid": 24386,
+   "name": "Хлорид тионила",
+   "via": "formula:Cl2O1S1"
+  },
+  "IOF5": {
+   "status": "verified-structure",
+   "cid": 23237529,
+   "name": "Оксопентафторид иода",
+   "via": "formula:F5I1O1"
+  },
+  "Cl2SeO": {
+   "status": "verified-structure",
+   "cid": 24647,
+   "name": "Хлорид селенила",
+   "via": "formula:Cl2O1Se1"
+  },
+  "F2SO": {
+   "status": "verified-structure",
+   "cid": 24548,
+   "name": "Фторид тионила",
+   "via": "formula:F2O1S1"
+  },
+  "H3CCN": {
+   "status": "verified-structure",
+   "cid": 6342,
+   "name": "Ацетонитрил",
+   "via": "formula:C2H3N1"
+  },
+  "H2C=C=CH2": {
+   "status": "verified-formula",
+   "cid": 6335,
+   "name": "Аллен (пропадиен)",
+   "via": "formula:C3H4",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "K4[O3POPO3]": {
+   "status": "verified-structure",
+   "cid": 23740,
+   "name": "Пирофосфат калия",
+   "via": "formula:K4O7P2"
+  },
+  "Li2": {
+   "status": "verified-structure",
+   "cid": 139759,
+   "name": "Двухатомный литий (Li2)",
+   "via": "formula:Li2"
+  },
+  "CH3CH2F": {
+   "status": "verified-structure",
+   "cid": 9620,
+   "name": "Фторэтан",
+   "via": "formula:C2H5F1"
+  },
+  "CH2F2": {
+   "status": "verified-structure",
+   "cid": 6345,
+   "name": "Дифторметан",
+   "via": "formula:C1H2F2"
+  },
+  "UF6": {
+   "status": "verified-structure",
+   "cid": 24560,
+   "name": "Фторид урана(VI)",
+   "via": "formula:F6U1"
+  },
+  "NH4F": {
+   "status": "verified-structure",
+   "cid": 25516,
+   "name": "Фторид аммония",
+   "via": "formula:H4F1N1"
+  },
+  "MnO": {
+   "status": "verified-formula",
+   "cid": 14940,
+   "name": "Оксид марганца(II)",
+   "via": "formula:Mn1O1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Pd": {
+   "status": "verified-formula",
+   "cid": 23938,
+   "name": "Палладий",
+   "via": "formula:Pd1"
+  },
+  "C2H5SH": {
+   "status": "verified-formula",
+   "cid": 1068,
+   "name": "Этантиол",
+   "via": "formula:C2H6S1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "Na3PO4": {
+   "status": "verified-structure",
+   "cid": 24243,
+   "name": "Фосфат натрия",
+   "via": "formula:Na3O4P1"
+  },
+  "CdI2": {
+   "status": "verified-formula",
+   "cid": 24635,
+   "name": "Иодид кадмия",
+   "via": "formula:Cd1I2"
+  },
+  "CH3CH=CH2": {
+   "status": "verified-structure",
+   "cid": 8252,
+   "name": "Пропен (пропилен)",
+   "via": "formula:C3H6"
+  },
+  "CF2ClCFCl2": {
+   "status": "verified-structure",
+   "cid": 6428,
+   "name": "Трихлортрифторэтан",
+   "via": "formula:C2Cl3F3"
+  },
+  "C3H5N3O9": {
+   "status": "verified-structure",
+   "cid": 4510,
+   "name": "Нитроглицерин",
+   "via": "formula:C3H5N3O9"
+  },
+  "CH2=CH–CH=CH2": {
+   "status": "verified-structure",
+   "cid": 7845,
+   "name": "1,3-Бутадиен",
+   "via": "formula:C4H6"
+  },
+  "NaClO3": {
+   "status": "verified-structure",
+   "cid": 516902,
+   "name": "Хлорат натрия",
+   "via": "formula:Cl1Na1O3",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "CH3CHO": {
+   "status": "verified-formula",
+   "cid": 6354,
+   "name": "Ацетальдегид (этаналь)",
+   "via": "formula:C2H4O1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "N₂O₂": {
+   "status": "conflict",
+   "cid": 114954,
+   "name": "Оксид диазота (N2O2)",
+   "via": "formula:N2O2",
+   "detail": "наши: N-O:2x2 N-N:1x1; pubchem: O-O:2x1 N-N:3x1"
+  },
+  "Ba3(PO4)2": {
+   "status": "verified-structure",
+   "cid": 165803,
+   "name": "Фосфат бария",
+   "via": "formula:Ba3O8P2"
+  },
+  "KI3": {
+   "status": "verified-structure",
+   "cid": 105053,
+   "name": "Трийодид калия",
+   "via": "formula:I3K1",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "BaSO3": {
+   "status": "verified-structure",
+   "cid": 6096951,
+   "name": "Сульфит бария",
+   "via": "formula:Ba1O3S1"
+  },
+  "HOCN": {
+   "status": "conflict",
+   "cid": 6347,
+   "name": "Циановая кислота",
+   "via": "formula:C1H1N1O1",
+   "detail": "наши: H-O:1x1 C-O:1x1 C-N:3x1; pubchem: C-O:2x1 C-N:2x1 H-N:1x1"
+  },
+  "S2": {
+   "status": "verified-structure",
+   "cid": 5460602,
+   "name": "Двухатомная сера (S2)",
+   "via": "formula:S2"
+  },
+  "Cl2O": {
+   "status": "verified-structure",
+   "cid": 24646,
+   "name": "Оксид хлора(I)",
+   "via": "formula:Cl2O1"
+  },
+  "H2Te": {
+   "status": "verified-structure",
+   "cid": 21765,
+   "name": "Теллуроводород",
+   "via": "formula:H2Te1"
+  },
+  "NaHSeO3": {
+   "status": "verified-structure",
+   "cid": 23669629,
+   "name": "Гидроселенит натрия",
+   "via": "formula:H1Na1O3Se1",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "HOI": {
+   "status": "verified-structure",
+   "cid": 123340,
+   "name": "Йодноватистая кислота",
+   "via": "formula:H1I1O1"
+  },
+  "CH3CH(OH)CO2H": {
+   "status": "verified-structure",
+   "cid": 612,
+   "name": "Молочная кислота",
+   "via": "formula:C3H6O3"
+  },
+  "KHCO2": {
+   "status": "verified-structure",
+   "cid": 2735122,
+   "name": "Формиат калия",
+   "via": "formula:C1H1K1O2",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "CH3NH3Br": {
+   "status": "verified-formula",
+   "cid": 13000536,
+   "name": "Бромид метиламмония",
+   "via": "formula:C1H6Br1N1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "NH4Br": {
+   "status": "verified-structure",
+   "cid": 25514,
+   "name": "Бромид аммония",
+   "via": "formula:H4Br1N1"
+  },
+  "Pb(OH)Cl": {
+   "status": "verified-structure",
+   "cid": 44149696,
+   "name": "Хлорид-гидроксид свинца(II)",
+   "via": "formula:H1Cl1O1Pb1"
+  },
+  "Ca3(AsO4)2": {
+   "status": "verified-structure",
+   "cid": 24501,
+   "name": "Арсенат кальция",
+   "via": "formula:As2Ca3O8"
+  },
+  "PbS": {
+   "status": "verified-formula",
+   "cid": 14819,
+   "name": "Сульфид свинца(II)",
+   "via": "formula:Pb1S1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "CoSO3": {
+   "status": "verified-structure",
+   "cid": 18760923,
+   "name": "Сульфит кобальта(II)",
+   "via": "formula:Co1O3S1"
+  },
+  "PbCO3": {
+   "status": "verified-structure",
+   "cid": 11727,
+   "name": "Карбонат свинца(II)",
+   "via": "formula:C1O3Pb1"
+  },
+  "Tl2S": {
+   "status": "verified-formula",
+   "cid": 159376,
+   "name": "Сульфид таллия(I)",
+   "via": "formula:S1Tl2"
+  },
+  "Sr3(PO4)2": {
+   "status": "verified-structure",
+   "cid": 159737,
+   "name": "Фосфат стронция",
+   "via": "formula:O8P2Sr3"
+  },
+  "SrSO4": {
+   "status": "verified-structure",
+   "cid": 3084026,
+   "name": "Сульфат стронция",
+   "via": "formula:O4S1Sr1"
+  },
+  "LaF3": {
+   "status": "verified-formula",
+   "cid": 83675,
+   "name": "Фторид лантана(III)",
+   "via": "formula:F3La1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "BaSeO4": {
+   "status": "verified-structure",
+   "cid": 134655,
+   "name": "Селенат бария",
+   "via": "formula:Ba1O4Se1"
+  },
+  "La2(MoO4)3": {
+   "status": "verified-structure",
+   "cid": 22184344,
+   "name": "Молибдат лантана(III)",
+   "via": "formula:La2Mo3O12"
+  },
+  "KHC4H4O6": {
+   "status": "verified-structure",
+   "cid": 23681127,
+   "name": "Гидротартрат калия",
+   "via": "formula:C4H5K1O6",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "CaI2": {
+   "status": "verified-formula",
+   "cid": 5462722,
+   "name": "Иодид кальция",
+   "via": "formula:Ca1I2"
+  },
+  "TlNO3": {
+   "status": "verified-structure",
+   "cid": 24937,
+   "name": "Нитрат таллия(I)",
+   "via": "formula:N1O3Tl1"
+  },
+  "MgC2O4": {
+   "status": "verified-structure",
+   "cid": 68353,
+   "name": "Оксалат магния",
+   "via": "formula:C2Mg1O4"
+  },
+  "PbF2": {
+   "status": "verified-formula",
+   "cid": 24549,
+   "name": "Фторид свинца(II)",
+   "via": "formula:F2Pb1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "InF3": {
+   "status": "verified-formula",
+   "cid": 82212,
+   "name": "Фторид индия(III)",
+   "via": "formula:F3In1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Co(OH)2": {
+   "status": "verified-structure",
+   "cid": 10129900,
+   "name": "Гидроксид кобальта(II)",
+   "via": "formula:H2Co1O2"
+  },
+  "Pb3(PO4)2": {
+   "status": "verified-structure",
+   "cid": 24009,
+   "name": "Фосфат свинца(II)",
+   "via": "formula:O8P2Pb3"
+  },
+  "SrCrO4": {
+   "status": "verified-structure",
+   "cid": 24599,
+   "name": "Хромат стронция",
+   "via": "formula:Cr1O4Sr1"
+  },
+  "CaC2O4": {
+   "status": "verified-structure",
+   "cid": 33005,
+   "name": "Оксалат кальция",
+   "via": "formula:C2Ca1O4"
+  },
+  "La(IO3)3": {
+   "status": "verified-structure",
+   "cid": 15794045,
+   "name": "Иодат лантана(III)",
+   "via": "formula:I3La1O9"
+  },
+  "Cu(IO3)2": {
+   "status": "verified-structure",
+   "cid": 9801829,
+   "name": "Иодат меди(II)",
+   "via": "formula:Cu1I2O6"
+  },
+  "SrCO3": {
+   "status": "verified-structure",
+   "cid": 15407,
+   "name": "Карбонат стронция",
+   "via": "formula:C1O3Sr1"
+  },
+  "SnI2": {
+   "status": "verified-formula",
+   "cid": 25138,
+   "name": "Иодид олова(II)",
+   "via": "formula:I2Sn1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "SbF5": {
+   "status": "verified-structure",
+   "cid": 24557,
+   "name": "Фторид сурьмы(V)",
+   "via": "formula:F5Sb1"
+  },
+  "Tl(OH)3": {
+   "status": "verified-structure",
+   "cid": 20466441,
+   "name": "Гидроксид таллия(III)",
+   "via": "formula:H3O3Tl1"
+  },
+  "CoBr2": {
+   "status": "verified-formula",
+   "cid": 24610,
+   "name": "Бромид кобальта(II)",
+   "via": "formula:Br2Co1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "PbO2": {
+   "status": "verified-formula",
+   "cid": 14793,
+   "name": "Оксид свинца(IV)",
+   "via": "formula:O2Pb1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Cu(OH)": {
+   "status": "verified-structure",
+   "cid": 9855444,
+   "name": "Гидроксид меди(I)",
+   "via": "formula:H1Cu1O1"
+  },
+  "CuNO3": {
+   "status": "verified-structure",
+   "cid": 10154057,
+   "name": "Нитрат меди(I)",
+   "via": "formula:Cu1N1O3"
+  },
+  "Fe(NO3)2": {
+   "status": "verified-structure",
+   "cid": 9815404,
+   "name": "Нитрат железа(II)",
+   "via": "formula:Fe1N2O6"
+  },
+  "HgS": {
+   "status": "verified-formula",
+   "cid": 62402,
+   "name": "Сульфид ртути(II)",
+   "via": "formula:Hg1S1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Ni(NO3)2": {
+   "status": "verified-structure",
+   "cid": 25736,
+   "name": "Нитрат никеля(II)",
+   "via": "formula:N2Ni1O6"
+  },
+  "LiH": {
+   "status": "verified-formula",
+   "cid": 62714,
+   "name": "Гидрид лития",
+   "via": "formula:H1Li1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "CrBr3": {
+   "status": "verified-formula",
+   "cid": 5155129,
+   "name": "Бромид хрома(III)",
+   "via": "formula:Br3Cr1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Zn(NO3)2": {
+   "status": "verified-structure",
+   "cid": 24518,
+   "name": "Нитрат цинка",
+   "via": "formula:N2O6Zn1"
+  },
+  "Hg2(NO3)2": {
+   "status": "verified-formula",
+   "cid": 12724919,
+   "name": "Нитрат ртути(I)",
+   "via": "formula:Hg2N2O6",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "SnO2": {
+   "status": "verified-formula",
+   "cid": 16747781,
+   "name": "Оксид олова(IV)",
+   "via": "formula:O2Sn1"
+  },
+  "H3B": {
+   "status": "verified-structure",
+   "cid": 6331,
+   "name": "Боран",
+   "via": "formula:H3B1"
+  },
+  "BBr3": {
+   "status": "verified-structure",
+   "cid": 25134,
+   "name": "Бромид бора",
+   "via": "formula:B1Br3"
+  },
+  "SiCl3H": {
+   "status": "verified-structure",
+   "cid": 24811,
+   "name": "Трихлорсилан",
+   "via": "formula:H1Cl3Si1"
+  },
+  "SiCl2F2": {
+   "status": "verified-structure",
+   "cid": 13751620,
+   "name": "Дихлордифторсилан",
+   "via": "formula:Cl2F2Si1"
+  },
+  "TeO2": {
+   "status": "verified-structure",
+   "cid": 62638,
+   "name": "Оксид теллура(IV)",
+   "via": "formula:O2Te1"
+  },
+  "Sb2S3": {
+   "status": "verified-formula",
+   "cid": 16685273,
+   "name": "Сульфид сурьмы(III)",
+   "via": "formula:S3Sb2",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "GeF4": {
+   "status": "verified-structure",
+   "cid": 82215,
+   "name": "Фторид германия(IV)",
+   "via": "formula:F4Ge1"
+  },
+  "GeH4": {
+   "status": "verified-structure",
+   "cid": 23984,
+   "name": "Герман (гидрид германия)",
+   "via": "formula:H4Ge1"
+  },
+  "Cl2O7": {
+   "status": "verified-structure",
+   "cid": 123272,
+   "name": "Оксид хлора(VII)",
+   "via": "formula:Cl2O7"
+  },
+  "AsCl3": {
+   "status": "verified-structure",
+   "cid": 24570,
+   "name": "Хлорид мышьяка(III)",
+   "via": "formula:As1Cl3"
+  },
+  "KH": {
+   "status": "verified-formula",
+   "cid": 82127,
+   "name": "Гидрид калия",
+   "via": "formula:H1K1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "AsF5": {
+   "status": "verified-structure",
+   "cid": 82223,
+   "name": "Фторид мышьяка(V)",
+   "via": "formula:As1F5"
+  },
+  "PH4I": {
+   "status": "verified-structure",
+   "cid": 166618,
+   "name": "Иодид фосфония",
+   "via": "formula:H4I1P1"
+  },
+  "PBr3": {
+   "status": "verified-structure",
+   "cid": 24614,
+   "name": "Бромид фосфора(III)",
+   "via": "formula:Br3P1"
+  },
+  "H3PO2": {
+   "status": "verified-structure",
+   "cid": 4124402,
+   "name": "Фосфорноватая кислота",
+   "via": "formula:H3O2P1"
+  },
+  "POF3": {
+   "status": "verified-structure",
+   "cid": 83516,
+   "name": "Оксотрифторид фосфора",
+   "via": "formula:F3O1P1"
+  },
+  "NaH2PO3": {
+   "status": "verified-formula",
+   "cid": 23708894,
+   "name": "Дигидрофосфит натрия",
+   "via": "formula:H2Na1O3P1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "Na3P": {
+   "status": "verified-formula",
+   "cid": 61547,
+   "name": "Фосфид натрия",
+   "via": "formula:Na3P1"
+  },
+  "Na4P2O7": {
+   "status": "verified-structure",
+   "cid": 24403,
+   "name": "Пирофосфат натрия",
+   "via": "formula:Na4O7P2"
+  },
+  "Fr": {
+   "status": "verified-formula",
+   "cid": 6328145,
+   "name": "Франций",
+   "via": "formula:Fr1"
+  },
+  "ZnCO3": {
+   "status": "verified-structure",
+   "cid": 19005,
+   "name": "Карбонат цинка",
+   "via": "formula:C1O3Zn1"
+  },
+  "Cs2CO3": {
+   "status": "verified-structure",
+   "cid": 10796,
+   "name": "Карбонат цезия",
+   "via": "formula:C1Cs2O3"
+  },
+  "H2SeO4": {
+   "status": "verified-structure",
+   "cid": 1089,
+   "name": "Селеновая кислота",
+   "via": "formula:H2O4Se1"
+  },
+  "KHS": {
+   "status": "verified-structure",
+   "cid": 102109,
+   "name": "Гидросульфид калия",
+   "via": "formula:H1K1S1",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "SrCl2": {
+   "status": "verified-formula",
+   "cid": 5362485,
+   "name": "Хлорид стронция",
+   "via": "formula:Cl2Sr1"
+  },
+  "HBrO3": {
+   "status": "verified-structure",
+   "cid": 24445,
+   "name": "Бромноватая кислота",
+   "via": "formula:H1Br1O3"
+  },
+  "BrF3": {
+   "status": "verified-structure",
+   "cid": 24594,
+   "name": "Фторид брома(III)",
+   "via": "formula:Br1F3"
+  },
+  "PBr5": {
+   "status": "verified-structure",
+   "cid": 62678,
+   "name": "Бромид фосфора(V)",
+   "via": "formula:Br5P1"
+  },
+  "H5IO6": {
+   "status": "verified-structure",
+   "cid": 25289,
+   "name": "Ортойодная кислота",
+   "via": "formula:H5I1O6"
+  },
+  "KrF2": {
+   "status": "verified-structure",
+   "cid": 83721,
+   "name": "Фторид криптона",
+   "via": "formula:F2Kr1"
+  },
+  "NaMnO4": {
+   "status": "verified-structure",
+   "cid": 23673458,
+   "name": "Перманганат натрия",
+   "via": "formula:Mn1Na1O4",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "Sc": {
+   "status": "verified-formula",
+   "cid": 23952,
+   "name": "Скандий",
+   "via": "formula:Sc1"
+  },
+  "Ru": {
+   "status": "verified-formula",
+   "cid": 23950,
+   "name": "Рутений",
+   "via": "formula:Ru1"
+  },
+  "Sm": {
+   "status": "verified-formula",
+   "cid": 23951,
+   "name": "Самарий",
+   "via": "formula:Sm1"
+  },
+  "Lu": {
+   "status": "verified-formula",
+   "cid": 23929,
+   "name": "Лютеций",
+   "via": "formula:Lu1"
+  },
+  "La2O3": {
+   "status": "verified-formula",
+   "cid": 150906,
+   "name": "Оксид лантана(III)",
+   "via": "formula:La2O3"
+  },
+  "Nb": {
+   "status": "verified-formula",
+   "cid": 23936,
+   "name": "Ниобий",
+   "via": "formula:Nb1"
+  },
+  "Mo": {
+   "status": "verified-formula",
+   "cid": 23932,
+   "name": "Молибден",
+   "via": "formula:Mo1"
+  },
+  "CaSiO3": {
+   "status": "verified-structure",
+   "cid": 26370,
+   "name": "Силикат кальция",
+   "via": "formula:Ca1O3Si1"
+  },
+  "Mn2O7": {
+   "status": "verified-formula",
+   "cid": 13879826,
+   "name": "Оксид марганца(VII)",
+   "via": "formula:Mn2O7",
+   "detail": "у PubChem нет графа связей (ионное)"
+  },
+  "HMnO4": {
+   "status": "verified-structure",
+   "cid": 422689,
+   "name": "Пермангановая кислота",
+   "via": "formula:H1Mn1O4"
+  },
+  "VCl4": {
+   "status": "verified-structure",
+   "cid": 24273,
+   "name": "Хлорид ванадия(IV)",
+   "via": "formula:Cl4V1"
+  },
+  "V": {
+   "status": "verified-formula",
+   "cid": 23990,
+   "name": "Ванадий",
+   "via": "formula:V1"
+  },
+  "Mn2O3": {
+   "status": "verified-formula",
+   "cid": 14824,
+   "name": "Оксид марганца(III)",
+   "via": "formula:Mn2O3",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Cr2(SO4)3": {
+   "status": "verified-structure",
+   "cid": 24930,
+   "name": "Сульфат хрома(III)",
+   "via": "formula:Cr2O12S3"
+  },
+  "CrO": {
+   "status": "verified-formula",
+   "cid": 3037052,
+   "name": "Оксид хрома(II)",
+   "via": "formula:Cr1O1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "FeCO3": {
+   "status": "verified-structure",
+   "cid": 11248,
+   "name": "Карбонат железа(II)",
+   "via": "formula:C1Fe1O3"
+  },
+  "Co2O3": {
+   "status": "verified-formula",
+   "cid": 4110762,
+   "name": "Оксид кобальта(III)",
+   "via": "formula:Co2O3",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "NiO": {
+   "status": "verified-formula",
+   "cid": 14805,
+   "name": "Оксид никеля(II)",
+   "via": "formula:Ni1O1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "Cu2O": {
+   "status": "verified-formula",
+   "cid": 18346908,
+   "name": "Оксид меди(I)",
+   "via": "formula:Cu2O1",
+   "detail": "конвенция: у нас ионная запись, у PubChem ковалентная"
+  },
+  "C2H8N2": {
+   "status": "verified-structure",
+   "cid": 3301,
+   "name": "Этилендиамин",
+   "via": "formula:C2H8N2"
+  },
+  "P(CH3)3": {
+   "status": "verified-structure",
+   "cid": 68983,
+   "name": "Триметилфосфин",
+   "via": "formula:C3H9P1"
+  },
+  "C6H10": {
+   "status": "verified-formula",
+   "cid": 8079,
+   "name": "Гексин-3",
+   "via": "formula:C6H10",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C7H12": {
+   "status": "verified-formula",
+   "cid": 11574,
+   "name": "Гептин-2",
+   "via": "formula:C7H12",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C4H8Br2": {
+   "status": "verified-structure",
+   "cid": 8056,
+   "name": "2,2-Дибромбутан",
+   "via": "formula:C4H8Br2"
+  },
+  "C4H8Cl2": {
+   "status": "verified-structure",
+   "cid": 24233,
+   "name": "2,3-Дихлорбутан",
+   "via": "formula:C4H8Cl2"
+  },
+  "C9H16": {
+   "status": "verified-formula",
+   "cid": 141725,
+   "name": "5,5-Диметилгептин-2",
+   "via": "formula:C9H16",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C6H11Cl": {
+   "status": "verified-formula",
+   "cid": 10952,
+   "name": "3-Хлоргексен-2 (цис)",
+   "via": "formula:C6H11Cl1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C2F4": {
+   "status": "verified-structure",
+   "cid": 8301,
+   "name": "Тетрафторэтилен",
+   "via": "formula:C2F4"
+  },
+  "C3H7Br": {
+   "status": "verified-structure",
+   "cid": 7840,
+   "name": "2-Бромпропан",
+   "via": "formula:C3H7Br1"
+  },
+  "C8H18O": {
+   "status": "verified-structure",
+   "cid": 957,
+   "name": "2,2-Диметилгексанол-3",
+   "via": "formula:C8H18O1"
+  },
+  "C7H16O": {
+   "status": "verified-formula",
+   "cid": 8129,
+   "name": "2-Этоксипентан",
+   "via": "formula:C7H16O1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C7H13Br": {
+   "status": "verified-formula",
+   "cid": 16992,
+   "name": "4-Бромгептен-2 (цис)",
+   "via": "formula:C7H13Br1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C9H20": {
+   "status": "verified-structure",
+   "cid": 8141,
+   "name": "2,2,3-Триметилгексан",
+   "via": "formula:C9H20"
+  },
+  "CH3CH2COOC2H5": {
+   "status": "verified-formula",
+   "cid": 7991,
+   "name": "Пропионат этиля (этилпропионат)",
+   "via": "formula:C5H10O2",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "(CH3)3NH": {
+   "status": "verified-structure",
+   "cid": 1146,
+   "name": "Триметиламин",
+   "via": "formula:C3H9N1"
+  },
+  "CH3NH3+Cl-": {
+   "status": "verified-structure",
+   "cid": 11637,
+   "name": "Хлорид метиламмония",
+   "via": "formula:C1H6Cl1N1"
+  },
+  "name:radium": {
+   "status": "verified-formula",
+   "cid": 9877911,
+   "name": "Радий",
+   "via": "formula:Ra1"
+  },
+  "name:silicon tetraiodide": {
+   "status": "verified-structure",
+   "cid": 83498,
+   "name": "Иодид кремния(IV)",
+   "via": "formula:I4Si1"
+  },
+  "name:silane": {
+   "status": "verified-structure",
+   "cid": 23953,
+   "name": "Силан",
+   "via": "formula:H4Si1"
+  },
+  "name:sodium bromate": {
+   "status": "verified-structure",
+   "cid": 23668195,
+   "name": "Бромат натрия",
+   "via": "formula:Br1Na1O3",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "name:potassium perchlorate": {
+   "status": "verified-structure",
+   "cid": 516900,
+   "name": "Перхлорат калия",
+   "via": "formula:Cl1K1O4",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "name:potassium hypochlorite": {
+   "status": "verified-structure",
+   "cid": 23665762,
+   "name": "Гипохлорит калия",
+   "via": "formula:Cl1K1O1",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  },
+  "name:ethyl acetate": {
+   "status": "verified-formula",
+   "cid": 6590,
+   "name": "Этилацетат (ацетат этиля)",
+   "via": "formula:C4H8O2",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "name:ethylammonium chloride": {
+   "status": "verified-formula",
+   "cid": 10473,
+   "name": "Хлорид этиламмония",
+   "via": "formula:C2H8Cl1N1",
+   "detail": "ручная редакторская сверка: PubChem вернул изомер или конвенционную запись; структура редактора"
+  },
+  "C17H35CO2Na": {
+   "status": "verified-structure",
+   "cid": 2724691,
+   "name": "Стеарат натрия",
+   "via": "formula:C18H35Na1O2",
+   "detail": "совпало после фильтра 1 нестандартных связей PubChem"
+  }
+ }
+}

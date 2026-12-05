@@ -52,6 +52,7 @@ export const ru = {
   'properties.composition': 'Состав',
   'properties.hypothetical': 'Гипотетическое соединение — валентности соблюдены, но такого вещества нет в каталоге',
   'properties.source.pubchem': 'Справочные значения: PubChem (на проверке)',
+  'properties.unverified': 'на сверке — запись из задач, ждёт подтверждения (TR-8)',
   'formula.hillNote': 'запись по Хиллу — соединение вне каталога',
   'properties.atomCount': '{count} ат.',
   'properties.state.gas': 'газ',
