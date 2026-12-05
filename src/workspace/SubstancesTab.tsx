@@ -18,7 +18,8 @@ import { t } from '../i18n/ru';
 interface SubstancesTabProps {
   onAdd: (substanceId: string) => void;
   /** v0.44: наведение на строку — описание вещества в правой информационной области. */
-  onHover: (substanceId: string | null) => void;
+  /** v0.64: одинарный клик/фокус — описание в информационной области; двойной клик — на поднос. */
+  onSelect: (substanceId: string) => void;
   /** v0.63: показанная в инфо-области строка подсвечивается (липкая область). */
   shownId: string | null;
 }
@@ -32,7 +33,7 @@ const CATALOG_ELEMENTS = [
 /** v0.46: ширина чипа формулы — по самой длинной формуле каталога. */
 const FORMULA_CH = Math.max(...SUBSTANCES.map((s) => s.displayFormula.length));
 
-export function SubstancesTab({ onAdd, onHover, shownId }: SubstancesTabProps) {
+export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) {
   const [classFilter, setClassFilter] = useState<'any' | SubstanceClass>('any');
   const [elementFilter, setElementFilter] = useState<'any' | string>('any');
   const [stateFilter, setStateFilter] = useState<'any' | 'solid' | 'liquid' | 'gas'>('any');
@@ -124,9 +125,12 @@ export function SubstancesTab({ onAdd, onHover, shownId }: SubstancesTabProps) {
               key={substance.id}
               type="button"
               data-substance-card={substance.id}
-              onClick={() => onAdd(substance.id)}
-              onMouseEnter={() => onHover(substance.id)}
-              onFocus={() => onHover(substance.id)}
+              onClick={() => onSelect(substance.id)}
+              onDoubleClick={() => onAdd(substance.id)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') onAdd(substance.id);
+              }}
+              onFocus={() => onSelect(substance.id)}
               className={`flex items-center justify-between gap-2 rounded-md bg-white px-2.5 py-1.5 text-left ring-1 hover:bg-slate-50 dark:bg-slate-800 dark:hover:bg-slate-700 ${
                 // v0.63: показанная в инфо-области строка подсвечена.
                 substance.id === shownId ? 'ring-sky-600' : 'ring-slate-200 dark:ring-0'

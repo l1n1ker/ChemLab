@@ -56,7 +56,7 @@ function card(substanceId: string): HTMLElement {
 async function takeAtoms(user: ReturnType<typeof userEvent.setup>, symbols: string[]) {
   await openShop(user);
   for (const symbol of symbols) {
-    await user.click(cell(symbol));
+    await user.dblClick(cell(symbol));
   }
   await user.click(screen.getByRole('button', { name: 'Готово' }));
 }
@@ -91,9 +91,9 @@ describe('FR-28: магазин — модалка с периодической
     const { container } = render(<App />);
     await openShop(user);
 
-    await user.click(cell('O'));
-    await user.click(cell('H'));
-    await user.click(cell('H'));
+    await user.dblClick(cell('O'));
+    await user.dblClick(cell('H'));
+    await user.dblClick(cell('H'));
 
     // Корзина: чипы со счётчиками; модалка не закрылась при выборе.
     expect(screen.getByRole('dialog')).toBeInTheDocument();
@@ -114,7 +114,7 @@ describe('FR-28: магазин — модалка с периодической
     const user = userEvent.setup();
     const { container } = render(<App />);
     await openShop(user);
-    await user.click(cell('O'));
+    await user.dblClick(cell('O'));
     fireEvent.keyDown(window, { key: 'Escape' });
 
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
@@ -168,7 +168,7 @@ describe('FR-29: фильтры и поиск таблицы', () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
-    await user.click(cell('O'));
+    await user.dblClick(cell('O'));
     await user.selectOptions(screen.getByLabelText('Категория'), 'metal');
     expect(screen.getByRole('button', { name: 'O' })).toBeInTheDocument();
   });
@@ -201,9 +201,9 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
 
-    await user.click(card('h2o'));
-    await user.click(card('co2'));
-    await user.click(card('co2'));
+    await user.dblClick(card('h2o'));
+    await user.dblClick(card('co2'));
+    await user.dblClick(card('co2'));
     expect(screen.getByRole('button', { name: /CO2 ×2/ })).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'Готово' }));
@@ -362,26 +362,30 @@ describe('FR-33: карточка атома', () => {
     expect(card.textContent).toContain('1');
   });
 
-  it('наведение на ячейку таблицы открывает карточку элемента (v0.43); область липкая (v0.63)', async () => {
+  it('клик выбирает и показывает карточку (v0.64), двойной клик — на поднос; область липкая (v0.63)', async () => {
     const user = userEvent.setup();
     render(<App />);
     await openShop(user);
-    await user.hover(cell('Na'));
 
     const info = () => screen.getByRole('dialog').querySelector('[data-shop-info="element"]');
+    expect(info()).toBeNull();
+
+    // Одинарный клик — выбор и карточка, на подносе пусто.
+    await user.click(cell('Na'));
     expect(info()!.textContent).toContain('Натрий');
     expect(info()!.textContent).toContain('металл');
-
-    // v0.63: уход курсора карточку не гасит — до неё можно довести указатель.
-    await user.unhover(cell('Na'));
-    expect(info()!.textContent).toContain('Натрий');
     expect(cell('Na').className).toContain('ring-sky-600');
+    expect(screen.queryByRole('button', { name: 'Na' })).not.toBeInTheDocument();
 
-    // Наведение на другую ячейку переключает карточку и подсветку.
-    await user.hover(cell('Cl'));
+    // Клик по другой ячейке переключает карточку и подсветку.
+    await user.click(cell('Cl'));
     expect(info()!.textContent).toContain('Хлор');
     expect(cell('Cl').className).toContain('ring-sky-600');
     expect(cell('Na').className).not.toContain('ring-sky-600');
+
+    // Двойной клик — на поднос.
+    await user.dblClick(cell('Cl'));
+    expect(screen.getByRole('button', { name: 'Cl' })).toBeInTheDocument();
   });
 });
 
@@ -500,7 +504,7 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
     for (const id of ids) {
-      await user.click(card(id));
+      await user.dblClick(card(id));
     }
     await user.click(screen.getByRole('button', { name: 'Готово' }));
   }
@@ -601,7 +605,7 @@ describe('FR-13 (v0.22): название, перенос с содержимы�
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
     for (const id of ids) {
-      await user.click(card(id));
+      await user.dblClick(card(id));
     }
     await user.click(screen.getByRole('button', { name: 'Готово' }));
   }
@@ -855,7 +859,7 @@ describe('FR-13/FR-39 (v0.23): призраки, возврат, копия зо
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
     for (const id of ids) {
-      await user.click(card(id));
+      await user.dblClick(card(id));
     }
     await user.click(screen.getByRole('button', { name: 'Готово' }));
   }
@@ -963,7 +967,7 @@ describe('FR-13 (v0.24): универсальная кнопка возврат�
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
     for (const id of ids) {
-      await user.click(card(id));
+      await user.dblClick(card(id));
     }
     await user.click(screen.getByRole('button', { name: 'Готово' }));
   }
@@ -1027,7 +1031,7 @@ describe('FR-6 (v0.26): запись формулы в UI', () => {
     const { container } = render(<App />);
     await openShop(user);
     await user.click(screen.getByRole('tab', { name: 'Вещества' }));
-    await user.click(card('h2so4'));
+    await user.dblClick(card('h2so4'));
     await user.click(screen.getByRole('button', { name: 'Готово' }));
 
     const label = container.querySelector('[data-molecule-label]') as HTMLElement;

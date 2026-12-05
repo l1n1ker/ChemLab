@@ -192,13 +192,13 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
               <AtomsTab
                 layout={layout}
                 onAdd={(symbol) => addToCart({ kind: 'element', id: symbol })}
-                onHover={(symbol) => setInfo(symbol ? { kind: 'element', id: symbol } : null)}
+                onSelect={(symbol) => setInfo({ kind: 'element', id: symbol })}
                 shownSymbol={info?.kind === 'element' ? info.id : null}
               />
             ) : (
               <SubstancesTab
                 onAdd={(id) => addToCart({ kind: 'substance', id })}
-                onHover={(id) => setInfo(id ? { kind: 'substance', id } : null)}
+                onSelect={(id) => setInfo({ kind: 'substance', id })}
                 shownId={info?.kind === 'substance' ? info.id : null}
               />
             )}
