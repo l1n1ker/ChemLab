@@ -34,6 +34,9 @@ const SNAPSHOT = join(ROOT, 'content', 'sources', 'mission-substances.json');
 
 const LLM_URL = (process.env.LLM_URL ?? 'http://127.0.0.1:9931').replace(/\/$/, '');
 const REQUEST_TIMEOUT_MS = 15 * 60 * 1000;
+// Ollama (порт 11434 или LLM_API=ollama) — нативный /api/chat: единственный
+// способ отключить thinking у qwen3.x (OpenAI-эндпойнт `think` игнорирует).
+const LLM_API = process.env.LLM_API ?? (LLM_URL.includes(':11434') ? 'ollama' : 'openai');
 
 const SYSTEM = [
   'Ты извлекаешь упоминания химических веществ из школьных задач по химии.',
@@ -109,14 +112,43 @@ let modelId = process.env.LLM_MODEL ?? '';
 
 async function resolveModel() {
   if (modelId) return;
-  const res = await fetch(`${LLM_URL}/v1/models`);
-  if (!res.ok) throw new Error(`LLM /v1/models HTTP ${res.status}`);
-  const data = await res.json();
-  modelId = data.data?.[0]?.id;
+  if (LLM_API === 'ollama') {
+    const res = await fetch(`${LLM_URL}/api/tags`);
+    if (!res.ok) throw new Error(`Ollama /api/tags HTTP ${res.status}`);
+    const data = await res.json();
+    modelId = data.models?.[0]?.name;
+  } else {
+    const res = await fetch(`${LLM_URL}/v1/models`);
+    if (!res.ok) throw new Error(`LLM /v1/models HTTP ${res.status}`);
+    const data = await res.json();
+    modelId = data.data?.[0]?.id;
+  }
   if (!modelId) throw new Error('LLM не вернул ни одной модели');
 }
 
 async function chat(messages) {
+  if (LLM_API === 'ollama') {
+    // Нативный /api/chat: единственный способ отключить thinking у qwen3.x
+    // (OpenAI-эндпойнт Ollama поле think игнорирует, а thinking при
+    // temperature 0 может зациклить рассуждение на десятки минут).
+    const res = await fetch(`${LLM_URL}/api/chat`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: modelId,
+        messages,
+        stream: false,
+        think: false,
+        // num_ctx: батч из 6 задач с системным промптом может не влезть
+        // в дефолтные 4096 — Ollama молча обрезает вход.
+        options: { temperature: 0, num_ctx: 8192 },
+      }),
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    });
+    if (!res.ok) throw new Error(`Ollama HTTP ${res.status}`);
+    const data = await res.json();
+    return data.message.content;
+  }
   const res = await fetch(`${LLM_URL}/v1/chat/completions`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -204,7 +236,8 @@ async function main() {
   console.log(`LLM: ${LLM_URL}, модель: ${modelId}`);
 
   const snapshot = loadSnapshot();
-  snapshot.model = modelId;
+  snapshot.models = [...new Set([...(snapshot.models ?? (snapshot.model ? [snapshot.model] : [])), modelId])];
+  delete snapshot.model;
 
   let tasks = loadTasks();
   if (chapters.length > 0) {
