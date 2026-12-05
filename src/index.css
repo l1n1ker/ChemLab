@@ -101,3 +101,11 @@ textarea {
 .zone-resize {
   background-color: color-mix(in srgb, var(--vs-zone) 55%, transparent);
 }
+
+/* NFR-6 (v0.50): системная рука grab/move белая и теряется на светлом —
+   везде в приложении заменяется контрастной (--cursor-grab). */
+.cursor-grab,
+.cursor-grabbing,
+.cursor-move {
+  cursor: var(--cursor-grab);
+}
