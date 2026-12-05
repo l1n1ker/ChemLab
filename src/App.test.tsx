@@ -1419,18 +1419,35 @@ describe('FR-42 (v0.58): настройки визуала', () => {
     expect(atom.style.width).toBe('var(--vs-atom-size)');
   });
 
-  it('переопределение цвета элемента перекрашивает атом; сброс возвращает палитру', async () => {
+  it('v0.59: цвет группы перекрашивает атомы группы; сброс возвращает палитру', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
     await takeAtoms(user, ['O']);
     const before = atomNodes(container)[0].style.backgroundColor;
 
     await user.click(screen.getByRole('button', { name: 'Настройки визуала' }));
-    const color = screen.getByLabelText('Цвет элемента O');
+    const color = screen.getByLabelText('Неметаллы');
     fireEvent.change(color, { target: { value: '#ff0000' } });
     expect(atomNodes(container)[0].style.backgroundColor).toBe('rgb(255, 0, 0)');
 
     await user.click(screen.getByRole('button', { name: 'Сбросить' }));
     expect(atomNodes(container)[0].style.backgroundColor).toBe(before);
+  });
+
+  it('v0.59: граница атома и толщина связей — через CSS-переменные', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Настройки визуала' }));
+    fireEvent.change(screen.getByRole('slider', { name: 'Толщина границы атома' }), { target: { value: '5' } });
+    fireEvent.change(screen.getByRole('slider', { name: 'Толщина связей' }), { target: { value: '4.5' } });
+    fireEvent.change(screen.getByLabelText('Граница атома'), { target: { value: '#123456' } });
+    fireEvent.change(screen.getByLabelText('Линии связей'), { target: { value: '#654321' } });
+
+    const root = document.documentElement.style;
+    expect(root.getPropertyValue('--vs-atom-border-w')).toBe('5px');
+    expect(root.getPropertyValue('--vs-bond-w')).toBe('4.5px');
+    expect(root.getPropertyValue('--vs-atom-border')).toBe('#123456');
+    expect(root.getPropertyValue('--vs-bond')).toBe('#654321');
   });
 });

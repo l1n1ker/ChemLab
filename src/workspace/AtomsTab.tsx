@@ -203,7 +203,7 @@ export function AtomsTab({ layout, onAdd, onHover }: AtomsTabProps) {
                   data-element-cell={entry.symbol}
                   data-dimmed={dimmed || undefined}
                   title={entry.name}
-                  style={{ gridColumn: col + 1, backgroundColor: elementColor(entry, vs.elementColors) }}
+                  style={{ gridColumn: col + 1, backgroundColor: elementColor(entry, vs.groupColors) }}
                   className={`relative flex min-h-14 cursor-pointer flex-col items-center justify-start rounded px-0.5 pt-3 text-slate-900 transition-opacity ${
                     !active || dimmed ? 'opacity-25' : ''
                   } ${!active ? 'cursor-not-allowed' : ''}`}

@@ -3,13 +3,14 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useSyncExternalStore } from 'react';
+import type { ElementColorGroup } from './workspace/elementColors';
 
 /**
- * FR-42 (v0.58): настройки визуала — живые параметры оформления.
+ * FR-42 (v0.58/v0.59): настройки визуала — живые параметры оформления.
  * Размеры и акцентные цвета применяются через CSS-переменные (--vs-*,
- * см. index.css) мгновенно и без ререндера; палитра элементов — через
- * подписку в компонентах. Хранение — localStorage (NFR-3). Экспорт JSON —
- * инструмент подбора пресетов (фиксация пресетов позже, TBD).
+ * см. index.css) мгновенно и без ререндера; палитра групп элементов —
+ * через подписку в компонентах. Хранение — localStorage (NFR-3).
+ * Экспорт JSON — инструмент подбора пресетов (фиксация пресетов позже, TBD).
  */
 
 export interface VisualSettings {
@@ -21,12 +22,20 @@ export interface VisualSettings {
   controlSize: number;
   /** Масштаб шрифта интерфейса, %. */
   uiFontScale: number;
+  /** Цвет границы атома. */
+  atomBorderColor: string;
+  /** Толщина границы атома, px. */
+  atomBorderWidth: number;
+  /** Цвет линий ковалентных связей (ионная — фиолетовая, тип связи DR-4). */
+  bondColor: string;
+  /** Толщина линий связей, px. */
+  bondWidth: number;
   /** Цвет карточки-заметки. */
   noteColor: string;
   /** Акцентный цвет зоны реакции. */
   zoneColor: string;
-  /** Переопределения цвета элементов: символ → hex. */
-  elementColors: Record<string, string>;
+  /** Переопределения цвета групп элементов: группа → hex. */
+  groupColors: Partial<Record<ElementColorGroup, string>>;
 }
 
 export const VISUAL_DEFAULTS: VisualSettings = {
@@ -34,9 +43,13 @@ export const VISUAL_DEFAULTS: VisualSettings = {
   atomFontSize: 16,
   controlSize: 16,
   uiFontScale: 100,
+  atomBorderColor: '#94a3b8',
+  atomBorderWidth: 2,
+  bondColor: '#64748b',
+  bondWidth: 2.5,
   noteColor: '#f59e0b',
   zoneColor: '#059669',
-  elementColors: {},
+  groupColors: {},
 };
 
 const STORAGE_KEY = 'chemlab.visual';
@@ -49,7 +62,7 @@ function load(): VisualSettings {
       return {
         ...VISUAL_DEFAULTS,
         ...parsed,
-        elementColors: { ...(parsed.elementColors ?? {}) },
+        groupColors: { ...(parsed.groupColors ?? {}) },
       };
     }
   } catch {
@@ -66,6 +79,10 @@ function applyCssVars(s: VisualSettings): void {
   root.style.setProperty('--vs-atom-size', `${s.atomSize}px`);
   root.style.setProperty('--vs-atom-font', `${s.atomFontSize}px`);
   root.style.setProperty('--vs-ctrl-size', `${s.controlSize}px`);
+  root.style.setProperty('--vs-atom-border', s.atomBorderColor);
+  root.style.setProperty('--vs-atom-border-w', `${s.atomBorderWidth}px`);
+  root.style.setProperty('--vs-bond', s.bondColor);
+  root.style.setProperty('--vs-bond-w', `${s.bondWidth}px`);
   root.style.setProperty('--vs-note', s.noteColor);
   root.style.setProperty('--vs-zone', s.zoneColor);
   root.style.fontSize = `${s.uiFontScale}%`;
@@ -90,17 +107,17 @@ export function updateVisualSettings(patch: Partial<VisualSettings>): void {
   emit();
 }
 
-/** Переопределить цвет элемента; null — убрать переопределение. */
-export function setElementColorOverride(symbol: string, color: string | null): void {
-  const elementColors = { ...current.elementColors };
-  if (color) elementColors[symbol] = color;
-  else delete elementColors[symbol];
-  current = { ...current, elementColors };
+/** Переопределить цвет группы элементов; null — убрать переопределение. */
+export function setGroupColorOverride(group: ElementColorGroup, color: string | null): void {
+  const groupColors = { ...current.groupColors };
+  if (color) groupColors[group] = color;
+  else delete groupColors[group];
+  current = { ...current, groupColors };
   emit();
 }
 
 export function resetVisualSettings(): void {
-  current = { ...VISUAL_DEFAULTS, elementColors: {} };
+  current = { ...VISUAL_DEFAULTS, groupColors: {} };
   emit();
 }
 

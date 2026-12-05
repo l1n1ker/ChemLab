@@ -55,6 +55,10 @@ textarea {
   --vs-atom-size: 48px;
   --vs-atom-font: 16px;
   --vs-ctrl-size: 16px;
+  --vs-atom-border: #94a3b8;
+  --vs-atom-border-w: 2px;
+  --vs-bond: #64748b;
+  --vs-bond-w: 2.5px;
   --vs-note: #f59e0b;
   --vs-zone: #059669;
 }

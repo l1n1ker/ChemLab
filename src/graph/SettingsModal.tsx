@@ -3,16 +3,15 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
-import { PERIODIC_TABLE } from '../domain/data/periodicTable';
 import { t } from '../i18n/ru';
 import {
   getVisualSettings,
   resetVisualSettings,
-  setElementColorOverride,
+  setGroupColorOverride,
   updateVisualSettings,
   useVisualSettings,
 } from '../visualSettings';
-import { elementColor } from '../workspace/elementColors';
+import { ELEMENT_COLOR_GROUPS, type ElementColorGroup } from '../workspace/elementColors';
 
 /**
  * FR-42 (v0.58): окно настроек визуала — живые параметры оформления
@@ -25,6 +24,7 @@ function SizeRow({
   value,
   min,
   max,
+  step = 1,
   unit,
   onChange,
 }: {
@@ -32,6 +32,7 @@ function SizeRow({
   value: number;
   min: number;
   max: number;
+  step?: number;
   unit: string;
   onChange: (value: number) => void;
 }) {
@@ -43,6 +44,7 @@ function SizeRow({
         aria-label={label}
         min={min}
         max={max}
+        step={step}
         value={value}
         className="min-w-0 flex-1"
         onChange={(e) => onChange(Number(e.target.value))}
@@ -112,6 +114,8 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
               <SizeRow label={t('settings.atomFont')} value={vs.atomFontSize} min={10} max={28} unit="px" onChange={(v) => updateVisualSettings({ atomFontSize: v })} />
               <SizeRow label={t('settings.controlSize')} value={vs.controlSize} min={12} max={28} unit="px" onChange={(v) => updateVisualSettings({ controlSize: v })} />
               <SizeRow label={t('settings.uiFontScale')} value={vs.uiFontScale} min={80} max={130} unit="%" onChange={(v) => updateVisualSettings({ uiFontScale: v })} />
+              <SizeRow label={t('settings.atomBorderWidth')} value={vs.atomBorderWidth} min={0} max={6} unit="px" onChange={(v) => updateVisualSettings({ atomBorderWidth: v })} />
+              <SizeRow label={t('settings.bondWidth')} value={vs.bondWidth} min={1} max={6} step={0.5} unit="px" onChange={(v) => updateVisualSettings({ bondWidth: v })} />
             </div>
           </section>
 
@@ -122,6 +126,8 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
             <div className="space-y-2">
               <ColorRow label={t('settings.noteColor')} value={vs.noteColor} onChange={(v) => updateVisualSettings({ noteColor: v })} />
               <ColorRow label={t('settings.zoneColor')} value={vs.zoneColor} onChange={(v) => updateVisualSettings({ zoneColor: v })} />
+              <ColorRow label={t('settings.atomBorderColor')} value={vs.atomBorderColor} onChange={(v) => updateVisualSettings({ atomBorderColor: v })} />
+              <ColorRow label={t('settings.bondColor')} value={vs.bondColor} onChange={(v) => updateVisualSettings({ bondColor: v })} />
             </div>
           </section>
 
@@ -129,18 +135,14 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
             <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
               {t('settings.palette')}
             </h3>
-            <div className="grid max-h-56 grid-cols-4 gap-x-3 gap-y-1 overflow-y-auto sm:grid-cols-6">
-              {PERIODIC_TABLE.map((entry) => (
-                <label key={entry.symbol} className="flex items-center gap-1.5 text-xs text-slate-700 dark:text-slate-300">
-                  <input
-                    type="color"
-                    aria-label={t('settings.elementColor', { symbol: entry.symbol })}
-                    value={elementColor(entry, vs.elementColors)}
-                    className="h-6 w-7 shrink-0 cursor-pointer rounded border border-slate-300 dark:border-slate-600"
-                    onChange={(e) => setElementColorOverride(entry.symbol, e.target.value)}
-                  />
-                  {entry.symbol}
-                </label>
+            <div className="space-y-2">
+              {(Object.keys(ELEMENT_COLOR_GROUPS) as ElementColorGroup[]).map((group) => (
+                <ColorRow
+                  key={group}
+                  label={t(`settings.group.${group}`)}
+                  value={vs.groupColors[group] ?? ELEMENT_COLOR_GROUPS[group]}
+                  onChange={(v) => setGroupColorOverride(group, v)}
+                />
               ))}
             </div>
           </section>

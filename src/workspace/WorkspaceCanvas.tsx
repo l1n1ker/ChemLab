@@ -385,15 +385,17 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
               data-element={atom.element}
               role="button"
               tabIndex={0}
-              className="absolute flex -translate-x-1/2 -translate-y-1/2 cursor-grab items-center justify-center rounded-full border-2 border-slate-400 font-bold text-slate-900 select-none dark:border-slate-600"
+              className="absolute flex -translate-x-1/2 -translate-y-1/2 cursor-grab items-center justify-center rounded-full border-solid font-bold text-slate-900 select-none"
               style={{
                 left: atom.position.x,
                 top: atom.position.y,
-                // FR-42 (v0.58): размеры — из настроек визуала (CSS-переменные).
+                // FR-42 (v0.58/v0.59): размеры, граница и палитра — из настроек визуала.
                 width: 'var(--vs-atom-size)',
                 height: 'var(--vs-atom-size)',
                 fontSize: 'var(--vs-atom-font)',
-                backgroundColor: elementColor(getPeriodicEntry(atom.element), vs.elementColors),
+                borderWidth: 'var(--vs-atom-border-w)',
+                borderColor: 'var(--vs-atom-border)',
+                backgroundColor: elementColor(getPeriodicEntry(atom.element), vs.groupColors),
                 touchAction: 'none',
               }}
               onPointerDown={(e) => onAtomPointerDown(e, atom.id)}

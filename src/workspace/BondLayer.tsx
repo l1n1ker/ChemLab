@@ -47,8 +47,11 @@ export function BondLayer({ atoms, bonds, onMenu }: BondLayerProps) {
                 y1={a.position.y + ny * offset}
                 x2={b.position.x + nx * offset}
                 y2={b.position.y + ny * offset}
-                className={bond.kind === 'ionic' ? 'stroke-violet-500 dark:stroke-violet-300' : 'stroke-slate-500 dark:stroke-slate-400'}
-                strokeWidth={2.5}
+                // FR-42 (v0.59): цвет/толщина связей — из настроек визуала;
+                // ионная связь остаётся фиолетовой (тип связи, DR-4).
+                className={bond.kind === 'ionic' ? 'stroke-violet-500 dark:stroke-violet-300' : undefined}
+                style={bond.kind === 'ionic' ? undefined : { stroke: 'var(--vs-bond)', strokeWidth: 'var(--vs-bond-w)' }}
+                strokeWidth={bond.kind === 'ionic' ? 2.5 : undefined}
                 strokeDasharray={bond.kind === 'ionic' ? '7 5' : undefined}
               />
             ))}
