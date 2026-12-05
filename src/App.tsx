@@ -127,28 +127,15 @@ export function App() {
 
   // FR-28/FR-31: «Готово» — корзина размещается рядком от верхнего левого угла.
   function handleCartDone(cart: CartEntry[]) {
-    const ws = workspaceEl.current;
-    // FR-44 (v0.61): частицы — не объекты стола; уходят в первую зону сборки
-    // (или создают её у левого верхнего угла видимой области).
-    const particles = cart.filter((e) => e.kind === 'particle');
-    if (particles.length > 0) {
-      let builderId = store.getSnapshot().builders[0]?.id;
-      if (!builderId) {
-        builderId = store.addBuilder({ x: (ws?.scrollLeft ?? 0) + 40, y: (ws?.scrollTop ?? 0) + 40 });
-      }
-      for (const entry of particles) {
-        store.builderAdd(builderId, entry.id as 'protons' | 'neutrons' | 'electrons', 1);
-      }
-    }
-    const objects = cart.filter((e) => e.kind !== 'particle');
     const occupied = Object.values(store.getSnapshot().atoms).map((a) => a.position);
-    const items = objects.map((entry) => ({ width: entry.kind === 'substance' ? 200 : 60 }));
+    const items = cart.map((entry) => ({ width: entry.kind === 'substance' ? 200 : 60 }));
     // v0.49: размещение от левого верхнего угла видимой области.
+    const ws = workspaceEl.current;
     const positions = placeCart(items, occupied, ws?.clientWidth || 800).map((pos) => ({
       x: pos.x + (ws?.scrollLeft ?? 0),
       y: pos.y + (ws?.scrollTop ?? 0),
     }));
-    objects.forEach((entry, i) => {
+    cart.forEach((entry, i) => {
       if (entry.kind === 'element') {
         store.addAtom(entry.id, positions[i]);
       } else {

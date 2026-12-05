@@ -89,7 +89,6 @@ export const ru = {
   'molecule.delete': 'Удалить молекулу',
   'shop.tab.atoms': 'Атомы',
   'shop.tab.substances': 'Вещества',
-  'shop.tab.particles': 'Частицы',
   'shop.cart': 'Поднос',
   'shop.cart.empty': 'Поднос пуст — кликайте по ячейкам таблицы или строкам веществ',
   'shop.cart.clear': 'Очистить поднос',

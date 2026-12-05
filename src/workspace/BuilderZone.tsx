@@ -7,7 +7,13 @@ import { getPeriodicEntry } from '../domain/data/periodicTable';
 import type { LabState, LabStore } from '../domain/labStore';
 import { t } from '../i18n/ru';
 import { IconGripVertical } from '../icons';
-import { PARTICLES } from './ParticlesTab';
+
+/** Частицы зоны сборки (FR-44, v0.62): добавление — только счётчиками зоны. */
+const PARTICLES: { kind: ParticleKind; sign: string }[] = [
+  { kind: 'protons', sign: 'p⁺' },
+  { kind: 'neutrons', sign: 'n⁰' },
+  { kind: 'electrons', sign: 'e⁻' },
+];
 
 /**
  * FR-44 (v0.61): зона сборки атома — счётчики p/n/e, живая модель Бора
