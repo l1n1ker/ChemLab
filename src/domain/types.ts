@@ -30,6 +30,8 @@ export interface AtomInstance {
   id: string;
   element: string;
   position: Vec2;
+  /** FR-44 (v0.61): заряд атома/иона; отсутствует/0 — нейтральный атом. */
+  charge?: number;
 }
 
 export type BondOrder = 1 | 2 | 3;

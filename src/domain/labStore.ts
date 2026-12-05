@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { countElements, hillFormula, massFractions, molarMass } from './chemistry';
+import { atomToParticles, builderReadout, type BuilderState, type ParticleKind } from './atomBuilder';
 import { buildMoleculeFromSubstance } from './builder';
 import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
@@ -40,6 +41,8 @@ export interface LabState {
   ghosts: Record<string, GhostRecord>;
   /** Текстовые карточки на столе (FR-35, [M3]). */
   notes: TextNote[];
+  /** Зоны сборки атома из частиц (FR-44, v0.61). */
+  builders: BuilderState[];
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
@@ -143,6 +146,7 @@ export class LabStore {
     zones: [],
     ghosts: {},
     notes: [],
+    builders: [],
   };
   private listeners = new Set<Listener>();
 
@@ -192,6 +196,95 @@ export class LabStore {
     };
     this.setState({ ...this.state, zones: [...this.state.zones, zone] });
     return zone.id;
+  }
+
+  /** FR-44 (v0.61): добавить зону сборки атома. */
+  addBuilder(origin: Vec2 = { x: 40, y: 380 }): string {
+    const index = this.state.builders.length;
+    const builder: BuilderState = {
+      id: newId(),
+      x: origin.x + index * 40,
+      y: origin.y + index * 40,
+      width: 340,
+      height: 280,
+      protons: 0,
+      neutrons: 0,
+      electrons: 0,
+    };
+    this.setState({ ...this.state, builders: [...this.state.builders, builder] });
+    return builder.id;
+  }
+
+  /** FR-44: удалить зону сборки (частицы пропадают вместе с ней). */
+  removeBuilder(builderId: string): void {
+    this.setState({
+      ...this.state,
+      builders: this.state.builders.filter((b) => b.id !== builderId),
+    });
+  }
+
+  /** FR-44: перенос зоны сборки за заголовок. */
+  moveBuilderBy(builderId: string, delta: Vec2): void {
+    const builders = this.state.builders.map((b) =>
+      b.id === builderId ? { ...b, x: b.x + delta.x, y: b.y + delta.y } : b,
+    );
+    this.setState({ ...this.state, builders });
+  }
+
+  /** FR-44: изменить счётчик частиц (клик +/- в зоне или вынос из «Реактивов»). */
+  builderAdd(builderId: string, kind: ParticleKind, delta: number): void {
+    const builders = this.state.builders.map((b) =>
+      b.id === builderId ? { ...b, [kind]: Math.max(0, b[kind] + delta) } : b,
+    );
+    this.setState({ ...this.state, builders });
+  }
+
+  /** FR-44: «Собрать» — атом с зарядом появляется рядом с зоной. */
+  buildAtom(builderId: string): string | null {
+    const builder = this.state.builders.find((b) => b.id === builderId);
+    if (!builder) return null;
+    const readout = builderReadout(builder);
+    if (!readout.symbol) return null;
+    const atom: AtomInstance = {
+      id: newId(),
+      element: readout.symbol,
+      position: { x: builder.x + builder.width + 60, y: builder.y + 90 },
+      ...(readout.charge !== 0 ? { charge: readout.charge } : {}),
+    };
+    this.setState({
+      ...this.state,
+      atoms: { ...this.state.atoms, [atom.id]: atom },
+      lastRejection: null,
+    });
+    return atom.id;
+  }
+
+  /** FR-44: «Разобрать» — атом внутри зоны сборки возвращается частицами. */
+  dismantleAtom(atomId: string, builderId: string): boolean {
+    const builder = this.state.builders.find((b) => b.id === builderId);
+    const atom = this.state.atoms[atomId];
+    if (!builder || !atom) return false;
+    const { x, y } = atom.position;
+    const inside = x >= builder.x && x <= builder.x + builder.width && y >= builder.y && y <= builder.y + builder.height;
+    if (!inside) return false;
+    const parts = atomToParticles(atom.element, atom.charge ?? 0);
+    const builders = this.state.builders.map((b) =>
+      b.id === builderId
+        ? {
+            ...b,
+            protons: b.protons + parts.protons,
+            neutrons: b.neutrons + parts.neutrons,
+            electrons: b.electrons + parts.electrons,
+          }
+        : b,
+    );
+    const atoms = { ...this.state.atoms };
+    delete atoms[atomId];
+    const bonds = Object.fromEntries(
+      Object.entries(this.state.bonds).filter(([, bond]) => !bond.atomIds.includes(atomId)),
+    );
+    this.setState({ ...this.state, atoms, bonds, builders });
+    return true;
   }
 
   /** FR-13 (v0.22): удалить зону; содержимое остаётся, призраки возвращаются активными (v0.23). */
@@ -570,6 +663,7 @@ export class LabStore {
       zones: parsed.file.zones,
       ghosts: {},
       notes: parsed.file.notes,
+      builders: parsed.file.builders ?? [],
       selectedMoleculeId: null,
       lastRejection: null,
       reactionOutcome: null,
@@ -626,7 +720,16 @@ export class LabStore {
         y: note.y + offset.y,
       })),
     ];
-    this.setState({ ...this.state, atoms, bonds, zones, notes });
+    const builders = [
+      ...this.state.builders,
+      ...(file.builders ?? []).map((builder) => ({
+        ...builder,
+        id: newId(),
+        x: builder.x + offset.x,
+        y: builder.y + offset.y,
+      })),
+    ];
+    this.setState({ ...this.state, atoms, bonds, zones, notes, builders });
   }
 
   clearReactionOutcome(): void {

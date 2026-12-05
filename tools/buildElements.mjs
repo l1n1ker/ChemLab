@@ -48,11 +48,16 @@ for (const [key, entry] of Object.entries(snapshot)) {
     }
   }
   valences.sort((a, b) => a - b);
+  const shells = Array.isArray(entry.shell) ? entry.shell : null;
+  if (!shells) {
+    throw new Error(`Нет конфигурации по слоям для ${symbol}`);
+  }
   facts[symbol] = {
     symbol,
     atomicNumber: entry.number,
     atomicMass: round3(mass),
     valences,
+    shells,
     ...(typeof pauling === 'number' ? { electronegativity: pauling } : {}),
   };
   void key;
@@ -63,7 +68,8 @@ const body = Object.values(facts)
   .map((f) => {
     const en = f.electronegativity === undefined ? '' : `, electronegativity: ${f.electronegativity}`;
     const val = `, valences: [${f.valences.join(', ')}]`;
-    return `  ${f.symbol}: { symbol: '${f.symbol}', atomicNumber: ${f.atomicNumber}, atomicMass: ${f.atomicMass}${en}${val} },`;
+    const sh = `, shells: [${f.shells.join(', ')}]`;
+    return `  ${f.symbol}: { symbol: '${f.symbol}', atomicNumber: ${f.atomicNumber}, atomicMass: ${f.atomicMass}${en}${val}${sh} },`;
   })
   .join('\n');
 
@@ -88,6 +94,8 @@ export interface ElementFacts {
    * сверхтяжёлые) — соединений в школьной модели не образуют (FR-5, P1).
    */
   valences: number[];
+  /** Электроны по слоям нейтрального атома (FR-44, v0.61) — с аномалиями Cr/Cu. */
+  shells: number[];
 }
 
 export const ELEMENT_FACTS: Record<string, ElementFacts> = {

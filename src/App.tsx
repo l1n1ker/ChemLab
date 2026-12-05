@@ -82,6 +82,7 @@ export function App() {
     atoms: Record<string, { position: { x: number; y: number } }>;
     zones: { x: number; y: number; width: number; height: number }[];
     notes: { x: number; y: number; width: number; height: number }[];
+    builders?: { x: number; y: number; width: number; height: number }[];
   }): { minX: number; minY: number; maxX: number; maxY: number } | null {
     const xs: number[] = [];
     const ys: number[] = [];
@@ -89,7 +90,7 @@ export function App() {
       xs.push(atom.position.x);
       ys.push(atom.position.y);
     }
-    for (const rect of [...content.zones, ...content.notes]) {
+    for (const rect of [...content.zones, ...content.notes, ...(content.builders ?? [])]) {
       xs.push(rect.x, rect.x + rect.width);
       ys.push(rect.y, rect.y + rect.height);
     }
@@ -126,15 +127,28 @@ export function App() {
 
   // FR-28/FR-31: «Готово» — корзина размещается рядком от верхнего левого угла.
   function handleCartDone(cart: CartEntry[]) {
-    const occupied = Object.values(store.getSnapshot().atoms).map((a) => a.position);
-    const items = cart.map((entry) => ({ width: entry.kind === 'substance' ? 200 : 60 }));
-    // v0.49: размещение от левого верхнего угла видимой области.
     const ws = workspaceEl.current;
+    // FR-44 (v0.61): частицы — не объекты стола; уходят в первую зону сборки
+    // (или создают её у левого верхнего угла видимой области).
+    const particles = cart.filter((e) => e.kind === 'particle');
+    if (particles.length > 0) {
+      let builderId = store.getSnapshot().builders[0]?.id;
+      if (!builderId) {
+        builderId = store.addBuilder({ x: (ws?.scrollLeft ?? 0) + 40, y: (ws?.scrollTop ?? 0) + 40 });
+      }
+      for (const entry of particles) {
+        store.builderAdd(builderId, entry.id as 'protons' | 'neutrons' | 'electrons', 1);
+      }
+    }
+    const objects = cart.filter((e) => e.kind !== 'particle');
+    const occupied = Object.values(store.getSnapshot().atoms).map((a) => a.position);
+    const items = objects.map((entry) => ({ width: entry.kind === 'substance' ? 200 : 60 }));
+    // v0.49: размещение от левого верхнего угла видимой области.
     const positions = placeCart(items, occupied, ws?.clientWidth || 800).map((pos) => ({
       x: pos.x + (ws?.scrollLeft ?? 0),
       y: pos.y + (ws?.scrollTop ?? 0),
     }));
-    cart.forEach((entry, i) => {
+    objects.forEach((entry, i) => {
       if (entry.kind === 'element') {
         store.addAtom(entry.id, positions[i]);
       } else {

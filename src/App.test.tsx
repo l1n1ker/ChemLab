@@ -1475,3 +1475,32 @@ describe('FR-43 (v0.60): перетаскиваемые модальные ок�
     expect(dialog.style.transform).toBe('translate(60px, 30px)');
   });
 });
+
+describe('FR-44 (v0.61): зона сборки атома — UI', () => {
+  it('тулбар → зона; счётчики p/n/e; итог; «Собрать» — атом с бейджем заряда', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Зона сборки атома' }));
+    const zone = screen.getByTestId('builder-zone');
+
+    const clickTimes = async (name: string, times: number) => {
+      for (let i = 0; i < times; i++) {
+        await user.click(within(zone).getByRole('button', { name }));
+      }
+    };
+    await clickTimes('+ Протон', 8);
+    await clickTimes('+ Нейтрон', 8);
+    await clickTimes('+ Электрон', 10);
+
+    const readout = within(zone).getByTestId('builder-readout');
+    expect(readout.textContent).toContain('Кислород');
+    expect(readout.textContent).toContain('16O');
+    expect(readout.textContent).toContain('заряд 2−');
+    expect(readout.textContent).toContain('конфигурация 2, 8');
+
+    await user.click(within(zone).getByRole('button', { name: 'Собрать атом' }));
+    expect(atomNodes(container)).toHaveLength(1);
+    expect(atomNodes(container)[0].textContent).toContain('2−');
+  });
+});

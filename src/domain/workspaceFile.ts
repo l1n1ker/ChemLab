@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import type { AtomInstance, Bond } from './types';
+import type { BuilderState } from './atomBuilder';
 import type { LabState, ReactionZone } from './labStore';
 import type { TaskDescriptor } from './missions';
 
@@ -47,6 +48,8 @@ export interface WorkspaceFile {
   zones: ReactionZone[];
   notes: TextNote[];
   settings: WorkspaceSettings;
+  /** FR-44 (v0.61): зоны сборки атома из частиц. */
+  builders?: BuilderState[];
   /** FR-36 (v0.35): встроенный дескриптор задания (в файлах из content/missions/). */
   mission?: TaskDescriptor;
 }
@@ -56,7 +59,7 @@ export const WORKSPACE_VERSION = 1;
 
 /** Сериализация состояния стола в файл (без призраков и производных данных). */
 export function serializeWorkspace(
-  state: Pick<LabState, 'atoms' | 'bonds' | 'zones' | 'notes'>,
+  state: Pick<LabState, 'atoms' | 'bonds' | 'zones' | 'notes' | 'builders'>,
   settings: WorkspaceSettings = {},
 ): WorkspaceFile {
   return {
@@ -66,6 +69,7 @@ export function serializeWorkspace(
     bonds: state.bonds,
     zones: state.zones,
     notes: state.notes,
+    builders: state.builders,
     settings,
   };
 }
@@ -98,6 +102,7 @@ export function parseWorkspace(json: string): ParseWorkspaceResult {
       bonds: file.bonds,
       zones: file.zones,
       notes: Array.isArray(file.notes) ? file.notes : [],
+      builders: Array.isArray(file.builders) ? file.builders : [],
       settings: file.settings ?? {},
       ...(typeof file.mission === 'object' && file.mission !== null
         ? { mission: file.mission }

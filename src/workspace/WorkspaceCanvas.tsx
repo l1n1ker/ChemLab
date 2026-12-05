@@ -11,10 +11,12 @@ import { freeValence } from '../domain/validation';
 import { Formula } from '../graph/format';
 import { rejectionMessage } from '../i18n/rejectionMessage';
 import { t } from '../i18n/ru';
-import { IconFlask, IconLoad, IconMissions, IconNote, IconSave } from '../icons';
+import { IconAtom, IconFlask, IconLoad, IconMissions, IconNote, IconSave } from '../icons';
 import { useVisualSettings } from '../visualSettings';
+import { formatCharge } from '../domain/atomBuilder';
 import { AtomCardContent } from './AtomCard';
 import { BondLayer } from './BondLayer';
+import { BuilderZone } from './BuilderZone';
 import { elementColor } from './elementColors';
 import { FormulaBuilder } from './FormulaBuilder';
 import { Minimap } from './Minimap';
@@ -178,6 +180,16 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
         >
           <IconFlask />
         </button>
+        {/* FR-44 (v0.61): добавить зону сборки атома */}
+        <button
+          type="button"
+          aria-label={t('builder.add')}
+          title={t('builder.add')}
+          className="rounded-md border border-dashed border-sky-600 p-2 text-sky-700 hover:bg-sky-50 dark:border-sky-600 dark:text-sky-400 dark:hover:bg-slate-800"
+          onClick={() => store.addBuilder({ x: scrollOrigin().left + 40, y: scrollOrigin().top + 40 })}
+        >
+          <IconAtom />
+        </button>
         <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
         {/* FR-35: добавить текстовую карточку */}
         <button
@@ -247,7 +259,7 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           const target = e.target as HTMLElement;
           if (
             target.closest(
-              'button, input, textarea, a, [data-atom-id], [data-note-id], [data-bond-id], [data-atom-card], [data-bond-menu], [data-molecule-menu], [data-molecule-label], [data-testid="reaction-zone"]',
+              'button, input, textarea, a, [data-atom-id], [data-note-id], [data-bond-id], [data-atom-card], [data-bond-menu], [data-molecule-menu], [data-molecule-label], [data-testid="reaction-zone"], [data-testid="builder-zone"]',
             )
           ) {
             return;
@@ -409,6 +421,20 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
               }}
             >
               {element.symbol}
+              {/* FR-44 (v0.61): заряд иона */}
+              {(atom.charge ?? 0) !== 0 && (
+                <span
+                  className="absolute -top-1 -left-1 flex items-center justify-center rounded-full bg-violet-600 font-semibold text-white"
+                  style={{
+                    minWidth: 'var(--vs-ctrl-size)',
+                    height: 'var(--vs-ctrl-size)',
+                    fontSize: 'calc(var(--vs-ctrl-size) * 0.55)',
+                    paddingInline: '2px',
+                  }}
+                >
+                  {formatCharge(atom.charge!)}
+                </span>
+              )}
               {/* FR-3: свободные валентности */}
               <span
                 className="absolute -top-1 -right-1 flex items-center justify-center rounded-full bg-slate-700 font-semibold text-slate-100"
@@ -741,6 +767,11 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
 
         {/* FR-13…17: зона реакции */}
         <ReactionZone store={store} state={state} molecules={molecules} />
+
+        {/* FR-44 (v0.61): зоны сборки атома */}
+        {state.builders.map((builder) => (
+          <BuilderZone key={builder.id} store={store} state={state} builder={builder} />
+        ))}
         </div>
       </div>
 

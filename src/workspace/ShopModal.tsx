@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useEffect, useState } from 'react';
+import type { ParticleKind } from '../domain/atomBuilder';
 import { getSubstance } from '../domain/data/substances';
 import { fmt, Formula } from '../graph/format';
 import { KbBlock } from '../graph/KbBlock';
@@ -11,18 +12,20 @@ import { t } from '../i18n/ru';
 import { AtomCardContent } from './AtomCard';
 import { getLayout } from './layouts';
 import { AtomsTab } from './AtomsTab';
+import { PARTICLES, ParticlesTab } from './ParticlesTab';
 import { SubstancesTab } from './SubstancesTab';
 
 /**
  * FR-28…32 (v0.44): «Реактивы» — увеличенное модальное окно, две колонки.
- * Слева — вкладки «Атомы» (таблица) и «Вещества» (строки каталога).
+ * Слева — вкладки «Атомы» (таблица), «Вещества» (строки каталога)
+ * и «Частицы» (FR-44, v0.61 — для зоны сборки атома).
  * Справа узкая колонка: верх — область информации об объекте под указателем
  * (пустая по умолчанию), низ — поднос (бывшая корзина). «Готово» размещает
  * набранное на столе. Поднос — не объекты домена до размещения (FR-28).
  */
 
 export interface CartEntry {
-  kind: 'element' | 'substance';
+  kind: 'element' | 'substance' | 'particle';
   id: string;
 }
 
@@ -32,7 +35,7 @@ interface ShopModalProps {
   onDone: (cart: CartEntry[]) => void;
 }
 
-type HoverInfo = { kind: 'element' | 'substance'; id: string } | null;
+type HoverInfo = { kind: 'element' | 'substance' | 'particle'; id: string } | null;
 
 function cartKey(entry: CartEntry): string {
   return `${entry.kind}:${entry.id}`;
@@ -99,7 +102,7 @@ function SubstanceInfo({ id }: { id: string }) {
 export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
   // FR-30 (v0.46): единая менделеевская раскладка, двойная нумерация групп.
   const layout = getLayout('mendeleev');
-  const [tab, setTab] = useState<'atoms' | 'substances'>('atoms');
+  const [tab, setTab] = useState<'atoms' | 'substances' | 'particles'>('atoms');
   const [cart, setCart] = useState<CartEntry[]>([]);
   const [info, setInfo] = useState<HoverInfo>(null);
   // FR-43 (v0.60): модалка перетаскивается за заголовок.
@@ -153,7 +156,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
           onPointerDown={onHeaderPointerDown}
         >
           <div role="tablist" className="flex gap-1">
-            {(['atoms', 'substances'] as const).map((tabId) => (
+            {(['atoms', 'substances', 'particles'] as const).map((tabId) => (
               <button
                 key={tabId}
                 role="tab"
@@ -163,7 +166,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                   tab === tabId ? 'bg-sky-500 text-white' : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
                 }`}
               >
-                {t(tabId === 'atoms' ? 'shop.tab.atoms' : 'shop.tab.substances')}
+                {t(`shop.tab.${tabId}`)}
               </button>
             ))}
           </div>
@@ -183,16 +186,23 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
 
         <div className="flex min-h-0 flex-1">
           <div className="min-w-0 flex-1 overflow-y-auto p-4">
-            {tab === 'atoms' ? (
+            {tab === 'atoms' && (
               <AtomsTab
                 layout={layout}
                 onAdd={(symbol) => addToCart({ kind: 'element', id: symbol })}
                 onHover={(symbol) => setInfo(symbol ? { kind: 'element', id: symbol } : null)}
               />
-            ) : (
+            )}
+            {tab === 'substances' && (
               <SubstancesTab
                 onAdd={(id) => addToCart({ kind: 'substance', id })}
                 onHover={(id) => setInfo(id ? { kind: 'substance', id } : null)}
+              />
+            )}
+            {tab === 'particles' && (
+              <ParticlesTab
+                onAdd={(kind) => addToCart({ kind: 'particle', id: kind })}
+                onHover={(kind) => setInfo(kind ? { kind: 'particle', id: kind } : null)}
               />
             )}
           </div>
@@ -208,6 +218,16 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
               ) : info.kind === 'element' ? (
                 <div data-shop-info="element">
                   <AtomCardContent symbol={info.id} layoutId={layout.id} />
+                </div>
+              ) : info.kind === 'particle' ? (
+                <div data-shop-info="particle" className="text-sm">
+                  <p className="text-base font-semibold text-slate-900 dark:text-slate-100">
+                    {PARTICLES.find((p) => p.kind === info.id)?.sign}{' '}
+                    {t(`particle.${(info.id as ParticleKind)}.name`)}
+                  </p>
+                  <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+                    {t(`particle.${(info.id as ParticleKind)}.desc`)}
+                  </p>
                 </div>
               ) : (
                 <SubstanceInfo id={info.id} />
@@ -244,7 +264,13 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                       onClick={() => decrement(key)}
                       className="rounded-full bg-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-800 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-100 dark:hover:bg-slate-600"
                     >
-                      {kind === 'substance' ? <Formula formula={getSubstance(id).displayFormula} /> : id}
+                      {kind === 'substance' ? (
+                        <Formula formula={getSubstance(id).displayFormula} />
+                      ) : kind === 'particle' ? (
+                        PARTICLES.find((p) => p.kind === id)?.sign
+                      ) : (
+                        id
+                      )}
                       {count > 1 ? ` ×${count}` : ''}
                     </button>
                   );
