@@ -449,6 +449,8 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
               )}
               {/* FR-3: свободные валентности */}
               <span
+                aria-label={t('workspace.freeValence', { n: freeValence(atom, state.bonds) })}
+                title={t('workspace.freeValence', { n: freeValence(atom, state.bonds) })}
                 className="absolute -top-1 -right-1 flex items-center justify-center rounded-full bg-slate-700 font-semibold text-slate-100"
                 style={{
                   width: 'var(--vs-ctrl-size)',

@@ -25,6 +25,7 @@ export const ru = {
   'workspace.bondOrder.triple': 'Тройная',
   'workspace.bondHandle': 'Ручка связи',
   'workspace.bondLabel': 'Связь (клик — меню)',
+  'workspace.freeValence': 'Свободная валентность: {n} — сколько связей атом ещё может образовать',
   'bond.menu.title': 'Связь',
   'bond.menu.order': 'Кратность',
   'bond.menu.covalent': 'Ковалентная',

@@ -130,6 +130,19 @@ describe('FR-28: магазин — модалка с периодической
   });
 });
 
+describe('FR-3 (v0.74): бейдж свободной валентности с подсказкой', () => {
+  it('у атома O бейдж «2» с подсказкой «Свободная валентность: 2 — …»', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await openShop(user);
+    await user.dblClick(cell('O'));
+    await user.click(screen.getByRole('button', { name: 'Готово' }));
+    const badge = screen.getByTitle('Свободная валентность: 2 — сколько связей атом ещё может образовать');
+    expect(badge).toBeInTheDocument();
+    expect(badge.textContent).toBe('2');
+  });
+});
+
 describe('FR-29: фильтры и поиск таблицы', () => {
   it('фильтр «неметалл»: 17 совпадений (все 118 активны, v0.40), сетка не перестраивается, затемнённые некликабельны', async () => {
     const user = userEvent.setup();

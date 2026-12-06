@@ -49,13 +49,15 @@ function buildScene(): string {
   const zoneId = lab.addZone({ x: 60, y: 600 });
   lab.renameZone(zoneId, 'Синтез воды');
   // Реагенты во входе (левая половина зоны), продукт в области результата (правая).
-  lab.addSubstance('h2', { x: 90, y: 660 });
-  lab.addSubstance('h2', { x: 170, y: 660 });
-  lab.addSubstance('o2', { x: 90, y: 740 });
-  lab.addSubstance('h2o', { x: 330, y: 660 });
-  lab.addSubstance('h2o', { x: 430, y: 660 });
-  const note3 = lab.addNote({ x: 330, y: 750 });
-  lab.resizeNote(note3, 340, 150);
+  // Координаты — с учётом измеренных габаритов: H₂/O₂ растут влево от якоря на 75 px,
+  // H₂O — вертикальная, ±75 px от якоря; bbox молекул целиком в своей половине зоны.
+  lab.addSubstance('h2', { x: 150, y: 660 });
+  lab.addSubstance('h2', { x: 240, y: 660 });
+  lab.addSubstance('o2', { x: 150, y: 760 });
+  lab.addSubstance('h2o', { x: 340, y: 745 });
+  lab.addSubstance('h2o', { x: 460, y: 745 });
+  const note3 = lab.addNote({ x: 580, y: 600 });
+  lab.resizeNote(note3, 340, 170);
   lab.updateNoteText(
     note3,
     'Зона реакции: положите реагенты во вход (левая половина) и нажмите «Запустить реакцию» — ' +
@@ -64,7 +66,7 @@ function buildScene(): string {
   );
 
   // Ряд 3: более сложное вещество + заметка.
-  lab.addSubstance('c2h5oh', { x: 60, y: 960 });
+  lab.addSubstance('c2h5oh', { x: 70, y: 960 });
   const note4 = lab.addNote({ x: 400, y: 940 });
   lab.resizeNote(note4, 340, 130);
   lab.updateNoteText(
