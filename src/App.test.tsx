@@ -562,6 +562,49 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
     }
   });
 
+  it('FR-45 (v0.69): N₂ + 3H₂ → отчёт со справочной карточкой (ΔH, обратимость, условия, катализатор)', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    await placeSubstances(user, ['n2', 'h2', 'h2', 'h2']);
+
+    // Порядок атомов = порядок добавления: n2 [0,1], затем h2-пары [2,3], [4,5], [6,7].
+    const zone = zoneRect();
+    for (const [i, atomIndex] of [0, 2, 4, 6].entries()) {
+      const point = inputPoint(zone, i * 30);
+      dragToPoint(atomNodes(container)[atomIndex], point.x, point.y);
+    }
+
+    await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
+
+    const report = screen.getByRole('dialog', { name: 'Отчёт о реакции' });
+    expect(report.textContent).toContain('N2 + 3H2 ⇌ 2NH3');
+    expect(report.textContent).toContain('экзотермическая, ΔH = −92 кДж/моль');
+    expect(report.textContent).toContain('обратимая ⇌');
+    expect(report.textContent).toContain('Условия: 400–500 °C, 200–300 бар');
+    expect(report.textContent).toContain('Катализатор: Fe с промоторами (K₂O, Al₂O₃)');
+  });
+
+  it('FR-45: реакция без блока info → отчёт без карточки (P1, отсутствие не дефект)', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
+    await placeSubstances(user, ['h2', 'h2', 'o2']);
+
+    const zone = zoneRect();
+    for (const [i, atomIndex] of [0, 2, 4].entries()) {
+      const point = inputPoint(zone, i * 30);
+      dragToPoint(atomNodes(container)[atomIndex], point.x, point.y);
+    }
+
+    await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
+
+    const report = screen.getByRole('dialog', { name: 'Отчёт о реакции' });
+    expect(report.textContent).toContain('2H2 + O2 → 2H2O');
+    expect(report.textContent).not.toContain('кДж/моль');
+    expect(report.textContent).not.toContain('Катализатор');
+  });
+
   it('FR-16: только H₂ во входе → подсказка «не хватает: Кислород»', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

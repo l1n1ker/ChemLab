@@ -12,6 +12,7 @@ import {
 } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import type { ReactionReportEntry, RunResult } from '../domain/reactionEngine';
+import type { ReactionInfo } from '../domain/data/reactions';
 import { getSubstance } from '../domain/data/substances';
 import { fmt, Formula } from '../graph/format';
 import { t } from '../i18n/ru';
@@ -42,6 +43,31 @@ function EntryLine({ entry, highlight }: { entry: ReactionReportEntry; highlight
         {t('reaction.units', { moles: entry.moles, grams: fmt(entry.grams, entry.grams < 10 ? 2 : 1) })}
       </span>
     </li>
+  );
+}
+
+/** FR-45 (v0.69): справочная карточка реакции; рендерится только при наличии блока info (P1). */
+function InfoCard({ info }: { info: ReactionInfo }) {
+  const dh = info.enthalpyKjPerMol;
+  return (
+    <div className="mt-2 rounded-lg bg-slate-50 p-2 text-xs ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-700">
+      <div className="flex flex-wrap gap-1">
+        {dh !== undefined && (
+          <span className={`rounded px-1.5 py-0.5 font-medium ${dh < 0 ? 'bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-200' : 'bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200'}`}>
+            {t(dh < 0 ? 'reaction.info.exo' : 'reaction.info.endo', { dh: String(dh).replace('-', '−') })}
+          </span>
+        )}
+        {info.reversible && (
+          <span className="rounded bg-violet-100 px-1.5 py-0.5 font-medium text-violet-800 dark:bg-violet-900/40 dark:text-violet-200">
+            {t('reaction.info.reversible')}
+          </span>
+        )}
+      </div>
+      {info.conditions && <p className="mt-1 text-slate-600 dark:text-slate-300">{t('reaction.info.conditions', { text: info.conditions })}</p>}
+      {info.catalyst && <p className="text-slate-600 dark:text-slate-300">{t('reaction.info.catalyst', { text: info.catalyst })}</p>}
+      {info.mechanism && <p className="text-slate-600 dark:text-slate-300">{t('reaction.info.mechanism', { text: info.mechanism })}</p>}
+      {info.sideProducts && <p className="text-slate-600 dark:text-slate-300">{t('reaction.info.sideProducts', { text: info.sideProducts })}</p>}
+    </div>
   );
 }
 
@@ -96,6 +122,7 @@ function Outcome({ outcome, onClose }: { outcome: RunResult; onClose: () => void
     <div role="dialog" aria-label={t('reaction.report')} className="absolute bottom-4 right-4 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-emerald-300 dark:bg-slate-800 dark:ring-emerald-700">
       <p className="font-semibold text-slate-900 dark:text-slate-100">{report.reaction.equation}</p>
       <p className="text-xs text-slate-500 dark:text-slate-400">{t(`reaction.type.${report.reaction.type}`)}</p>
+      {report.reaction.info && <InfoCard info={report.reaction.info} />}
 
       <p className="mt-2 text-xs font-semibold uppercase text-slate-500 dark:text-slate-400">{t('reaction.consumed')}</p>
       <ul className="space-y-0.5">

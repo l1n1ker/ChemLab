@@ -205,6 +205,13 @@ export const ru = {
   'reaction.type.exchange': 'обмен',
   'reaction.type.combustion': 'горение',
   'reaction.units': '{moles} моль · {grams} г',
+  'reaction.info.exo': 'экзотермическая, ΔH = {dh} кДж/моль',
+  'reaction.info.endo': 'эндотермическая, ΔH = {dh} кДж/моль',
+  'reaction.info.reversible': 'обратимая ⇌',
+  'reaction.info.conditions': 'Условия: {text}',
+  'reaction.info.catalyst': 'Катализатор: {text}',
+  'reaction.info.mechanism': 'Механизм: {text}',
+  'reaction.info.sideProducts': 'Побочные продукты: {text}',
 
   'inspector.title': '3D-инспектор',
   'inspector.none': 'Выберите молекулу на столе',

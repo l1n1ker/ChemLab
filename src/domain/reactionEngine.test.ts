@@ -5,6 +5,8 @@
 import { describe, expect, it } from 'vitest';
 import { LabStore, deriveMolecules } from './labStore';
 import { findReaction, planRun, suggestReactions } from './reactionEngine';
+import { REACTIONS } from './data/reactions';
+import { getSubstance } from './data/substances';
 
 function molecules(entries: [string, number][]): { id: string; substanceId: string }[] {
   const result: { id: string; substanceId: string }[] = [];
@@ -133,5 +135,58 @@ describe('FR-13/FR-17: запуск на столе — продукты ста�
     const dx = Math.abs(centroids[0].x - centroids[1].x);
     const dy = Math.abs(centroids[0].y - centroids[1].y);
     expect(Math.max(dx, dy)).toBeGreaterThanOrEqual(140);
+  });
+});
+
+describe('Библиотека v0.69: этерификация и осаждение AgCl (SPEC.md 7.3)', () => {
+  it('этерификация распознаётся по набору {CH₃COOH, C₂H₅OH} независимо от порядка', () => {
+    expect(findReaction(['ch3cooh', 'c2h5oh'])?.id).toBe('esterification');
+    expect(findReaction(['c2h5oh', 'ch3cooh'])?.id).toBe('esterification');
+  });
+
+  it('этерификация 1:1 → 1 этилацетат + 1 H₂O, без избытка', () => {
+    const result = planRun(molecules([['ch3cooh', 1], ['c2h5oh', 1]]));
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(result.productSubstanceIds).toEqual(['nameethylacetate', 'h2o']);
+    expect(result.report.excess).toHaveLength(0);
+  });
+
+  it('осаждение AgCl с лимитирующим реагентом: 2 AgNO₃ + 1 NaCl → 1 AgCl + 1 NaNO₃, AgNO₃ в избытке', () => {
+    const result = planRun(molecules([['agno3', 2], ['nacl', 1]]));
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    expect(result.report.limitingSubstanceId).toBe('nacl');
+    expect(result.productSubstanceIds).toEqual(['agcl', 'nano3']);
+    expect(result.report.excess).toHaveLength(1);
+    expect(result.report.excess[0].substanceId).toBe('agno3');
+    expect(result.report.excess[0].moles).toBe(1);
+  });
+});
+
+describe('FR-45 (v0.69): справочная карточка реакции', () => {
+  it('первая партия: 6 реакций с блоком info, данные из зафиксированного источника', () => {
+    const withInfo = REACTIONS.filter((r) => r.info).map((r) => r.id).sort();
+    expect(withInfo).toEqual(['agno3-nacl', 'ch4-o2', 'esterification', 'hcl-naoh', 'n2-h2', 'so2-o2']);
+  });
+
+  it('синтез аммиака: экзо −92 кДж/моль, обратимая, катализатор Fe с промоторами', () => {
+    const info = REACTIONS.find((r) => r.id === 'n2-h2')!.info!;
+    expect(info.enthalpyKjPerMol).toBe(-92);
+    expect(info.reversible).toBe(true);
+    expect(info.catalyst).toContain('Fe');
+    expect(info.conditions).toContain('400–500 °C');
+  });
+
+  it('блок info опционален: у реакции без данных его нет — это не дефект (P1)', () => {
+    expect(REACTIONS.find((r) => r.id === 'h2-o2')!.info).toBeUndefined();
+  });
+
+  it('целостность библиотеки: все реагенты и продукты резолвятся в каталоге', () => {
+    for (const reaction of REACTIONS) {
+      for (const id of [...Object.keys(reaction.reactants), ...Object.keys(reaction.products)]) {
+        expect(() => getSubstance(id), `реакция ${reaction.id}, вещество ${id}`).not.toThrow();
+      }
+    }
   });
 });

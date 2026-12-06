@@ -626,9 +626,9 @@ describe('v0.29: каталог под элементы расширения и 
     expect(substances).toEqual(['zncl2']);
   });
 
-  it('AgCl — FR-39 честно недоступен (без пути получения)', () => {
+  it('H₂O₂ — FR-39 честно недоступен (без пути получения; v0.69: AgCl убран из примера — теперь получается осаждением)', () => {
     const lab = new LabStore();
-    lab.addSubstance('agcl', { x: 100, y: 100 });
+    lab.addSubstance('h2o2', { x: 100, y: 100 });
     const [molecule] = deriveMolecules(lab.getSnapshot());
     expect(lab.decomposeMolecule(molecule.id)).toEqual({ ok: false, reason: 'no-reaction' });
   });

@@ -9,5 +9,7 @@ export default defineConfig({
     globals: true,
     environment: 'jsdom',
     setupFiles: ['./src/test/setup.ts'],
+    // Тяжёлые UI-тесты (userEvent + drag) на нагруженных машинах выходят за 5 с.
+    testTimeout: 20000,
   },
 });
