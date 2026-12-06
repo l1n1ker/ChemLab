@@ -37,6 +37,12 @@ const indexFiles = import.meta.glob('../content/missions/index.json', {
 
 const MISSION_TREE: MissionTree = JSON.parse(indexFiles['../content/missions/index.json']);
 
+/** FR-46 (v0.73): пример-стол — файл рабочего пространства из content/examples/. */
+const exampleFiles = import.meta.glob('../content/examples/*.json', {
+  query: '?raw',
+  import: 'default',
+}) as Record<string, () => Promise<string>>;
+
 /**
  * FR-35/FR-36 (v0.56): иллюстрации заданий — исходники в
  * content/missions/assets/; при старте задания встраиваются в карточку
@@ -168,6 +174,22 @@ export function App() {
     store.mergeWorkspace(parsed.file, offset);
   }
 
+  // FR-46 (v0.73): «Пример» — встроенный пример-стол добавляется по механике
+  // старта задания (v0.53): содержимое сдвигается в видимую область, стол не заменяется.
+  async function handleExample() {
+    const load = exampleFiles['../content/examples/demo-workspace.json'];
+    if (!load) return;
+    const raw = await load();
+    const parsed = parseWorkspace(raw);
+    if (!parsed.ok) return;
+    const ws = workspaceEl.current;
+    const bounds = contentBounds(parsed.file);
+    const offset = bounds
+      ? { x: (ws?.scrollLeft ?? 0) + 60 - bounds.minX, y: (ws?.scrollTop ?? 0) + 60 - bounds.minY }
+      : { x: ws?.scrollLeft ?? 0, y: ws?.scrollTop ?? 0 };
+    store.mergeWorkspace(parsed.file, offset);
+  }
+
   return (
     <div className="flex h-screen flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       {/* v0.45: шапка — название слева, справа иконки «О проекте» и тема */}
@@ -218,6 +240,7 @@ export function App() {
           onSave={handleSave}
           onLoadFile={(file) => void handleFile(file)}
           onOpenMissions={() => setMissionOpen((v) => !v)}
+          onOpenExample={() => void handleExample()}
         />
       </main>
 

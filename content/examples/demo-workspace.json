@@ -1,0 +1,408 @@
+{
+  "format": "chemlab-workspace",
+  "version": 1,
+  "atoms": {
+    "332863cd-e0eb-4f99-a225-f1fdc123d731": {
+      "id": "332863cd-e0eb-4f99-a225-f1fdc123d731",
+      "element": "O",
+      "position": {
+        "x": 460,
+        "y": 150
+      }
+    },
+    "4394af58-25bc-45d2-bf8c-d80803c75491": {
+      "id": "4394af58-25bc-45d2-bf8c-d80803c75491",
+      "element": "H",
+      "position": {
+        "x": 90,
+        "y": 470
+      }
+    },
+    "66250172-3ed6-42d1-a969-d89a3c4de258": {
+      "id": "66250172-3ed6-42d1-a969-d89a3c4de258",
+      "element": "H",
+      "position": {
+        "x": 160,
+        "y": 470
+      }
+    },
+    "9801da64-4c67-4d2d-9ebb-4a60415e22b9": {
+      "id": "9801da64-4c67-4d2d-9ebb-4a60415e22b9",
+      "element": "O",
+      "position": {
+        "x": 230,
+        "y": 470
+      }
+    },
+    "720b5857-f10f-46fd-9f0b-fe5292f59f24": {
+      "id": "720b5857-f10f-46fd-9f0b-fe5292f59f24",
+      "element": "C",
+      "position": {
+        "x": 300,
+        "y": 470
+      }
+    },
+    "b88ed72d-6b74-46f1-b6af-e48e5840f0d3": {
+      "id": "b88ed72d-6b74-46f1-b6af-e48e5840f0d3",
+      "element": "H",
+      "position": {
+        "x": 90,
+        "y": 660
+      }
+    },
+    "d3e4b996-3787-4d34-a382-5f15b5e5f46a": {
+      "id": "d3e4b996-3787-4d34-a382-5f15b5e5f46a",
+      "element": "H",
+      "position": {
+        "x": 15,
+        "y": 660
+      }
+    },
+    "12eeb92e-1247-4963-89ff-8da1df3a9f0e": {
+      "id": "12eeb92e-1247-4963-89ff-8da1df3a9f0e",
+      "element": "H",
+      "position": {
+        "x": 170,
+        "y": 660
+      }
+    },
+    "cdd94a8a-1c39-4d56-937e-73b5f87a5e31": {
+      "id": "cdd94a8a-1c39-4d56-937e-73b5f87a5e31",
+      "element": "H",
+      "position": {
+        "x": 95,
+        "y": 660
+      }
+    },
+    "031a8cbe-84e3-4f2b-936b-76e9dc785084": {
+      "id": "031a8cbe-84e3-4f2b-936b-76e9dc785084",
+      "element": "O",
+      "position": {
+        "x": 90,
+        "y": 740
+      }
+    },
+    "ac543f70-0e94-4249-9a8b-87daaeed9b9e": {
+      "id": "ac543f70-0e94-4249-9a8b-87daaeed9b9e",
+      "element": "O",
+      "position": {
+        "x": 15,
+        "y": 740
+      }
+    },
+    "ffb28a2a-8e10-4794-ac2f-57ffb78972a5": {
+      "id": "ffb28a2a-8e10-4794-ac2f-57ffb78972a5",
+      "element": "O",
+      "position": {
+        "x": 330,
+        "y": 660
+      }
+    },
+    "400081f0-486d-48e9-b3ae-e6cdb1c42a8f": {
+      "id": "400081f0-486d-48e9-b3ae-e6cdb1c42a8f",
+      "element": "H",
+      "position": {
+        "x": 330,
+        "y": 735
+      }
+    },
+    "d422d4f3-f67d-4ae1-8b37-ff4d1cd42b75": {
+      "id": "d422d4f3-f67d-4ae1-8b37-ff4d1cd42b75",
+      "element": "H",
+      "position": {
+        "x": 330,
+        "y": 585
+      }
+    },
+    "e647753e-8457-4451-8c70-7e6dddf20008": {
+      "id": "e647753e-8457-4451-8c70-7e6dddf20008",
+      "element": "O",
+      "position": {
+        "x": 430,
+        "y": 660
+      }
+    },
+    "42fcd705-2784-46e2-9ffc-1a465baa8439": {
+      "id": "42fcd705-2784-46e2-9ffc-1a465baa8439",
+      "element": "H",
+      "position": {
+        "x": 430,
+        "y": 735
+      }
+    },
+    "3cc022cd-ab6f-44a1-a3b4-b866a4c609b7": {
+      "id": "3cc022cd-ab6f-44a1-a3b4-b866a4c609b7",
+      "element": "H",
+      "position": {
+        "x": 430,
+        "y": 585
+      }
+    },
+    "f755d475-09f7-44ba-ae37-5d46fbe9cf33": {
+      "id": "f755d475-09f7-44ba-ae37-5d46fbe9cf33",
+      "element": "C",
+      "position": {
+        "x": 60,
+        "y": 960
+      }
+    },
+    "1f577f15-8828-457e-96e1-ba2a65b95a27": {
+      "id": "1f577f15-8828-457e-96e1-ba2a65b95a27",
+      "element": "C",
+      "position": {
+        "x": 60.00000000000001,
+        "y": 1035
+      }
+    },
+    "107679bf-71e5-4e5f-bbdb-20213d32c948": {
+      "id": "107679bf-71e5-4e5f-bbdb-20213d32c948",
+      "element": "O",
+      "position": {
+        "x": 124.9519052838329,
+        "y": 1072.5
+      }
+    },
+    "5a1f38c9-7f71-4453-a4c1-31ef6e13a265": {
+      "id": "5a1f38c9-7f71-4453-a4c1-31ef6e13a265",
+      "element": "H",
+      "position": {
+        "x": -4.9519052838329145,
+        "y": 922.5
+      }
+    },
+    "80e435a1-631e-4b8a-ad83-f81e71186750": {
+      "id": "80e435a1-631e-4b8a-ad83-f81e71186750",
+      "element": "H",
+      "position": {
+        "x": 59.999999999999986,
+        "y": 885
+      }
+    },
+    "48408e3d-e3b2-4aef-a856-99d7a42449f8": {
+      "id": "48408e3d-e3b2-4aef-a856-99d7a42449f8",
+      "element": "H",
+      "position": {
+        "x": 124.95190528383284,
+        "y": 922.4999999999999
+      }
+    },
+    "3a5758b9-d12e-4595-9edb-ded5f8cfc1f7": {
+      "id": "3a5758b9-d12e-4595-9edb-ded5f8cfc1f7",
+      "element": "H",
+      "position": {
+        "x": 60.00000000000001,
+        "y": 1110
+      }
+    },
+    "880d23e6-2feb-4813-96e8-6ee7b864d338": {
+      "id": "880d23e6-2feb-4813-96e8-6ee7b864d338",
+      "element": "H",
+      "position": {
+        "x": -4.951905283832886,
+        "y": 1072.5
+      }
+    },
+    "ae46e779-8b14-499f-8759-1f4ed95af51c": {
+      "id": "ae46e779-8b14-499f-8759-1f4ed95af51c",
+      "element": "H",
+      "position": {
+        "x": 189.9038105676658,
+        "y": 1110
+      }
+    }
+  },
+  "bonds": {
+    "bdf5957a-72cc-4f53-98ae-65ca52c44acf": {
+      "id": "bdf5957a-72cc-4f53-98ae-65ca52c44acf",
+      "atomIds": [
+        "b88ed72d-6b74-46f1-b6af-e48e5840f0d3",
+        "d3e4b996-3787-4d34-a382-5f15b5e5f46a"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "1cb3d5a1-af83-448f-aea8-781afbc7df5a": {
+      "id": "1cb3d5a1-af83-448f-aea8-781afbc7df5a",
+      "atomIds": [
+        "12eeb92e-1247-4963-89ff-8da1df3a9f0e",
+        "cdd94a8a-1c39-4d56-937e-73b5f87a5e31"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "de7e2679-c76f-4a30-af63-3f59e77ee85d": {
+      "id": "de7e2679-c76f-4a30-af63-3f59e77ee85d",
+      "atomIds": [
+        "031a8cbe-84e3-4f2b-936b-76e9dc785084",
+        "ac543f70-0e94-4249-9a8b-87daaeed9b9e"
+      ],
+      "order": 2,
+      "kind": "covalent"
+    },
+    "f66141e0-2aeb-4f94-8d86-97673eda32a6": {
+      "id": "f66141e0-2aeb-4f94-8d86-97673eda32a6",
+      "atomIds": [
+        "ffb28a2a-8e10-4794-ac2f-57ffb78972a5",
+        "400081f0-486d-48e9-b3ae-e6cdb1c42a8f"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "929b59e5-85eb-47c1-b11d-d3d42ec34da1": {
+      "id": "929b59e5-85eb-47c1-b11d-d3d42ec34da1",
+      "atomIds": [
+        "ffb28a2a-8e10-4794-ac2f-57ffb78972a5",
+        "d422d4f3-f67d-4ae1-8b37-ff4d1cd42b75"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "111e21f8-208e-4503-8fc9-e9881dc21f2d": {
+      "id": "111e21f8-208e-4503-8fc9-e9881dc21f2d",
+      "atomIds": [
+        "e647753e-8457-4451-8c70-7e6dddf20008",
+        "42fcd705-2784-46e2-9ffc-1a465baa8439"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "35d10eb8-c585-4d79-9bd4-9e462fadf08c": {
+      "id": "35d10eb8-c585-4d79-9bd4-9e462fadf08c",
+      "atomIds": [
+        "e647753e-8457-4451-8c70-7e6dddf20008",
+        "3cc022cd-ab6f-44a1-a3b4-b866a4c609b7"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "1498da24-cf76-4e42-9d3f-5d032db53a9d": {
+      "id": "1498da24-cf76-4e42-9d3f-5d032db53a9d",
+      "atomIds": [
+        "f755d475-09f7-44ba-ae37-5d46fbe9cf33",
+        "1f577f15-8828-457e-96e1-ba2a65b95a27"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "47351bed-1e15-425f-b8b2-5f47b09b79ae": {
+      "id": "47351bed-1e15-425f-b8b2-5f47b09b79ae",
+      "atomIds": [
+        "1f577f15-8828-457e-96e1-ba2a65b95a27",
+        "107679bf-71e5-4e5f-bbdb-20213d32c948"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "df6ce1b3-239a-4eaa-a54d-0bc251e339b5": {
+      "id": "df6ce1b3-239a-4eaa-a54d-0bc251e339b5",
+      "atomIds": [
+        "f755d475-09f7-44ba-ae37-5d46fbe9cf33",
+        "5a1f38c9-7f71-4453-a4c1-31ef6e13a265"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "70aa9ed3-a63f-4b57-9f28-03209eb593aa": {
+      "id": "70aa9ed3-a63f-4b57-9f28-03209eb593aa",
+      "atomIds": [
+        "f755d475-09f7-44ba-ae37-5d46fbe9cf33",
+        "80e435a1-631e-4b8a-ad83-f81e71186750"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "a910d8fe-51c1-478d-adb1-fd776a5610ca": {
+      "id": "a910d8fe-51c1-478d-adb1-fd776a5610ca",
+      "atomIds": [
+        "f755d475-09f7-44ba-ae37-5d46fbe9cf33",
+        "48408e3d-e3b2-4aef-a856-99d7a42449f8"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "6156a2fc-1bf4-4633-8206-f83b8f42c95c": {
+      "id": "6156a2fc-1bf4-4633-8206-f83b8f42c95c",
+      "atomIds": [
+        "1f577f15-8828-457e-96e1-ba2a65b95a27",
+        "3a5758b9-d12e-4595-9edb-ded5f8cfc1f7"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "67432695-6e71-4e0b-b39c-3ce28c0e7e02": {
+      "id": "67432695-6e71-4e0b-b39c-3ce28c0e7e02",
+      "atomIds": [
+        "1f577f15-8828-457e-96e1-ba2a65b95a27",
+        "880d23e6-2feb-4813-96e8-6ee7b864d338"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    },
+    "8809b49f-a1eb-41dd-a456-e640a8d38163": {
+      "id": "8809b49f-a1eb-41dd-a456-e640a8d38163",
+      "atomIds": [
+        "107679bf-71e5-4e5f-bbdb-20213d32c948",
+        "ae46e779-8b14-499f-8759-1f4ed95af51c"
+      ],
+      "order": 1,
+      "kind": "covalent"
+    }
+  },
+  "zones": [
+    {
+      "id": "bd66bcff-e859-411f-973d-3a9cabd5266a",
+      "title": "Синтез воды",
+      "x": 60,
+      "y": 600,
+      "width": 480,
+      "height": 260
+    }
+  ],
+  "notes": [
+    {
+      "id": "988f6af0-76af-4f91-a614-4a0f2b514455",
+      "text": "Сборка атома: из частиц собран один атом кислорода — 8 p⁺, 8 n⁰, 8 e⁻ (заряд 0). Меняйте счётчики +/− и нажимайте «Собрать» — получите другой элемент или ион. Атом рядом с зоной можно разобрать обратно кнопкой «Разобрать».",
+      "x": 540,
+      "y": 60,
+      "width": 360,
+      "height": 160
+    },
+    {
+      "id": "7f66b51f-d9b6-47ea-acc8-0fbc47ca7a7f",
+      "text": "Свободные атомы можно взять из «Реактивов» (кнопка в тулбаре: таблица элементов или вкладка «Вещества») либо добавить копию кнопкой «+» на соседнем атоме.",
+      "x": 390,
+      "y": 440,
+      "width": 340,
+      "height": 120
+    },
+    {
+      "id": "40457d30-1bf6-4c03-a1a1-53ab0d12ef53",
+      "text": "Зона реакции: положите реагенты во вход (левая половина) и нажмите «Запустить реакцию» — продукты появятся в области результата справа. Здесь: вода из 2 H₂ и O₂. Отчёт запишется текстовой карточкой из базы знаний, израсходованные реагенты останутся призраками с кнопкой ↩.",
+      "x": 330,
+      "y": 750,
+      "width": 340,
+      "height": 150
+    },
+    {
+      "id": "73635b52-4fcc-4e1b-b7c5-f6331b0f5f81",
+      "text": "Более сложное вещество собирается теми же связями: этанол C₂H₅OH — цепь C–C, связи C–O и O–H. Клик по подписи молекулы открывает меню свойств, ⓘ — 3D-инспектор с моделью.",
+      "x": 400,
+      "y": 940,
+      "width": 340,
+      "height": 130
+    }
+  ],
+  "builders": [
+    {
+      "id": "c285922b-6480-48f3-af8a-13420da94b38",
+      "x": 60,
+      "y": 60,
+      "width": 340,
+      "height": 280,
+      "protons": 8,
+      "neutrons": 8,
+      "electrons": 8
+    }
+  ],
+  "settings": {}
+}

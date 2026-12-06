@@ -1571,3 +1571,25 @@ describe('FR-44 (v0.61): зона сборки атома — UI', () => {
     expect(atomNodes(container)[0].textContent).toContain('2−');
   });
 });
+
+describe('FR-46 (v0.73): пример-стол по текстовой ссылке «Пример»', () => {
+  it('клик добавляет зону сборки, заметки, зону реакции и вещества примера; повторный клик — второй экземпляр без конфликтов', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Пример' }));
+    await waitFor(() => expect(screen.getByTestId('builder-zone')).toBeInTheDocument());
+    expect(screen.getByTestId('reaction-zone')).toBeInTheDocument();
+    expect(container.querySelectorAll('[data-note-id]').length).toBeGreaterThanOrEqual(4);
+
+    const labels = () =>
+      [...container.querySelectorAll('[data-molecule-label]')].map((n) => n.textContent ?? '');
+    expect(labels().filter((l) => l.includes('H2O')).length).toBeGreaterThanOrEqual(2);
+    expect(labels().some((l) => l.includes('C2H5OH'))).toBe(true);
+
+    await user.click(screen.getByRole('button', { name: 'Пример' }));
+    await waitFor(() => expect(screen.getAllByTestId('builder-zone')).toHaveLength(2));
+    expect(screen.getAllByTestId('reaction-zone')).toHaveLength(2);
+    expect(container.querySelectorAll('[data-note-id]').length).toBeGreaterThanOrEqual(8);
+  });
+});

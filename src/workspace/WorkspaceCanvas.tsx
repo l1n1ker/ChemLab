@@ -47,9 +47,11 @@ interface WorkspaceCanvasProps {
   onSave: () => void;
   onLoadFile: (file: File) => void;
   onOpenMissions: () => void;
+  /** FR-46 (v0.73): пример-стол. */
+  onOpenExample: () => void;
 }
 
-export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, onInspect, onSave, onLoadFile, onOpenMissions }: WorkspaceCanvasProps) {
+export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, onInspect, onSave, onLoadFile, onOpenMissions, onOpenExample }: WorkspaceCanvasProps) {
   const [bondDrag, setBondDrag] = useState<{ fromId: string; x: number; y: number } | null>(null);
   const [atomCardId, setAtomCardId] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -243,6 +245,16 @@ export function WorkspaceCanvas({ store, state, innerRef, layoutId, onOpenShop, 
           onClick={onOpenMissions}
         >
           <IconMissions />
+        </button>
+        {/* FR-46 (v0.73): пример-стол — текстовая ссылка после иконки заданий */}
+        <button
+          type="button"
+          aria-label={t('example.open')}
+          title={t('example.open')}
+          className="rounded-md px-2 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+          onClick={onOpenExample}
+        >
+          {t('example.open')}
         </button>
       </div>
 

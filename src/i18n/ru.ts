@@ -202,6 +202,7 @@ export const ru = {
   'inspector.webglError': 'WebGL недоступен в этом браузере',
 
   'mission.open': 'Задания',
+  'example.open': 'Пример',
   'mission.collapse': 'Свернуть задания',
   'mission.view.label': 'Вид списка заданий',
   'mission.view.source': 'По темам',
