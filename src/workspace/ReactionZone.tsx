@@ -74,7 +74,7 @@ function InfoCard({ info }: { info: ReactionInfo }) {
 function Outcome({ outcome, onClose }: { outcome: RunResult; onClose: () => void }) {
   if (!outcome.ok) {
     return (
-      <div role="alert" className="absolute bottom-4 right-4 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-red-300 dark:bg-slate-800 dark:ring-red-800">
+      <div role="alert" className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-red-300 dark:bg-slate-800 dark:ring-red-800">
         <p className="font-semibold text-red-600 dark:text-red-300">
           {outcome.missing.length > 0 ? t('reaction.notEnough') : t('reaction.noReaction')}
         </p>
@@ -119,7 +119,7 @@ function Outcome({ outcome, onClose }: { outcome: RunResult; onClose: () => void
 
   const { report } = outcome;
   return (
-    <div role="dialog" aria-label={t('reaction.report')} className="absolute bottom-4 right-4 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-emerald-300 dark:bg-slate-800 dark:ring-emerald-700">
+    <div role="dialog" aria-label={t('reaction.report')} className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-emerald-300 dark:bg-slate-800 dark:ring-emerald-700">
       <p className="font-semibold text-slate-900 dark:text-slate-100">{report.reaction.equation}</p>
       <p className="text-xs text-slate-500 dark:text-slate-400">{t(`reaction.type.${report.reaction.type}`)}</p>
       {report.reaction.info && <InfoCard info={report.reaction.info} />}
