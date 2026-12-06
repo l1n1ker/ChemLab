@@ -530,7 +530,7 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
     expect(screen.getByRole('button', { name: 'Запустить реакцию' })).toBeEnabled();
   });
 
-  it('US-3: 2 H₂ + 1 O₂ во входе зоны → 2 H₂O в области результата, отчёт с массами и избытком', async () => {
+  it('US-3: 2 H₂ + 1 O₂ во входе зоны → 2 H₂O в области результата, отчёт-заметка с массами и избытком (v0.70)', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
     await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
@@ -545,11 +545,15 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
 
     await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
 
-    const report = screen.getByRole('dialog', { name: 'Отчёт о реакции' });
-    expect(report.textContent).toContain('2H2 + O2 → 2H2O');
-    expect(report.textContent).toContain('Получено');
-    expect(report.textContent).toContain('2 моль');
-    expect(report.textContent).toContain('36,0');
+    // FR-15 (v0.70): отчёт — текстовая карточка на столе, диалог упразднён.
+    expect(screen.queryByRole('dialog', { name: 'Отчёт о реакции' })).toBeNull();
+    const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
+    expect(note).not.toBeNull();
+    expect(note.value).toContain('2H2 + O2 → 2H2O');
+    expect(note.value).toContain('Получено:');
+    expect(note.value).toContain('2 моль');
+    expect(note.value).toContain('36,0');
+    expect(note.value).toContain('Источник: БЗ · реакция h2-o2');
 
     const labels = container.querySelectorAll('[data-molecule-label]');
     expect(labels).toHaveLength(2);
@@ -562,7 +566,7 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
     }
   });
 
-  it('FR-45 (v0.69): N₂ + 3H₂ → отчёт со справочной карточкой (ΔH, обратимость, условия, катализатор)', async () => {
+  it('FR-45 (v0.70): N₂ + 3H₂ → заметка-отчёт со справочной карточкой (ΔH, обратимость, условия, катализатор) и строкой источника', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
     await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
@@ -577,15 +581,16 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
 
     await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
 
-    const report = screen.getByRole('dialog', { name: 'Отчёт о реакции' });
-    expect(report.textContent).toContain('N2 + 3H2 ⇌ 2NH3');
-    expect(report.textContent).toContain('экзотермическая, ΔH = −92 кДж/моль');
-    expect(report.textContent).toContain('обратимая ⇌');
-    expect(report.textContent).toContain('Условия: 400–500 °C, 200–300 бар');
-    expect(report.textContent).toContain('Катализатор: Fe с промоторами (K₂O, Al₂O₃)');
+    const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
+    expect(note.value).toContain('N2 + 3H2 ⇌ 2NH3');
+    expect(note.value).toContain('Экзотермическая, ΔH = −92 кДж/моль');
+    expect(note.value).toContain('обратимая ⇌');
+    expect(note.value).toContain('Условия: 400–500 °C, 200–300 бар');
+    expect(note.value).toContain('Катализатор: Fe с промоторами (K₂O, Al₂O₃)');
+    expect(note.value).toContain('Источник: БЗ · реакция n2-h2');
   });
 
-  it('FR-45: реакция без блока info → отчёт без карточки (P1, отсутствие не дефект)', async () => {
+  it('FR-45: реакция без блока info → заметка без справочного блока, но со строкой источника (P1)', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);
     await user.click(screen.getByRole('button', { name: 'Добавить зону реакции' }));
@@ -599,10 +604,11 @@ describe('FR-13…17 / US-3: зоны-явления (v0.22)', () => {
 
     await user.click(screen.getByRole('button', { name: 'Запустить реакцию' }));
 
-    const report = screen.getByRole('dialog', { name: 'Отчёт о реакции' });
-    expect(report.textContent).toContain('2H2 + O2 → 2H2O');
-    expect(report.textContent).not.toContain('кДж/моль');
-    expect(report.textContent).not.toContain('Катализатор');
+    const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
+    expect(note.value).toContain('2H2 + O2 → 2H2O');
+    expect(note.value).not.toContain('кДж/моль');
+    expect(note.value).not.toContain('Катализатор');
+    expect(note.value).toContain('Источник: БЗ · реакция h2-o2');
   });
 
   it('FR-16: только H₂ во входе → подсказка «не хватает: Кислород»', async () => {

@@ -4,7 +4,7 @@
 
 import { describe, expect, it } from 'vitest';
 import { LabStore, deriveMolecules } from './labStore';
-import { findReaction, planRun, suggestReactions } from './reactionEngine';
+import { findReaction, planRun, suggestReactions, formatReactionNote } from './reactionEngine';
 import { REACTIONS } from './data/reactions';
 import { getSubstance } from './data/substances';
 
@@ -188,5 +188,47 @@ describe('FR-45 (v0.69): справочная карточка реакции', 
         expect(() => getSubstance(id), `реакция ${reaction.id}, вещество ${id}`).not.toThrow();
       }
     }
+  });
+});
+
+describe('FR-15 (v0.70): заметка-отчёт — воспроизведение записи БЗ', () => {
+  it('текст содержит уравнение и тип, стехиометрию, блок info и строку источника', () => {
+    const result = planRun(molecules([['n2', 1], ['h2', 3]]));
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    const text = formatReactionNote(result.report);
+    expect(text).toContain('N2 + 3H2 ⇌ 2NH3 — соединение');
+    expect(text).toContain('Израсходовано:');
+    expect(text).toContain('Получено:');
+    expect(text).toContain('(лимитирующий)');
+    expect(text).toContain('Экзотермическая, ΔH = −92 кДж/моль · обратимая ⇌');
+    expect(text).toContain('Условия: 400–500 °C, 200–300 бар');
+    expect(text).toContain('Катализатор: Fe с промоторами (K₂O, Al₂O₃)');
+    expect(text).toContain('Источник: БЗ · реакция n2-h2');
+  });
+
+  it('реакция без info: только уравнение, стехиометрия и источник (P1)', () => {
+    const result = planRun(molecules([['h2', 2], ['o2', 1]]));
+    expect(result.ok).toBe(true);
+    if (!result.ok) return;
+    const text = formatReactionNote(result.report);
+    expect(text).not.toContain('кДж/моль');
+    expect(text).not.toContain('Катализатор');
+    expect(text).toContain('Источник: БЗ · реакция h2-o2');
+  });
+
+  it('успешный запуск на столе создаёт карточку-отчёт под продуктами', () => {
+    const lab = new LabStore();
+    lab.addSubstance('h2', { x: 60, y: 470 });
+    lab.addSubstance('h2', { x: 140, y: 470 });
+    lab.addSubstance('o2', { x: 220, y: 470 });
+    const before = deriveMolecules(lab.getSnapshot());
+    const result = lab.runReaction(before.map((m) => m.id), { origin: { x: 60, y: 500 }, width: 340 });
+    expect(result.ok).toBe(true);
+    const notes = lab.getSnapshot().notes;
+    expect(notes).toHaveLength(1);
+    expect(notes[0].text).toContain('2H2 + O2 → 2H2O');
+    expect(notes[0].text).toContain('Источник: БЗ · реакция h2-o2');
+    expect(notes[0].y).toBeGreaterThan(500);
   });
 });

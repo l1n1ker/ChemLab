@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { REACTIONS, type Reaction } from './data/reactions';
+import { REACTIONS, type Reaction, type ReactionType } from './data/reactions';
 import { getSubstance } from './data/substances';
 
 /**
@@ -170,4 +170,56 @@ export function planRun(molecules: ReactionMolecule[]): RunResult {
 /** FR-39: библиотечная реакция, в которой вещество — продукт (для обратного разложения). */
 export function findProductionReaction(substanceId: string): Reaction | null {
   return REACTIONS.find((reaction) => substanceId in reaction.products) ?? null;
+}
+
+const TYPE_RU: Record<ReactionType, string> = {
+  combination: 'соединение',
+  decomposition: 'разложение',
+  substitution: 'замещение',
+  exchange: 'обмен',
+  combustion: 'горение',
+};
+
+function fmtGrams(grams: number): string {
+  return (grams < 10 ? grams.toFixed(2) : grams.toFixed(1)).replace('.', ',');
+}
+
+function entryLine(entry: ReactionReportEntry): string {
+  return `${entry.formula} ${entry.name} — ${entry.moles} моль · ${fmtGrams(entry.grams)} г`;
+}
+
+/**
+ * FR-15 (v0.70): текст заметки-отчёта — воспроизведение записи базы знаний
+ * по id реакции: уравнение и тип, стехиометрия, блок info (FR-45) и строка
+ * источника. Строки на русском (NFR-5: RU первична).
+ */
+export function formatReactionNote(report: ReactionReport): string {
+  const lines: string[] = [];
+  lines.push(`${report.reaction.equation} — ${TYPE_RU[report.reaction.type]}`);
+  lines.push('Израсходовано:');
+  for (const e of report.consumed) {
+    lines.push(`  ${entryLine(e)}${e.substanceId === report.limitingSubstanceId ? ' (лимитирующий)' : ''}`);
+  }
+  lines.push('Получено:');
+  for (const e of report.produced) lines.push(`  ${entryLine(e)}`);
+  if (report.excess.length > 0) {
+    lines.push('Избыток:');
+    for (const e of report.excess) lines.push(`  ${entryLine(e)}`);
+  }
+  const info = report.reaction.info;
+  if (info) {
+    const badges: string[] = [];
+    if (info.enthalpyKjPerMol !== undefined) {
+      const dh = String(info.enthalpyKjPerMol).replace('-', '−');
+      badges.push(`${info.enthalpyKjPerMol < 0 ? 'Экзотермическая' : 'Эндотермическая'}, ΔH = ${dh} кДж/моль`);
+    }
+    if (info.reversible) badges.push('обратимая ⇌');
+    if (badges.length > 0) lines.push(badges.join(' · '));
+    if (info.conditions) lines.push(`Условия: ${info.conditions}`);
+    if (info.catalyst) lines.push(`Катализатор: ${info.catalyst}`);
+    if (info.mechanism) lines.push(`Механизм: ${info.mechanism}`);
+    if (info.sideProducts) lines.push(`Побочные продукты: ${info.sideProducts}`);
+  }
+  lines.push(`Источник: БЗ · реакция ${report.reaction.id}`);
+  return lines.join('\n');
 }

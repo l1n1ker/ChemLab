@@ -11,7 +11,7 @@ import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
 import { newId } from './ids';
 import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceFile, type WorkspaceSettings } from './workspaceFile';
-import { planRun, findProductionReaction, type RunResult } from './reactionEngine';
+import { planRun, findProductionReaction, formatReactionNote, type RunResult } from './reactionEngine';
 import type { Reaction } from './data/reactions';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
 import { checkBond, checkBondUpdate, type BondRejection } from './validation';
@@ -430,7 +430,9 @@ export class LabStore {
 
   /**
    * FR-13…17: запуск реакции. Продукты размещаются как реальные молекулы
-   * рядком в области результата зоны, избыток остаётся. Исход — state.reactionOutcome.
+   * рядком в области результата зоны, избыток остаётся. Исход — state.reactionOutcome
+   * (только ошибки показываются уведомлением, FR-16). v0.70: успешный запуск
+   * дополнительно оформляется текстовой карточкой-отчётом (FR-15) под продуктами.
    * v0.23: израсходованные реагенты не удаляются, а становятся призраками зоны
    * (видно, что ушло в реакцию); возврат — revertReaction. Зона подрастает под продукты.
    */
@@ -440,7 +442,7 @@ export class LabStore {
       molecules.map((m) => ({ id: m.id, substanceId: m.substance?.id ?? null })),
     );
 
-    let { atoms, bonds, zones } = this.state;
+    let { atoms, bonds, zones, notes } = this.state;
     let ghosts = this.state.ghosts;
     if (result.ok) {
       const consumed = new Set(result.consumeMoleculeIds);
@@ -477,10 +479,25 @@ export class LabStore {
         for (const bond of built.bonds) bonds[bond.id] = bond;
       });
 
+      // FR-15 (v0.70): отчёт — текстовая карточка-журнал под строкой продуктов.
+      const noteText = formatReactionNote(result.report);
+      const noteLineCount = noteText.split('\n').length;
+      const noteBottom = Math.max(...positions.map((p) => p.y), area.origin.y) + 140;
+      const note: TextNote = {
+        id: newId(),
+        text: noteText,
+        x: area.origin.x,
+        y: noteBottom,
+        width: 340,
+        height: Math.max(100, 44 + 15 * noteLineCount),
+      };
+      notes = [...notes, note];
+
       if (zoneId) {
         // v0.23: призраки запуска заменяют прежние призраки этой зоны.
         ghosts = { ...ghosts, [zoneId]: { atoms: ghostAtoms, bonds: ghostBonds, productAtomIds } };
         // v0.23: зона подрастает под продукты (включая вышедшие за текущие границы).
+        // v0.70: и под заметку-отчёт — она часть результата зоны.
         zones = zones.map((z) => {
           if (z.id !== zoneId) return z;
           const grown = growZoneToFit(z, { ...this.state, atoms, bonds, zones, ghosts });
@@ -491,12 +508,14 @@ export class LabStore {
             right = Math.max(right, p.x + 40);
             bottom = Math.max(bottom, p.y + 40);
           }
+          right = Math.max(right, note.x + note.width);
+          bottom = Math.max(bottom, note.y + note.height + 8);
           return { ...grown, width: right - grown.x, height: bottom - grown.y };
         });
       }
     }
 
-    this.setState({ ...this.state, atoms, bonds, zones, ghosts, reactionOutcome: result });
+    this.setState({ ...this.state, atoms, bonds, zones, ghosts, notes, reactionOutcome: result });
     return result;
   }
 

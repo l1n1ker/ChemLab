@@ -11,10 +11,9 @@ import {
   type ReactionZone as ReactionZoneModel,
 } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
-import type { ReactionReportEntry, RunResult } from '../domain/reactionEngine';
-import type { ReactionInfo } from '../domain/data/reactions';
+import type { RunResult } from '../domain/reactionEngine';
 import { getSubstance } from '../domain/data/substances';
-import { fmt, Formula } from '../graph/format';
+import { Formula } from '../graph/format';
 import { t } from '../i18n/ru';
 import { IconGripVertical } from '../icons';
 
@@ -24,6 +23,8 @@ import { IconGripVertical } from '../icons';
  * (реагенты) и область результата (продукты). Перенос зоны переносит
  * всё содержимое; отдельные молекулы внутри свободны (v0.16).
  * Зона кликабельна только за заголовок и ручку растяжения (v0.17).
+ * v0.70: успешный отчёт — текстовая карточка на столе (FR-15);
+ * всплывающее уведомление осталось только для ошибок запуска (FR-16).
  */
 
 interface ReactionZoneProps {
@@ -32,119 +33,40 @@ interface ReactionZoneProps {
   molecules: MoleculeView[];
 }
 
-function EntryLine({ entry, highlight }: { entry: ReactionReportEntry; highlight?: boolean }) {
+/** FR-16: ошибки запуска — временное уведомление; успешный отчёт — заметка на столе (FR-15, v0.70). */
+function Outcome({ outcome, onClose }: { outcome: RunResult & { ok: false }; onClose: () => void }) {
   return (
-    <li className={`flex justify-between gap-2 ${highlight ? 'font-semibold text-amber-700 dark:text-amber-300' : ''}`}>
-      <span>
-        <Formula formula={entry.formula} /> {entry.name}
-        {highlight ? ` ← ${t('reaction.limiting')}` : ''}
-      </span>
-      <span className="text-slate-600 dark:text-slate-300">
-        {t('reaction.units', { moles: entry.moles, grams: fmt(entry.grams, entry.grams < 10 ? 2 : 1) })}
-      </span>
-    </li>
-  );
-}
-
-/** FR-45 (v0.69): справочная карточка реакции; рендерится только при наличии блока info (P1). */
-function InfoCard({ info }: { info: ReactionInfo }) {
-  const dh = info.enthalpyKjPerMol;
-  return (
-    <div className="mt-2 rounded-lg bg-slate-50 p-2 text-xs ring-1 ring-slate-200 dark:bg-slate-900 dark:ring-slate-700">
-      <div className="flex flex-wrap gap-1">
-        {dh !== undefined && (
-          <span className={`rounded px-1.5 py-0.5 font-medium ${dh < 0 ? 'bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-200' : 'bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200'}`}>
-            {t(dh < 0 ? 'reaction.info.exo' : 'reaction.info.endo', { dh: String(dh).replace('-', '−') })}
-          </span>
-        )}
-        {info.reversible && (
-          <span className="rounded bg-violet-100 px-1.5 py-0.5 font-medium text-violet-800 dark:bg-violet-900/40 dark:text-violet-200">
-            {t('reaction.info.reversible')}
-          </span>
-        )}
-      </div>
-      {info.conditions && <p className="mt-1 text-slate-600 dark:text-slate-300">{t('reaction.info.conditions', { text: info.conditions })}</p>}
-      {info.catalyst && <p className="text-slate-600 dark:text-slate-300">{t('reaction.info.catalyst', { text: info.catalyst })}</p>}
-      {info.mechanism && <p className="text-slate-600 dark:text-slate-300">{t('reaction.info.mechanism', { text: info.mechanism })}</p>}
-      {info.sideProducts && <p className="text-slate-600 dark:text-slate-300">{t('reaction.info.sideProducts', { text: info.sideProducts })}</p>}
-    </div>
-  );
-}
-
-function Outcome({ outcome, onClose }: { outcome: RunResult; onClose: () => void }) {
-  if (!outcome.ok) {
-    return (
-      <div role="alert" className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-red-300 dark:bg-slate-800 dark:ring-red-800">
-        <p className="font-semibold text-red-600 dark:text-red-300">
-          {outcome.missing.length > 0 ? t('reaction.notEnough') : t('reaction.noReaction')}
-        </p>
-        {outcome.missing.length > 0 && (
-          <ul className="mt-1 text-slate-600 dark:text-slate-300">
-            {outcome.missing.map((m) => (
-              <li key={m.substanceId}>
-                <Formula formula={getSubstance(m.substanceId).displayFormula} /> {getSubstance(m.substanceId).name}:{' '}
-                {t('reaction.need', { need: m.need, have: m.have })}
+    <div role="alert" className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-red-300 dark:bg-slate-800 dark:ring-red-800">
+      <p className="font-semibold text-red-600 dark:text-red-300">
+        {outcome.missing.length > 0 ? t('reaction.notEnough') : t('reaction.noReaction')}
+      </p>
+      {outcome.missing.length > 0 && (
+        <ul className="mt-1 text-slate-600 dark:text-slate-300">
+          {outcome.missing.map((m) => (
+            <li key={m.substanceId}>
+              <Formula formula={getSubstance(m.substanceId).displayFormula} /> {getSubstance(m.substanceId).name}:{' '}
+              {t('reaction.need', { need: m.need, have: m.have })}
+            </li>
+          ))}
+        </ul>
+      )}
+      {outcome.suggestions.length > 0 && (
+        <div className="mt-2">
+          <p className="text-slate-500 dark:text-slate-400">{t('reaction.suggestions')}</p>
+          <ul className="mt-1 space-y-1 text-slate-600 dark:text-slate-300">
+            {outcome.suggestions.map(({ reaction, missingSubstanceIds }) => (
+              <li key={reaction.id}>
+                {reaction.equation}
+                <span className="text-slate-500">
+                  {' '}
+                  — {t('reaction.missing', {
+                    list: missingSubstanceIds.map((id) => getSubstance(id).name).join(', '),
+                  })}
+                </span>
               </li>
             ))}
           </ul>
-        )}
-        {outcome.suggestions.length > 0 && (
-          <div className="mt-2">
-            <p className="text-slate-500 dark:text-slate-400">{t('reaction.suggestions')}</p>
-            <ul className="mt-1 space-y-1 text-slate-600 dark:text-slate-300">
-              {outcome.suggestions.map(({ reaction, missingSubstanceIds }) => (
-                <li key={reaction.id}>
-                  {reaction.equation}
-                  <span className="text-slate-500">
-                    {' '}
-                    — {t('reaction.missing', {
-                      list: missingSubstanceIds.map((id) => getSubstance(id).name).join(', '),
-                    })}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-        <button
-          type="button"
-          className="mt-3 rounded-md bg-slate-200 px-3 py-1 text-xs hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600"
-          onClick={onClose}
-        >
-          {t('reaction.close')}
-        </button>
-      </div>
-    );
-  }
-
-  const { report } = outcome;
-  return (
-    <div role="dialog" aria-label={t('reaction.report')} className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-emerald-300 dark:bg-slate-800 dark:ring-emerald-700">
-      <p className="font-semibold text-slate-900 dark:text-slate-100">{report.reaction.equation}</p>
-      <p className="text-xs text-slate-500 dark:text-slate-400">{t(`reaction.type.${report.reaction.type}`)}</p>
-      {report.reaction.info && <InfoCard info={report.reaction.info} />}
-
-      <p className="mt-2 text-xs font-semibold uppercase text-slate-500 dark:text-slate-400">{t('reaction.consumed')}</p>
-      <ul className="space-y-0.5">
-        {report.consumed.map((e) => (
-          <EntryLine key={e.substanceId} entry={e} highlight={e.substanceId === report.limitingSubstanceId} />
-        ))}
-      </ul>
-      <p className="mt-2 text-xs font-semibold uppercase text-slate-500 dark:text-slate-400">{t('reaction.produced')}</p>
-      <ul className="space-y-0.5">
-        {report.produced.map((e) => (
-          <EntryLine key={e.substanceId} entry={e} />
-        ))}
-      </ul>
-      {report.excess.length > 0 && (
-        <>
-          <p className="mt-2 text-xs font-semibold uppercase text-slate-500 dark:text-slate-400">{t('reaction.excess')}</p>
-          <ul className="space-y-0.5">
-            {report.excess.map((e) => (
-              <EntryLine key={e.substanceId} entry={e} />
-            ))}
-          </ul>
-        </>
+        </div>
       )}
       <button
         type="button"
@@ -295,7 +217,7 @@ export function ReactionZone({ store, state, molecules }: ReactionZoneProps) {
       {state.zones.map((zone) => (
         <ZoneCard key={zone.id} zone={zone} store={store} state={state} molecules={molecules} />
       ))}
-      {state.reactionOutcome && (
+      {state.reactionOutcome && !state.reactionOutcome.ok && (
         <Outcome outcome={state.reactionOutcome} onClose={() => store.clearReactionOutcome()} />
       )}
     </>
