@@ -1281,6 +1281,13 @@ describe('FR-37 (v0.38): экран «О проекте» — лицензии �
     expect(dialog.textContent).toContain('PubChem');
     expect(dialog.textContent).toContain('komed3');
 
+    // v0.71: блок «Поддержать проект» — ссылка и QR, добровольность пожертвования.
+    expect(dialog.textContent).toContain('Поддержать проект');
+    expect(dialog.textContent).toContain('не даёт никаких преимуществ');
+    const link = within(dialog).getByRole('link', { name: 'Пожертвовать (ЮMoney)' });
+    expect(link).toHaveAttribute('href', 'https://donate.stream/yoomoney4100119700860418');
+    expect(within(dialog).getByAltText('QR-код для пожертвования')).toBeInTheDocument();
+
     await user.click(within(dialog).getByRole('button', { name: 'Закрыть' }));
     expect(screen.queryByRole('dialog', { name: 'О проекте' })).toBeNull();
   });

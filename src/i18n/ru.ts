@@ -215,6 +215,10 @@ export const ru = {
   'about.sources': 'Источники данных и задач:',
   'about.attributions': '• PubChem (NCBI) — общественное достояние: структуры, 3D-геометрия, свойства веществ\n• komed3/periodic-table — MIT: данные элементов периодической таблицы\n• Цвета CPK — общепринятая палитра Jmol\n• OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.) — CC BY 4.0: задачи, переведённые и адаптированные с английского\n• База знаний (микро-карточки «Почему так») — собственные тексты ChemLab, CC BY 4.0; кураторские ссылки — PubChem и Википедия',
   'about.machineTranslation': 'Задачи, отмеченные «машинный перевод», переведены локальной моделью и ждут вычитки — сверяйтесь с оригиналом.',
+  'about.donate': 'Поддержать проект',
+  'about.donateText': 'ChemLab — открытый некоммерческий проект. Пожертвование добровольно и не даёт никаких преимуществ: все функции бесплатны для всех.',
+  'about.donateLink': 'Пожертвовать (ЮMoney)',
+  'about.donateQrAlt': 'QR-код для пожертвования',
 } as const;
 
 export type I18nKey = keyof typeof ru;
