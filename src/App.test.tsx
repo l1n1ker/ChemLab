@@ -1294,11 +1294,11 @@ describe('FR-37 (v0.38): экран «О проекте» — лицензии �
     expect(dialog.textContent).toContain('PubChem');
     expect(dialog.textContent).toContain('komed3');
 
-    // v0.71/v0.72: блок «Поддержать проект» — QR и кнопка-ссылка по центру, без текста-приглашения.
+    // v0.78: блок «Поддержать проект» — только QR (ссылка уже в QR), без кнопки и виджета.
     expect(dialog.textContent).toContain('Поддержать проект');
-    const link = within(dialog).getByRole('link', { name: 'Пожертвовать (ЮMoney)' });
-    expect(link).toHaveAttribute('href', 'https://donate.stream/yoomoney4100119700860418');
     expect(within(dialog).getByAltText('QR-код для пожертвования')).toBeInTheDocument();
+    expect(within(dialog).queryByRole('link', { name: /Пожертвовать/ })).toBeNull();
+    expect(within(dialog).queryByTitle('Виджет пожертвований ЮMoney')).toBeNull();
 
     await user.click(within(dialog).getByRole('button', { name: 'Закрыть' }));
     expect(screen.queryByRole('dialog', { name: 'О проекте' })).toBeNull();
