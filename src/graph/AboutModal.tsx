@@ -14,6 +14,8 @@ import donateQrUrl from '../assets/donat_qr.png';
  * FR-43 (v0.60): перетаскивается за заголовок.
  */
 
+const DONATE_URL = 'https://yoomoney.ru/to/4100119700860418';
+
 export function AboutModal({ onClose }: { onClose: () => void }) {
   const { dragStyle, onHeaderPointerDown } = useDraggable();
   useEffect(() => {
@@ -71,6 +73,14 @@ export function AboutModal({ onClose }: { onClose: () => void }) {
               alt={t('about.donateQrAlt')}
               className="h-28 w-28 shrink-0 rounded-md bg-white ring-1 ring-slate-200 dark:ring-slate-700"
             />
+            <a
+              href={DONATE_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-md bg-emerald-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-emerald-500"
+            >
+              {t('about.donateLink')}
+            </a>
           </div>
         </div>
       </div>
