@@ -66,24 +66,21 @@ export function AboutModal({ onClose }: { onClose: () => void }) {
           <p className="text-xs text-slate-400 dark:text-slate-500">
             {t('about.machineTranslation')}
           </p>
-          <div className="rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
+          <div className="flex flex-col items-center gap-3 rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
             <p className="font-semibold">{t('about.donate')}</p>
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{t('about.donateText')}</p>
-            <div className="mt-2 flex items-center gap-3">
-              <img
-                src={donateQrUrl}
-                alt={t('about.donateQrAlt')}
-                className="h-28 w-28 shrink-0 rounded-md bg-white ring-1 ring-slate-200 dark:ring-slate-700"
-              />
-              <a
-                href={DONATE_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="rounded-md bg-emerald-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-emerald-500"
-              >
-                {t('about.donateLink')}
-              </a>
-            </div>
+            <img
+              src={donateQrUrl}
+              alt={t('about.donateQrAlt')}
+              className="h-28 w-28 shrink-0 rounded-md bg-white ring-1 ring-slate-200 dark:ring-slate-700"
+            />
+            <a
+              href={DONATE_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-md bg-emerald-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-emerald-500"
+            >
+              {t('about.donateLink')}
+            </a>
           </div>
         </div>
       </div>
