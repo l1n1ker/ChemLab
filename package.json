@@ -1,7 +1,7 @@
 {
   "name": "chemlab",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "ChemLab — интерактивная химическая лаборатория «Атомы и вещества» (школьный курс 8–11 класс)",
   "type": "module",
   "license": "AGPL-3.0-only",
