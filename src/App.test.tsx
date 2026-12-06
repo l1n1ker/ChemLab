@@ -1592,17 +1592,28 @@ describe('FR-46 (v0.73): пример-стол по текстовой ссыл�
 
     await user.click(screen.getByRole('button', { name: 'Пример' }));
     await waitFor(() => expect(screen.getByTestId('builder-zone')).toBeInTheDocument());
-    expect(screen.getByTestId('reaction-zone')).toBeInTheDocument();
-    expect(container.querySelectorAll('[data-note-id]').length).toBeGreaterThanOrEqual(4);
+    // v0.75: две зоны реакции, обе показаны после реального запуска.
+    expect(screen.getAllByTestId('reaction-zone')).toHaveLength(2);
+    // 4 рукописные заметки + 2 карточки-отчёта из БЗ.
+    expect(container.querySelectorAll('[data-note-id]')).toHaveLength(6);
+
+    const notesText = () =>
+      [...container.querySelectorAll<HTMLTextAreaElement>('[data-note-id] textarea')]
+        .map((n) => n.value)
+        .join('\n');
+    expect(notesText()).toContain('Источник: БЗ · реакция h2-o2');
+    expect(notesText()).toContain('Источник: БЗ · реакция ch4-o2');
+    expect(notesText()).toContain('ΔH = −890 кДж/моль');
 
     const labels = () =>
       [...container.querySelectorAll('[data-molecule-label]')].map((n) => n.textContent ?? '');
-    expect(labels().filter((l) => l.includes('H2O')).length).toBeGreaterThanOrEqual(2);
-    expect(labels().some((l) => l.includes('C2H5OH'))).toBe(true);
+    expect(labels().filter((l) => l.includes('H2O')).length).toBeGreaterThanOrEqual(4);
+    expect(labels().some((l) => l.includes('CO2'))).toBe(true);
+    expect(labels().some((l) => l.includes('CH4'))).toBe(true);
 
     await user.click(screen.getByRole('button', { name: 'Пример' }));
     await waitFor(() => expect(screen.getAllByTestId('builder-zone')).toHaveLength(2));
-    expect(screen.getAllByTestId('reaction-zone')).toHaveLength(2);
-    expect(container.querySelectorAll('[data-note-id]').length).toBeGreaterThanOrEqual(8);
+    expect(screen.getAllByTestId('reaction-zone')).toHaveLength(4);
+    expect(container.querySelectorAll('[data-note-id]')).toHaveLength(12);
   });
 });
