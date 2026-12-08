@@ -10,6 +10,7 @@ import { ResultModal } from './graph/ResultModal';
 import { AboutModal } from './graph/AboutModal';
 import { MissionPanel } from './graph/MissionPanel';
 import { t } from './i18n/ru';
+import { fileErrorMessage } from './i18n/fileErrorMessage';
 import { readStoredTheme, setStoredTheme } from './theme';
 import { IconInfo, IconSettings } from './icons';
 import { SettingsModal } from './graph/SettingsModal';
@@ -69,7 +70,8 @@ export function App() {
   const [infoSymbol, setInfoSymbol] = useState<string | null>(null);
 
   const workspaceEl = useRef<HTMLDivElement | null>(null);
-  const [fileError, setFileError] = useState(false);
+  // FR-23 (v0.80): текст ошибки загрузки файла (null — ошибки нет).
+  const [fileError, setFileError] = useState<string | null>(null);
   const inspected = molecules.find((m) => m.id === inspectedId) ?? null;
 
   // FR-23: сохранить стол в файл рабочего пространства (JSON, со скачиванием).
@@ -117,18 +119,23 @@ export function App() {
 
   // FR-23: загрузить файл — стол заменяется, настройки применяются (FR-30/FR-38).
   async function handleFile(file: File) {
-    const text = await file.text();
-    const parsed = parseWorkspace(text);
-    if (!parsed.ok) {
-      setFileError(true);
-      return;
+    try {
+      const text = await file.text();
+      const parsed = parseWorkspace(text);
+      if (!parsed.ok) {
+        // v0.80: отказ с причиной, стол не меняется.
+        setFileError(fileErrorMessage(parsed.error));
+        return;
+      }
+      setFileError(null);
+      store.importState(text);
+      scrollToContent();
+      // FR-30 (v0.46): настройка раскладки в файле игнорируется.
+      const { theme } = parsed.file.settings;
+      if (theme) setStoredTheme(theme);
+    } catch {
+      setFileError(t('file.error'));
     }
-    setFileError(false);
-    store.importState(text);
-    scrollToContent();
-    // FR-30 (v0.46): настройка раскладки в файле игнорируется.
-    const { theme } = parsed.file.settings;
-    if (theme) setStoredTheme(theme);
   }
 
   // FR-28/FR-31: «Готово» — корзина размещается рядком от верхнего левого угла.
@@ -221,9 +228,9 @@ export function App() {
         </div>
       </header>
 
-      {fileError && (
+      {fileError !== null && (
         <div role="alert" className="bg-red-900/90 px-4 py-2 text-sm text-red-100">
-          {t('file.error')}
+          {fileError}
         </div>
       )}
 

@@ -47,6 +47,16 @@ describe('FR-23: файл рабочего пространства — сери
     expect('ghosts' in (JSON.parse(json) as Record<string, unknown>)).toBe(false);
   });
 
+  it('круговой цикл: экспорт → импорт → повторный экспорт идентичен (v0.80)', () => {
+    const lab = labWithContent();
+    lab.addNote({ x: 300, y: 300 });
+    const first = lab.exportState({ theme: 'dark' });
+
+    const target = new LabStore();
+    expect(target.importState(first)).toBe(true);
+    expect(target.exportState({ theme: 'dark' })).toBe(first);
+  });
+
   it('невалидный файл отклонён, состояние не изменено', () => {
     const lab = labWithContent();
     expect(lab.importState('{broken')).toBe(false);
@@ -101,5 +111,172 @@ describe('FR-35: текстовые карточки — команды и фа�
     expect(notes[0].text).toBe('Условие задачи');
     expect(notes[0].x).toBe(80);
     expect(notes[0].y).toBe(90);
+  });
+});
+
+describe('FR-23 (v0.80): строгая валидация файла — отказ с причиной, стол не меняется', () => {
+  function validFile(): Record<string, unknown> {
+    const lab = new LabStore();
+    const o = lab.addAtom('O', { x: 100, y: 100 });
+    const h = lab.addAtom('H', { x: 160, y: 100 });
+    lab.createBond(o, h, 1);
+    lab.addZone();
+    return JSON.parse(lab.exportState()) as Record<string, unknown>;
+  }
+
+  function parseMutated(mutate: (file: Record<string, unknown>) => void) {
+    const file = validFile();
+    mutate(file as Record<string, unknown>);
+    return parseWorkspace(JSON.stringify(file));
+  }
+
+  it('атом с неизвестным элементом — отказ с указанием элемента', () => {
+    const result = parseMutated((file) => {
+      const atoms = (file as unknown as { atoms: Record<string, { element: string }> }).atoms;
+      atoms[Object.keys(atoms)[0]].element = 'Xx';
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) {
+      expect(result.error.code).toBe('atom');
+      expect(result.error.detail).toContain('Xx');
+    }
+  });
+
+  it('id атома не совпадает с ключом записи — отказ', () => {
+    const result = parseMutated((file) => {
+      const atoms = (file as unknown as { atoms: Record<string, { id: string }> }).atoms;
+      const key = Object.keys(atoms)[0];
+      atoms[key].id = 'other-id';
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('atom');
+  });
+
+  it('координаты атома не числа — отказ', () => {
+    const result = parseMutated((file) => {
+      const atoms = (file as unknown as { atoms: Record<string, { position: unknown }> }).atoms;
+      atoms[Object.keys(atoms)[0]].position = { x: '100', y: null };
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('atom');
+  });
+
+  it('заряд атома не целый — отказ', () => {
+    const result = parseMutated((file) => {
+      const atoms = (file as unknown as { atoms: Record<string, { charge?: number }> }).atoms;
+      atoms[Object.keys(atoms)[0]].charge = 1.5;
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('atom');
+  });
+
+  it('связь ссылается на несуществующий атом — отказ с указанием связи', () => {
+    const result = parseMutated((file) => {
+      const bonds = (file as unknown as { bonds: Record<string, { atomIds: string[] }> }).bonds;
+      bonds[Object.keys(bonds)[0]].atomIds[1] = 'no-such-atom';
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) {
+      expect(result.error.code).toBe('bond');
+      expect(result.error.detail).toContain('несуществующий атом');
+    }
+  });
+
+  it('кратность связи вне 1|2|3 — отказ', () => {
+    const result = parseMutated((file) => {
+      const bonds = (file as unknown as { bonds: Record<string, { order: number }> }).bonds;
+      bonds[Object.keys(bonds)[0]].order = 5;
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('bond');
+  });
+
+  it('неизвестный тип связи — отказ', () => {
+    const result = parseMutated((file) => {
+      const bonds = (file as unknown as { bonds: Record<string, { kind: string }> }).bonds;
+      bonds[Object.keys(bonds)[0]].kind = 'magic';
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('bond');
+  });
+
+  it('зона с неположительной шириной — отказ', () => {
+    const result = parseMutated((file) => {
+      (file as unknown as { zones: { width: number }[] }).zones[0].width = -10;
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('zone');
+  });
+
+  it('дубликат id зоны — отказ', () => {
+    const result = parseMutated((file) => {
+      const zones = (file as unknown as { zones: { id: string }[] }).zones;
+      zones.push({ ...zones[0] });
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('zone');
+  });
+
+  it('карточка без текста-строки — отказ', () => {
+    const result = parseMutated((file) => {
+      (file as unknown as { notes: unknown[] }).notes = [{ id: 'n1', text: 42, x: 0, y: 0, width: 100, height: 60 }];
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('note');
+  });
+
+  it('зона сборки с отрицательным счётчиком — отказ', () => {
+    const result = parseMutated((file) => {
+      (file as unknown as { builders: unknown[] }).builders = [
+        { id: 'b1', x: 0, y: 0, width: 320, height: 200, protons: -1, neutrons: 0, electrons: 0 },
+      ];
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('builder');
+  });
+
+  it('настройки с неизвестной темой — отказ', () => {
+    const result = parseMutated((file) => {
+      (file as unknown as { settings: unknown }).settings = { theme: 'blue' };
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('settings');
+  });
+
+  it('дескриптор задания без обязательного поля — отказ', () => {
+    const result = parseMutated((file) => {
+      (file as unknown as { mission: unknown }).mission = { id: 'm1', topic: 'тема', prompt: 'текст' };
+    });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.error.code).toBe('mission');
+  });
+
+  it('валидный файл с заданием и зоной сборки проходит целиком', () => {
+    const lab = new LabStore();
+    const builderId = lab.addBuilder();
+    lab.builderAdd(builderId, 'protons', 8);
+    const file = JSON.parse(lab.exportState()) as Record<string, unknown>;
+    file.mission = { id: 'm1', topic: 'Вода', prompt: 'Соберите', license: 'CC BY 4.0' };
+    const result = parseWorkspace(JSON.stringify(file));
+    expect(result.ok).toBe(true);
+    if (result.ok) {
+      expect(result.file.builders).toHaveLength(1);
+      expect(result.file.mission?.id).toBe('m1');
+    }
+  });
+
+  it('importState при битом файле не меняет состояние и возвращает false', () => {
+    const lab = new LabStore();
+    lab.addAtom('O', { x: 10, y: 10 });
+    const before = lab.getSnapshot();
+    const broken = JSON.stringify({
+      format: 'chemlab-workspace',
+      version: 1,
+      atoms: { a1: { id: 'a1', element: 'Xx', position: { x: 0, y: 0 } } },
+      bonds: {},
+      zones: [],
+    });
+    expect(lab.importState(broken)).toBe(false);
+    expect(lab.getSnapshot()).toEqual(before);
   });
 });
