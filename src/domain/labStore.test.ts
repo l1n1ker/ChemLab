@@ -709,6 +709,22 @@ describe('FR-44 (v0.61): зона сборки атома', () => {
     expect(Object.keys(lab.getSnapshot().bonds)).toHaveLength(0);
   });
 
+  it('v0.83 (issue #1): разбор в непустой зоне заменяет содержимое, а не складывает', () => {
+    const lab = new LabStore();
+    const builderId = lab.addBuilder();
+    lab.builderAdd(builderId, 'protons', 6);
+    lab.builderAdd(builderId, 'neutrons', 6);
+    lab.builderAdd(builderId, 'electrons', 6);
+    const atomId = lab.addAtom('O', { x: 100, y: 450 });
+
+    expect(lab.dismantleAtom(atomId, builderId)).toBe(true);
+    const builder = lab.getSnapshot().builders[0];
+    // Замена, а не 6+8=14: «третьего атома» не возникает.
+    expect(builder.protons).toBe(8);
+    expect(builder.neutrons).toBe(8);
+    expect(builder.electrons).toBe(8);
+  });
+
   it('атом вне зоны разобрать нельзя', () => {
     const lab = new LabStore();
     const builderId = lab.addBuilder();

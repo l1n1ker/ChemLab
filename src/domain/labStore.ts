@@ -268,14 +268,11 @@ export class LabStore {
     const inside = x >= builder.x && x <= builder.x + builder.width && y >= builder.y && y <= builder.y + builder.height;
     if (!inside) return false;
     const parts = atomToParticles(atom.element, atom.charge ?? 0);
+    // v0.83 (issue #1): разбор заменяет содержимое зоны, а не складывает
+    // счётчики — сложение порождало «третий атом», которого пользователь не собирал.
     const builders = this.state.builders.map((b) =>
       b.id === builderId
-        ? {
-            ...b,
-            protons: b.protons + parts.protons,
-            neutrons: b.neutrons + parts.neutrons,
-            electrons: b.electrons + parts.electrons,
-          }
+        ? { ...b, protons: parts.protons, neutrons: parts.neutrons, electrons: parts.electrons }
         : b,
     );
     const atoms = { ...this.state.atoms };
