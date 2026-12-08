@@ -62,8 +62,9 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
   }
 
   return (
-    <div>
-      <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
+    // issue #2: панель фильтров закреплена — скроллится только список веществ.
+    <div className="flex h-full min-h-0 flex-col">
+      <div className="mb-3 flex shrink-0 flex-wrap items-center gap-2 text-xs">
         <input
           type="text"
           value={search}
@@ -119,7 +120,8 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
           {t('shop.substances.empty')}
         </p>
       ) : (
-        <div className="grid grid-cols-3 gap-1.5">
+        <div className="min-h-0 flex-1 overflow-y-auto" data-testid="substances-list">
+          <div className="grid grid-cols-3 gap-1.5">
           {visible.map((substance) => (
             <button
               key={substance.id}
@@ -189,6 +191,7 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
               </span>
             </button>
           ))}
+          </div>
         </div>
       )}
     </div>

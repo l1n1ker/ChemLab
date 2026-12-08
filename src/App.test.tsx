@@ -256,6 +256,20 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
     expect(screen.getByLabelText('Состояние при н.у.')).toHaveValue('liquid');
     expect(screen.getByRole('dialog').querySelector('[data-substance-card="h2"]')).toBeNull();
   });
+
+  it('issue #2: панель фильтров закреплена — не входит в скроллящийся список', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await openShop(user);
+    await user.click(screen.getByRole('tab', { name: 'Вещества' }));
+
+    const list = screen.getByTestId('substances-list');
+    // Список скроллится, строки веществ — внутри него…
+    expect(list.querySelector('[data-substance-card="h2o"]')).not.toBeNull();
+    // …а панель фильтров — снаружи и потому остаётся на месте при прокрутке.
+    expect(list.contains(screen.getByLabelText('Класс'))).toBe(false);
+    expect(list.contains(screen.getByPlaceholderText('Поиск: символ, название, формула'))).toBe(false);
+  });
 });
 
 describe('FR-4/FR-5: связи на столе', () => {
