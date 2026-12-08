@@ -5,3 +5,5 @@ dist-ssr
 .vite
 coverage
 start.bat
+chemlab-*-offline.zip
+dist-offline

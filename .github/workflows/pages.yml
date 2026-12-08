@@ -21,17 +21,33 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # Проверяем сборку и тесты на обеих актуальных LTS Node (review P1).
+        node-version: [22, 24]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: ${{ matrix.node-version }}
           cache: npm
       - run: npm ci
+      # Явная проверка типов: vite build сам по себе типы не проверяет.
+      - run: npx tsc -b
       - run: npx vitest run
+      # Уязвимости продакшн-зависимостей блокируют деплой.
+      - run: npm audit --omit=dev
+      # Лицензии и целостность контента базы знаний (FR-37, TR-6).
+      - run: node tools/validateKb.mjs
       # Pages-путь — /<repo>/; дев-сервер остаётся на /
       - run: npx vite build --base=/ChemLab/
+      # Офлайн-артефакт (README): сборка с относительными путями не должна деградировать.
+      - name: Offline artifact integrity
+        run: |
+          npx vite build --base=./ --outDir dist-offline
+          grep -q 'src="./assets/' dist-offline/index.html
       - uses: actions/upload-pages-artifact@v3
+        if: matrix.node-version == 24
         with:
           path: dist
 
