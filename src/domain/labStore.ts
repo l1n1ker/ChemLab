@@ -2,16 +2,33 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import {
-  atomToParticles,
-  type BuilderState,
-  builderReadout,
-  type ParticleKind,
-} from './atomBuilder';
+import type { BuilderState, ParticleKind } from './atomBuilder';
 import { buildMoleculeFromSubstance } from './builder';
 import { countElements, hillFormula, massFractions, molarMass } from './chemistry';
 import type { Reaction } from './data/reactions';
 import { newId } from './ids';
+import {
+  buildAtomPatch,
+  builderAddPatch,
+  createBuilder,
+  dismantleAtomPatch,
+  moveBuilderPatch,
+  removeBuilderPatch,
+} from './lab/builders';
+import {
+  createNote,
+  moveNotePatch,
+  removeNotePatch,
+  resizeNotePatch,
+  updateNoteTextPatch,
+} from './lab/notes';
+import {
+  createZone,
+  moveZonePatch,
+  removeZonePatch,
+  renameZonePatch,
+  resizeZonePatch,
+} from './lab/zones';
 import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
@@ -229,189 +246,68 @@ export class LabStore {
 
   /** FR-13 (v0.22): добавить зону-явление; новые зоны каскадом вниз. */
   addZone(origin: Vec2 = { x: 40, y: 380 }): string {
-    const index = this.state.zones.length;
-    const zone: ReactionZone = {
-      id: newId(),
-      title: '',
-      x: origin.x + index * 40,
-      y: origin.y + index * 40,
-      width: ZONE_DEFAULT_WIDTH,
-      height: ZONE_DEFAULT_HEIGHT,
-    };
+    const zone = createZone(this.state.zones, origin);
     this.setState({ ...this.state, zones: [...this.state.zones, zone] });
     return zone.id;
   }
 
   /** FR-44 (v0.61): добавить зону сборки атома. */
   addBuilder(origin: Vec2 = { x: 40, y: 380 }): string {
-    const index = this.state.builders.length;
-    const builder: BuilderState = {
-      id: newId(),
-      x: origin.x + index * 40,
-      y: origin.y + index * 40,
-      width: 340,
-      height: 280,
-      protons: 0,
-      neutrons: 0,
-      electrons: 0,
-    };
+    const builder = createBuilder(this.state.builders, origin);
     this.setState({ ...this.state, builders: [...this.state.builders, builder] });
     return builder.id;
   }
 
   /** FR-44: удалить зону сборки (частицы пропадают вместе с ней). */
   removeBuilder(builderId: string): void {
-    this.setStateDestructive({
-      ...this.state,
-      builders: this.state.builders.filter((b) => b.id !== builderId),
-    });
+    this.setStateDestructive({ ...this.state, ...removeBuilderPatch(this.state, builderId) });
   }
 
   /** FR-44: перенос зоны сборки за заголовок. */
   moveBuilderBy(builderId: string, delta: Vec2): void {
-    const builders = this.state.builders.map((b) =>
-      b.id === builderId ? { ...b, x: b.x + delta.x, y: b.y + delta.y } : b,
-    );
-    this.setState({ ...this.state, builders });
+    this.setState({ ...this.state, ...moveBuilderPatch(this.state, builderId, delta) });
   }
 
   /** FR-44: изменить счётчик частиц (клик +/- в зоне или вынос из «Реактивов»). */
   builderAdd(builderId: string, kind: ParticleKind, delta: number): void {
-    const builders = this.state.builders.map((b) =>
-      b.id === builderId ? { ...b, [kind]: Math.max(0, b[kind] + delta) } : b,
-    );
-    this.setState({ ...this.state, builders });
+    this.setState({ ...this.state, ...builderAddPatch(this.state, builderId, kind, delta) });
   }
 
   /** FR-44: «Собрать» — атом с зарядом появляется рядом с зоной. */
   buildAtom(builderId: string): string | null {
-    const builder = this.state.builders.find((b) => b.id === builderId);
-    if (!builder) return null;
-    const readout = builderReadout(builder);
-    if (!readout.symbol) return null;
-    const atom: AtomInstance = {
-      id: newId(),
-      element: readout.symbol,
-      position: { x: builder.x + builder.width + 60, y: builder.y + 90 },
-      ...(readout.charge !== 0 ? { charge: readout.charge } : {}),
-    };
-    this.setState({
-      ...this.state,
-      atoms: { ...this.state.atoms, [atom.id]: atom },
-      lastRejection: null,
-    });
-    return atom.id;
+    const result = buildAtomPatch(this.state, builderId);
+    if (!result) return null;
+    this.setState({ ...this.state, ...result.patch });
+    return result.atomId;
   }
 
   /** FR-44: «Разобрать» — атом внутри зоны сборки возвращается частицами. */
   dismantleAtom(atomId: string, builderId: string): boolean {
-    const builder = this.state.builders.find((b) => b.id === builderId);
-    const atom = this.state.atoms[atomId];
-    if (!builder || !atom) return false;
-    const { x, y } = atom.position;
-    const inside =
-      x >= builder.x &&
-      x <= builder.x + builder.width &&
-      y >= builder.y &&
-      y <= builder.y + builder.height;
-    if (!inside) return false;
-    const parts = atomToParticles(atom.element, atom.charge ?? 0);
-    // v0.83 (issue #1): разбор заменяет содержимое зоны, а не складывает
-    // счётчики — сложение порождало «третий атом», которого пользователь не собирал.
-    const builders = this.state.builders.map((b) =>
-      b.id === builderId
-        ? { ...b, protons: parts.protons, neutrons: parts.neutrons, electrons: parts.electrons }
-        : b,
-    );
-    const atoms = { ...this.state.atoms };
-    delete atoms[atomId];
-    const bonds = Object.fromEntries(
-      Object.entries(this.state.bonds).filter(([, bond]) => !bond.atomIds.includes(atomId)),
-    );
-    this.setState({ ...this.state, atoms, bonds, builders });
+    const patch = dismantleAtomPatch(this.state, atomId, builderId);
+    if (!patch) return false;
+    this.setState({ ...this.state, ...patch });
     return true;
   }
 
   /** FR-13 (v0.22): удалить зону; содержимое остаётся, призраки возвращаются активными (v0.23). */
   removeZone(zoneId: string): void {
-    const ghost = this.state.ghosts[zoneId];
-    const atoms = { ...this.state.atoms, ...(ghost ? ghost.atoms : {}) };
-    const bonds = { ...this.state.bonds, ...(ghost ? ghost.bonds : {}) };
-    const ghosts = { ...this.state.ghosts };
-    delete ghosts[zoneId];
-    this.setStateDestructive({
-      ...this.state,
-      atoms,
-      bonds,
-      ghosts,
-      zones: this.state.zones.filter((z) => z.id !== zoneId),
-    });
+    this.setStateDestructive({ ...this.state, ...removeZonePatch(this.state, zoneId) });
   }
 
   /** FR-13 (v0.22): пользовательское название зоны. */
   renameZone(zoneId: string, title: string): void {
-    const zones = this.state.zones.map((z) => (z.id === zoneId ? { ...z, title } : z));
-    this.setState({ ...this.state, zones });
+    this.setState({ ...this.state, ...renameZonePatch(this.state, zoneId, title) });
   }
 
   /** FR-13 (v0.22): перемещение зоны вместе со всем содержимым. */
   moveZoneBy(zoneId: string, delta: Vec2): void {
-    const zone = this.state.zones.find((z) => z.id === zoneId);
-    if (!zone) return;
-    const inside = new Set(
-      moleculeIdsInRect(this.state, zone).flatMap((id) => {
-        const component = connectedComponents(this.state.atoms, this.state.bonds).find(
-          (c) => c.id === id,
-        );
-        return component ? component.atomIds : [];
-      }),
-    );
-    const atoms = { ...this.state.atoms };
-    for (const atomId of inside) {
-      const atom = atoms[atomId];
-      atoms[atomId] = {
-        ...atom,
-        position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y },
-      };
-    }
-    const zones = this.state.zones.map((z) =>
-      z.id === zoneId ? { ...z, x: z.x + delta.x, y: z.y + delta.y } : z,
-    );
-    // Призраки израсходованных реагентов (v0.23) — часть содержимого зоны:
-    // переносятся вместе с ней, иначе пунктирный след отстаёт.
-    const ghost = this.state.ghosts[zoneId];
-    const ghosts = ghost
-      ? {
-          ...this.state.ghosts,
-          [zoneId]: {
-            ...ghost,
-            atoms: Object.fromEntries(
-              Object.entries(ghost.atoms).map(([id, atom]) => [
-                id,
-                {
-                  ...atom,
-                  position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y },
-                },
-              ]),
-            ),
-          },
-        }
-      : this.state.ghosts;
-    this.setState({ ...this.state, atoms, zones, ghosts });
+    const patch = moveZonePatch(this.state, zoneId, delta);
+    if (patch) this.setState({ ...this.state, ...patch });
   }
 
   /** FR-13 (v0.22): изменение размера зоны. */
   resizeZone(zoneId: string, width: number, height: number): void {
-    const zones = this.state.zones.map((z) =>
-      z.id === zoneId
-        ? {
-            ...z,
-            width: Math.max(ZONE_MIN_WIDTH, width),
-            height: Math.max(ZONE_MIN_HEIGHT, height),
-          }
-        : z,
-    );
-    this.setState({ ...this.state, zones });
+    this.setState({ ...this.state, ...resizeZonePatch(this.state, zoneId, width, height) });
   }
 
   /** Перемещение атома вместе со всей его молекулой (связная группа — единый объект, 4.2). */
@@ -987,46 +883,29 @@ export class LabStore {
 
   /** FR-35: текстовая карточка — не химический объект, только текст и геометрия. */
   addNote(position: Vec2 = { x: 60, y: 60 }): string {
-    const note: TextNote = {
-      id: newId(),
-      text: '',
-      x: position.x,
-      y: position.y,
-      width: 180,
-      height: 100,
-    };
+    const note = createNote(position);
     this.setState({ ...this.state, notes: [...this.state.notes, note] });
     return note.id;
   }
 
   /** FR-35: редактирование текста карточки. */
   updateNoteText(noteId: string, text: string): void {
-    const notes = this.state.notes.map((n) => (n.id === noteId ? { ...n, text } : n));
-    this.setState({ ...this.state, notes });
+    this.setState({ ...this.state, ...updateNoteTextPatch(this.state, noteId, text) });
   }
 
   /** FR-35: перенос карточки. */
   moveNoteBy(noteId: string, delta: Vec2): void {
-    const notes = this.state.notes.map((n) =>
-      n.id === noteId ? { ...n, x: n.x + delta.x, y: n.y + delta.y } : n,
-    );
-    this.setState({ ...this.state, notes });
+    this.setState({ ...this.state, ...moveNotePatch(this.state, noteId, delta) });
   }
 
   /** FR-35: размер карточки (минимум 120×60). */
   resizeNote(noteId: string, width: number, height: number): void {
-    const notes = this.state.notes.map((n) =>
-      n.id === noteId ? { ...n, width: Math.max(120, width), height: Math.max(60, height) } : n,
-    );
-    this.setState({ ...this.state, notes });
+    this.setState({ ...this.state, ...resizeNotePatch(this.state, noteId, width, height) });
   }
 
   /** FR-35: удаление карточки. */
   removeNote(noteId: string): void {
-    this.setStateDestructive({
-      ...this.state,
-      notes: this.state.notes.filter((n) => n.id !== noteId),
-    });
+    this.setStateDestructive({ ...this.state, ...removeNotePatch(this.state, noteId) });
   }
 
   /** Выбор молекулы по любому её атому; null — снять выбор. */
