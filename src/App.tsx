@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { IconButton } from './components/ui';
 import { deriveMolecules, LabStore } from './domain/labStore';
 import type { MissionTree } from './domain/missions';
 import { placeCart } from './domain/placement';
@@ -209,25 +210,21 @@ export function App() {
         <h1 className="text-lg font-bold">{t('app.title')}</h1>
         <div className="flex items-center gap-1">
           {/* FR-37: лицензии и атрибуции */}
-          <button
-            type="button"
+          <IconButton
             aria-label={t('about.open')}
             title={t('about.open')}
-            className="rounded-md p-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
             onClick={() => setAboutOpen(true)}
           >
             <IconInfo />
-          </button>
+          </IconButton>
           {/* FR-42 (v0.58): настройки визуала */}
-          <button
-            type="button"
+          <IconButton
             aria-label={t('settings.open')}
             title={t('settings.open')}
-            className="rounded-md p-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
             onClick={() => setSettingsOpen(true)}
           >
             <IconSettings />
-          </button>
+          </IconButton>
           {/* FR-38 (v0.45): тумблер темы */}
           <ThemeSwitcher />
         </div>

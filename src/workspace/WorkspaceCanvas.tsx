@@ -5,6 +5,7 @@
 // biome-ignore-start lint/a11y/noStaticElementInteractions lint/a11y/useSemanticElements lint/a11y/useKeyWithClickEvents lint/a11y/useAriaPropsSupportedByRole lint/a11y/noSvgWithoutTitle lint/a11y/useFocusableInteractive: стол — кастомные pointer-взаимодействия (атомы, связи, зоны); полноценная a11y-переработка отложена на v2+ (SPEC v0.81, NFR-6)
 
 import { useEffect, useRef, useState } from 'react';
+import { GhostButton, IconButton, PrimaryButton } from '../components/ui';
 import { formatCharge } from '../domain/atomBuilder';
 import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
@@ -200,13 +201,9 @@ export function WorkspaceCanvas({
     >
       {/* v0.45: тулбар — «Реактивы» текстом, широкое поле формулы, далее иконки с разделителями */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 px-4 py-2 dark:border-slate-700">
-        <button
-          type="button"
-          className="rounded-md bg-emerald-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-emerald-500"
-          onClick={onOpenShop}
-        >
+        <PrimaryButton tone="emerald" onClick={onOpenShop}>
           {t('shop.open')}
-        </button>
+        </PrimaryButton>
         {/* FR-25: конструктор по формуле */}
         <FormulaBuilder onBuild={handleBuild} />
         {/* FR-13 (v0.22): добавить зону-явление */}
@@ -233,11 +230,10 @@ export function WorkspaceCanvas({
         </button>
         <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
         {/* FR-35: добавить текстовую карточку */}
-        <button
-          type="button"
+        <IconButton
+          bordered
           aria-label={t('note.add')}
           title={t('note.add')}
-          className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
           onClick={() =>
             store.addNote({
               x: scrollOrigin().left + 60 + state.notes.length * 20,
@@ -246,27 +242,20 @@ export function WorkspaceCanvas({
           }
         >
           <IconNote />
-        </button>
+        </IconButton>
         <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
         {/* FR-23: сохранить/загрузить стол (спущены из шапки, v0.45) */}
-        <button
-          type="button"
-          aria-label={t('file.save')}
-          title={t('file.save')}
-          className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
-          onClick={onSave}
-        >
+        <IconButton bordered aria-label={t('file.save')} title={t('file.save')} onClick={onSave}>
           <IconSave />
-        </button>
-        <button
-          type="button"
+        </IconButton>
+        <IconButton
+          bordered
           aria-label={t('file.load')}
           title={t('file.load')}
-          className="rounded-md border border-slate-300 p-2 text-slate-600 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-300 dark:hover:bg-slate-800"
           onClick={() => fileInputRef.current?.click()}
         >
           <IconLoad />
-        </button>
+        </IconButton>
         <input
           ref={fileInputRef}
           data-testid="workspace-file-input"
@@ -291,27 +280,23 @@ export function WorkspaceCanvas({
           <IconMissions />
         </button>
         {/* FR-46 (v0.73): пример-стол — текстовая ссылка после иконки заданий */}
-        <button
-          type="button"
+        <GhostButton
           aria-label={t('example.open')}
           title={t('example.open')}
-          className="rounded-md px-2 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
           onClick={onOpenExample}
         >
           {t('example.open')}
-        </button>
+        </GhostButton>
         <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
         {/* FR-47 (v0.85): отмена последнего деструктивного действия */}
-        <button
-          type="button"
+        <GhostButton
           aria-label={t('toolbar.undo')}
           title={t('toolbar.undoHint')}
           disabled={state.undoDepth === 0}
-          className="rounded-md px-2 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-300 dark:hover:bg-slate-800"
           onClick={() => store.undo()}
         >
           {t('toolbar.undo')}
-        </button>
+        </GhostButton>
       </div>
 
       <div

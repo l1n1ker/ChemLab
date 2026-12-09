@@ -2,6 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
+import { IconButton } from './components/ui';
 import { t } from './i18n/ru';
 import { IconMoon, IconSun } from './icons';
 import { useTheme } from './theme';
@@ -12,15 +13,13 @@ export function ThemeSwitcher() {
   const next = mode === 'dark' ? 'light' : 'dark';
 
   return (
-    <button
-      type="button"
+    <IconButton
       aria-label={t(next === 'dark' ? 'theme.dark' : 'theme.light')}
       title={t(next === 'dark' ? 'theme.dark' : 'theme.light')}
       aria-pressed={mode === 'dark'}
       onClick={() => setMode(next)}
-      className="rounded-md p-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
     >
       {mode === 'dark' ? <IconSun /> : <IconMoon />}
-    </button>
+    </IconButton>
   );
 }

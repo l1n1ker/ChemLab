@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { lazy, Suspense, useEffect } from 'react';
+import { PrimaryButton, SecondaryButton } from '../components/ui';
 import type { LabState } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
@@ -93,21 +94,11 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
 
         <div className="flex justify-end gap-2 border-t border-slate-200 px-4 py-2 dark:border-slate-700">
           {molecule.bondIds.length > 0 && (
-            <button
-              type="button"
-              className="rounded-md bg-amber-700 px-3 py-1.5 text-sm font-semibold text-white hover:bg-amber-600"
-              onClick={() => onDismantle(molecule.id)}
-            >
+            <PrimaryButton tone="amber" onClick={() => onDismantle(molecule.id)}>
               {t('result.dismantle')}
-            </button>
+            </PrimaryButton>
           )}
-          <button
-            type="button"
-            className="rounded-md bg-slate-200 px-3 py-1.5 text-sm text-slate-800 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
-            onClick={onClose}
-          >
-            {t('result.close')}
-          </button>
+          <SecondaryButton onClick={onClose}>{t('result.close')}</SecondaryButton>
         </div>
       </div>
     </div>
