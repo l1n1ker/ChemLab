@@ -2,13 +2,18 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import type { LabState } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
-import { Inspector3D } from '../inspector3d/Inspector3D';
 import { PropertiesPanel } from './PropertiesPanel';
 import { useDraggable } from './useDraggable';
+
+// 3D-инспектор тянет three.js (~0,6 МБ) — грузим лениво при первом
+// открытии модалки, чтобы не раздувать стартовый чанк (NFR-2).
+const Inspector3D = lazy(() =>
+  import('../inspector3d/Inspector3D').then((m) => ({ default: m.Inspector3D })),
+);
 
 /**
  * FR-34: модалка «Просмотр результата» — полное описание (FR-6)
@@ -74,7 +79,15 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
             <PropertiesPanel molecule={molecule} />
           </div>
           <div className="min-h-0">
-            <Inspector3D molecule={molecule} state={state} />
+            <Suspense
+              fallback={
+                <p className="flex h-full items-center justify-center text-sm text-slate-400 dark:text-slate-500">
+                  {t('inspector.loading')}
+                </p>
+              }
+            >
+              <Inspector3D molecule={molecule} state={state} />
+            </Suspense>
           </div>
         </div>
 

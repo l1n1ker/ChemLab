@@ -212,6 +212,7 @@ export const ru = {
   'inspector.schematic': 'Схематичная геометрия',
   'inspector.reference': 'Справочная геометрия',
   'inspector.webglError': 'WebGL недоступен в этом браузере',
+  'inspector.loading': 'Загрузка 3D-модели…',
 
   'mission.open': 'Задания',
   'example.open': 'Пример',
