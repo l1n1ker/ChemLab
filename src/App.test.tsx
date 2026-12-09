@@ -482,9 +482,9 @@ describe('DR-4: ионная связь (UI, v0.11 — через меню св�
 });
 
 describe('v0.12: быстрое клонирование без магазина', () => {
-  it('пустой стол подсказывает про магазин (актуальный текст)', () => {
+  it('пустой стол подсказывает маршрут первого успеха (v0.84)', () => {
     render(<App />);
-    expect(screen.getByText(/Нажмите «Реактивы»/)).toBeInTheDocument();
+    expect(screen.getByText(/Откройте «Реактивы»/)).toBeInTheDocument();
   });
 
   it('FR-1: кнопка «+» на атоме добавляет его копию', async () => {
@@ -1254,6 +1254,35 @@ describe('v0.27: удаление объектов стола красной ✕
   });
 });
 
+describe('FR-47 (v0.85): отмена последнего деструктивного действия — UI', () => {
+  it('кнопка «Отменить» неактивна без истории; удаление молекулы отменяется кнопкой и Ctrl+Z', async () => {
+    const user = userEvent.setup();
+    const { container } = render(<App />);
+
+    const undoButton = screen.getByRole('button', { name: 'Отменить' });
+    expect(undoButton).toBeDisabled();
+
+    await buildWater(container, user);
+    const label = container.querySelector('[data-molecule-label]') as HTMLElement;
+    await user.click(within(label).getByRole('button', { name: 'Удалить молекулу' }));
+    expect(atomNodes(container)).toHaveLength(0);
+    expect(undoButton).toBeEnabled();
+
+    // Кнопка в тулбаре.
+    await user.click(undoButton);
+    expect(atomNodes(container)).toHaveLength(3);
+    expect(container.querySelector('[data-molecule-label]')).not.toBeNull();
+    expect(undoButton).toBeDisabled();
+
+    // Ctrl+Z — то же действие клавиатурой.
+    const label2 = container.querySelector('[data-molecule-label]') as HTMLElement;
+    await user.click(within(label2).getByRole('button', { name: 'Удалить молекулу' }));
+    expect(atomNodes(container)).toHaveLength(0);
+    fireEvent.keyDown(window, { key: 'z', ctrlKey: true });
+    expect(atomNodes(container)).toHaveLength(3);
+  });
+});
+
 describe('v0.28: расширенная таблица элементов (31 активный)', () => {
   it('Zn активен в таблице: берётся в корзину, на столе карточка «Цинк»', async () => {
     const user = userEvent.setup();
@@ -1621,7 +1650,7 @@ describe('FR-46 (v0.73): пример-стол по текстовой ссыл�
     const user = userEvent.setup();
     const { container } = render(<App />);
 
-    await user.click(screen.getByRole('button', { name: 'Пример' }));
+    await user.click(screen.getAllByRole('button', { name: 'Пример' })[0]);
     await waitFor(() => expect(screen.getByTestId('builder-zone')).toBeInTheDocument());
     // v0.75: две зоны реакции, обе показаны после реального запуска.
     expect(screen.getAllByTestId('reaction-zone')).toHaveLength(2);
@@ -1642,9 +1671,31 @@ describe('FR-46 (v0.73): пример-стол по текстовой ссыл�
     expect(labels().some((l) => l.includes('CO2'))).toBe(true);
     expect(labels().some((l) => l.includes('CH4'))).toBe(true);
 
-    await user.click(screen.getByRole('button', { name: 'Пример' }));
+    await user.click(screen.getAllByRole('button', { name: 'Пример' })[0]);
     await waitFor(() => expect(screen.getAllByTestId('builder-zone')).toHaveLength(2));
     expect(screen.getAllByTestId('reaction-zone')).toHaveLength(4);
     expect(container.querySelectorAll('[data-note-id]')).toHaveLength(12);
+  });
+});
+
+describe('Пустой стол (v0.84): маршрут первого успеха', () => {
+  it('видны три шага и ссылка «Пример»; клик по ссылке грузит пример и скрывает маршрут', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    // Given стол пуст, Then видны три шага маршрута и ссылка на пример.
+    expect(screen.getByText(/Откройте «Реактивы»/)).toBeInTheDocument();
+    expect(screen.getByText(/потяните ручку связи/)).toBeInTheDocument();
+    expect(screen.getByText(/Двойной клик по молекуле/)).toBeInTheDocument();
+    // Одна ссылка в тулбаре + одна в маршруте.
+    const exampleButtons = screen.getAllByRole('button', { name: 'Пример' });
+    expect(exampleButtons).toHaveLength(2);
+
+    // When клик по ссылке маршрута, Then загружается пример-стол (FR-46)…
+    await user.click(exampleButtons[1]);
+    await waitFor(() => expect(screen.getByTestId('builder-zone')).toBeInTheDocument());
+
+    // …и маршрут скрывается, т.к. стол больше не пуст.
+    expect(screen.queryByText(/Откройте «Реактивы»/)).not.toBeInTheDocument();
   });
 });

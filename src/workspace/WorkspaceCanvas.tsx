@@ -86,8 +86,22 @@ export function WorkspaceCanvas({
     if (!el || el.clientWidth === 0) return;
     el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
     el.scrollTop = (el.scrollHeight - el.clientHeight) / 2;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // FR-47 (v0.85): Ctrl+Z / Cmd+Z — отмена последнего деструктивного действия;
+  // в полях ввода не перехватываем (там свой undo текста).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!(e.ctrlKey || e.metaKey) || e.shiftKey || e.key.toLowerCase() !== 'z') return;
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) return;
+      if (store.getSnapshot().undoDepth === 0) return;
+      e.preventDefault();
+      store.undo();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [store]);
   const [bondMenuId, setBondMenuId] = useState<string | null>(null);
   const [menuMoleculeId, setMenuMoleculeId] = useState<string | null>(null);
   const bondDragRef = useRef(bondDrag);
@@ -286,6 +300,18 @@ export function WorkspaceCanvas({
         >
           {t('example.open')}
         </button>
+        <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
+        {/* FR-47 (v0.85): отмена последнего деструктивного действия */}
+        <button
+          type="button"
+          aria-label={t('toolbar.undo')}
+          title={t('toolbar.undoHint')}
+          disabled={state.undoDepth === 0}
+          className="rounded-md px-2 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-300 dark:hover:bg-slate-800"
+          onClick={() => store.undo()}
+        >
+          {t('toolbar.undo')}
+        </button>
       </div>
 
       <div
@@ -365,9 +391,26 @@ export function WorkspaceCanvas({
           style={{ width: CANVAS_WIDTH, height: CANVAS_HEIGHT }}
         >
           {Object.keys(state.atoms).length === 0 && (
-            <p className="sticky top-1/2 flex h-0 items-center justify-center text-slate-500 dark:text-slate-500">
-              {t('workspace.empty')}
-            </p>
+            // Пустой стол (v0.84): маршрут первого успеха вместо строки-заглушки.
+            <div className="sticky top-1/3 flex h-0 justify-center">
+              <div className="h-fit max-w-md rounded-xl border border-dashed border-slate-300 bg-white/80 px-6 py-5 text-sm text-slate-600 dark:border-slate-600 dark:bg-slate-900/80 dark:text-slate-400">
+                <ol className="list-decimal space-y-1.5 pl-5">
+                  <li>{t('workspace.empty.step1')}</li>
+                  <li>{t('workspace.empty.step2')}</li>
+                  <li>{t('workspace.empty.step3')}</li>
+                </ol>
+                <p className="mt-3">
+                  {t('workspace.empty.examplePrefix')}
+                  <button
+                    type="button"
+                    className="font-semibold text-sky-700 underline hover:text-sky-600 dark:text-sky-300 dark:hover:text-sky-200"
+                    onClick={onOpenExample}
+                  >
+                    {t('example.open')}
+                  </button>
+                </p>
+              </div>
+            </div>
           )}
 
           {/* FR-13 (v0.23): призраки израсходованных реагентов — затенённый след */}
