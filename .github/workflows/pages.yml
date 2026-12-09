@@ -36,7 +36,8 @@ jobs:
       - run: npx tsc -b
       # Единый линтер/форматтер (Biome).
       - run: npx biome check src tools
-      - run: npx vitest run
+      # Тесты с покрытием: пороги v8 — релизный гейт (review #2).
+      - run: npm run coverage
       # Уязвимости продакшн-зависимостей блокируют деплой.
       - run: npm audit --omit=dev
       # Лицензии и целостность контента базы знаний (FR-37, TR-6).

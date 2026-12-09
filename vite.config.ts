@@ -8,6 +8,8 @@ export default defineConfig({
   test: {
     globals: true,
     setupFiles: ['./src/test/setup.ts'],
+    // Медленные тесты подсвечиваются в отчёте (review #2).
+    slowTestThreshold: 3000,
     coverage: {
       provider: 'v8',
       reporter: ['text', 'html'],

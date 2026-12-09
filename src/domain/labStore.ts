@@ -211,7 +211,10 @@ export class LabStore {
 
   /** Деструктивное действие (FR-47): перед мутацией сохраняем снапшот. */
   private setStateDestructive(next: LabState): void {
-    this.undoSnapshot = this.state;
+    // Глубокая копия (review #2): состояние обновляется иммутабельно, но копия
+    // страхует от будущих мутаций по месту — undo не может вернуть «протухшее»
+    // вложенное состояние. Глубина 1, объём состояния мал — копия дешёвая.
+    this.undoSnapshot = structuredClone(this.state);
     this.setState({ ...next, undoDepth: 1 });
   }
 

@@ -94,4 +94,28 @@ describe('FR-47 (v0.85): отмена последнего деструктив�
     lab2.undo();
     expect(Object.keys(lab2.getSnapshot().atoms)).toHaveLength(0);
   });
+
+  it('глубокий снапшот (review #2): undo восстанавливает вложенные структуры независимыми объектами', () => {
+    const lab = new LabStore();
+    const zoneId = lab.addZone({ x: 40, y: 380 });
+    const noteId = lab.addNote({ x: 20, y: 20 });
+    lab.updateNoteText(noteId, 'исходный текст');
+
+    lab.removeNote(noteId);
+    lab.undo();
+    const restored = lab.getSnapshot().notes[0];
+
+    // Вложенное содержимое на месте…
+    expect(restored.text).toBe('исходный текст');
+    // …и это независимая копия: поздняя мутация снапшота не протекла бы в состояние.
+    lab.updateNoteText(noteId, 'изменено после undo');
+    expect(lab.getSnapshot().notes[0].text).toBe('изменено после undo');
+
+    // Вторая деструктивная операция перезаписывает снапшот глубокой копией:
+    // отмена удаления зоны восстанавливает именно состояние на момент удаления.
+    lab.removeZone(zoneId);
+    lab.undo();
+    expect(lab.getSnapshot().zones).toHaveLength(1);
+    expect(lab.getSnapshot().notes[0].text).toBe('изменено после undo');
+  });
 });
