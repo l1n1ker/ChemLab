@@ -24,8 +24,9 @@ const SYMBOLS = new Set(PERIODIC_TABLE.map((e) => e.symbol));
  */
 const CANDIDATE_IDS = new Set(SUBSTANCE_CANDIDATES.map((s) => s.id));
 const CATALOG_ELEMENTS = new Set(
-  SUBSTANCES.filter((s) => !CANDIDATE_IDS.has(s.id))
-    .flatMap((s) => s.structure.atoms.map((a) => a.element)),
+  SUBSTANCES.filter((s) => !CANDIDATE_IDS.has(s.id)).flatMap((s) =>
+    s.structure.atoms.map((a) => a.element),
+  ),
 );
 
 const SUBSCRIPT = ['₀', '₁', '₂', '₃', '₄', '₅', '₆', '₇', '₈', '₉'];

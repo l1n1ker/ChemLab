@@ -49,7 +49,9 @@ describe('FR-2 (v0.21): древовидная раскладка молекул
             pos.get(b2.atomIds[0])!,
             pos.get(b2.atomIds[1])!,
           );
-          expect(crosses, `${substance.id}: связи ${b1.atomIds} и ${b2.atomIds} пересекаются`).toBe(false);
+          expect(crosses, `${substance.id}: связи ${b1.atomIds} и ${b2.atomIds} пересекаются`).toBe(
+            false,
+          );
         }
       }
     }

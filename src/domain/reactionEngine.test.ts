@@ -3,10 +3,10 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
-import { LabStore, deriveMolecules } from './labStore';
-import { findReaction, planRun, suggestReactions, formatReactionNote } from './reactionEngine';
 import { REACTIONS } from './data/reactions';
 import { getSubstance } from './data/substances';
+import { deriveMolecules, LabStore } from './labStore';
+import { findReaction, formatReactionNote, planRun, suggestReactions } from './reactionEngine';
 
 function molecules(entries: [string, number][]): { id: string; substanceId: string }[] {
   const result: { id: string; substanceId: string }[] = [];
@@ -37,7 +37,12 @@ describe('FR-14: распознавание реакции по набору р�
 
 describe('FR-15: стехиометрия с лимитирующим реагентом', () => {
   it('Given 3 H₂ и 1 O₂, Then получено 2 H₂O (36 г), 1 H₂ в избытке, O₂ — лимитирующий', () => {
-    const result = planRun(molecules([['h2', 3], ['o2', 1]]));
+    const result = planRun(
+      molecules([
+        ['h2', 3],
+        ['o2', 1],
+      ]),
+    );
     expect(result.ok).toBe(true);
     if (!result.ok) return;
 
@@ -59,7 +64,12 @@ describe('FR-15: стехиометрия с лимитирующим реаге
   });
 
   it('недостаточно реагентов (1 H₂ + 1 O₂): отказ с перечнем недостающих', () => {
-    const result = planRun(molecules([['h2', 1], ['o2', 1]]));
+    const result = planRun(
+      molecules([
+        ['h2', 1],
+        ['o2', 1],
+      ]),
+    );
     expect(result.ok).toBe(false);
     if (result.ok) return;
     expect(result.missing).toEqual([{ substanceId: 'h2', need: 2, have: 1 }]);
@@ -107,7 +117,10 @@ describe('FR-13/FR-17: запуск на столе — продукты ста�
     lab.addSubstance('o2', { x: 300, y: 470 });
 
     const before = deriveMolecules(lab.getSnapshot());
-    lab.runReaction(before.map((m) => m.id), { origin: { x: 60, y: 500 }, width: 340 });
+    lab.runReaction(
+      before.map((m) => m.id),
+      { origin: { x: 60, y: 500 }, width: 340 },
+    );
 
     const after = deriveMolecules(lab.getSnapshot());
     expect(after.filter((m) => m.substance?.id === 'h2o')).toHaveLength(2);
@@ -121,7 +134,10 @@ describe('FR-13/FR-17: запуск на столе — продукты ста�
     lab.addSubstance('o2', { x: 220, y: 470 });
 
     const before = deriveMolecules(lab.getSnapshot());
-    lab.runReaction(before.map((m) => m.id), { origin: { x: 60, y: 500 }, width: 340 });
+    lab.runReaction(
+      before.map((m) => m.id),
+      { origin: { x: 60, y: 500 }, width: 340 },
+    );
 
     const state = lab.getSnapshot();
     const centroids = deriveMolecules(state).map((m) => {
@@ -145,7 +161,12 @@ describe('Библиотека v0.69: этерификация и осажден
   });
 
   it('этерификация 1:1 → 1 этилацетат + 1 H₂O, без избытка', () => {
-    const result = planRun(molecules([['ch3cooh', 1], ['c2h5oh', 1]]));
+    const result = planRun(
+      molecules([
+        ['ch3cooh', 1],
+        ['c2h5oh', 1],
+      ]),
+    );
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     expect(result.productSubstanceIds).toEqual(['nameethylacetate', 'h2o']);
@@ -153,7 +174,12 @@ describe('Библиотека v0.69: этерификация и осажден
   });
 
   it('осаждение AgCl с лимитирующим реагентом: 2 AgNO₃ + 1 NaCl → 1 AgCl + 1 NaNO₃, AgNO₃ в избытке', () => {
-    const result = planRun(molecules([['agno3', 2], ['nacl', 1]]));
+    const result = planRun(
+      molecules([
+        ['agno3', 2],
+        ['nacl', 1],
+      ]),
+    );
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     expect(result.report.limitingSubstanceId).toBe('nacl');
@@ -166,8 +192,17 @@ describe('Библиотека v0.69: этерификация и осажден
 
 describe('FR-45 (v0.69): справочная карточка реакции', () => {
   it('первая партия: 6 реакций с блоком info, данные из зафиксированного источника', () => {
-    const withInfo = REACTIONS.filter((r) => r.info).map((r) => r.id).sort();
-    expect(withInfo).toEqual(['agno3-nacl', 'ch4-o2', 'esterification', 'hcl-naoh', 'n2-h2', 'so2-o2']);
+    const withInfo = REACTIONS.filter((r) => r.info)
+      .map((r) => r.id)
+      .sort();
+    expect(withInfo).toEqual([
+      'agno3-nacl',
+      'ch4-o2',
+      'esterification',
+      'hcl-naoh',
+      'n2-h2',
+      'so2-o2',
+    ]);
   });
 
   it('синтез аммиака: экзо −92 кДж/моль, обратимая, катализатор Fe с промоторами', () => {
@@ -193,7 +228,12 @@ describe('FR-45 (v0.69): справочная карточка реакции', 
 
 describe('FR-15 (v0.70): заметка-отчёт — воспроизведение записи БЗ', () => {
   it('текст содержит уравнение и тип, стехиометрию, блок info и строку источника', () => {
-    const result = planRun(molecules([['n2', 1], ['h2', 3]]));
+    const result = planRun(
+      molecules([
+        ['n2', 1],
+        ['h2', 3],
+      ]),
+    );
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     const text = formatReactionNote(result.report);
@@ -208,7 +248,12 @@ describe('FR-15 (v0.70): заметка-отчёт — воспроизведе�
   });
 
   it('реакция без info: только уравнение, стехиометрия и источник (P1)', () => {
-    const result = planRun(molecules([['h2', 2], ['o2', 1]]));
+    const result = planRun(
+      molecules([
+        ['h2', 2],
+        ['o2', 1],
+      ]),
+    );
     expect(result.ok).toBe(true);
     if (!result.ok) return;
     const text = formatReactionNote(result.report);
@@ -223,7 +268,10 @@ describe('FR-15 (v0.70): заметка-отчёт — воспроизведе�
     lab.addSubstance('h2', { x: 140, y: 470 });
     lab.addSubstance('o2', { x: 220, y: 470 });
     const before = deriveMolecules(lab.getSnapshot());
-    const result = lab.runReaction(before.map((m) => m.id), { origin: { x: 60, y: 500 }, width: 340 });
+    const result = lab.runReaction(
+      before.map((m) => m.id),
+      { origin: { x: 60, y: 500 }, width: 340 },
+    );
     expect(result.ok).toBe(true);
     const notes = lab.getSnapshot().notes;
     expect(notes).toHaveLength(1);

@@ -39,7 +39,8 @@ async function fetchText(url) {
 /** Маппинг «Figure X.Y → { slug, fragment }» со страницы упражнений главы. */
 function figureMap(html) {
   const map = new Map();
-  const re = /aria-label="View Figure (\d+\.\d+)"[^>]*data-page-slug="([^"]+)"[^>]*data-page-fragment="([^"]+)"/g;
+  const re =
+    /aria-label="View Figure (\d+\.\d+)"[^>]*data-page-slug="([^"]+)"[^>]*data-page-fragment="([^"]+)"/g;
   for (const m of html.matchAll(re)) {
     map.set(m[1], { slug: m[2], fragment: m[3] });
   }
@@ -64,7 +65,10 @@ async function fetchImage(version, hash) {
 async function buildImage(buffers) {
   const parts = await Promise.all(
     buffers.map((b) =>
-      sharp(b).resize({ width: 720, withoutEnlargement: true }).flatten({ background: '#ffffff' }).toBuffer(),
+      sharp(b)
+        .resize({ width: 720, withoutEnlargement: true })
+        .flatten({ background: '#ffffff' })
+        .toBuffer(),
     ),
   );
   const metas = await Promise.all(parts.map((p) => sharp(p).metadata()));
@@ -124,7 +128,9 @@ for (const n of REF_CHAPTERS) {
       // Версия архива — со страницы раздела (на странице упражнений может не быть ресурсов).
       const version = page.match(/\/apps\/archive\/(\d{8}\.\d+)\/resources\//)?.[1];
       if (!hash || !version) {
-        console.error(`  ${task.id}: Figure ${ref} — хэш/версия не найдены (${target.slug}#${target.fragment})`);
+        console.error(
+          `  ${task.id}: Figure ${ref} — хэш/версия не найдены (${target.slug}#${target.fragment})`,
+        );
         continue;
       }
       buffers.push(await fetchImage(version, hash));

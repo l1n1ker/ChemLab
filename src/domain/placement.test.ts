@@ -18,12 +18,10 @@ describe('placeCart (FR-17, v0.17): раскладка без наложений
   });
 
   it('третья молекула переносится на новый ряд с полной высотой ряда', () => {
-    const positions = placeCart(
-      [{ width: 200 }, { width: 200 }, { width: 200 }],
-      [],
-      340,
-      { x: 56, y: 490 },
-    );
+    const positions = placeCart([{ width: 200 }, { width: 200 }, { width: 200 }], [], 340, {
+      x: 56,
+      y: 490,
+    });
     // maxX = 56 + (340 - 60) = 336: в ряд влезают две молекулы (56 и 256), третья — новый ряд.
     expect(positions[0]).toEqual({ x: 56, y: 490 });
     expect(positions[1]).toEqual({ x: 256, y: 490 });

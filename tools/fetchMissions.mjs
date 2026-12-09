@@ -49,12 +49,36 @@ const CHAPTERS = [
 ];
 
 const ENTITIES = {
-  '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#x27;': "'",
-  '&#39;': "'", '&rsquo;': '’', '&lsquo;': '‘', '&rdquo;': '”', '&ldquo;': '“',
-  '&nbsp;': ' ', '&mdash;': '—', '&ndash;': '–', '&times;': '×', '&minus;': '−',
-  '&deg;': '°', '&mu;': 'μ', '&pi;': 'π', '&Delta;': 'Δ', '&delta;': 'δ',
-  '&alpha;': 'α', '&beta;': 'β', '&gamma;': 'γ', '&lambda;': 'λ', '&sigma;': 'σ',
-  '&rarr;': '→', '&larr;': '←', '&harr;': '↔', '&hellip;': '…', '&prime;': '′',
+  '&amp;': '&',
+  '&lt;': '<',
+  '&gt;': '>',
+  '&quot;': '"',
+  '&#x27;': "'",
+  '&#39;': "'",
+  '&rsquo;': '’',
+  '&lsquo;': '‘',
+  '&rdquo;': '”',
+  '&ldquo;': '“',
+  '&nbsp;': ' ',
+  '&mdash;': '—',
+  '&ndash;': '–',
+  '&times;': '×',
+  '&minus;': '−',
+  '&deg;': '°',
+  '&mu;': 'μ',
+  '&pi;': 'π',
+  '&Delta;': 'Δ',
+  '&delta;': 'δ',
+  '&alpha;': 'α',
+  '&beta;': 'β',
+  '&gamma;': 'γ',
+  '&lambda;': 'λ',
+  '&sigma;': 'σ',
+  '&rarr;': '→',
+  '&larr;': '←',
+  '&harr;': '↔',
+  '&hellip;': '…',
+  '&prime;': '′',
 };
 
 function decodeEntities(text) {
@@ -170,4 +194,6 @@ for (const chapter of CHAPTERS) {
 }
 
 writeFileSync(join(OUT, 'index.json'), JSON.stringify(tree, null, 2) + '\n');
-console.log(`Итого тем: ${tree.topics.length}, задач: ${tree.topics.reduce((s, t) => s + t.tasks.length, 0)}`);
+console.log(
+  `Итого тем: ${tree.topics.length}, задач: ${tree.topics.reduce((s, t) => s + t.tasks.length, 0)}`,
+);

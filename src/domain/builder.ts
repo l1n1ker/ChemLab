@@ -95,8 +95,7 @@ function layoutTree(atomCount: number, bonds: { atoms: [number, number] }[]): Ve
       const children = adjacency[node].filter((c) => parent.get(c) === node);
       let cursor = sectorStart;
       for (const child of children) {
-        const span =
-          ((sectorEnd - sectorStart) * leaves.get(child)!) / (leaves.get(node) ?? 1);
+        const span = ((sectorEnd - sectorStart) * leaves.get(child)!) / (leaves.get(node) ?? 1);
         place(child, cursor, cursor + span);
         cursor += span;
       }

@@ -3,9 +3,9 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useEffect } from 'react';
+import donateQrUrl from '../assets/donat_qr.png';
 import { t } from '../i18n/ru';
 import { useDraggable } from './useDraggable';
-import donateQrUrl from '../assets/donat_qr.png';
 
 /**
  * FR-37 (v0.38): экран «О проекте» — лицензии и полные атрибуции
@@ -27,7 +27,12 @@ export function AboutModal({ onClose }: { onClose: () => void }) {
   }, [onClose]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60" onClick={onClose}>
+    // biome-ignore lint/a11y/noStaticElementInteractions lint/a11y/useKeyWithClickEvents: backdrop-закрытие модалки; с клавиатуры — Esc
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/60"
+      onClick={onClose}
+    >
+      {/* biome-ignore lint/a11y/useKeyWithClickEvents: stopPropagation клика внутри диалога, элемент не интерактивный */}
       <div
         role="dialog"
         aria-label={t('about.open')}

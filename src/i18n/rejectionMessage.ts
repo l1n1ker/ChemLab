@@ -2,8 +2,8 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { t } from './ru';
 import type { BondRejection } from '../domain/validation';
+import { t } from './ru';
 
 /** Текст отказа валидации связи (FR-5: отказ с понятным объяснением). */
 export function rejectionMessage(rejection: BondRejection): string {

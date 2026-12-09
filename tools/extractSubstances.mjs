@@ -24,7 +24,7 @@
  *   node tools/extractSubstances.mjs --retry-failed   # повтор ошибок
  */
 
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -187,9 +187,7 @@ function sanitizeMentions(value) {
       name_ru: typeof item.name_ru === 'string' ? item.name_ru.trim() : '',
       name_en: typeof item.name_en === 'string' ? item.name_en.trim() : '',
       formula:
-        typeof item.formula === 'string' && item.formula.trim() !== ''
-          ? item.formula.trim()
-          : null,
+        typeof item.formula === 'string' && item.formula.trim() !== '' ? item.formula.trim() : null,
       kind: VALID_KINDS.has(item.kind) ? item.kind : 'substance',
     };
     if (mention.name_ru === '' && mention.name_en === '' && mention.formula === null) continue;
@@ -199,9 +197,7 @@ function sanitizeMentions(value) {
 }
 
 async function extractBatch(batch) {
-  const userText = batch
-    .map((t) => `### ${t.id}\n${t.body}`)
-    .join('\n\n');
+  const userText = batch.map((t) => `### ${t.id}\n${t.body}`).join('\n\n');
   const messages = [
     { role: 'system', content: SYSTEM },
     { role: 'user', content: userText },
@@ -214,7 +210,10 @@ async function extractBatch(batch) {
     const raw2 = await chat([
       ...messages,
       { role: 'assistant', content: '(невалидный ответ)' },
-      { role: 'user', content: 'Повтори ответ: СТРОГО один JSON-объект, без markdown и пояснений.' },
+      {
+        role: 'user',
+        content: 'Повтори ответ: СТРОГО один JSON-объект, без markdown и пояснений.',
+      },
     ]);
     try {
       parsed = parseJsonObject(raw2);
@@ -236,7 +235,9 @@ async function main() {
   console.log(`LLM: ${LLM_URL}, модель: ${modelId}`);
 
   const snapshot = loadSnapshot();
-  snapshot.models = [...new Set([...(snapshot.models ?? (snapshot.model ? [snapshot.model] : [])), modelId])];
+  snapshot.models = [
+    ...new Set([...(snapshot.models ?? (snapshot.model ? [snapshot.model] : [])), modelId]),
+  ];
   delete snapshot.model;
 
   let tasks = loadTasks();

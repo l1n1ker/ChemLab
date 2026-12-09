@@ -6,17 +6,17 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  LabStore,
   deriveMolecules,
-  moleculeIdsInRect,
-  zoneInputRect,
-  zoneResultRect,
   type LabState,
+  LabStore,
   type MoleculeView,
+  moleculeIdsInRect,
   type ReactionZone,
   type Vec2,
+  zoneInputRect,
+  zoneResultRect,
 } from '../src/domain/labStore';
-import { serializeWorkspace, parseWorkspace } from '../src/domain/workspaceFile';
+import { parseWorkspace, serializeWorkspace } from '../src/domain/workspaceFile';
 
 /**
  * FR-46 (v0.73/v0.75): генератор встроенного примера-стола.
@@ -44,7 +44,11 @@ function runZoneReaction(lab: LabStore, zoneId: string): void {
   const input = zoneInputRect(zone);
   const result = zoneResultRect(zone);
   const ids = moleculeIdsInRect(state, input);
-  lab.runReaction(ids, { origin: { x: result.x + 20, y: result.y + 20 }, width: result.width - 40 }, zoneId);
+  lab.runReaction(
+    ids,
+    { origin: { x: result.x + 20, y: result.y + 20 }, width: result.width - 40 },
+    zoneId,
+  );
 }
 
 /** Переместить молекулу центром bbox в точку (после авторазмещения — ручная доводка ряда). */
@@ -144,7 +148,9 @@ function buildScene(): string {
   lab.addSubstance('o2', { x: 692, y: 1491.67 });
   const beforeMethane = new Set(deriveMolecules(lab.getSnapshot()).map((m) => m.id));
   runZoneReaction(lab, methaneZoneId);
-  const methaneProducts = deriveMolecules(lab.getSnapshot()).filter((m) => !beforeMethane.has(m.id));
+  const methaneProducts = deriveMolecules(lab.getSnapshot()).filter(
+    (m) => !beforeMethane.has(m.id),
+  );
   const co2 = methaneProducts.find((m) => m.substance?.id === 'co2')!;
   const waters = methaneProducts.filter((m) => m.substance?.id === 'h2o');
   moveMoleculeTo(lab, waters[0], { x: 988, y: 1231.67 });

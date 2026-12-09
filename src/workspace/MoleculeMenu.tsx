@@ -5,7 +5,7 @@
 import { useState } from 'react';
 import type { LabStore } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
-import { fmt, Formula, formatOxidation } from '../graph/format';
+import { Formula, fmt, formatOxidation } from '../graph/format';
 import { t } from '../i18n/ru';
 
 /**
@@ -28,7 +28,8 @@ export function MoleculeMenu({ store, molecule, onClose }: MoleculeMenuProps) {
   const rows: [string, string][] = [
     [t('properties.molarMass'), `${fmt(molecule.molarMass, 3)} ${t('properties.molarMass.unit')}`],
   ];
-  if (substance?.class) rows.push([t('properties.class'), t(`properties.class.${substance.class}`)]);
+  if (substance?.class)
+    rows.push([t('properties.class'), t(`properties.class.${substance.class}`)]);
   if (substance?.stateAtSTP) {
     rows.push([t('properties.stateAtSTP'), t(`properties.state.${substance.stateAtSTP}`)]);
   }
@@ -92,7 +93,8 @@ export function MoleculeMenu({ store, molecule, onClose }: MoleculeMenuProps) {
         {molecule.fractions.map((fraction) => (
           <li key={fraction.element} className="flex justify-between gap-2">
             <span className="text-slate-600 dark:text-slate-300">
-              {fraction.name} ({fraction.element}), {t('properties.atomCount', { count: fraction.count })}
+              {fraction.name} ({fraction.element}),{' '}
+              {t('properties.atomCount', { count: fraction.count })}
             </span>
             <span className="text-slate-900 dark:text-slate-100">{fmt(fraction.percent, 1)} %</span>
           </li>

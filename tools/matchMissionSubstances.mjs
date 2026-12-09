@@ -24,8 +24,16 @@ const OUT = join(ROOT, 'content', 'sources', 'mission-substances-match.json');
 // --- Канонический ключ формулы (копия логики src/domain/formulaSearch.ts) -----
 
 const SUBSCRIPTS = {
-  '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
-  '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+  '₀': '0',
+  '₁': '1',
+  '₂': '2',
+  '₃': '3',
+  '₄': '4',
+  '₅': '5',
+  '₆': '6',
+  '₇': '7',
+  '₈': '8',
+  '₉': '9',
 };
 
 function parseFormulaLoose(raw) {
@@ -170,13 +178,17 @@ function main() {
   writeFileSync(OUT, `${JSON.stringify(report, null, 1)}\n`, 'utf-8');
 
   const s = report.stats;
-  console.log(`Заданий в снимке: ${s.exercisesTotal} (с упоминаниями: ${s.exercisesWithMentions}, ошибок: ${s.failedExercises})`);
+  console.log(
+    `Заданий в снимке: ${s.exercisesTotal} (с упоминаниями: ${s.exercisesWithMentions}, ошибок: ${s.failedExercises})`,
+  );
   console.log(`Упоминаний всего: ${s.totalMentions}, уникальных: ${s.uniqueMentions}`);
   console.log(`В каталоге: ${s.inCatalog}, отсутствуют: ${s.missing}`);
   console.log(`Отчёт: ${OUT}`);
   console.log('\nТоп-20 отсутствующих:');
   for (const m of missing.slice(0, 20)) {
-    console.log(`  ${m.formula ?? '?'} — ${m.name_ru} (${m.name_en}) · задач: ${m.exercises.length}`);
+    console.log(
+      `  ${m.formula ?? '?'} — ${m.name_ru} (${m.name_en}) · задач: ${m.exercises.length}`,
+    );
   }
 }
 

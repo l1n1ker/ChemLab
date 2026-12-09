@@ -2,8 +2,8 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { t } from './ru';
 import type { WorkspaceParseError } from '../domain/workspaceFile';
+import { t } from './ru';
 
 /** Текст ошибки загрузки файла рабочего пространства (FR-23, v0.80). */
 export function fileErrorMessage(error: WorkspaceParseError): string {

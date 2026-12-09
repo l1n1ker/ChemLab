@@ -40,6 +40,7 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       )
     : null;
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: пересоздание сцены намеренно привязано к molecule/geometry/state; переработка эффектов — отдельная задача (review P1, Inspector3D)
   useEffect(() => {
     const mount = mountRef.current;
     if (!molecule || !geometry || !mount) return;
@@ -81,11 +82,7 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
         new THREE.SphereGeometry(atomRadius(atom.element), 32, 24),
         new THREE.MeshStandardMaterial({ color: element.cpkColor }),
       );
-      sphere.position.set(
-        position[0] - center.x,
-        position[1] - center.y,
-        position[2] - center.z,
-      );
+      sphere.position.set(position[0] - center.x, position[1] - center.y, position[2] - center.z);
       group.add(sphere);
     }
 
@@ -102,8 +99,7 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       const across = new THREE.Vector3(0, 1, 0).cross(axis);
       if (across.lengthSq() < 1e-6) across.set(1, 0, 0);
       across.normalize();
-      const offsets =
-        bond.order === 1 ? [0] : bond.order === 2 ? [-0.09, 0.09] : [-0.15, 0, 0.15];
+      const offsets = bond.order === 1 ? [0] : bond.order === 2 ? [-0.09, 0.09] : [-0.15, 0, 0.15];
 
       for (const offset of offsets) {
         const shift = across.clone().multiplyScalar(offset);

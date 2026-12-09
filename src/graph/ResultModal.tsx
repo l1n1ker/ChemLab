@@ -38,10 +38,12 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
   if (!molecule) return null;
 
   return (
+    // biome-ignore lint/a11y/noStaticElementInteractions lint/a11y/useKeyWithClickEvents: backdrop-закрытие модалки; с клавиатуры — Esc
     <div
       className="fixed inset-0 z-40 flex items-center justify-center bg-black/60"
       onClick={onClose}
     >
+      {/* biome-ignore lint/a11y/useKeyWithClickEvents: stopPropagation клика внутри диалога, элемент не интерактивный */}
       <div
         role="dialog"
         aria-label={t('result.title')}

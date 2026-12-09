@@ -1,769 +1,528 @@
 [
   {
     "id": "h2",
-    "queries": [
-      "dihydrogen"
-    ],
+    "queries": ["dihydrogen"],
     "cid": 783
   },
   {
     "id": "o2",
-    "queries": [
-      "dioxygen",
-      "molecular oxygen"
-    ],
+    "queries": ["dioxygen", "molecular oxygen"],
     "cid": 977
   },
   {
     "id": "n2",
-    "queries": [
-      "dinitrogen",
-      "molecular nitrogen"
-    ],
+    "queries": ["dinitrogen", "molecular nitrogen"],
     "cid": 947
   },
   {
     "id": "cl2",
-    "queries": [
-      "dichlorine",
-      "molecular chlorine"
-    ],
+    "queries": ["dichlorine", "molecular chlorine"],
     "cid": 24526
   },
   {
     "id": "br2",
-    "queries": [
-      "dibromine",
-      "molecular bromine"
-    ],
+    "queries": ["dibromine", "molecular bromine"],
     "cid": 24408
   },
   {
     "id": "h2o",
-    "queries": [
-      "water"
-    ],
+    "queries": ["water"],
     "cid": 962
   },
   {
     "id": "h2o2",
-    "queries": [
-      "hydrogen peroxide"
-    ],
+    "queries": ["hydrogen peroxide"],
     "cid": 784
   },
   {
     "id": "co",
-    "queries": [
-      "carbon monoxide"
-    ],
+    "queries": ["carbon monoxide"],
     "cid": 281
   },
   {
     "id": "co2",
-    "queries": [
-      "carbon dioxide"
-    ],
+    "queries": ["carbon dioxide"],
     "cid": 280
   },
   {
     "id": "ch4",
-    "queries": [
-      "methane"
-    ],
+    "queries": ["methane"],
     "cid": 297
   },
   {
     "id": "nh3",
-    "queries": [
-      "ammonia"
-    ],
+    "queries": ["ammonia"],
     "cid": 222
   },
   {
     "id": "hcl",
-    "queries": [
-      "hydrogen chloride"
-    ],
+    "queries": ["hydrogen chloride"],
     "cid": 313
   },
   {
     "id": "h2s",
-    "queries": [
-      "hydrogen sulfide"
-    ],
+    "queries": ["hydrogen sulfide"],
     "cid": 402
   },
   {
     "id": "so2",
-    "queries": [
-      "sulfur dioxide"
-    ],
+    "queries": ["sulfur dioxide"],
     "cid": 1119
   },
   {
     "id": "so3",
-    "queries": [
-      "sulfur trioxide"
-    ],
+    "queries": ["sulfur trioxide"],
     "cid": 24682
   },
   {
     "id": "h2so4",
-    "queries": [
-      "sulfuric acid"
-    ],
+    "queries": ["sulfuric acid"],
     "cid": 1118
   },
   {
     "id": "no",
-    "queries": [
-      "nitric oxide"
-    ],
+    "queries": ["nitric oxide"],
     "cid": 145068
   },
   {
     "id": "no2",
-    "queries": [
-      "nitrogen dioxide"
-    ],
+    "queries": ["nitrogen dioxide"],
     "cid": 3032552
   },
   {
     "id": "nacl",
-    "queries": [
-      "sodium chloride"
-    ],
+    "queries": ["sodium chloride"],
     "cid": 5234
   },
   {
     "id": "naoh",
-    "queries": [
-      "sodium hydroxide"
-    ],
+    "queries": ["sodium hydroxide"],
     "cid": 14798
   },
   {
     "id": "koh",
-    "queries": [
-      "potassium hydroxide"
-    ],
+    "queries": ["potassium hydroxide"],
     "cid": 14797
   },
   {
     "id": "cao",
-    "queries": [
-      "calcium oxide"
-    ],
+    "queries": ["calcium oxide"],
     "cid": 14778
   },
   {
     "id": "caco3",
-    "queries": [
-      "calcium carbonate"
-    ],
+    "queries": ["calcium carbonate"],
     "cid": 10112
   },
   {
     "id": "cuo",
-    "queries": [
-      "copper(II) oxide",
-      "cupric oxide"
-    ],
+    "queries": ["copper(II) oxide", "cupric oxide"],
     "cid": 164827
   },
   {
     "id": "fe2o3",
-    "queries": [
-      "iron(III) oxide",
-      "hematite"
-    ],
+    "queries": ["iron(III) oxide", "hematite"],
     "cid": 14833
   },
   {
     "id": "caoh2",
-    "queries": [
-      "calcium hydroxide"
-    ],
+    "queries": ["calcium hydroxide"],
     "cid": 6093208
   },
   {
     "id": "fecl2",
-    "queries": [
-      "iron(II) chloride",
-      "ferrous chloride"
-    ],
+    "queries": ["iron(II) chloride", "ferrous chloride"],
     "cid": 24458
   },
   {
     "id": "kcl",
-    "queries": [
-      "potassium chloride"
-    ],
+    "queries": ["potassium chloride"],
     "cid": 4873
   },
   {
     "id": "kbr",
-    "queries": [
-      "potassium bromide"
-    ],
+    "queries": ["potassium bromide"],
     "cid": 253877
   },
   {
     "id": "c",
-    "queries": [
-      "carbon"
-    ],
+    "queries": ["carbon"],
     "cid": 5462310
   },
   {
     "id": "s",
-    "queries": [
-      "sulfur"
-    ],
+    "queries": ["sulfur"],
     "cid": 5362487
   },
   {
     "id": "na",
-    "queries": [
-      "sodium"
-    ],
+    "queries": ["sodium"],
     "cid": 5360545
   },
   {
     "id": "fe",
-    "queries": [
-      "iron"
-    ],
+    "queries": ["iron"],
     "cid": 23925
   },
   {
     "id": "zn",
-    "queries": [
-      "zinc"
-    ],
+    "queries": ["zinc"],
     "cid": 23994
   },
   {
     "id": "pb",
-    "queries": [
-      "lead"
-    ],
+    "queries": ["lead"],
     "cid": 5352425
   },
   {
     "id": "zno",
-    "queries": [
-      "zinc oxide"
-    ],
+    "queries": ["zinc oxide"],
     "cid": 3007857
   },
   {
     "id": "zncl2",
-    "queries": [
-      "zinc chloride"
-    ],
+    "queries": ["zinc chloride"],
     "cid": 5727
   },
   {
     "id": "pbo",
-    "queries": [
-      "lead(II) oxide"
-    ],
+    "queries": ["lead(II) oxide"],
     "cid": 14827
   },
   {
     "id": "agcl",
-    "queries": [
-      "silver chloride"
-    ],
+    "queries": ["silver chloride"],
     "cid": 24561
   },
   {
     "id": "f2",
-    "queries": [
-      "molecular fluorine",
-      "difluorine",
-      "fluorine"
-    ],
+    "queries": ["molecular fluorine", "difluorine", "fluorine"],
     "cid": 24524
   },
   {
     "id": "i2",
-    "queries": [
-      "molecular iodine",
-      "diiodine",
-      "iodine"
-    ],
+    "queries": ["molecular iodine", "diiodine", "iodine"],
     "cid": 807
   },
   {
     "id": "o3",
-    "queries": [
-      "ozone"
-    ],
+    "queries": ["ozone"],
     "cid": 24823
   },
   {
     "id": "li",
-    "queries": [
-      "lithium"
-    ],
+    "queries": ["lithium"],
     "cid": 3028194
   },
   {
     "id": "k",
-    "queries": [
-      "potassium"
-    ],
+    "queries": ["potassium"],
     "cid": 5462222
   },
   {
     "id": "mg",
-    "queries": [
-      "magnesium"
-    ],
+    "queries": ["magnesium"],
     "cid": 5462224
   },
   {
     "id": "ca",
-    "queries": [
-      "calcium"
-    ],
+    "queries": ["calcium"],
     "cid": 5460341
   },
   {
     "id": "al",
-    "queries": [
-      "aluminium",
-      "aluminum"
-    ],
+    "queries": ["aluminium", "aluminum"],
     "cid": 5359268
   },
   {
     "id": "ba",
-    "queries": [
-      "barium"
-    ],
+    "queries": ["barium"],
     "cid": 5355457
   },
   {
     "id": "cu",
-    "queries": [
-      "copper"
-    ],
+    "queries": ["copper"],
     "cid": 23978
   },
   {
     "id": "ag",
-    "queries": [
-      "silver"
-    ],
+    "queries": ["silver"],
     "cid": 23954
   },
   {
     "id": "si",
-    "queries": [
-      "silicon"
-    ],
+    "queries": ["silicon"],
     "cid": 5461123
   },
   {
     "id": "na2o",
-    "queries": [
-      "sodium oxide"
-    ],
+    "queries": ["sodium oxide"],
     "cid": 73971
   },
   {
     "id": "k2o",
-    "queries": [
-      "potassium oxide"
-    ],
+    "queries": ["potassium oxide"],
     "cid": 9989219
   },
   {
     "id": "mgo",
-    "queries": [
-      "magnesium oxide"
-    ],
+    "queries": ["magnesium oxide"],
     "cid": 14792
   },
   {
     "id": "bao",
-    "queries": [
-      "barium oxide"
-    ],
+    "queries": ["barium oxide"],
     "cid": 62392
   },
   {
     "id": "al2o3",
-    "queries": [
-      "aluminium oxide",
-      "aluminum oxide",
-      "alumina"
-    ],
+    "queries": ["aluminium oxide", "aluminum oxide", "alumina"],
     "cid": 9989226
   },
   {
     "id": "feo",
-    "queries": [
-      "iron(II) oxide",
-      "ferrous oxide"
-    ],
+    "queries": ["iron(II) oxide", "ferrous oxide"],
     "cid": 449809
   },
   {
     "id": "p2o5",
-    "queries": [
-      "diphosphorus pentoxide",
-      "phosphorus pentoxide"
-    ],
+    "queries": ["diphosphorus pentoxide", "phosphorus pentoxide"],
     "cid": null,
     "note": "P4O10 у PubChem; школьная схема P2O5 — без снапшота (P1)"
   },
   {
     "id": "sio2",
-    "queries": [
-      "silicon dioxide",
-      "silica"
-    ],
+    "queries": ["silicon dioxide", "silica"],
     "cid": 24261
   },
   {
     "id": "mno2",
-    "queries": [
-      "manganese dioxide"
-    ],
+    "queries": ["manganese dioxide"],
     "cid": 14801
   },
   {
     "id": "hf",
-    "queries": [
-      "hydrogen fluoride"
-    ],
+    "queries": ["hydrogen fluoride"],
     "cid": 14917
   },
   {
     "id": "hbr",
-    "queries": [
-      "hydrogen bromide"
-    ],
+    "queries": ["hydrogen bromide"],
     "cid": 260
   },
   {
     "id": "hi",
-    "queries": [
-      "hydrogen iodide"
-    ],
+    "queries": ["hydrogen iodide"],
     "cid": 24841
   },
   {
     "id": "hno3",
-    "queries": [
-      "nitric acid"
-    ],
+    "queries": ["nitric acid"],
     "cid": 944
   },
   {
     "id": "h2so3",
-    "queries": [
-      "sulfurous acid"
-    ],
+    "queries": ["sulfurous acid"],
     "cid": 1100
   },
   {
     "id": "h3po4",
-    "queries": [
-      "phosphoric acid",
-      "orthophosphoric acid"
-    ],
+    "queries": ["phosphoric acid", "orthophosphoric acid"],
     "cid": 1004
   },
   {
     "id": "h2co3",
-    "queries": [
-      "carbonic acid"
-    ],
+    "queries": ["carbonic acid"],
     "cid": 767
   },
   {
     "id": "mgoh2",
-    "queries": [
-      "magnesium hydroxide"
-    ],
+    "queries": ["magnesium hydroxide"],
     "cid": 73981
   },
   {
     "id": "baoh2",
-    "queries": [
-      "barium hydroxide"
-    ],
+    "queries": ["barium hydroxide"],
     "cid": 6093286
   },
   {
     "id": "aloh3",
-    "queries": [
-      "aluminium hydroxide",
-      "aluminum hydroxide"
-    ],
+    "queries": ["aluminium hydroxide", "aluminum hydroxide"],
     "cid": 10176082
   },
   {
     "id": "cuoh2",
-    "queries": [
-      "copper(II) hydroxide",
-      "copper hydroxide"
-    ],
+    "queries": ["copper(II) hydroxide", "copper hydroxide"],
     "cid": 164826
   },
   {
     "id": "znoh2",
-    "queries": [
-      "zinc hydroxide"
-    ],
+    "queries": ["zinc hydroxide"],
     "cid": 9812759
   },
   {
     "id": "feoh2",
-    "queries": [
-      "iron(II) hydroxide",
-      "ferrous hydroxide"
-    ],
+    "queries": ["iron(II) hydroxide", "ferrous hydroxide"],
     "cid": 10129897
   },
   {
     "id": "feoh3",
-    "queries": [
-      "iron(III) hydroxide",
-      "ferric hydroxide"
-    ],
+    "queries": ["iron(III) hydroxide", "ferric hydroxide"],
     "cid": 73964
   },
   {
     "id": "cacl2",
-    "queries": [
-      "calcium chloride"
-    ],
+    "queries": ["calcium chloride"],
     "cid": 5284359
   },
   {
     "id": "mgcl2",
-    "queries": [
-      "magnesium chloride"
-    ],
+    "queries": ["magnesium chloride"],
     "cid": 5360315
   },
   {
     "id": "bacl2",
-    "queries": [
-      "barium chloride"
-    ],
+    "queries": ["barium chloride"],
     "cid": 25204
   },
   {
     "id": "alcl3",
-    "queries": [
-      "aluminium chloride",
-      "aluminum chloride"
-    ],
+    "queries": ["aluminium chloride", "aluminum chloride"],
     "cid": 24012
   },
   {
     "id": "fecl3",
-    "queries": [
-      "iron(III) chloride",
-      "ferric chloride"
-    ],
+    "queries": ["iron(III) chloride", "ferric chloride"],
     "cid": 24380
   },
   {
     "id": "cucl2",
-    "queries": [
-      "copper(II) chloride",
-      "copper chloride"
-    ],
+    "queries": ["copper(II) chloride", "copper chloride"],
     "cid": 24014
   },
   {
     "id": "ki",
-    "queries": [
-      "potassium iodide"
-    ],
+    "queries": ["potassium iodide"],
     "cid": 4875
   },
   {
     "id": "fes",
-    "queries": [
-      "iron(II) sulfide",
-      "ferrous sulfide"
-    ],
+    "queries": ["iron(II) sulfide", "ferrous sulfide"],
     "cid": 14828
   },
   {
     "id": "kmno4",
-    "queries": [
-      "potassium permanganate"
-    ],
+    "queries": ["potassium permanganate"],
     "cid": 516875
   },
   {
     "id": "na2so4",
-    "queries": [
-      "sodium sulfate"
-    ],
+    "queries": ["sodium sulfate"],
     "cid": 24436
   },
   {
     "id": "k2so4",
-    "queries": [
-      "potassium sulfate"
-    ],
+    "queries": ["potassium sulfate"],
     "cid": 24507
   },
   {
     "id": "caso4",
-    "queries": [
-      "calcium sulfate"
-    ],
+    "queries": ["calcium sulfate"],
     "cid": 24497
   },
   {
     "id": "baso4",
-    "queries": [
-      "barium sulfate"
-    ],
+    "queries": ["barium sulfate"],
     "cid": 24414
   },
   {
     "id": "cuso4",
-    "queries": [
-      "copper(II) sulfate",
-      "copper sulfate"
-    ],
+    "queries": ["copper(II) sulfate", "copper sulfate"],
     "cid": 24462
   },
   {
     "id": "feso4",
-    "queries": [
-      "iron(II) sulfate",
-      "ferrous sulfate"
-    ],
+    "queries": ["iron(II) sulfate", "ferrous sulfate"],
     "cid": 24393
   },
   {
     "id": "znso4",
-    "queries": [
-      "zinc sulfate"
-    ],
+    "queries": ["zinc sulfate"],
     "cid": 24424
   },
   {
     "id": "mgso4",
-    "queries": [
-      "magnesium sulfate"
-    ],
+    "queries": ["magnesium sulfate"],
     "cid": 24083
   },
   {
     "id": "nano3",
-    "queries": [
-      "sodium nitrate"
-    ],
+    "queries": ["sodium nitrate"],
     "cid": 24268
   },
   {
     "id": "kno3",
-    "queries": [
-      "potassium nitrate"
-    ],
+    "queries": ["potassium nitrate"],
     "cid": 24434
   },
   {
     "id": "agno3",
-    "queries": [
-      "silver nitrate"
-    ],
+    "queries": ["silver nitrate"],
     "cid": 24470
   },
   {
     "id": "na2co3",
-    "queries": [
-      "sodium carbonate"
-    ],
+    "queries": ["sodium carbonate"],
     "cid": 10340
   },
   {
     "id": "k2co3",
-    "queries": [
-      "potassium carbonate"
-    ],
+    "queries": ["potassium carbonate"],
     "cid": 11430
   },
   {
     "id": "nahco3",
-    "queries": [
-      "sodium bicarbonate",
-      "sodium hydrogen carbonate"
-    ],
+    "queries": ["sodium bicarbonate", "sodium hydrogen carbonate"],
     "cid": 516892
   },
   {
     "id": "c2h6",
-    "queries": [
-      "ethane"
-    ],
+    "queries": ["ethane"],
     "cid": 6324
   },
   {
     "id": "c2h4",
-    "queries": [
-      "ethene",
-      "ethylene"
-    ],
+    "queries": ["ethene", "ethylene"],
     "cid": 6325
   },
   {
     "id": "c2h2",
-    "queries": [
-      "acetylene",
-      "ethyne"
-    ],
+    "queries": ["acetylene", "ethyne"],
     "cid": 6326
   },
   {
     "id": "ch3oh",
-    "queries": [
-      "methanol"
-    ],
+    "queries": ["methanol"],
     "cid": 887
   },
   {
     "id": "c2h5oh",
-    "queries": [
-      "ethanol"
-    ],
+    "queries": ["ethanol"],
     "cid": 702
   },
   {
     "id": "ch2o",
-    "queries": [
-      "formaldehyde"
-    ],
+    "queries": ["formaldehyde"],
     "cid": 712
   },
   {
     "id": "hcooh",
-    "queries": [
-      "formic acid"
-    ],
+    "queries": ["formic acid"],
     "cid": 284
   },
   {
     "id": "ch3cooh",
-    "queries": [
-      "acetic acid"
-    ],
+    "queries": ["acetic acid"],
     "cid": 176
   }
 ]

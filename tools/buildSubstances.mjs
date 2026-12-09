@@ -19,7 +19,7 @@
  * Запуск: node tools/buildSubstances.mjs (после node tools/fetchPubChem.mjs)
  */
 
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const MAP_FILE = 'tools/substances.map.json';
@@ -29,18 +29,125 @@ const SUBSTANCES_TS = 'src/domain/data/substances.ts';
 const TARGET = 'src/domain/data/substanceFacts.generated.ts';
 
 const ELEMENT_SYMBOLS = [
-  '', 'H', 'He', 'Li', 'Be', 'B', 'C', 'N', 'O', 'F', 'Ne',
-  'Na', 'Mg', 'Al', 'Si', 'P', 'S', 'Cl', 'Ar', 'K', 'Ca',
-  'Sc', 'Ti', 'V', 'Cr', 'Mn', 'Fe', 'Co', 'Ni', 'Cu', 'Zn',
-  'Ga', 'Ge', 'As', 'Se', 'Br', 'Kr', 'Rb', 'Sr', 'Y', 'Zr',
-  'Nb', 'Mo', 'Tc', 'Ru', 'Rh', 'Pd', 'Ag', 'Cd', 'In', 'Sn',
-  'Sb', 'Te', 'I', 'Xe', 'Cs', 'Ba', 'La', 'Ce', 'Pr', 'Nd',
-  'Pm', 'Sm', 'Eu', 'Gd', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb',
-  'Lu', 'Hf', 'Ta', 'W', 'Re', 'Os', 'Ir', 'Pt', 'Au', 'Hg',
-  'Tl', 'Pb', 'Bi', 'Po', 'At', 'Rn', 'Fr', 'Ra', 'Ac', 'Th',
-  'Pa', 'U', 'Np', 'Pu', 'Am', 'Cm', 'Bk', 'Cf', 'Es', 'Fm',
-  'Md', 'No', 'Lr', 'Rf', 'Db', 'Sg', 'Bh', 'Hs', 'Mt', 'Ds',
-  'Rg', 'Cn', 'Nh', 'Fl', 'Mc', 'Lv', 'Ts', 'Og',
+  '',
+  'H',
+  'He',
+  'Li',
+  'Be',
+  'B',
+  'C',
+  'N',
+  'O',
+  'F',
+  'Ne',
+  'Na',
+  'Mg',
+  'Al',
+  'Si',
+  'P',
+  'S',
+  'Cl',
+  'Ar',
+  'K',
+  'Ca',
+  'Sc',
+  'Ti',
+  'V',
+  'Cr',
+  'Mn',
+  'Fe',
+  'Co',
+  'Ni',
+  'Cu',
+  'Zn',
+  'Ga',
+  'Ge',
+  'As',
+  'Se',
+  'Br',
+  'Kr',
+  'Rb',
+  'Sr',
+  'Y',
+  'Zr',
+  'Nb',
+  'Mo',
+  'Tc',
+  'Ru',
+  'Rh',
+  'Pd',
+  'Ag',
+  'Cd',
+  'In',
+  'Sn',
+  'Sb',
+  'Te',
+  'I',
+  'Xe',
+  'Cs',
+  'Ba',
+  'La',
+  'Ce',
+  'Pr',
+  'Nd',
+  'Pm',
+  'Sm',
+  'Eu',
+  'Gd',
+  'Tb',
+  'Dy',
+  'Ho',
+  'Er',
+  'Tm',
+  'Yb',
+  'Lu',
+  'Hf',
+  'Ta',
+  'W',
+  'Re',
+  'Os',
+  'Ir',
+  'Pt',
+  'Au',
+  'Hg',
+  'Tl',
+  'Pb',
+  'Bi',
+  'Po',
+  'At',
+  'Rn',
+  'Fr',
+  'Ra',
+  'Ac',
+  'Th',
+  'Pa',
+  'U',
+  'Np',
+  'Pu',
+  'Am',
+  'Cm',
+  'Bk',
+  'Cf',
+  'Es',
+  'Fm',
+  'Md',
+  'No',
+  'Lr',
+  'Rf',
+  'Db',
+  'Sg',
+  'Bh',
+  'Hs',
+  'Mt',
+  'Ds',
+  'Rg',
+  'Cn',
+  'Nh',
+  'Fl',
+  'Mc',
+  'Lv',
+  'Ts',
+  'Og',
 ];
 
 // --- Наши структуры из substances.ts (единственный источник школьной модели) ---
@@ -217,8 +324,10 @@ function alignByIsomorphism(our, snap) {
 
   function fits(ourIndex, snapIndex) {
     for (const [oa, ob] of our.bonds) {
-      if (oa === ourIndex && mapping[ob] !== -1 && !snapAdj.get(snapIndex).has(mapping[ob])) return false;
-      if (ob === ourIndex && mapping[oa] !== -1 && !snapAdj.get(snapIndex).has(mapping[oa])) return false;
+      if (oa === ourIndex && mapping[ob] !== -1 && !snapAdj.get(snapIndex).has(mapping[ob]))
+        return false;
+      if (ob === ourIndex && mapping[oa] !== -1 && !snapAdj.get(snapIndex).has(mapping[oa]))
+        return false;
     }
     return true;
   }
@@ -286,7 +395,9 @@ for (const entry of map) {
   const ourCounts = JSON.stringify([...countMap(our.atoms)].sort());
   const snapCounts = JSON.stringify([...countMap(snap.elements)].sort());
   if (ourCounts !== snapCounts) {
-    throw new Error(`Состав не совпал для ${entry.id} (CID ${entry.cid}): наши ${ourCounts}, снапшот ${snapCounts}`);
+    throw new Error(
+      `Состав не совпал для ${entry.id} (CID ${entry.cid}): наши ${ourCounts}, снапшот ${snapCounts}`,
+    );
   }
 
   let topologyMatch = true;
@@ -294,7 +405,9 @@ for (const entry of map) {
   if (!mapping) {
     topologyMatch = false;
     mapping = alignByElementOrder(our, snap);
-    console.log(`WARN: ${entry.id} — топология снапшота иная (ионная запись?), координаты выровнены по элементам`);
+    console.log(
+      `WARN: ${entry.id} — топология снапшота иная (ионная запись?), координаты выровнены по элементам`,
+    );
     warnings += 1;
   }
 
@@ -335,12 +448,8 @@ for (const entry of map) {
 
 const body = Object.entries(facts)
   .map(([id, f]) => {
-    const coords = f.coords
-      ? `, coords: ${JSON.stringify(f.coords)}`
-      : '';
-    const properties = f.properties
-      ? `, properties: ${JSON.stringify(f.properties)}`
-      : '';
+    const coords = f.coords ? `, coords: ${JSON.stringify(f.coords)}` : '';
+    const properties = f.properties ? `, properties: ${JSON.stringify(f.properties)}` : '';
     return `  ${id}: { cid: ${f.cid}, topologyMatch: ${f.topologyMatch}${coords}${properties} },`;
   })
   .join('\n');

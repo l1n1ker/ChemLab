@@ -2,19 +2,35 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { countElements, hillFormula, massFractions, molarMass } from './chemistry';
-import { atomToParticles, builderReadout, type BuilderState, type ParticleKind } from './atomBuilder';
+import {
+  atomToParticles,
+  type BuilderState,
+  builderReadout,
+  type ParticleKind,
+} from './atomBuilder';
 import { buildMoleculeFromSubstance } from './builder';
+import { countElements, hillFormula, massFractions, molarMass } from './chemistry';
+import type { Reaction } from './data/reactions';
+import { newId } from './ids';
 import { findCatalogMatch } from './matching';
 import { connectedComponents } from './moleculeGraph';
 import { oxidationStatesByElement } from './oxidation';
 import { placeCart } from './placement';
-import { newId } from './ids';
-import { serializeWorkspace, parseWorkspace, type TextNote, type WorkspaceFile, type WorkspaceSettings } from './workspaceFile';
-import { planRun, findProductionReaction, formatReactionNote, type RunResult } from './reactionEngine';
-import type { Reaction } from './data/reactions';
+import {
+  findProductionReaction,
+  formatReactionNote,
+  planRun,
+  type RunResult,
+} from './reactionEngine';
 import type { AtomInstance, Bond, BondKind, BondOrder, MoleculeView, Vec2 } from './types';
-import { checkBond, checkBondUpdate, type BondRejection } from './validation';
+import { type BondRejection, checkBond, checkBondUpdate } from './validation';
+import {
+  parseWorkspace,
+  serializeWorkspace,
+  type TextNote,
+  type WorkspaceFile,
+  type WorkspaceSettings,
+} from './workspaceFile';
 
 /** Результат обратного разложения (FR-39). */
 export type DecomposeResult =
@@ -107,7 +123,12 @@ function centroidInRect(points: Vec2[], rect: ReactionZoneRect): boolean {
 /** Id молекул (компонент), чей центроид внутри прямоугольника. */
 export function moleculeIdsInRect(state: LabState, rect: ReactionZoneRect): string[] {
   return connectedComponents(state.atoms, state.bonds)
-    .filter((c) => centroidInRect(c.atomIds.map((id) => state.atoms[id].position), rect))
+    .filter((c) =>
+      centroidInRect(
+        c.atomIds.map((id) => state.atoms[id].position),
+        rect,
+      ),
+    )
     .map((c) => c.id);
 }
 
@@ -265,7 +286,11 @@ export class LabStore {
     const atom = this.state.atoms[atomId];
     if (!builder || !atom) return false;
     const { x, y } = atom.position;
-    const inside = x >= builder.x && x <= builder.x + builder.width && y >= builder.y && y <= builder.y + builder.height;
+    const inside =
+      x >= builder.x &&
+      x <= builder.x + builder.width &&
+      y >= builder.y &&
+      y <= builder.y + builder.height;
     if (!inside) return false;
     const parts = atomToParticles(atom.element, atom.charge ?? 0);
     // v0.83 (issue #1): разбор заменяет содержимое зоны, а не складывает
@@ -340,7 +365,10 @@ export class LabStore {
             atoms: Object.fromEntries(
               Object.entries(ghost.atoms).map(([id, atom]) => [
                 id,
-                { ...atom, position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y } },
+                {
+                  ...atom,
+                  position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y },
+                },
               ]),
             ),
           },
@@ -372,12 +400,13 @@ export class LabStore {
     const atoms = { ...this.state.atoms };
     for (const id of component.atomIds) {
       const atom = atoms[id];
-      atoms[id] = { ...atom, position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y } };
+      atoms[id] = {
+        ...atom,
+        position: { x: atom.position.x + delta.x, y: atom.position.y + delta.y },
+      };
     }
     // FR-13 (v0.23): зоны подрастают под сдвинутое содержимое.
-    const zones = this.state.zones.map((z) =>
-      growZoneToFit(z, { ...this.state, atoms }),
-    );
+    const zones = this.state.zones.map((z) => growZoneToFit(z, { ...this.state, atoms }));
     this.setState({ ...this.state, atoms, zones });
   }
 
@@ -386,7 +415,12 @@ export class LabStore {
    * при нарушении валентности — отказ с типизированной причиной.
    * DR-3: повторная ковалентная связь той же пары повышает кратность существующей.
    */
-  createBond(aId: string, bId: string, order: BondOrder, kind: BondKind = 'covalent'): CommandResult {
+  createBond(
+    aId: string,
+    bId: string,
+    order: BondOrder,
+    kind: BondKind = 'covalent',
+  ): CommandResult {
     const check = checkBond(this.state.atoms, this.state.bonds, aId, bId, order, kind);
     if (!check.ok) {
       this.setState({ ...this.state, lastRejection: check.rejection });
@@ -433,7 +467,11 @@ export class LabStore {
    * v0.23: израсходованные реагенты не удаляются, а становятся призраками зоны
    * (видно, что ушло в реакцию); возврат — revertReaction. Зона подрастает под продукты.
    */
-  runReaction(moleculeIds: string[], area: { origin: Vec2; width: number }, zoneId?: string): RunResult {
+  runReaction(
+    moleculeIds: string[],
+    area: { origin: Vec2; width: number },
+    zoneId?: string,
+  ): RunResult {
     const molecules = deriveMolecules(this.state).filter((m) => moleculeIds.includes(m.id));
     const result = planRun(
       molecules.map((m) => ({ id: m.id, substanceId: m.substance?.id ?? null })),
@@ -553,9 +591,7 @@ export class LabStore {
       const consumeIds = new Set(
         group.molecules.slice(0, group.batches * group.need).map((m) => m.id),
       );
-      const components = connectedComponents(atoms, bonds).filter((c) =>
-        consumeIds.has(c.id),
-      );
+      const components = connectedComponents(atoms, bonds).filter((c) => consumeIds.has(c.id));
       for (const component of components) {
         for (const atomId of component.atomIds) delete atoms[atomId];
         for (const bondId of component.bondIds) delete bonds[bondId];
@@ -586,7 +622,10 @@ export class LabStore {
       const dx = positions[i].x - cx;
       const dy = positions[i].y - cy;
       for (const atom of built.atoms) {
-        atoms[atom.id] = { ...atom, position: { x: atom.position.x + dx, y: atom.position.y + dy } };
+        atoms[atom.id] = {
+          ...atom,
+          position: { x: atom.position.x + dx, y: atom.position.y + dy },
+        };
         reactantAtomIds.push(atom.id);
       }
       for (const bond of built.bonds) bonds[bond.id] = bond;
@@ -620,7 +659,12 @@ export class LabStore {
       const substanceId = view.substance!.id;
       bySubstance.set(substanceId, [...(bySubstance.get(substanceId) ?? []), view]);
     }
-    const groups: { molecules: MoleculeView[]; need: number; batches: number; reaction: Reaction }[] = [];
+    const groups: {
+      molecules: MoleculeView[];
+      need: number;
+      batches: number;
+      reaction: Reaction;
+    }[] = [];
     for (const [substanceId, molecules] of bySubstance) {
       const reaction = findProductionReaction(substanceId);
       if (!reaction) continue;
@@ -860,7 +904,9 @@ export class LabStore {
       consumedIds.has(c.id),
     );
     const anchor = (() => {
-      const points = components.flatMap((c) => c.atomIds.map((id) => this.state.atoms[id].position));
+      const points = components.flatMap((c) =>
+        c.atomIds.map((id) => this.state.atoms[id].position),
+      );
       return {
         x: points.reduce((s, p) => s + p.x, 0) / points.length,
         y: points.reduce((s, p) => s + p.y, 0) / points.length,
@@ -944,9 +990,7 @@ export class LabStore {
   /** FR-35: размер карточки (минимум 120×60). */
   resizeNote(noteId: string, width: number, height: number): void {
     const notes = this.state.notes.map((n) =>
-      n.id === noteId
-        ? { ...n, width: Math.max(120, width), height: Math.max(60, height) }
-        : n,
+      n.id === noteId ? { ...n, width: Math.max(120, width), height: Math.max(60, height) } : n,
     );
     this.setState({ ...this.state, notes });
   }

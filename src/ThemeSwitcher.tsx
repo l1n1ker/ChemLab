@@ -2,8 +2,8 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { IconMoon, IconSun } from './icons';
 import { t } from './i18n/ru';
+import { IconMoon, IconSun } from './icons';
 import { useTheme } from './theme';
 
 /** FR-38 (v0.45): тумблер темы — одна иконка светлая ↔ тёмная. */

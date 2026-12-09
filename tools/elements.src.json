@@ -123,29 +123,11 @@
     "goldschmidt": "atmophile",
     "group": 1,
     "hazard": {
-      "h": [
-        "220",
-        "280"
-      ],
-      "p": [
-        "202",
-        "210",
-        "271",
-        "377",
-        "381",
-        "403"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02",
-        "04"
-      ],
-      "adr": [
-        "2.1",
-        "2.2"
-      ],
+      "h": ["220", "280"],
+      "p": ["202", "210", "271", "377", "381", "403"],
+      "hazard": ["F"],
+      "ghs": ["02", "04"],
+      "adr": ["2.1", "2.2"],
       "nfpa": {
         "h": "0",
         "f": "4",
@@ -168,9 +150,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Hydrogen_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        13.59843449
-      ],
+      "values": [13.59843449],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -232,11 +212,7 @@
       "value": 1.39,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "stable"],
     "radius": {
       "empirical": {
         "value": 25,
@@ -257,9 +233,7 @@
       }
     },
     "set": "nonmetal",
-    "shell": [
-      1
-    ],
+    "shell": [1],
     "sound_speed": {
       "value": 1270,
       "unit": "m·s[−1]",
@@ -273,10 +247,7 @@
     "standard_atomic_weight": {
       "value": 1.008,
       "deviation": 0.0002,
-      "range": [
-        1.00784,
-        1.00811
-      ]
+      "range": [1.00784, 1.00811]
     },
     "standard_potential": {
       "value": 0,
@@ -425,18 +396,10 @@
     "goldschmidt": "atmophile",
     "group": 18,
     "hazard": {
-      "h": [
-        "280"
-      ],
-      "p": [
-        "403"
-      ],
-      "ghs": [
-        "04"
-      ],
-      "adr": [
-        "2.2"
-      ],
+      "h": ["280"],
+      "p": ["403"],
+      "ghs": ["04"],
+      "adr": ["2.2"],
       "nfpa": {
         "h": "3",
         "f": "0",
@@ -459,12 +422,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Helium_discharge_tube.jpg\">Alchemist-hp (Diskussion) (www.pse-mendelejew.de)</a>, <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        24.5873888015,
-        54.41776503,
-        24.5873888,
-        54.417765
-      ],
+      "values": [24.5873888015, 54.41776503, 24.5873888, 54.417765],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -519,10 +477,7 @@
       "value": 24,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable"
-    ],
+    "properties": ["natural", "stable"],
     "radius": {
       "covalent": {
         "value": 28,
@@ -538,9 +493,7 @@
       }
     },
     "set": "noblegas",
-    "shell": [
-      2
-    ],
+    "shell": [2],
     "sound_speed": {
       "value": 970,
       "unit": "m·s[−1]",
@@ -743,29 +696,11 @@
       "mohs": 0.6
     },
     "hazard": {
-      "h": [
-        "260",
-        "314"
-      ],
-      "p": [
-        "223",
-        "280",
-        "231+232",
-        "305+351+338",
-        "370+378"
-      ],
-      "hazard": [
-        "F",
-        "C"
-      ],
-      "ghs": [
-        "02",
-        "05"
-      ],
-      "adr": [
-        "4.1",
-        "8"
-      ],
+      "h": ["260", "314"],
+      "p": ["223", "280", "231+232", "305+351+338", "370+378"],
+      "hazard": ["F", "C"],
+      "ghs": ["02", "05"],
+      "adr": ["4.1", "8"],
       "nfpa": {
         "h": "3",
         "f": "2",
@@ -796,11 +731,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Limetal.JPG\">Dnn87</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.39171495,
-        75.6400964,
-        122.4543581
-      ],
+      "values": [5.39171495, 75.6400964, 122.4543581],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -851,11 +782,7 @@
       "value": 83.5,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 152,
@@ -876,10 +803,7 @@
       }
     },
     "set": "alkalimetal",
-    "shell": [
-      2,
-      1
-    ],
+    "shell": [2, 1],
     "sound_speed": {
       "value": 6000,
       "unit": "m·s[−1]",
@@ -893,10 +817,7 @@
     "standard_atomic_weight": {
       "value": 6.94,
       "deviation": 0.06,
-      "range": [
-        6.938,
-        6.997
-      ]
+      "range": [6.938, 6.997]
     },
     "standard_potential": {
       "value": -3.04,
@@ -1092,35 +1013,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "301",
-        "315",
-        "317",
-        "319",
-        "330",
-        "335",
-        "350i",
-        "372"
-      ],
-      "p": [
-        "201",
-        "260",
-        "280",
-        "284",
-        "301+310+330",
-        "304+340+310"
-      ],
-      "hazard": [
-        "T",
-        "X"
-      ],
-      "ghs": [
-        "06",
-        "08"
-      ],
-      "adr": [
-        "6.1"
-      ],
+      "h": ["301", "315", "317", "319", "330", "335", "350i", "372"],
+      "p": ["201", "260", "280", "284", "301+310+330", "304+340+310"],
+      "hazard": ["T", "X"],
+      "ghs": ["06", "08"],
+      "adr": ["6.1"],
       "nfpa": {
         "h": "4",
         "f": "3",
@@ -1151,12 +1048,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Be-140g.jpg\">Alchemist-hp = Alchemist-hp (pse-mendelejew.de)</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        9.322699,
-        18.21115,
-        153.896203,
-        217.7185843
-      ],
+      "values": [9.322699, 18.21115, 153.896203, 217.7185843],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -1201,12 +1093,7 @@
       "value": 857,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 112,
@@ -1227,10 +1114,7 @@
       }
     },
     "set": "alkalineearthmetal",
-    "shell": [
-      2,
-      2
-    ],
+    "shell": [2, 2],
     "sound_speed": {
       "value": 13000,
       "unit": "m·s[−1]"
@@ -1431,20 +1315,9 @@
       }
     },
     "hazard": {
-      "h": [
-        "302",
-        "412"
-      ],
-      "p": [
-        "264",
-        "270",
-        "273",
-        "301+312",
-        "501"
-      ],
-      "ghs": [
-        "07"
-      ],
+      "h": ["302", "412"],
+      "p": ["264", "270", "273", "301+312", "501"],
+      "ghs": ["07"],
       "nfpa": {
         "h": "1",
         "f": "0",
@@ -1475,13 +1348,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Boron_R105.jpg\">James L Marshall</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.298019,
-        25.15483,
-        37.93058,
-        259.3715,
-        340.22602
-      ],
+      "values": [8.298019, 25.15483, 37.93058, 259.3715, 340.22602],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -1526,11 +1393,7 @@
       "value": 3.68,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "semiconductor"
-    ],
+    "properties": ["natural", "stable", "semiconductor"],
     "radius": {
       "empirical": {
         "value": 90,
@@ -1551,10 +1414,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      3
-    ],
+    "shell": [2, 3],
     "sound_speed": {
       "value": 16200,
       "unit": "m·s[−1]",
@@ -1568,10 +1428,7 @@
     "standard_atomic_weight": {
       "value": 10.81,
       "deviation": 0.02,
-      "range": [
-        10.806,
-        10.821
-      ]
+      "range": [10.806, 10.821]
     },
     "superconductivity": "special",
     "symbol": "B",
@@ -1709,10 +1566,7 @@
       {
         "label": "amorphous",
         "value": 1.95,
-        "range": [
-          1.8,
-          2.1
-        ],
+        "range": [1.8, 2.1],
         "unit": "g·cm[−3]"
       },
       {
@@ -1791,13 +1645,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Glassy_carbon_and_a_1cm3_graphite_cube_HP68-79.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        11.260288,
-        24.383154,
-        47.88778,
-        64.49352,
-        392.090515
-      ],
+      "values": [11.260288, 24.383154, 47.88778, 64.49352, 392.090515],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -1852,14 +1700,7 @@
       "value": 0.122,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "semiconductor",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "semiconductor", "antiquity"],
     "radius": {
       "empirical": {
         "value": 70,
@@ -1879,10 +1720,7 @@
       }
     },
     "set": "nonmetal",
-    "shell": [
-      2,
-      4
-    ],
+    "shell": [2, 4],
     "sound_speed": {
       "label": "diamond",
       "value": 18350,
@@ -1897,10 +1735,7 @@
     "standard_atomic_weight": {
       "value": 12.011,
       "deviation": 0.002,
-      "range": [
-        12.0096,
-        12.0116
-      ]
+      "range": [12.0096, 12.0116]
     },
     "superconductivity": "special",
     "symbol": "C",
@@ -2047,18 +1882,10 @@
     "goldschmidt": "atmophile",
     "group": 15,
     "hazard": {
-      "h": [
-        "280"
-      ],
-      "p": [
-        "403"
-      ],
-      "ghs": [
-        "04"
-      ],
-      "adr": [
-        "2.2"
-      ]
+      "h": ["280"],
+      "p": ["403"],
+      "ghs": ["04"],
+      "adr": ["2.2"]
     },
     "heat": {
       "heat_capacity": {
@@ -2081,13 +1908,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Nitrogen_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        14.53413,
-        29.60125,
-        47.4453,
-        77.4735,
-        97.8901
-      ],
+      "values": [14.53413, 29.60125, 47.4453, 77.4735, 97.8901],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -2140,11 +1961,7 @@
       "value": 0.14,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "stable"],
     "radius": {
       "empirical": {
         "value": 65,
@@ -2165,10 +1982,7 @@
       }
     },
     "set": "nonmetal",
-    "shell": [
-      2,
-      5
-    ],
+    "shell": [2, 5],
     "sound_speed": {
       "value": 333.6,
       "unit": "m·s[−1]",
@@ -2182,10 +1996,7 @@
     "standard_atomic_weight": {
       "value": 14.007,
       "deviation": 0.001,
-      "range": [
-        14.00643,
-        14.00728
-      ]
+      "range": [14.00643, 14.00728]
     },
     "superconductivity": "special",
     "symbol": "N",
@@ -2349,27 +2160,11 @@
     "goldschmidt": "lithophile",
     "group": 16,
     "hazard": {
-      "h": [
-        "270",
-        "280"
-      ],
-      "p": [
-        "244",
-        "220",
-        "370+376",
-        "403"
-      ],
-      "hazard": [
-        "O"
-      ],
-      "ghs": [
-        "03",
-        "04"
-      ],
-      "adr": [
-        "2.2",
-        "5.1"
-      ],
+      "h": ["270", "280"],
+      "p": ["244", "220", "370+376", "403"],
+      "hazard": ["O"],
+      "ghs": ["03", "04"],
+      "adr": ["2.2", "5.1"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -2398,14 +2193,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Oxygen_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        13.618055,
-        35.12112,
-        54.93554,
-        77.4135,
-        113.899,
-        138.1189
-      ],
+      "values": [13.618055, 35.12112, 54.93554, 77.4135, 113.899, 138.1189],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -2468,11 +2256,7 @@
       "value": 0.154,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "stable"],
     "radius": {
       "empirical": {
         "value": 60,
@@ -2493,10 +2277,7 @@
       }
     },
     "set": "nonmetal",
-    "shell": [
-      2,
-      6
-    ],
+    "shell": [2, 6],
     "sound_speed": {
       "value": 317.5,
       "unit": "m·s[−1]",
@@ -2510,10 +2291,7 @@
     "standard_atomic_weight": {
       "value": 15.999,
       "deviation": 0.001,
-      "range": [
-        15.99903,
-        15.99977
-      ]
+      "range": [15.99903, 15.99977]
     },
     "standard_potential": {
       "value": 1.23,
@@ -2680,12 +2458,7 @@
     "goldschmidt": "lithophile",
     "group": 17,
     "hazard": {
-      "h": [
-        "270",
-        "280",
-        "330",
-        "314"
-      ],
+      "h": ["270", "280", "330", "314"],
       "p": [
         "260",
         "280",
@@ -2699,23 +2472,9 @@
         "405",
         "403"
       ],
-      "hazard": [
-        "O",
-        "T",
-        "X"
-      ],
-      "ghs": [
-        "03",
-        "04",
-        "05",
-        "06"
-      ],
-      "adr": [
-        "2.2",
-        "5.1",
-        "6.1",
-        "8"
-      ],
+      "hazard": ["O", "T", "X"],
+      "ghs": ["03", "04", "05", "06"],
+      "adr": ["2.2", "5.1", "6.1", "8"],
       "nfpa": {
         "h": "4",
         "f": "0",
@@ -2734,15 +2493,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Fluoro_liquido_a_-196%C2%B0C_1.jpg\">Fulvio314</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        17.42282,
-        34.97081,
-        62.70798,
-        87.175,
-        114.249,
-        157.16311,
-        185.1868
-      ],
+      "values": [17.42282, 34.97081, 62.70798, 87.175, 114.249, 157.16311, 185.1868],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -2792,12 +2543,7 @@
       "deviation": 0.16,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "mononuclidic",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "mononuclidic", "stable"],
     "radius": {
       "empirical": {
         "value": 50,
@@ -2817,10 +2563,7 @@
       }
     },
     "set": "halogen",
-    "shell": [
-      2,
-      7
-    ],
+    "shell": [2, 7],
     "standard_atomic_weight": {
       "value": 18.99840316,
       "deviation": 5e-9
@@ -2974,18 +2717,10 @@
     "goldschmidt": "atmophile",
     "group": 18,
     "hazard": {
-      "h": [
-        "280"
-      ],
-      "p": [
-        "403"
-      ],
-      "ghs": [
-        "04"
-      ],
-      "adr": [
-        "2.2"
-      ]
+      "h": ["280"],
+      "p": ["403"],
+      "ghs": ["04"],
+      "adr": ["2.2"]
     },
     "heat": {
       "heat_capacity": {
@@ -3002,13 +2737,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Neon_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        21.56454,
-        40.96297,
-        63.4233,
-        97.19,
-        126.247
-      ],
+      "values": [21.56454, 40.96297, 63.4233, 97.19, 126.247],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -3055,10 +2784,7 @@
       "value": 240,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable"
-    ],
+    "properties": ["natural", "stable"],
     "radius": {
       "calculated": {
         "value": 38,
@@ -3074,10 +2800,7 @@
       }
     },
     "set": "noblegas",
-    "shell": [
-      2,
-      8
-    ],
+    "shell": [2, 8],
     "sound_speed": {
       "value": 435,
       "unit": "m·s[−1]"
@@ -3274,29 +2997,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "260",
-        "314"
-      ],
-      "p": [
-        "223",
-        "231+232",
-        "260",
-        "280",
-        "303+361+353",
-        "305+351+338"
-      ],
-      "hazard": [
-        "F",
-        "C"
-      ],
-      "ghs": [
-        "02",
-        "05"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["260", "314"],
+      "p": ["223", "231+232", "260", "280", "303+361+353", "305+351+338"],
+      "hazard": ["F", "C"],
+      "ghs": ["02", "05"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "3",
         "f": "2",
@@ -3327,13 +3032,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Na_(Sodium).jpg\">The original uploader was Dnn87 at English Wikipedia.</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.1390769,
-        47.28636,
-        71.62,
-        98.936,
-        138.404
-      ],
+      "values": [5.1390769, 47.28636, 71.62, 98.936, 138.404],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -3385,13 +3084,7 @@
       "deviation": 0.43,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "mononuclidic",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "vital", "mononuclidic", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 180,
@@ -3412,11 +3105,7 @@
       }
     },
     "set": "alkalimetal",
-    "shell": [
-      2,
-      8,
-      1
-    ],
+    "shell": [2, 8, 1],
     "sound_speed": {
       "value": 3200,
       "unit": "m·s[−1]",
@@ -3618,27 +3307,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "260",
-        "250"
-      ],
-      "p": [
-        "210",
-        "222",
-        "223",
-        "231+232",
-        "233",
-        "280"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ],
+      "h": ["260", "250"],
+      "p": ["210", "222", "223", "231+232", "233", "280"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"],
       "nfpa": {
         "h": "0",
         "f": "1",
@@ -3669,13 +3342,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2893_Crystalised_magnesium.jpg\">CSIRO</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.646236,
-        15.035271,
-        80.1436,
-        109.2654,
-        141.33
-      ],
+      "values": [7.646236, 15.035271, 80.1436, 109.2654, 141.33],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -3732,13 +3399,7 @@
       "value": 2.32,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 150,
@@ -3759,11 +3420,7 @@
       }
     },
     "set": "alkalineearthmetal",
-    "shell": [
-      2,
-      8,
-      2
-    ],
+    "shell": [2, 8, 2],
     "sound_speed": {
       "value": 4602,
       "unit": "m·s[−1]",
@@ -3777,10 +3434,7 @@
     "standard_atomic_weight": {
       "value": 24.305,
       "deviation": 0.002,
-      "range": [
-        24.304,
-        24.307
-      ]
+      "range": [24.304, 24.307]
     },
     "standard_potential": {
       "value": -2.372,
@@ -3964,23 +3618,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "250",
-        "261"
-      ],
-      "p": [
-        "222",
-        "231+232"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["250", "261"],
+      "p": ["222", "231+232"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -3997,10 +3639,7 @@
       },
       "work_function": {
         "value": 4.16,
-        "range": [
-          4.06,
-          4.26
-        ],
+        "range": [4.06, 4.26],
         "unit": "eV"
       }
     },
@@ -4009,13 +3648,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Aluminium-4.jpg\">http://images-of-elements.com/aluminium.php</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.985769,
-        18.82855,
-        28.447642,
-        119.9924,
-        153.8252
-      ],
+      "values": [5.985769, 18.82855, 28.447642, 119.9924, 153.8252],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -4066,12 +3699,7 @@
       "value": 1.79,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 143,
@@ -4092,11 +3720,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      3
-    ],
+    "shell": [2, 8, 3],
     "sound_speed": {
       "value": 5100,
       "unit": "m·s[−1]"
@@ -4303,13 +3927,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:SiliconCroda.jpg\">Enricoros at English Wikipedia</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.15168,
-        16.34585,
-        33.493,
-        45.14179,
-        166.767
-      ],
+      "values": [8.15168, 16.34585, 33.493, 45.14179, 166.767],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -4366,12 +3984,7 @@
       "value": 1.7,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "semiconductor"
-    ],
+    "properties": ["natural", "native", "stable", "semiconductor"],
     "radius": {
       "empirical": {
         "value": 111,
@@ -4391,11 +4004,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      8,
-      4
-    ],
+    "shell": [2, 8, 4],
     "sound_speed": {
       "value": 8433,
       "unit": "m·s[−1]",
@@ -4409,10 +4018,7 @@
     "standard_atomic_weight": {
       "value": 28.085,
       "deviation": 0.001,
-      "range": [
-        28.084,
-        28.086
-      ]
+      "range": [28.084, 28.086]
     },
     "superconductivity": "special",
     "symbol": "Si",
@@ -4540,10 +4146,7 @@
       {
         "label": "red",
         "value": 2.2,
-        "range": [
-          2,
-          2.4
-        ],
+        "range": [2, 2.4],
         "unit": "g·cm[−1]"
       },
       {
@@ -4587,38 +4190,11 @@
     "goldschmidt": "lithophile",
     "group": 15,
     "hazard": {
-      "h": [
-        "250",
-        "300+330",
-        "314",
-        "400"
-      ],
-      "p": [
-        "233",
-        "273",
-        "280",
-        "301+310+330",
-        "303+361+353",
-        "304+340+310",
-        "305+351+338+310"
-      ],
-      "hazard": [
-        "F",
-        "C",
-        "T",
-        "N"
-      ],
-      "ghs": [
-        "02",
-        "05",
-        "06",
-        "09"
-      ],
-      "adr": [
-        "4.2",
-        "6.1",
-        "9"
-      ],
+      "h": ["250", "300+330", "314", "400"],
+      "p": ["233", "273", "280", "301+310+330", "303+361+353", "304+340+310", "305+351+338+310"],
+      "hazard": ["F", "C", "T", "N"],
+      "ghs": ["02", "05", "06", "09"],
+      "adr": ["4.2", "6.1", "9"],
       "nfpa": {
         "h": "4",
         "f": "4",
@@ -4647,13 +4223,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:%C4%8Cerven%C3%BD_fosfor.png\">Ondřej Mangl</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        10.486686,
-        19.76949,
-        30.20264,
-        51.44387,
-        65.02511
-      ],
+      "values": [10.486686, 19.76949, 30.20264, 51.44387, 65.02511],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -4707,12 +4277,7 @@
       "value": 2.69,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "mononuclidic",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "mononuclidic", "stable"],
     "radius": {
       "empirical": {
         "value": 100,
@@ -4733,11 +4298,7 @@
       }
     },
     "set": "nonmetal",
-    "shell": [
-      2,
-      8,
-      5
-    ],
+    "shell": [2, 8, 5],
     "standard_atomic_weight": {
       "value": 30.973762,
       "deviation": 5e-9
@@ -4760,10 +4321,7 @@
       "sublimation": {
         "value": 689.2,
         "unit": "K",
-        "range": [
-          689.2,
-          863
-        ]
+        "range": [689.2, 863]
       },
       "transition": {
         "value": 18,
@@ -4795,10 +4353,7 @@
         "application": "oral",
         "value": {
           "value": null,
-          "range": [
-            1.4,
-            22
-          ],
+          "range": [1.4, 22],
           "unit": "mg·kg[-1]"
         }
       }
@@ -4938,16 +4493,10 @@
       "mohs": 2
     },
     "hazard": {
-      "h": [
-        "315"
-      ],
+      "h": ["315"],
       "p": null,
-      "ghs": [
-        "07"
-      ],
-      "adr": [
-        "4.1"
-      ],
+      "ghs": ["07"],
+      "adr": ["4.1"],
       "nfpa": {
         "h": "2",
         "f": "1",
@@ -4970,14 +4519,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine,_San_Pablo_de_Napa,_Daniel_Campos_Province,_Potos%C3%AD,_Bolivia.jpg\">Ivar Leidus</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        10.36001,
-        23.33788,
-        34.86,
-        47.222,
-        72.5945,
-        88.0529
-      ],
+      "values": [10.36001, 23.33788, 34.86, 47.222, 72.5945, 88.0529],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -5031,13 +4573,7 @@
       "value": 0.0926,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "antiquity"],
     "radius": {
       "empirical": {
         "value": 100,
@@ -5058,18 +4594,11 @@
       }
     },
     "set": "nonmetal",
-    "shell": [
-      2,
-      8,
-      6
-    ],
+    "shell": [2, 8, 6],
     "standard_atomic_weight": {
       "value": 32.06,
       "deviation": 0.02,
-      "range": [
-        32.059,
-        32.076
-      ]
+      "range": [32.059, 32.076]
     },
     "standard_potential": {
       "value": -0.48,
@@ -5241,15 +4770,7 @@
     "goldschmidt": "lithophile",
     "group": 17,
     "hazard": {
-      "h": [
-        "270",
-        "280",
-        "330",
-        "315",
-        "319",
-        "335",
-        "400"
-      ],
+      "h": ["270", "280", "330", "315", "319", "335", "400"],
       "p": [
         "260",
         "220",
@@ -5264,22 +4785,9 @@
         "405",
         "403"
       ],
-      "hazard": [
-        "O",
-        "T",
-        "N"
-      ],
-      "ghs": [
-        "03",
-        "04",
-        "06",
-        "09"
-      ],
-      "adr": [
-        "2.3",
-        "5.1",
-        "8"
-      ],
+      "hazard": ["O", "T", "N"],
+      "ghs": ["03", "04", "06", "09"],
+      "adr": ["2.3", "5.1", "8"],
       "nfpa": {
         "h": "3",
         "f": "0",
@@ -5302,15 +4810,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Die_chemischen_elemente_cl.jpg\">Alexander C. Wimmer</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/at/deed.en\">CC BY-SA 3.0 AT</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        12.967632,
-        23.81364,
-        39.8,
-        53.24,
-        67.68,
-        96.94,
-        114.2013
-      ],
+      "values": [12.967632, 23.81364, 39.8, 53.24, 67.68, 96.94, 114.2013],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -5359,11 +4859,7 @@
       "value": 0.082,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "stable"],
     "radius": {
       "empirical": {
         "value": 100,
@@ -5384,11 +4880,7 @@
       }
     },
     "set": "halogen",
-    "shell": [
-      2,
-      8,
-      7
-    ],
+    "shell": [2, 8, 7],
     "sound_speed": {
       "value": 206,
       "unit": "m·s[−1]"
@@ -5396,10 +4888,7 @@
     "standard_atomic_weight": {
       "value": 35.45,
       "deviation": 0.01,
-      "range": [
-        35.446,
-        35.457
-      ]
+      "range": [35.446, 35.457]
     },
     "standard_potential": {
       "value": 1.36,
@@ -5542,18 +5031,10 @@
     "goldschmidt": "atmophile",
     "group": 18,
     "hazard": {
-      "h": [
-        "280"
-      ],
-      "p": [
-        "403"
-      ],
-      "ghs": [
-        "04"
-      ],
-      "adr": [
-        "2.2"
-      ]
+      "h": ["280"],
+      "p": ["403"],
+      "ghs": ["04"],
+      "adr": ["2.2"]
     },
     "heat": {
       "heat_capacity": {
@@ -5576,13 +5057,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Argon_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        15.7596117,
-        27.62967,
-        40.735,
-        59.58,
-        74.84
-      ],
+      "values": [15.7596117, 27.62967, 40.735, 59.58, 74.84],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -5623,10 +5098,7 @@
       "value": 0.931,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable"
-    ],
+    "properties": ["natural", "stable"],
     "radius": {
       "calculated": {
         "value": 71,
@@ -5643,11 +5115,7 @@
       }
     },
     "set": "noblegas",
-    "shell": [
-      2,
-      8,
-      8
-    ],
+    "shell": [2, 8, 8],
     "sound_speed": {
       "value": 319,
       "unit": "m·s[−1]",
@@ -5661,10 +5129,7 @@
     "standard_atomic_weight": {
       "value": 39.95,
       "deviation": 0.16,
-      "range": [
-        39.792,
-        39.963
-      ]
+      "range": [39.792, 39.963]
     },
     "superconductivity": "none",
     "symbol": "Ar",
@@ -5850,28 +5315,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "260",
-        "314"
-      ],
-      "p": [
-        "223",
-        "231+232",
-        "280",
-        "305+351+338",
-        "370+378"
-      ],
-      "hazard": [
-        "F",
-        "C"
-      ],
-      "ghs": [
-        "02",
-        "05"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["260", "314"],
+      "p": ["223", "231+232", "280", "305+351+338", "370+378"],
+      "hazard": ["F", "C"],
+      "ghs": ["02", "05"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "3",
         "f": "3",
@@ -5898,13 +5346,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:KaliumunterTetrahydrofuran.JPG\">Schmid &amp; Rauch</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        4.34066369,
-        31.625,
-        45.8031,
-        60.917,
-        82.66
-      ],
+      "values": [4.34066369, 31.625, 45.8031, 60.917, 82.66],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -5956,12 +5398,7 @@
       "deviation": 1.5,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "vital", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 227,
@@ -5982,12 +5419,7 @@
       }
     },
     "set": "alkalimetal",
-    "shell": [
-      2,
-      8,
-      8,
-      1
-    ],
+    "shell": [2, 8, 8, 1],
     "sound_speed": {
       "value": 2000,
       "unit": "m·s[−1]",
@@ -6188,24 +5620,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "261"
-      ],
-      "p": [
-        "223",
-        "232",
-        "501",
-        "402+404"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["261"],
+      "p": ["223", "232", "501", "402+404"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "0",
         "f": "3",
@@ -6236,13 +5655,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Calcium_unter_Argon_Schutzgasatmosph%C3%A4re.jpg\">Matthias Zepper</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.1131554,
-        11.871719,
-        50.91316,
-        67.2732,
-        84.34
-      ],
+      "values": [6.1131554, 11.871719, 50.91316, 67.2732, 84.34],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -6288,12 +5701,7 @@
       "deviation": 0.14,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "vital", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 197,
@@ -6314,12 +5722,7 @@
       }
     },
     "set": "alkalineearthmetal",
-    "shell": [
-      2,
-      8,
-      8,
-      2
-    ],
+    "shell": [2, 8, 8, 2],
     "sound_speed": {
       "value": 3810,
       "unit": "m·s[−1]",
@@ -6501,18 +5904,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"]
     },
     "heat": {
       "heat_capacity": {
@@ -6533,13 +5928,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Scandium_sublimed_dendritic_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.56149,
-        12.79977,
-        24.756838,
-        73.4894,
-        91.95
-      ],
+      "values": [6.56149, 12.79977, 24.756838, 73.4894, 91.95],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -6587,13 +5976,7 @@
       "value": 3460,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "light",
-      "rare"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "light", "rare"],
     "radius": {
       "empirical": {
         "value": 162,
@@ -6614,12 +5997,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      9,
-      2
-    ],
+    "shell": [2, 8, 9, 2],
     "standard_atomic_weight": {
       "value": 44.955907,
       "deviation": 0.000004
@@ -6801,22 +6179,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "250",
-        "252"
-      ],
-      "p": [
-        "210",
-        "222",
-        "280",
-        "420"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ]
+      "h": ["250", "252"],
+      "p": ["210", "222", "280", "420"],
+      "hazard": ["F"],
+      "ghs": ["02"]
     },
     "heat": {
       "heat_capacity": {
@@ -6841,13 +6207,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG\">Alchemist-hp (pse-mendelejew.de)</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.82812,
-        13.5755,
-        27.49171,
-        43.26717,
-        99.299
-      ],
+      "values": [6.82812, 13.5755, 27.49171, 43.26717, 99.299],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -6896,13 +6256,7 @@
       "deviation": 0.3,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "light",
-      "refractory"
-    ],
+    "properties": ["natural", "native", "stable", "light", "refractory"],
     "radius": {
       "empirical": {
         "value": 147,
@@ -6919,12 +6273,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      10,
-      2
-    ],
+    "shell": [2, 8, 10, 2],
     "sound_speed": {
       "value": 4140,
       "unit": "m·s[−1]",
@@ -7139,13 +6488,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Vanadium_crystal_bar_and_1cm3_cube.jpg\">Alchemist-hp (pse-mendelejew.de).</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.746187,
-        14.634,
-        29.3111,
-        46.709,
-        65.28165
-      ],
+      "values": [6.746187, 14.634, 29.3111, 46.709, 65.28165],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -7200,14 +6543,7 @@
       "deviation": 14,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 134,
@@ -7224,12 +6560,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      11,
-      2
-    ],
+    "shell": [2, 8, 11, 2],
     "sound_speed": {
       "value": 4560,
       "unit": "m·s[−1]",
@@ -7448,13 +6779,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Chromium_crystals_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.76651,
-        16.486305,
-        30.959,
-        49.16,
-        69.46
-      ],
+      "values": [6.76651, 16.486305, 30.959, 49.16, 69.46],
       "unit": "eV"
     },
     "magnetic_ordering": "antiferromagnetic",
@@ -7506,14 +6831,7 @@
       "value": 9.4,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 128,
@@ -7530,12 +6848,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      13,
-      1
-    ],
+    "shell": [2, 8, 13, 1],
     "sound_speed": {
       "value": 5940,
       "unit": "m·s[−1]",
@@ -7583,10 +6896,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            13.9,
-            210
-          ],
+          "range": [13.9, 210],
           "unit": "mg·l[-1]"
         }
       },
@@ -7597,10 +6907,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.002,
-            100
-          ],
+          "range": [0.002, 100],
           "unit": "mg·l[-1]"
         }
       },
@@ -7621,10 +6928,7 @@
         "time": 259200,
         "value": {
           "value": null,
-          "range": [
-            0.1,
-            17.8
-          ],
+          "range": [0.1, 17.8],
           "unit": "mg·l[-1]"
         }
       }
@@ -7776,25 +7080,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210",
-        "240",
-        "241",
-        "280",
-        "370+378"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ],
+      "h": ["228"],
+      "p": ["210", "240", "241", "280", "370+378"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -7825,13 +7115,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Manganese_electrolytic_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.4340379,
-        15.63999,
-        33.668,
-        51.21,
-        72.41
-      ],
+      "values": [7.4340379, 15.63999, 33.668, 51.21, 72.41],
       "unit": "eV"
     },
     "magnetic_ordering": "antiferromagnetic",
@@ -7883,13 +7167,7 @@
       "value": 1.82,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "mononuclidic",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "vital", "mononuclidic", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 127,
@@ -7906,12 +7184,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      13,
-      2
-    ],
+    "shell": [2, 8, 13, 2],
     "sound_speed": {
       "value": 5150,
       "unit": "m·s[−1]",
@@ -8146,13 +7419,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Iron_electrolytic_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.9024681,
-        16.1992,
-        30.651,
-        54.91,
-        75
-      ],
+      "values": [7.9024681, 16.1992, 30.651, 54.91, 75],
       "unit": "eV"
     },
     "magnetic_ordering": "ferromagnetic",
@@ -8196,14 +7463,7 @@
       "value": 0.424,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 126,
@@ -8224,12 +7484,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      14,
-      2
-    ],
+    "shell": [2, 8, 14, 2],
     "sound_speed": {
       "value": 4910,
       "unit": "m·s[−1]",
@@ -8434,41 +7689,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "302",
-        "330",
-        "319",
-        "317",
-        "334",
-        "341",
-        "350",
-        "360F",
-        "410"
-      ],
-      "p": [
-        "201",
-        "202",
-        "210",
-        "280",
-        "308+313",
-        "501"
-      ],
-      "hazard": [
-        "F",
-        "T",
-        "X",
-        "N"
-      ],
-      "ghs": [
-        "02",
-        "06",
-        "08",
-        "09"
-      ],
-      "adr": [
-        "9"
-      ],
+      "h": ["228", "302", "330", "319", "317", "334", "341", "350", "360F", "410"],
+      "p": ["201", "202", "210", "280", "308+313", "501"],
+      "hazard": ["F", "T", "X", "N"],
+      "ghs": ["02", "06", "08", "09"],
+      "adr": ["9"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -8499,13 +7724,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Kobalt_electrolytic_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.88101,
-        17.0844,
-        33.5,
-        51.27,
-        79.5
-      ],
+      "values": [7.88101, 17.0844, 33.5, 51.27, 79.5],
       "unit": "eV"
     },
     "magnetic_ordering": "ferromagnetic",
@@ -8549,13 +7768,7 @@
       "value": 32.8,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "mononuclidic",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "vital", "mononuclidic", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 125,
@@ -8572,12 +7785,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      15,
-      2
-    ],
+    "shell": [2, 8, 15, 2],
     "sound_speed": {
       "value": 4720,
       "unit": "m·s[−1]"
@@ -8783,29 +7991,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "351",
-        "372",
-        "317",
-        "412"
-      ],
-      "p": [
-        "210",
-        "302+352",
-        "201",
-        "280",
-        "308+313"
-      ],
-      "hazard": [
-        "F",
-        "X"
-      ],
-      "ghs": [
-        "02",
-        "07",
-        "08"
-      ],
+      "h": ["228", "351", "372", "317", "412"],
+      "p": ["210", "302+352", "201", "280", "308+313"],
+      "hazard": ["F", "X"],
+      "ghs": ["02", "07", "08"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -8836,13 +8025,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Nickel_chunk.jpg\">Materialscientist at English Wikipedia</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.639878,
-        18.168838,
-        35.187,
-        54.92,
-        76.06
-      ],
+      "values": [7.639878, 18.168838, 35.187, 54.92, 76.06],
       "unit": "eV"
     },
     "magnetic_ordering": "ferromagnetic",
@@ -8886,13 +8069,7 @@
       "value": 13.9,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 124,
@@ -8913,12 +8090,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      16,
-      2
-    ],
+    "shell": [2, 8, 16, 2],
     "sound_speed": {
       "value": 4970,
       "unit": "m·s[−1]"
@@ -8956,10 +8128,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.0000475,
-            350
-          ],
+          "range": [0.0000475, 350],
           "unit": "mg·l[-1]"
         }
       },
@@ -8970,10 +8139,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            1.28,
-            9.28
-          ],
+          "range": [1.28, 9.28],
           "unit": "mg·l[-1]"
         }
       },
@@ -9145,22 +8311,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "410"
-      ],
-      "p": [
-        "210",
-        "273"
-      ],
-      "hazard": [
-        "F",
-        "N"
-      ],
-      "ghs": [
-        "02",
-        "09"
-      ]
+      "h": ["228", "410"],
+      "p": ["210", "273"],
+      "hazard": ["F", "N"],
+      "ghs": ["02", "09"]
     },
     "heat": {
       "heat_capacity": {
@@ -9185,13 +8339,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:NatCopper.jpg\">Native_Copper_Macro_Digon3.jpg: “Jonathan Zander (Digon3)&quot;derivative work: Materialscientist</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.72638,
-        20.29239,
-        36.841,
-        57.38,
-        79.8
-      ],
+      "values": [7.72638, 20.29239, 36.841, 57.38, 79.8],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -9240,14 +8388,7 @@
       "value": 6,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 128,
@@ -9268,12 +8409,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      1
-    ],
+    "shell": [2, 8, 18, 1],
     "sound_speed": {
       "value": 3570,
       "unit": "m·s[−1]"
@@ -9461,31 +8597,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "250",
-        "260",
-        "410"
-      ],
-      "p": [
-        "222",
-        "210",
-        "231+232",
-        "280",
-        "370+378",
-        "273"
-      ],
-      "hazard": [
-        "F",
-        "N"
-      ],
-      "ghs": [
-        "02",
-        "09"
-      ],
-      "adr": [
-        "4.2",
-        "4.3"
-      ]
+      "h": ["250", "260", "410"],
+      "p": ["222", "210", "231+232", "280", "370+378", "273"],
+      "hazard": ["F", "N"],
+      "ghs": ["02", "09"],
+      "adr": ["4.2", "4.3"]
     },
     "heat": {
       "heat_capacity": {
@@ -9506,13 +8622,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Zinc_fragment_sublimed_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        9.394197,
-        17.96439,
-        39.7233,
-        59.573,
-        82.6
-      ],
+      "values": [9.394197, 17.96439, 39.7233, 59.573, 82.6],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -9568,14 +8678,7 @@
       "value": 2.55,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 134,
@@ -9596,12 +8699,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      2
-    ],
+    "shell": [2, 8, 18, 2],
     "sound_speed": {
       "value": 3700,
       "unit": "m·s[−1]"
@@ -9767,30 +8865,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "290",
-        "302",
-        "412"
-      ],
-      "p": [
-        "234",
-        "264",
-        "270",
-        "273",
-        "301+312",
-        "390"
-      ],
-      "hazard": [
-        "C",
-        "X"
-      ],
-      "ghs": [
-        "05",
-        "07"
-      ],
-      "adr": [
-        "8"
-      ],
+      "h": ["290", "302", "412"],
+      "p": ["234", "264", "270", "273", "301+312", "390"],
+      "hazard": ["C", "X"],
+      "ghs": ["05", "07"],
+      "adr": ["8"],
       "nfpa": {
         "h": "1",
         "f": "0",
@@ -9817,13 +8896,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Gallium_crystals.jpg\">en:user:foobar</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.999302,
-        20.51514,
-        30.72576,
-        63.241,
-        86.01
-      ],
+      "values": [5.999302, 20.51514, 30.72576, 63.241, 86.01],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -9874,11 +8947,7 @@
       "value": 148,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 135,
@@ -9899,12 +8968,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      3
-    ],
+    "shell": [2, 8, 18, 3],
     "sound_speed": {
       "value": 2740,
       "unit": "m·s[−1]",
@@ -10074,21 +9138,11 @@
       "mohs": 6
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -10113,13 +9167,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Polycrystalline-germanium.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.899435,
-        15.93461,
-        34.0576,
-        45.7155,
-        90.5001
-      ],
+      "values": [7.899435, 15.93461, 34.0576, 45.7155, 90.5001],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -10165,12 +9213,7 @@
       "deviation": 48,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "semiconductor",
-      "heavy"
-    ],
+    "properties": ["natural", "stable", "semiconductor", "heavy"],
     "radius": {
       "empirical": {
         "value": 122,
@@ -10190,12 +9233,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      8,
-      18,
-      4
-    ],
+    "shell": [2, 8, 18, 4],
     "sound_speed": {
       "value": 5400,
       "unit": "m·s[−1]",
@@ -10337,10 +9375,7 @@
       {
         "label": "black",
         "value": 4.9,
-        "range": [
-          4.7,
-          5.1
-        ],
+        "range": [4.7, 5.1],
         "unit": "g·cm[−1]"
       }
     ],
@@ -10394,28 +9429,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "301+331",
-        "350",
-        "410"
-      ],
-      "p": [
-        "264",
-        "280",
-        "301+310",
-        "304+340+311"
-      ],
-      "hazard": [
-        "T",
-        "N"
-      ],
-      "ghs": [
-        "06",
-        "09"
-      ],
-      "adr": [
-        "6.1"
-      ]
+      "h": ["301+331", "350", "410"],
+      "p": ["264", "280", "301+310", "304+340+311"],
+      "hazard": ["T", "N"],
+      "ghs": ["06", "09"],
+      "adr": ["6.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -10432,13 +9450,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Native_arsenic.jpg\">Aram Dulyan (User:Aramgutang)</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        9.78855,
-        18.5892,
-        28.349,
-        50.15,
-        62.77
-      ],
+      "values": [9.78855, 18.5892, 28.349, 50.15, 62.77],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -10487,13 +9499,7 @@
       "deviation": 0.16,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "mononuclidic",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "native", "mononuclidic", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 119,
@@ -10514,12 +9520,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      8,
-      18,
-      5
-    ],
+    "shell": [2, 8, 18, 5],
     "standard_atomic_weight": {
       "value": 74.921595,
       "deviation": 0.000006
@@ -10733,29 +9734,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "331",
-        "301",
-        "373",
-        "413"
-      ],
-      "p": [
-        "260",
-        "273",
-        "301+310",
-        "304+340"
-      ],
-      "hazard": [
-        "T",
-        "X"
-      ],
-      "ghs": [
-        "06",
-        "08"
-      ],
-      "adr": [
-        "6.1"
-      ],
+      "h": ["331", "301", "373", "413"],
+      "p": ["260", "273", "301+310", "304+340"],
+      "hazard": ["T", "X"],
+      "ghs": ["06", "08"],
+      "adr": ["6.1"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -10778,14 +9761,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Selenium_in_sandstone_Westwater_Canyon_Section_23_Mine_Grants,_New_Mexico.jpg\">James St. John</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        9.752392,
-        21.196,
-        31.697,
-        42.947,
-        68.3,
-        81.83
-      ],
+      "values": [9.752392, 21.196, 31.697, 42.947, 68.3, 81.83],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -10839,13 +9815,7 @@
       "value": 21.4,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "semiconductor"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "semiconductor"],
     "radius": {
       "empirical": {
         "value": 120,
@@ -10866,12 +9836,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      8,
-      18,
-      6
-    ],
+    "shell": [2, 8, 18, 6],
     "sound_speed": {
       "value": 3350,
       "unit": "m·s[−1]",
@@ -11052,34 +10017,11 @@
     "goldschmidt": "lithophile",
     "group": 17,
     "hazard": {
-      "h": [
-        "330",
-        "314",
-        "400"
-      ],
-      "p": [
-        "260",
-        "273",
-        "280",
-        "303+361+353",
-        "304+340+310",
-        "305+351+338"
-      ],
-      "hazard": [
-        "C",
-        "T",
-        "N"
-      ],
-      "ghs": [
-        "05",
-        "06",
-        "09"
-      ],
-      "adr": [
-        "6.1",
-        "8",
-        "9"
-      ],
+      "h": ["330", "314", "400"],
+      "p": ["260", "273", "280", "303+361+353", "304+340+310", "305+351+338"],
+      "hazard": ["C", "T", "N"],
+      "ghs": ["05", "06", "09"],
+      "adr": ["6.1", "8", "9"],
       "nfpa": {
         "h": "3",
         "f": "0",
@@ -11098,15 +10040,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Bromine-ampoule.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        11.81381,
-        21.591,
-        34.871,
-        47.782,
-        59.595,
-        87.39,
-        103.03
-      ],
+      "values": [11.81381, 21.591, 34.871, 47.782, 59.595, 87.39, 103.03],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -11155,11 +10089,7 @@
       "value": 4.39,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "stable"],
     "radius": {
       "empirical": {
         "value": 120,
@@ -11180,19 +10110,11 @@
       }
     },
     "set": "halogen",
-    "shell": [
-      2,
-      8,
-      18,
-      7
-    ],
+    "shell": [2, 8, 18, 7],
     "standard_atomic_weight": {
       "value": 79.904,
       "deviation": 0.003,
-      "range": [
-        79.901,
-        79.907
-      ]
+      "range": [79.901, 79.907]
     },
     "standard_potential": {
       "value": 1.066,
@@ -11387,18 +10309,10 @@
     "goldschmidt": "atmophile",
     "group": 18,
     "hazard": {
-      "h": [
-        "280"
-      ],
-      "p": [
-        "403"
-      ],
-      "ghs": [
-        "04"
-      ],
-      "adr": [
-        "2.2"
-      ]
+      "h": ["280"],
+      "p": ["403"],
+      "ghs": ["04"],
+      "adr": ["2.2"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -11411,13 +10325,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Krypton_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        13.9996053,
-        24.35984,
-        35.838,
-        50.85,
-        64.69
-      ],
+      "values": [13.9996053, 24.35984, 35.838, 50.85, 64.69],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -11465,10 +10373,7 @@
       "value": 290,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable"
-    ],
+    "properties": ["natural", "stable"],
     "radius": {
       "calculated": {
         "value": 88,
@@ -11485,12 +10390,7 @@
       }
     },
     "set": "noblegas",
-    "shell": [
-      2,
-      8,
-      18,
-      8
-    ],
+    "shell": [2, 8, 18, 8],
     "sound_speed": {
       "value": 1120,
       "unit": "m·s[−1]"
@@ -11683,28 +10583,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "260",
-        "314"
-      ],
-      "p": [
-        "223",
-        "231+232",
-        "280",
-        "305+351+338",
-        "370+378"
-      ],
-      "hazard": [
-        "F",
-        "C"
-      ],
-      "ghs": [
-        "02",
-        "05"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["260", "314"],
+      "p": ["223", "231+232", "280", "305+351+338", "370+378"],
+      "hazard": ["F", "C"],
+      "ghs": ["02", "05"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "3",
         "f": "4",
@@ -11727,13 +10610,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Rb5.JPG\">Dnn87</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        4.177128,
-        27.28954,
-        39.247,
-        52.2,
-        68.44
-      ],
+      "values": [4.177128, 27.28954, 39.247, 52.2, 68.44],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -11783,11 +10660,7 @@
       "value": 15500,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 248,
@@ -11808,13 +10681,7 @@
       }
     },
     "set": "alkalimetal",
-    "shell": [
-      2,
-      8,
-      18,
-      8,
-      1
-    ],
+    "shell": [2, 8, 18, 8, 1],
     "sound_speed": {
       "value": 1300,
       "unit": "m·s[−1]",
@@ -12004,26 +10871,11 @@
       "mohs": 1.5
     },
     "hazard": {
-      "h": [
-        "260",
-        "315"
-      ],
-      "p": [
-        "223",
-        "231+232",
-        "370+378"
-      ],
-      "hazard": [
-        "F",
-        "X"
-      ],
-      "ghs": [
-        "02",
-        "07"
-      ],
-      "adr": [
-        "4.2"
-      ],
+      "h": ["260", "315"],
+      "p": ["223", "231+232", "370+378"],
+      "hazard": ["F", "X"],
+      "ghs": ["02", "07"],
+      "adr": ["4.2"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -12050,13 +10902,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Strontium_destilled_crystals.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.6948674,
-        11.0302764,
-        42.88353,
-        56.28,
-        70.7
-      ],
+      "values": [5.6948674, 11.0302764, 42.88353, 56.28, 70.7],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -12107,11 +10953,7 @@
       "deviation": 0.08,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 215,
@@ -12132,13 +10974,7 @@
       }
     },
     "set": "alkalineearthmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 8, 2],
     "standard_atomic_weight": {
       "value": 87.62,
       "deviation": 0.01
@@ -12314,22 +11150,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210",
-        "241",
-        "280",
-        "241",
-        "370+378"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ]
+      "h": ["228"],
+      "p": ["210", "241", "280", "241", "370+378"],
+      "hazard": ["F"],
+      "ghs": ["02"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -12346,13 +11170,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Yttrium_sublimed_dendritic_and_1cm3_cube.jpg\">Alchemist-hp (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.21726,
-        12.2236,
-        20.52441,
-        60.6072,
-        75.35
-      ],
+      "values": [6.21726, 12.2236, 20.52441, 60.6072, 75.35],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -12400,13 +11218,7 @@
       "value": 31,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "light",
-      "rare"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "light", "rare"],
     "radius": {
       "empirical": {
         "value": 180,
@@ -12423,13 +11235,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 9, 2],
     "sound_speed": {
       "value": 3300,
       "unit": "m·s[−1]",
@@ -12621,22 +11427,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "250",
-        "260"
-      ],
-      "p": [
-        "222",
-        "223",
-        "231+232",
-        "370+378​"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["250", "260"],
+      "p": ["222", "223", "231+232", "370+378​"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "1",
@@ -12663,13 +11457,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Zirconium_crystal_bar_and_1cm3_cube.jpg\">Alchemist-hp (pse-mendelejew.de).</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.634126,
-        13.13,
-        23.17,
-        34.41836,
-        80.348
-      ],
+      "values": [6.634126, 13.13, 23.17, 34.41836, 80.348],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -12708,12 +11496,7 @@
       "deviation": 0.7,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 160,
@@ -12730,13 +11513,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      10,
-      2
-    ],
+    "shell": [2, 8, 18, 10, 2],
     "sound_speed": {
       "value": 3800,
       "unit": "m·s[−1]"
@@ -12923,18 +11700,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -12957,13 +11726,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Niobium_crystals_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.75885,
-        14.32,
-        25.04,
-        37.611,
-        50.5728
-      ],
+      "values": [6.75885, 14.32, 25.04, 37.611, 50.5728],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -13002,13 +11765,7 @@
       "deviation": 12.1,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 146,
@@ -13025,13 +11782,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      12,
-      1
-    ],
+    "shell": [2, 8, 18, 12, 1],
     "sound_speed": {
       "value": 3480,
       "unit": "m·s[−1]",
@@ -13247,13 +11998,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Molybdenum_crystaline_fragment_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.09243,
-        16.16,
-        27.13,
-        40.33,
-        54.417
-      ],
+      "values": [7.09243, 16.16, 27.13, 40.33, 54.417],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -13307,14 +12052,7 @@
       "value": 40.1,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 139,
@@ -13331,13 +12069,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      13,
-      1
-    ],
+    "shell": [2, 8, 18, 13, 1],
     "sound_speed": {
       "value": 6190,
       "unit": "m·s[−1]"
@@ -13478,13 +12210,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Technetium-sample-cropped.jpg\">GFDL</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.11938,
-        15.26,
-        29.55,
-        41,
-        57
-      ],
+      "values": [7.11938, 15.26, 29.55, 41, 57],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -13527,11 +12253,7 @@
       "value": 100000,
       "unit": "USD"
     },
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -13554,13 +12276,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      13,
-      2
-    ],
+    "shell": [2, 8, 18, 13, 2],
     "standard_potential": {
       "value": 0.272,
       "unit": "V",
@@ -13724,18 +12440,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -13752,13 +12460,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Ruthenium_a_half_bar.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.3605,
-        16.76,
-        28.47,
-        45,
-        59
-      ],
+      "values": [7.3605, 16.76, 28.47, 45, 59],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -13806,14 +12508,7 @@
       "deviation": 100,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "platinum"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "platinum"],
     "radius": {
       "empirical": {
         "value": 134,
@@ -13830,13 +12525,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      15,
-      1
-    ],
+    "shell": [2, 8, 18, 15, 1],
     "sound_speed": {
       "value": 5970,
       "unit": "m·s[−1]"
@@ -14014,18 +12703,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "20"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["228"],
+      "p": ["20"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -14052,13 +12733,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Rhodium_powder_pressed_melted.jpg\">Alchemist-hp (talk) www.pse-mendelejew.dederivative work: Purpy Pupple</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 DE</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.4589,
-        18.08,
-        31.06,
-        42,
-        63
-      ],
+      "values": [7.4589, 18.08, 31.06, 42, 63],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -14111,15 +12786,7 @@
       "value": 147000,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "mononuclidic",
-      "stable",
-      "noble",
-      "heavy",
-      "platinum"
-    ],
+    "properties": ["natural", "native", "mononuclidic", "stable", "noble", "heavy", "platinum"],
     "radius": {
       "empirical": {
         "value": 134,
@@ -14136,13 +12803,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      16,
-      1
-    ],
+    "shell": [2, 8, 18, 16, 1],
     "sound_speed": {
       "value": 4700,
       "unit": "m·s[−1]",
@@ -14331,22 +12992,9 @@
       }
     },
     "hazard": {
-      "h": [
-        "317"
-      ],
-      "p": [
-        "261",
-        "273",
-        "280",
-        "302+352",
-        "321",
-        "333+313",
-        "363",
-        "501"
-      ],
-      "ghs": [
-        "07"
-      ],
+      "h": ["317"],
+      "p": ["261", "273", "280", "302+352", "321", "333+313", "363", "501"],
+      "ghs": ["07"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -14369,13 +13017,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Palladium_crystals.jpg\">Hi-Res Images ofChemical Elements</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.336839,
-        19.43,
-        32.93,
-        46,
-        61
-      ],
+      "values": [8.336839, 19.43, 32.93, 46, 61],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -14428,14 +13070,7 @@
       "value": 49500,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "platinum"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "platinum"],
     "radius": {
       "empirical": {
         "value": 137,
@@ -14456,12 +13091,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      18
-    ],
+    "shell": [2, 8, 18, 18],
     "sound_speed": {
       "value": 3070,
       "unit": "m·s[−1]"
@@ -14653,20 +13283,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "410"
-      ],
-      "p": [
-        "273",
-        "391",
-        "501"
-      ],
-      "hazard": [
-        "N"
-      ],
-      "ghs": [
-        "09"
-      ],
+      "h": ["410"],
+      "p": ["273", "391", "501"],
+      "hazard": ["N"],
+      "ghs": ["09"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -14703,13 +13323,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 DE</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.576234,
-        21.4844,
-        34.8,
-        49,
-        65
-      ],
+      "values": [7.576234, 21.4844, 34.8, 49, 65],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -14764,14 +13378,7 @@
       "value": 521,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 144,
@@ -14792,13 +13399,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      1
-    ],
+    "shell": [2, 8, 18, 18, 1],
     "sound_speed": {
       "value": 2600,
       "unit": "m·s[−1]"
@@ -14836,10 +13437,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.00213,
-            58
-          ],
+          "range": [0.00213, 58],
           "unit": "mg·l[-1]"
         }
       },
@@ -14850,10 +13448,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.0015,
-            4.5
-          ],
+          "range": [0.0015, 4.5],
           "unit": "mg·l[-1]"
         }
       },
@@ -14864,10 +13459,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.00024,
-            0.0095
-          ],
+          "range": [0.00024, 0.0095],
           "unit": "mg·l[-1]"
         }
       },
@@ -14878,10 +13470,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.00163,
-            0.00234
-          ],
+          "range": [0.00163, 0.00234],
           "unit": "mg·l[-1]"
         }
       }
@@ -15044,41 +13633,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "250",
-        "350",
-        "330",
-        "361fd",
-        "341",
-        "372",
-        "410"
-      ],
-      "p": [
-        "210",
-        "260",
-        "273",
-        "280",
-        "308+313",
-        "391",
-        "405",
-        "501"
-      ],
-      "hazard": [
-        "F",
-        "T",
-        "X",
-        "N"
-      ],
-      "ghs": [
-        "02",
-        "06",
-        "08",
-        "09"
-      ],
-      "adr": [
-        "6.1",
-        "9"
-      ],
+      "h": ["250", "350", "330", "361fd", "341", "372", "410"],
+      "p": ["210", "260", "273", "280", "308+313", "391", "405", "501"],
+      "hazard": ["F", "T", "X", "N"],
+      "ghs": ["02", "06", "08", "09"],
+      "adr": ["6.1", "9"],
       "nfpa": {
         "h": "4",
         "f": "0",
@@ -15105,13 +13664,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Cadmium-crystal_bar.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.99382,
-        16.908313,
-        37.468,
-        51,
-        67.9
-      ],
+      "values": [8.99382, 16.908313, 37.468, 51, 67.9],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -15160,12 +13713,7 @@
       "value": 2.73,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "native", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 151,
@@ -15186,13 +13734,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      2
-    ],
+    "shell": [2, 8, 18, 18, 2],
     "sound_speed": {
       "value": 2310,
       "unit": "m·s[−1]",
@@ -15249,10 +13791,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.001,
-            45
-          ],
+          "range": [0.001, 45],
           "unit": "mg·l[-1]"
         }
       },
@@ -15263,10 +13802,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.000072,
-            4
-          ],
+          "range": [0.000072, 4],
           "unit": "mg·l[-1]"
         }
       },
@@ -15287,10 +13823,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.097,
-            0.452
-          ],
+          "range": [0.097, 0.452],
           "unit": "mg·l[-1]"
         }
       }
@@ -15429,22 +13962,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210",
-        "241",
-        "280",
-        "240",
-        "370+378"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["228"],
+      "p": ["210", "241", "280", "240", "370+378"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -15471,13 +13992,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Indium_wetting_glass.jpg\">Schtone</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.7863556,
-        18.87041,
-        28.04415,
-        55.45,
-        69.3
-      ],
+      "values": [5.7863556, 18.87041, 28.04415, 55.45, 69.3],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -15527,12 +14042,7 @@
       "value": 167,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "native", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 167,
@@ -15553,13 +14063,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      3
-    ],
+    "shell": [2, 8, 18, 18, 3],
     "sound_speed": {
       "value": 1215,
       "unit": "m·s[−1]",
@@ -15793,13 +14297,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Tin-2.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.343918,
-        14.63307,
-        30.506,
-        40.74,
-        77.03
-      ],
+      "values": [7.343918, 14.63307, 30.506, 40.74, 77.03],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -15855,14 +14353,7 @@
       "value": 18.7,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "semiconductor",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "stable", "semiconductor", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 140,
@@ -15883,13 +14374,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      4
-    ],
+    "shell": [2, 8, 18, 18, 4],
     "sound_speed": {
       "value": 2500,
       "unit": "m·s[−1]",
@@ -16071,23 +14556,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "351"
-      ],
-      "p": [
-        "201",
-        "202",
-        "308+313"
-      ],
-      "hazard": [
-        "X"
-      ],
-      "ghs": [
-        "08"
-      ],
-      "adr": [
-        "6.1"
-      ]
+      "h": ["351"],
+      "p": ["201", "202", "308+313"],
+      "hazard": ["X"],
+      "ghs": ["08"],
+      "adr": ["6.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -16104,13 +14577,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Antimony-4.jpg\">http://images-of-elements.com/</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.608389,
-        16.626,
-        25.3235,
-        43.804,
-        55
-      ],
+      "values": [8.608389, 16.626, 25.3235, 43.804, 55],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -16160,12 +14627,7 @@
       "value": 5.79,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "native", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 140,
@@ -16186,13 +14648,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      5
-    ],
+    "shell": [2, 8, 18, 18, 5],
     "sound_speed": {
       "value": 3420,
       "unit": "m·s[−1]"
@@ -16360,28 +14816,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "332",
-        "317",
-        "360",
-        "362",
-        "413"
-      ],
-      "p": [
-        "202",
-        "273",
-        "280",
-        "302+352",
-        "304+340+312",
-        "308+313"
-      ],
-      "hazard": [
-        "X"
-      ],
-      "ghs": [
-        "07",
-        "08"
-      ],
+      "h": ["332", "317", "360", "362", "413"],
+      "p": ["202", "273", "280", "302+352", "304+340+312", "308+313"],
+      "hazard": ["X"],
+      "ghs": ["07", "08"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -16400,14 +14838,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Tellurium2.jpg\">http://images-of-elements.com/tellurium.php</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        9.009808,
-        18.6,
-        27.84,
-        37.4155,
-        59.3,
-        69.1
-      ],
+      "values": [9.009808, 18.6, 27.84, 37.4155, 59.3, 69.1],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -16464,13 +14895,7 @@
       "value": 63.5,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "semiconductor",
-      "heavy"
-    ],
+    "properties": ["natural", "native", "stable", "semiconductor", "heavy"],
     "radius": {
       "empirical": {
         "value": 140,
@@ -16491,13 +14916,7 @@
       }
     },
     "set": "metalloid",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      6
-    ],
+    "shell": [2, 8, 18, 18, 6],
     "sound_speed": {
       "value": 2610,
       "unit": "m·s[−1]",
@@ -16688,33 +15107,11 @@
     "goldschmidt": "lithophile",
     "group": 17,
     "hazard": {
-      "h": [
-        "312+332",
-        "315",
-        "319",
-        "335",
-        "372",
-        "400"
-      ],
-      "p": [
-        "273",
-        "302+352",
-        "305+351+338",
-        "314"
-      ],
-      "hazard": [
-        "X",
-        "N"
-      ],
-      "ghs": [
-        "07",
-        "08",
-        "09"
-      ],
-      "adr": [
-        "6.1",
-        "8"
-      ],
+      "h": ["312+332", "315", "319", "335", "372", "400"],
+      "p": ["273", "302+352", "305+351+338", "314"],
+      "hazard": ["X", "N"],
+      "ghs": ["07", "08", "09"],
+      "adr": ["6.1", "8"],
       "nfpa": {
         "h": "3",
         "f": "0",
@@ -16733,15 +15130,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Sample_of_iodine.jpg\">LHcheM</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        10.45126,
-        19.13126,
-        29.57,
-        40.357,
-        51.52,
-        74.4,
-        87.61
-      ],
+      "values": [10.45126, 19.13126, 29.57, 40.357, 51.52, 74.4, 87.61],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -16791,12 +15180,7 @@
       "value": 35,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "vital",
-      "mononuclidic",
-      "stable"
-    ],
+    "properties": ["natural", "vital", "mononuclidic", "stable"],
     "radius": {
       "empirical": {
         "value": 140,
@@ -16817,13 +15201,7 @@
       }
     },
     "set": "halogen",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      7
-    ],
+    "shell": [2, 8, 18, 18, 7],
     "standard_atomic_weight": {
       "value": 126.90447,
       "deviation": 0.00003
@@ -16886,10 +15264,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.53,
-            4.2
-          ],
+          "range": [0.53, 4.2],
           "unit": "mg·l[-1]"
         }
       },
@@ -16900,10 +15275,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.16,
-            1.75
-          ],
+          "range": [0.16, 1.75],
           "unit": "mg·l[-1]"
         }
       },
@@ -17040,18 +15412,10 @@
     "goldschmidt": "atmophile",
     "group": 18,
     "hazard": {
-      "h": [
-        "280"
-      ],
-      "p": [
-        "403"
-      ],
-      "ghs": [
-        "04"
-      ],
-      "adr": [
-        "2.2"
-      ],
+      "h": ["280"],
+      "p": ["403"],
+      "ghs": ["04"],
+      "adr": ["2.2"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -17070,13 +15434,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Xenon_discharge_tube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        12.1298436,
-        20.975,
-        31.05,
-        42.2,
-        54.1
-      ],
+      "values": [12.1298436, 20.975, 31.05, 42.2, 54.1],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -17125,10 +15483,7 @@
       "value": 1800,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable"
-    ],
+    "properties": ["natural", "stable"],
     "radius": {
       "calculated": {
         "value": 108,
@@ -17145,13 +15500,7 @@
       }
     },
     "set": "noblegas",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      8
-    ],
+    "shell": [2, 8, 18, 18, 8],
     "sound_speed": [
       {
         "label": "phase-gas",
@@ -17352,28 +15701,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "260",
-        "314"
-      ],
-      "p": [
-        "231+232",
-        "260",
-        "280",
-        "305+351+338",
-        "370+378"
-      ],
-      "hazard": [
-        "F",
-        "C"
-      ],
-      "ghs": [
-        "02",
-        "05"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["260", "314"],
+      "p": ["231+232", "260", "280", "305+351+338", "370+378"],
+      "hazard": ["F", "C"],
+      "ghs": ["02", "05"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "3",
         "f": "4",
@@ -17396,13 +15728,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Cesium.jpg\">Dnn87 Contact email: Dnn87yahoo.dk</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        3.893905695,
-        23.15745,
-        33.195,
-        43,
-        56
-      ],
+      "values": [3.893905695, 23.15745, 33.195, 43, 56],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -17437,12 +15763,7 @@
       "value": 61800,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 265,
@@ -17463,14 +15784,7 @@
       }
     },
     "set": "alkalimetal",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      8,
-      1
-    ],
+    "shell": [2, 8, 18, 18, 8, 1],
     "standard_atomic_weight": {
       "value": 132.905452,
       "deviation": 6e-8
@@ -17660,34 +15974,11 @@
       "mohs": 1.25
     },
     "hazard": {
-      "h": [
-        "228",
-        "260",
-        "301",
-        "314"
-      ],
-      "p": [
-        "210",
-        "231+232",
-        "260",
-        "280",
-        "303+361+353",
-        "304+340+310",
-        "305+351+338"
-      ],
-      "hazard": [
-        "F",
-        "C",
-        "T"
-      ],
-      "ghs": [
-        "02",
-        "05",
-        "06"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["228", "260", "301", "314"],
+      "p": ["210", "231+232", "260", "280", "303+361+353", "304+340+310", "305+351+338"],
+      "hazard": ["F", "C", "T"],
+      "ghs": ["02", "05", "06"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "0",
         "f": "3",
@@ -17706,10 +15997,7 @@
       },
       "work_function": {
         "value": 2.7,
-        "range": [
-          1.8,
-          2.52
-        ],
+        "range": [1.8, 2.52],
         "unit": "eV"
       }
     },
@@ -17718,13 +16006,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Barium_dendritic.jpg\">La2O3</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.2116646,
-        10.003826,
-        35.8438,
-        47,
-        58
-      ],
+      "values": [5.2116646, 10.003826, 35.8438, 47, 58],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -17764,11 +16046,7 @@
       "deviation": 0.015,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "light"
-    ],
+    "properties": ["natural", "stable", "light"],
     "radius": {
       "empirical": {
         "value": 222,
@@ -17789,14 +16067,7 @@
       }
     },
     "set": "alkalineearthmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 18, 8, 2],
     "sound_speed": {
       "value": 1620,
       "unit": "m·s[−1]"
@@ -17982,18 +16253,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "4",
@@ -18016,13 +16279,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Lanthanum-2.jpg\">Jurii (Lanthanum-138 at en.wikipedia</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.5769,
-        11.18496,
-        19.1773,
-        49.95,
-        61.6
-      ],
+      "values": [5.5769, 11.18496, 19.1773, 49.95, 61.6],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -18066,12 +16323,7 @@
       "deviation": 0.07,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 187,
@@ -18084,14 +16336,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      18,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 18, 9, 2],
     "sound_speed": {
       "value": 2475,
       "unit": "m·s[−1]"
@@ -18277,23 +16522,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "231+232",
-        "233",
-        "280",
-        "370+378",
-        "402+404",
-        "501"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["228"],
+      "p": ["231+232", "233", "280", "370+378", "402+404", "501"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -18316,13 +16548,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Cerium2.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/1.0\">CC BY 1.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.5386,
-        10.956,
-        20.1974,
-        36.906,
-        65.55
-      ],
+      "values": [5.5386, 10.956, 20.1974, 36.906, 65.55],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -18366,12 +16592,7 @@
       "deviation": 0.07,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 182,
@@ -18384,14 +16605,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      19,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 19, 9, 2],
     "sound_speed": {
       "value": 2100,
       "unit": "m·s[−1]",
@@ -18582,20 +16796,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "250"
-      ],
-      "p": [
-        "222",
-        "231",
-        "422"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["250"],
+      "p": ["222", "231", "422"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "4",
@@ -18618,13 +16822,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Praseodymium.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.4702,
-        10.631,
-        21.6237,
-        39.981,
-        57.53
-      ],
+      "values": [5.4702, 10.631, 21.6237, 39.981, 57.53],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -18663,13 +16861,7 @@
       "value": 103,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 182,
@@ -18686,14 +16878,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      21,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 21, 8, 2],
     "sound_speed": {
       "value": 2280,
       "unit": "m·s[−1]",
@@ -18885,21 +17070,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "315",
-        "319",
-        "335"
-      ],
-      "p": [
-        "261",
-        "305+351+338"
-      ],
-      "ghs": [
-        "07"
-      ],
-      "adr": [
-        "4.3"
-      ],
+      "h": ["315", "319", "335"],
+      "p": ["261", "305+351+338"],
+      "ghs": ["07"],
+      "adr": ["4.3"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -18922,13 +17096,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Neodymium2.jpg\">http://images-of-elements.com/</a>, <a href=\"https://creativecommons.org/licenses/by/1.0\">CC BY 1.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.525,
-        10.783,
-        22.09,
-        40.6,
-        60
-      ],
+      "values": [5.525, 10.783, 22.09, 40.6, 60],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -18971,12 +17139,7 @@
       "value": 57.5,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 181,
@@ -18993,14 +17156,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      22,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 22, 8, 2],
     "sound_speed": {
       "value": 2330,
       "unit": "m·s[−1]",
@@ -19163,13 +17319,7 @@
       }
     },
     "ionization": {
-      "values": [
-        5.58187,
-        10.938,
-        22.44,
-        41.17,
-        61.7
-      ],
+      "values": [5.58187, 10.938, 22.44, 41.17, 61.7],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -19197,12 +17347,7 @@
       "value": 460000,
       "unit": "USD"
     },
-    "properties": [
-      "heavy",
-      "rare",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["heavy", "rare", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "radius": {
@@ -19220,14 +17365,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      23,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 23, 8, 2],
     "standard_potential": {
       "value": -2.423,
       "unit": "V",
@@ -19400,21 +17538,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "261"
-      ],
-      "p": [
-        "231+232",
-        "280",
-        "370+378",
-        "501"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["261"],
+      "p": ["231+232", "280", "370+378", "501"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "2",
         "f": "3",
@@ -19437,13 +17564,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Samarium-2.jpg\">http://images-of-elements.com/</a>, <a href=\"https://creativecommons.org/licenses/by/1.0\">CC BY 1.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.64371,
-        11.078,
-        23.55,
-        41.64,
-        62.7
-      ],
+      "values": [5.64371, 11.078, 23.55, 41.64, 62.7],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -19486,12 +17607,7 @@
       "value": 13.9,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 180,
@@ -19508,14 +17624,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      24,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 24, 8, 2],
     "sound_speed": {
       "value": 2130,
       "unit": "m·s[−1]",
@@ -19693,20 +17802,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "250"
-      ],
-      "p": [
-        "222",
-        "231+232",
-        "422"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["250"],
+      "p": ["222", "231+232", "422"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "3",
@@ -19729,13 +17828,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Europium.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.670385,
-        11.24,
-        24.84,
-        42.94,
-        63.2
-      ],
+      "values": [5.670385, 11.24, 24.84, 42.94, 63.2],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -19771,12 +17864,7 @@
       "value": 31.4,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 180,
@@ -19793,14 +17881,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      25,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 25, 8, 2],
     "standard_atomic_weight": {
       "value": 151.964,
       "deviation": 0.001
@@ -19982,19 +18063,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "261"
-      ],
-      "p": [
-        "231+232",
-        "422"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
+      "h": ["261"],
+      "p": ["231+232", "422"],
+      "hazard": ["F"],
+      "ghs": ["02"],
       "nfpa": {
         "h": "0",
         "f": "0",
@@ -20017,13 +18089,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Gadolinium-4.jpg\">http://images-of-elements.com/gadolinium.php</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.1498,
-        12.076,
-        20.54,
-        44.44,
-        64.8
-      ],
+      "values": [6.1498, 12.076, 20.54, 44.44, 64.8],
       "unit": "eV"
     },
     "magnetic_ordering": "ferromagnetic",
@@ -20062,12 +18128,7 @@
       "value": 28.6,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 180,
@@ -20084,14 +18145,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      25,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 25, 9, 2],
     "sound_speed": {
       "value": 2680,
       "unit": "m·s[−1]",
@@ -20292,13 +18346,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Terbium-2.jpg\">http://images-of-elements.com/</a>, <a href=\"https://creativecommons.org/licenses/by/1.0\">CC BY 1.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.8638,
-        11.513,
-        21.82,
-        39.33,
-        66.5
-      ],
+      "values": [5.8638, 11.513, 21.82, 39.33, 66.5],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -20340,13 +18388,7 @@
       "value": 658,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 177,
@@ -20363,14 +18405,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      27,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 27, 8, 2],
     "sound_speed": {
       "value": 2620,
       "unit": "m·s[−1]",
@@ -20556,21 +18591,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -20587,13 +18612,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Dy_chips.jpg\">Materialscientist at en.wikipedia</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.93905,
-        11.647,
-        22.89,
-        41.23,
-        62.1
-      ],
+      "values": [5.93905, 11.647, 22.89, 41.23, 62.1],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -20636,12 +18655,7 @@
       "value": 307,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 178,
@@ -20658,14 +18672,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      28,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 28, 8, 2],
     "sound_speed": {
       "value": 2710,
       "unit": "m·s[−1]",
@@ -20852,21 +18859,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -20883,13 +18880,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Holmium2.jpg\">http://images-of-elements.com/</a>, <a href=\"https://creativecommons.org/licenses/by/1.0\">CC BY 1.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.0215,
-        11.781,
-        22.79,
-        42.52,
-        63.9
-      ],
+      "values": [6.0215, 11.781, 22.79, 42.52, 63.9],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -20922,13 +18913,7 @@
       "value": 57.1,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 176,
@@ -20945,14 +18930,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      29,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 29, 8, 2],
     "sound_speed": {
       "value": 2760,
       "unit": "m·s[−1]"
@@ -21137,21 +19115,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -21168,13 +19136,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Erbium_(68_Er).jpg\">Hi-Res Images of Chemical Elements</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.1077,
-        11.916,
-        22.7,
-        42.42,
-        65.1
-      ],
+      "values": [6.1077, 11.916, 22.7, 42.42, 65.1],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -21211,12 +19173,7 @@
       "value": 26.4,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 176,
@@ -21233,14 +19190,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      30,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 30, 8, 2],
     "sound_speed": {
       "value": 2830,
       "unit": "m·s[−1]"
@@ -21425,26 +19375,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "319",
-        "335"
-      ],
-      "p": [
-        "210",
-        "261",
-        "305+351+338"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02",
-        "07"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228", "319", "335"],
+      "p": ["210", "261", "305+351+338"],
+      "hazard": ["F"],
+      "ghs": ["02", "07"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -21461,13 +19396,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Thulium_sublimed_dendritic_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.18431,
-        12.065,
-        23.66,
-        42.41,
-        65.4
-      ],
+      "values": [6.18431, 12.065, 23.66, 42.41, 65.4],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -21510,13 +19439,7 @@
       "value": 3000,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "mononuclidic", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 176,
@@ -21533,14 +19456,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      31,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 31, 8, 2],
     "standard_atomic_weight": {
       "value": 168.934219,
       "deviation": 0.000005
@@ -21722,31 +19638,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "302",
-        "312",
-        "315",
-        "319",
-        "332",
-        "335"
-      ],
-      "p": [
-        "210",
-        "261",
-        "280",
-        "305+351+338"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02",
-        "07"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228", "302", "312", "315", "319", "332", "335"],
+      "p": ["210", "261", "280", "305+351+338"],
+      "hazard": ["F"],
+      "ghs": ["02", "07"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -21763,13 +19659,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Ytterbium-3.jpg\">Jurii</a>, <a href=\"https://creativecommons.org/licenses/by/1.0\">CC BY 1.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.25416,
-        12.179185,
-        25.053,
-        43.61,
-        65.6
-      ],
+      "values": [6.25416, 12.179185, 25.053, 43.61, 65.6],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -21807,12 +19697,7 @@
       "value": 17.1,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 176,
@@ -21829,14 +19714,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 8, 2],
     "sound_speed": {
       "value": 1590,
       "unit": "m·s[−1]",
@@ -22024,18 +19902,10 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -22052,13 +19922,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Lutetium_sublimed_dendritic_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.425871,
-        14.13,
-        20.9594,
-        45.249,
-        66.8
-      ],
+      "values": [5.425871, 14.13, 20.9594, 45.249, 66.8],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -22087,12 +19951,7 @@
       "value": 643,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "rare"
-    ],
+    "properties": ["natural", "stable", "heavy", "rare"],
     "radius": {
       "empirical": {
         "value": 174,
@@ -22109,14 +19968,7 @@
       }
     },
     "set": "lanthanoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 9, 2],
     "standard_atomic_weight": {
       "value": 174.9668,
       "deviation": 0.0001
@@ -22299,21 +20151,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "250"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.2"
-      ]
+      "h": ["250"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.2"]
     },
     "heat": {
       "heat_capacity": {
@@ -22334,13 +20176,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Hafnium_bits.jpg\">Deglr6328 at the English-language Wikipedia</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.82507,
-        114.61,
-        22.55,
-        33.37,
-        68.37
-      ],
+      "values": [6.82507, 114.61, 22.55, 33.37, 68.37],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -22383,12 +20219,7 @@
       "value": 900,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 159,
@@ -22405,14 +20236,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      10,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 10, 2],
     "sound_speed": {
       "value": 3010,
       "unit": "m·s[−1]",
@@ -22601,25 +20425,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210",
-        "240",
-        "241",
-        "280",
-        "370+378"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210", "240", "241", "280", "370+378"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -22640,13 +20450,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Tantalum_single_crystal_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.549571,
-        16.2,
-        32.1,
-        35,
-        48.272
-      ],
+      "values": [7.549571, 16.2, 32.1, 35, 48.272],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -22696,12 +20500,7 @@
       "deviation": 7,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 146,
@@ -22718,14 +20517,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      11,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 11, 2],
     "sound_speed": {
       "value": 3400,
       "unit": "m·s[−1]",
@@ -22922,25 +20714,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210",
-        "240",
-        "241",
-        "280",
-        "370+378"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210", "240", "241", "280", "370+378"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -22965,13 +20743,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Wolfram_evaporated_crystals_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.86403,
-        16.37,
-        26,
-        38.2,
-        51.6
-      ],
+      "values": [7.86403, 16.37, 26, 38.2, 51.6],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -23021,14 +20793,7 @@
       "value": 35.3,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "vital",
-      "stable",
-      "heavy",
-      "refractory"
-    ],
+    "properties": ["natural", "native", "vital", "stable", "heavy", "refractory"],
     "radius": {
       "empirical": {
         "value": 139,
@@ -23045,14 +20810,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      12,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 12, 2],
     "sound_speed": {
       "value": 5174,
       "unit": "m·s[−1]"
@@ -23239,21 +20997,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -23274,13 +21022,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Rhenium_single_crystal_bar_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.83352,
-        16.6,
-        27,
-        39.1,
-        51.9
-      ],
+      "values": [7.83352, 16.6, 27, 39.1, 51.9],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -23324,11 +21066,7 @@
       "deviation": 570,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 137,
@@ -23345,14 +21083,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      13,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 13, 2],
     "sound_speed": {
       "value": 4700,
       "unit": "m·s[−1]",
@@ -23523,31 +21254,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "315",
-        "318",
-        "335"
-      ],
-      "p": [
-        "210",
-        "261",
-        "280",
-        "302+352",
-        "305+351+338"
-      ],
-      "hazard": [
-        "F",
-        "C"
-      ],
-      "ghs": [
-        "02",
-        "05",
-        "07"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228", "315", "318", "335"],
+      "p": ["210", "261", "280", "302+352", "305+351+338"],
+      "hazard": ["F", "C"],
+      "ghs": ["02", "05", "07"],
+      "adr": ["4.1"]
     },
     "heat": {
       "heat_capacity": {
@@ -23568,13 +21279,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Osmium_crystals.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a> (FAL or <a href=\"http://www.gnu.org/licenses/old-licenses/fdl-1.2.html\">GFDL 1.2</a>), via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.43823,
-        17,
-        25,
-        41,
-        55
-      ],
+      "values": [8.43823, 17, 25, 41, 55],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -23611,14 +21316,7 @@
       "value": 12000,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "platinum"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "platinum"],
     "radius": {
       "empirical": {
         "value": 135,
@@ -23635,14 +21333,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      14,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 14, 2],
     "sound_speed": {
       "value": 4940,
       "unit": "m·s[−1]",
@@ -23820,23 +21511,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228",
-        "319"
-      ],
-      "p": [
-        "210"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02",
-        "07"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228", "319"],
+      "p": ["210"],
+      "hazard": ["F"],
+      "ghs": ["02", "07"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -23853,13 +21532,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Iridium_foil.jpg\">Dschwen</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.96702,
-        17,
-        28,
-        40,
-        57
-      ],
+      "values": [8.96702, 17, 28, 40, 57],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -23909,14 +21582,7 @@
       "deviation": 350,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "platinum"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "platinum"],
     "radius": {
       "empirical": {
         "value": 136,
@@ -23933,14 +21599,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      15,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 15, 2],
     "sound_speed": {
       "value": 4825,
       "unit": "m·s[−1]"
@@ -24146,13 +21805,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg\">Periodictableru</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        8.95883,
-        18.56,
-        29,
-        43,
-        56
-      ],
+      "values": [8.95883, 18.56, 29, 43, 56],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -24201,14 +21854,7 @@
       "value": 27800,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "platinum"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "platinum"],
     "radius": {
       "empirical": {
         "value": 139,
@@ -24229,14 +21875,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      17,
-      1
-    ],
+    "shell": [2, 8, 18, 32, 17, 1],
     "sound_speed": {
       "value": 2680,
       "unit": "m·s[−1]"
@@ -24446,13 +22085,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Or_natif1.jpg\">Urban</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        9.225554,
-        20.203,
-        30,
-        45,
-        60
-      ],
+      "values": [9.225554, 20.203, 30, 45, 60],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -24502,15 +22135,7 @@
       "value": 44800,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "mononuclidic",
-      "stable",
-      "noble",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "mononuclidic", "stable", "noble", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 144,
@@ -24531,14 +22156,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      1
-    ],
+    "shell": [2, 8, 18, 32, 18, 1],
     "sound_speed": {
       "value": 2030,
       "unit": "m·s[−1]"
@@ -24709,40 +22327,11 @@
       "mohs": 1.5
     },
     "hazard": {
-      "h": [
-        "330",
-        "360D",
-        "372",
-        "410"
-      ],
-      "p": [
-        "201",
-        "233",
-        "260",
-        "273",
-        "280",
-        "304",
-        "308",
-        "310",
-        "313",
-        "340",
-        "391",
-        "403"
-      ],
-      "hazard": [
-        "T",
-        "X",
-        "N"
-      ],
-      "ghs": [
-        "06",
-        "08",
-        "09"
-      ],
-      "adr": [
-        "6.1",
-        "8"
-      ],
+      "h": ["330", "360D", "372", "410"],
+      "p": ["201", "233", "260", "273", "280", "304", "308", "310", "313", "340", "391", "403"],
+      "hazard": ["T", "X", "N"],
+      "ghs": ["06", "08", "09"],
+      "adr": ["6.1", "8"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -24769,13 +22358,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:HgKviks%C3%B8lv.JPG\">Dnn87</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        10.437504,
-        18.75687,
-        34.49,
-        48.55,
-        61.2
-      ],
+      "values": [10.437504, 18.75687, 34.49, 48.55, 61.2],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -24817,14 +22400,7 @@
       "value": 30.2,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "noble",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "stable", "noble", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 151,
@@ -24845,14 +22421,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 18, 2],
     "sound_speed": {
       "value": 1407,
       "unit": "m·s[−1]",
@@ -24916,10 +22485,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.004,
-            1.2
-          ],
+          "range": [0.004, 1.2],
           "unit": "mg·l[-1]"
         }
       },
@@ -24930,10 +22496,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.002,
-            0.6
-          ],
+          "range": [0.002, 0.6],
           "unit": "mg·l[-1]"
         }
       },
@@ -25091,29 +22654,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "300",
-        "330",
-        "373",
-        "413"
-      ],
-      "p": [
-        "260",
-        "264",
-        "284",
-        "301+310"
-      ],
-      "hazard": [
-        "T",
-        "X"
-      ],
-      "ghs": [
-        "06",
-        "08"
-      ],
-      "adr": [
-        "6.1"
-      ],
+      "h": ["300", "330", "373", "413"],
+      "p": ["260", "264", "284", "301+310"],
+      "hazard": ["T", "X"],
+      "ghs": ["06", "08"],
+      "adr": ["6.1"],
       "nfpa": {
         "h": "4",
         "f": "0",
@@ -25140,13 +22685,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Thallium_pieces_in_ampoule.jpg\">W. Oelen</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.1082873,
-        20.4283,
-        29.852,
-        51.14,
-        62.6
-      ],
+      "values": [6.1082873, 20.4283, 29.852, 51.14, 62.6],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -25191,11 +22730,7 @@
       "value": 4200,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "stable",
-      "heavy"
-    ],
+    "properties": ["natural", "stable", "heavy"],
     "radius": {
       "empirical": {
         "value": 170,
@@ -25216,14 +22751,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      3
-    ],
+    "shell": [2, 8, 18, 32, 18, 3],
     "sound_speed": {
       "value": 818,
       "unit": "m·s[−1]",
@@ -25237,10 +22765,7 @@
     "standard_atomic_weight": {
       "value": 204.38,
       "deviation": 0.01,
-      "range": [
-        204.382,
-        204.385
-      ]
+      "range": [204.382, 204.385]
     },
     "standard_potential": {
       "value": -0.3363,
@@ -25420,38 +22945,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "302",
-        "332",
-        "351",
-        "360Df",
-        "373",
-        "410"
-      ],
-      "p": [
-        "201",
-        "261",
-        "273",
-        "304",
-        "308",
-        "312",
-        "313",
-        "340",
-        "391"
-      ],
-      "hazard": [
-        "T",
-        "X",
-        "N"
-      ],
-      "ghs": [
-        "06",
-        "08",
-        "09"
-      ],
-      "adr": [
-        "9"
-      ],
+      "h": ["302", "332", "351", "360Df", "373", "410"],
+      "p": ["201", "261", "273", "304", "308", "312", "313", "340", "391"],
+      "hazard": ["T", "X", "N"],
+      "ghs": ["06", "08", "09"],
+      "adr": ["9"],
       "nfpa": {
         "h": "2",
         "f": "0",
@@ -25478,13 +22976,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Lead-2.jpg\">Chemical Elements</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.4166799,
-        15.032499,
-        31.9373,
-        42.33256,
-        68.8
-      ],
+      "values": [7.4166799, 15.032499, 31.9373, 42.33256, 68.8],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -25529,13 +23021,7 @@
       "value": 2,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "stable",
-      "heavy",
-      "antiquity"
-    ],
+    "properties": ["natural", "native", "stable", "heavy", "antiquity"],
     "radius": {
       "empirical": {
         "value": 175,
@@ -25556,14 +23042,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      4
-    ],
+    "shell": [2, 8, 18, 32, 18, 4],
     "sound_speed": {
       "value": 1260,
       "unit": "m·s[−1]",
@@ -25577,10 +23056,7 @@
     "standard_atomic_weight": {
       "value": 207.2,
       "deviation": 1.1,
-      "range": [
-        206.14,
-        207.94
-      ]
+      "range": [206.14, 207.94]
     },
     "standard_potential": {
       "value": -0.1251,
@@ -25615,10 +23091,7 @@
         "time": 345600,
         "value": {
           "value": null,
-          "range": [
-            0.44,
-            452
-          ],
+          "range": [0.44, 452],
           "unit": "mg·l[-1]"
         }
       },
@@ -25629,10 +23102,7 @@
         "time": 172800,
         "value": {
           "value": null,
-          "range": [
-            0.53,
-            5.1
-          ],
+          "range": [0.53, 5.1],
           "unit": "mg·l[-1]"
         }
       }
@@ -25780,22 +23250,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "228"
-      ],
-      "p": [
-        "210",
-        "370+378"
-      ],
-      "hazard": [
-        "F"
-      ],
-      "ghs": [
-        "02"
-      ],
-      "adr": [
-        "4.1"
-      ]
+      "h": ["228"],
+      "p": ["210", "370+378"],
+      "hazard": ["F"],
+      "ghs": ["02"],
+      "adr": ["4.1"]
     },
     "heat": {
       "thermal_conductivity": {
@@ -25812,13 +23271,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Bismuth_crystals_and_1cm3_cube.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        7.285516,
-        16.703,
-        25.563,
-        45.37,
-        54.856
-      ],
+      "values": [7.285516, 16.703, 25.563, 45.37, 54.856],
       "unit": "eV"
     },
     "magnetic_ordering": "diamagnetic",
@@ -25857,14 +23310,7 @@
       "value": 6.36,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "native",
-      "mononuclidic",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "native", "mononuclidic", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -25887,14 +23333,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      5
-    ],
+    "shell": [2, 8, 18, 32, 18, 5],
     "sound_speed": {
       "value": 1790,
       "unit": "m·s[−1]",
@@ -26056,14 +23495,7 @@
       }
     },
     "ionization": {
-      "values": [
-        8.41807,
-        19.3,
-        27.3,
-        36,
-        57,
-        69.1
-      ],
+      "values": [8.41807, 19.3, 27.3, 36, 57, 69.1],
       "unit": "eV"
     },
     "magnetic_ordering": "nonmagnetic",
@@ -26089,12 +23521,7 @@
     "oxide_character": "acidic",
     "period": 6,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "radius": {
@@ -26117,14 +23544,7 @@
       }
     },
     "set": "metal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      6
-    ],
+    "shell": [2, 8, 18, 32, 18, 6],
     "standard_potential": {
       "value": 0.37,
       "unit": "V",
@@ -26223,15 +23643,7 @@
       }
     },
     "ionization": {
-      "values": [
-        9.31751,
-        17.88,
-        26.58,
-        39.65,
-        50.39,
-        72,
-        85.1
-      ],
+      "values": [9.31751, 17.88, 26.58, 39.65, 50.39, 72, 85.1],
       "unit": "eV"
     },
     "molar_volume": {
@@ -26257,12 +23669,7 @@
     "oxide_character": "acidic",
     "period": 6,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "radius": {
@@ -26272,14 +23679,7 @@
       }
     },
     "set": "halogen",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      7
-    ],
+    "shell": [2, 8, 18, 32, 18, 7],
     "superconductivity": "none",
     "symbol": "At",
     "weblinks": [
@@ -26388,13 +23788,7 @@
       }
     },
     "ionization": {
-      "values": [
-        10.7485,
-        21.4,
-        29.4,
-        36.9,
-        52.9
-      ],
+      "values": [10.7485, 21.4, 29.4, 36.9, 52.9],
       "unit": "eV"
     },
     "magnetic_ordering": "nonmagnetic",
@@ -26418,11 +23812,7 @@
     "oxide_character": "acidic",
     "period": 6,
     "phase": "gas",
-    "properties": [
-      "natural",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "radius": {
@@ -26440,14 +23830,7 @@
       }
     },
     "set": "noblegas",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      8
-    ],
+    "shell": [2, 8, 18, 32, 18, 8],
     "superconductivity": "none",
     "symbol": "Rn",
     "temperature": {
@@ -26559,13 +23942,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Pichblende.jpg\">Template:Farhan</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        4.072741,
-        22.4,
-        33.5,
-        39.1,
-        50
-      ],
+      "values": [4.072741, 22.4, 33.5, 39.1, 50],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -26592,12 +23969,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "light",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "light", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "radius": {
@@ -26613,15 +23985,7 @@
       }
     },
     "set": "alkalimetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      8,
-      1
-    ],
+    "shell": [2, 8, 18, 32, 18, 8, 1],
     "standard_potential": {
       "value": -2.92,
       "*": true,
@@ -26775,13 +24139,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Radium226.jpg\">grenadier</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.2784239,
-        10.14718,
-        31,
-        41,
-        52.9
-      ],
+      "values": [5.2784239, 10.14718, 31, 41, 52.9],
       "unit": "eV"
     },
     "magnetic_ordering": "nonmagnetic",
@@ -26807,12 +24165,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "radioactive",
     "radius": {
@@ -26827,15 +24180,7 @@
       }
     },
     "set": "alkalineearthmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 18, 8, 2],
     "standard_potential": {
       "value": -2.916,
       "unit": "V",
@@ -26941,13 +24286,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Actinium_sample_(31481701837).png\">Oak Ridge National Laboratory</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.380226,
-        11.75,
-        17.431,
-        44.8,
-        55
-      ],
+      "values": [5.380226, 11.75, 17.431, 44.8, 55],
       "unit": "eV"
     },
     "molar_volume": {
@@ -26971,12 +24310,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "radius": {
@@ -26986,15 +24320,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 18, 9, 2],
     "standard_potential": {
       "value": -2.13,
       "unit": "V",
@@ -27183,13 +24509,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Thorium_sample_0.1g.jpg\">Alchemist-hp (talk) (www.pse-mendelejew.de)</a>, FAL, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.3067,
-        12.1,
-        18.32,
-        28.648,
-        58
-      ],
+      "values": [6.3067, 12.1, 18.32, 28.648, 58],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -27228,13 +24548,7 @@
       "value": 287,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "mononuclidic", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -27249,15 +24563,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      18,
-      10,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 18, 10, 2],
     "sound_speed": {
       "value": 2490,
       "unit": "m·s[−1]",
@@ -27402,13 +24708,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Protactinium-233.jpg\">ENERGY.GOV</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.89,
-        11.9,
-        18.6,
-        30.9,
-        44.3
-      ],
+      "values": [5.89, 11.9, 18.6, 30.9, 44.3],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -27433,12 +24733,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "radioactive",
     "radius": {
@@ -27452,15 +24747,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      20,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 20, 9, 2],
     "standard_atomic_weight": {
       "value": 231.03588,
       "deviation": 0.00001
@@ -27639,27 +24926,11 @@
       }
     },
     "hazard": {
-      "h": [
-        "330",
-        "300",
-        "373",
-        "413"
-      ],
-      "p": [
-        "?"
-      ],
-      "hazard": [
-        "T",
-        "X"
-      ],
-      "ghs": [
-        "06",
-        "08"
-      ],
-      "adr": [
-        "6.1",
-        "7B"
-      ],
+      "h": ["330", "300", "373", "413"],
+      "p": ["?"],
+      "hazard": ["T", "X"],
+      "ghs": ["06", "08"],
+      "adr": ["6.1", "7B"],
       "nfpa": {
         "h": "0",
         "f": "4",
@@ -27686,13 +24957,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Vacuum_capacitor_with_uranium_glass.jpg\">Warut Roonguthai</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.19405,
-        11.6,
-        19.8,
-        36.7,
-        46
-      ],
+      "values": [6.19405, 11.6, 19.8, 36.7, 46],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -27721,12 +24986,7 @@
       "value": 101,
       "unit": "USD"
     },
-    "properties": [
-      "natural",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -27745,15 +25005,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      21,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 21, 9, 2],
     "sound_speed": {
       "value": 3155,
       "unit": "m·s[−1]"
@@ -27889,13 +25141,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Np_sphere.jpg\">Los Alamos National Lab.</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.26554,
-        11.5,
-        19.7,
-        33.8,
-        48
-      ],
+      "values": [6.26554, 11.5, 19.7, 33.8, 48],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -27924,11 +25170,7 @@
       "value": 660000,
       "unit": "USD"
     },
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -27943,15 +25185,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      22,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 22, 9, 2],
     "standard_potential": {
       "value": -1.79,
       "unit": "V",
@@ -28093,13 +25327,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Plutonium_ring.jpg\">Los Alamos National Laboratory</a>, Attribution, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.02576,
-        11.5,
-        21.1,
-        35,
-        49
-      ],
+      "values": [6.02576, 11.5, 21.1, 35, 49],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -28124,13 +25352,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "natural",
-      "mononuclidic",
-      "heavy",
-      "radioactive",
-      "artificial"
-    ],
+    "properties": ["natural", "mononuclidic", "heavy", "radioactive", "artificial"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -28145,15 +25367,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      24,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 24, 8, 2],
     "sound_speed": {
       "value": 2260,
       "unit": "m·s[−1]",
@@ -28201,10 +25415,7 @@
         "application": "#",
         "value": {
           "value": null,
-          "range": [
-            10,
-            99
-          ],
+          "range": [10, 99],
           "*": true,
           "unit": "mg·kg[-1]"
         }
@@ -28302,13 +25513,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Americium_microscope.jpg\">Bionerd</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        5.97381,
-        11.7,
-        21.7,
-        36.8,
-        50
-      ],
+      "values": [5.97381, 11.7, 21.7, 36.8, 50],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -28337,12 +25542,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["heavy", "radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "radioactive",
     "radius": {
@@ -28357,15 +25557,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      25,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 25, 8, 2],
     "standard_potential": {
       "value": -2.07,
       "unit": "V",
@@ -28469,13 +25661,7 @@
       }
     },
     "ionization": {
-      "values": [
-        5.99141,
-        12.4,
-        20.1,
-        37.7,
-        51
-      ],
+      "values": [5.99141, 12.4, 20.1, 37.7, 51],
       "unit": "eV"
     },
     "magnetic_ordering": "antiferromagnetic",
@@ -28500,12 +25686,7 @@
     "oxide_character": "basic",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["heavy", "radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "slightly-radioactive",
     "radius": {
@@ -28520,15 +25701,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      25,
-      9,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 25, 9, 2],
     "standard_potential": {
       "value": -2.06,
       "unit": "V",
@@ -28624,13 +25797,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Berkelium_metal.jpg\">Oak Ridge National Laboratory, US Department of Energy</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.19785,
-        11.9,
-        21.6,
-        36,
-        56
-      ],
+      "values": [6.19785, 11.9, 21.6, 36, 56],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -28654,12 +25821,7 @@
     "oxidation_state": "'''+3''', +4",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["heavy", "radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "radioactive",
     "radius": {
@@ -28669,15 +25831,7 @@
       }
     },
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      27,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 27, 8, 2],
     "standard_potential": {
       "value": -2,
       "unit": "V",
@@ -28768,13 +25922,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Californium.jpg\">United States Department of Energy (see File:Einsteinium.jpg)</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.28166,
-        12,
-        22.4,
-        37.7,
-        51.9
-      ],
+      "values": [6.28166, 12, 22.4, 37.7, 51.9],
       "unit": "eV"
     },
     "molar_volume": {
@@ -28797,24 +25945,11 @@
     "oxidation_state": "(+2), '''+3''', (+4)",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["heavy", "radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "radioactive",
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      28,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 28, 8, 2],
     "standard_potential": {
       "value": -1.91,
       "unit": "V",
@@ -28907,13 +26042,7 @@
       "caption": "<a href=\"https://commons.wikimedia.org/wiki/File:Einsteinium.jpg\">Haire, R. G., US Department of Energy.Touched up by Materialscientist at en.wikipedia.</a>, Public domain, via Wikimedia Commons"
     },
     "ionization": {
-      "values": [
-        6.36758,
-        12.2,
-        22.7,
-        38.8,
-        54.1
-      ],
+      "values": [6.36758, 12.2, 22.7, 38.8, 54.1],
       "unit": "eV"
     },
     "magnetic_ordering": "paramagnetic",
@@ -28938,24 +26067,11 @@
     "oxidation_state": "+2, '''+3''', (+4)",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["heavy", "radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      29,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 29, 8, 2],
     "superconductivity": "none",
     "symbol": "Es",
     "temperature": {
@@ -29030,13 +26146,7 @@
       }
     },
     "ionization": {
-      "values": [
-        6.5,
-        12.4,
-        23.2,
-        39.3,
-        55
-      ],
+      "values": [6.5, 12.4, 23.2, 39.3, 55],
       "unit": "eV",
       "*": true
     },
@@ -29056,23 +26166,11 @@
     "oxidation_state": "+2 +3",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      30,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 30, 8, 2],
     "standard_potential": {
       "value": -1.96,
       "unit": "V",
@@ -29143,13 +26241,7 @@
       }
     },
     "ionization": {
-      "values": [
-        6.58,
-        12.4,
-        24.3,
-        40,
-        54.1
-      ],
+      "values": [6.58, 12.4, 24.3, 40, 54.1],
       "unit": "eV",
       "*": true
     },
@@ -29169,23 +26261,11 @@
     "oxidation_state": "+2 +3",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      31,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 31, 8, 2],
     "superconductivity": "none",
     "symbol": "Md",
     "temperature": {
@@ -29251,13 +26331,7 @@
       }
     },
     "ionization": {
-      "values": [
-        6.62621,
-        12.93,
-        25.8,
-        41.5,
-        60
-      ],
+      "values": [6.62621, 12.93, 25.8, 41.5, 60],
       "unit": "eV",
       "*": true
     },
@@ -29277,23 +26351,11 @@
     "oxidation_state": "+2 +3",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      8,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 8, 2],
     "superconductivity": "none",
     "symbol": "No",
     "temperature": {
@@ -29360,13 +26422,7 @@
       }
     },
     "ionization": {
-      "values": [
-        4.96,
-        14.54,
-        21.8,
-        43.6,
-        56
-      ],
+      "values": [4.96, 14.54, 21.8, 43.6, 56],
       "unit": "eV",
       "*": true
     },
@@ -29384,23 +26440,11 @@
     "oxidation_state": "+3",
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "set": "actinoide",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      8,
-      3
-    ],
+    "shell": [2, 8, 18, 32, 32, 8, 3],
     "superconductivity": "none",
     "symbol": "Lr",
     "temperature": {
@@ -29474,13 +26518,7 @@
       }
     },
     "ionization": {
-      "values": [
-        6.02,
-        14.35,
-        23.84,
-        31.87,
-        64
-      ],
+      "values": [6.02, 14.35, 23.84, 31.87, 64],
       "unit": "eV",
       "*": true
     },
@@ -29498,12 +26536,7 @@
     "natural_occurrence": "synthetic",
     "number": 104,
     "period": 7,
-    "properties": [
-      "heavy",
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["heavy", "radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "radius": {
@@ -29514,15 +26547,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      10,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 10, 2],
     "symbol": "Rf",
     "temperature": {
       "melting": {
@@ -29610,13 +26635,7 @@
       }
     },
     "ionization": {
-      "values": [
-        6.8,
-        14,
-        23.1,
-        33,
-        43
-      ],
+      "values": [6.8, 14, 23.1, 33, 43],
       "unit": "eV",
       "*": true
     },
@@ -29634,11 +26653,7 @@
     "natural_occurrence": "synthetic",
     "number": 105,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "significantly-radioactive",
     "radius": {
@@ -29654,15 +26669,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      11,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 11, 2],
     "symbol": "Db",
     "weblinks": [
       {
@@ -29725,13 +26732,7 @@
       }
     },
     "ionization": {
-      "values": [
-        7.8,
-        17.1,
-        25.8,
-        35.5,
-        47.2
-      ],
+      "values": [7.8, 17.1, 25.8, 35.5, 47.2],
       "unit": "eV",
       "*": true
     },
@@ -29749,11 +26750,7 @@
     "natural_occurrence": "synthetic",
     "number": 106,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "radius": {
@@ -29769,15 +26766,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      12,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 12, 2],
     "symbol": "Sg",
     "weblinks": [
       {
@@ -29833,13 +26822,7 @@
     "group": 7,
     "hazard": null,
     "ionization": {
-      "values": [
-        7.7,
-        17.5,
-        26.7,
-        37.3,
-        49
-      ],
+      "values": [7.7, 17.5, 26.7, 37.3, 49],
       "unit": "eV",
       "*": true
     },
@@ -29857,11 +26840,7 @@
     "natural_occurrence": "synthetic",
     "number": 107,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "radius": {
@@ -29877,15 +26856,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      13,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 13, 2],
     "symbol": "Bh",
     "weblinks": [
       {
@@ -29941,13 +26912,7 @@
     "group": 8,
     "hazard": null,
     "ionization": {
-      "values": [
-        7.6,
-        18.2,
-        29.3,
-        37.7,
-        51.2
-      ],
+      "values": [7.6, 18.2, 29.3, 37.7, 51.2],
       "unit": "eV",
       "*": true
     },
@@ -29965,11 +26930,7 @@
     "natural_occurrence": "synthetic",
     "number": 108,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "highly-radioactive",
     "radius": {
@@ -29985,15 +26946,7 @@
       }
     },
     "set": "transitionmetal",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      14,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 14, 2],
     "symbol": "Hs",
     "weblinks": [
       {
@@ -30049,9 +27002,7 @@
     "group": 9,
     "hazard": null,
     "ionization": {
-      "values": [
-        8.3
-      ],
+      "values": [8.3],
       "unit": "eV",
       "*": true
     },
@@ -30070,11 +27021,7 @@
     "natural_occurrence": "synthetic",
     "number": 109,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30090,15 +27037,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      15,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 15, 2],
     "symbol": "Mt",
     "weblinks": [
       {
@@ -30154,9 +27093,7 @@
     "group": 10,
     "hazard": null,
     "ionization": {
-      "values": [
-        9.9
-      ],
+      "values": [9.9],
       "unit": "eV",
       "*": true
     },
@@ -30174,11 +27111,7 @@
     "natural_occurrence": "synthetic",
     "number": 110,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30194,15 +27127,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      16,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 16, 2],
     "symbol": "Ds",
     "weblinks": [
       {
@@ -30258,9 +27183,7 @@
     "group": 11,
     "hazard": null,
     "ionization": {
-      "values": [
-        10.6
-      ],
+      "values": [10.6],
       "unit": "eV",
       "*": true
     },
@@ -30278,11 +27201,7 @@
     "natural_occurrence": "synthetic",
     "number": 111,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30298,15 +27217,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      17,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 17, 2],
     "symbol": "Rg",
     "weblinks": [
       {
@@ -30362,9 +27273,7 @@
     "group": 12,
     "hazard": null,
     "ionization": {
-      "values": [
-        12
-      ],
+      "values": [12],
       "unit": "eV",
       "*": true
     },
@@ -30382,11 +27291,7 @@
     "natural_occurrence": "synthetic",
     "number": 112,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30402,15 +27307,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      2
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 2],
     "symbol": "Cn",
     "temperature": {
       "melting": {
@@ -30494,9 +27391,7 @@
     "group": 13,
     "hazard": null,
     "ionization": {
-      "values": [
-        7.31
-      ],
+      "values": [7.31],
       "unit": "eV",
       "*": true
     },
@@ -30514,11 +27409,7 @@
     "natural_occurrence": "synthetic",
     "number": 113,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30535,15 +27426,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      3
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 3],
     "symbol": "Nh",
     "temperature": {
       "melting": {
@@ -30616,9 +27499,7 @@
     "group": 14,
     "hazard": null,
     "ionization": {
-      "values": [
-        8.54
-      ],
+      "values": [8.54],
       "unit": "eV",
       "*": true
     },
@@ -30636,11 +27517,7 @@
     "natural_occurrence": "synthetic",
     "number": 114,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30657,15 +27534,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      4
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 4],
     "symbol": "Fl",
     "temperature": {
       "melting": {
@@ -30728,9 +27597,7 @@
     "group": 15,
     "hazard": null,
     "ionization": {
-      "values": [
-        5.57
-      ],
+      "values": [5.57],
       "unit": "eV",
       "*": true
     },
@@ -30748,11 +27615,7 @@
     "natural_occurrence": "synthetic",
     "number": 115,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30769,15 +27632,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      5
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 5],
     "symbol": "Mc",
     "temperature": {
       "melting": {
@@ -30849,9 +27704,7 @@
     "group": 16,
     "hazard": null,
     "ionization": {
-      "values": [
-        7.5
-      ],
+      "values": [7.5],
       "unit": "eV",
       "*": true
     },
@@ -30869,11 +27722,7 @@
     "natural_occurrence": "synthetic",
     "number": 116,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -30890,43 +27739,26 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      6
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 6],
     "symbol": "Lv",
     "temperature": {
       "melting": {
         "value": 708.5,
         "*": true,
         "unit": "K",
-        "range": [
-          637,
-          780
-        ]
+        "range": [637, 780]
       },
       "boiling": {
         "value": 1085,
         "*": true,
         "unit": "K",
-        "range": [
-          1035,
-          1135
-        ]
+        "range": [1035, 1135]
       },
       "liquid": {
         "value": 376.5,
         "*": true,
         "unit": "K",
-        "range": [
-          255,
-          498
-        ]
+        "range": [255, 498]
       }
     },
     "weblinks": [
@@ -30986,9 +27818,7 @@
     "group": 17,
     "hazard": null,
     "ionization": {
-      "values": [
-        7.7
-      ],
+      "values": [7.7],
       "unit": "eV",
       "*": true
     },
@@ -31006,11 +27836,7 @@
     "natural_occurrence": "synthetic",
     "number": 117,
     "period": 7,
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -31026,25 +27852,14 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      7
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 7],
     "symbol": "Ts",
     "temperature": {
       "melting": {
         "value": 723,
         "*": true,
         "unit": "K",
-        "range": [
-          623,
-          823
-        ]
+        "range": [623, 823]
       },
       "boiling": {
         "value": 883,
@@ -31055,10 +27870,7 @@
         "value": 160,
         "*": true,
         "unit": "K",
-        "range": [
-          60,
-          260
-        ]
+        "range": [60, 260]
       }
     },
     "weblinks": [
@@ -31126,9 +27938,7 @@
       }
     },
     "ionization": {
-      "values": [
-        8.7
-      ],
+      "values": [8.7],
       "unit": "eV",
       "*": true
     },
@@ -31147,11 +27957,7 @@
     "number": 118,
     "period": 7,
     "phase": "solid",
-    "properties": [
-      "radioactive",
-      "artificial",
-      "synthetic"
-    ],
+    "properties": ["radioactive", "artificial", "synthetic"],
     "radioactive": true,
     "radioactivity": "extremely-radioactive",
     "radius": {
@@ -31167,15 +27973,7 @@
       }
     },
     "set": "unknown",
-    "shell": [
-      2,
-      8,
-      18,
-      32,
-      32,
-      18,
-      8
-    ],
+    "shell": [2, 8, 18, 32, 32, 18, 8],
     "symbol": "Og",
     "temperature": {
       "melting": {

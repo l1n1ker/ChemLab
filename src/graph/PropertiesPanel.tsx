@@ -4,7 +4,7 @@
 
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
-import { fmt, Formula, formatOxidation } from './format';
+import { Formula, fmt, formatOxidation } from './format';
 import { KbBlock } from './KbBlock';
 
 /**
@@ -36,7 +36,9 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
       </h2>
 
       {substance ? (
-        <p className="mt-3 text-lg font-semibold text-slate-900 dark:text-slate-100">{substance.name}</p>
+        <p className="mt-3 text-lg font-semibold text-slate-900 dark:text-slate-100">
+          {substance.name}
+        </p>
       ) : (
         <p className="mt-3 rounded-md bg-amber-100 px-3 py-2 text-sm text-amber-800 dark:bg-amber-900/40 dark:text-amber-200">
           {t('properties.hypothetical')}
@@ -64,7 +66,9 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
         {substance?.class && (
           <div className="flex justify-between gap-2">
             <dt className="text-slate-500 dark:text-slate-400">{t('properties.class')}</dt>
-            <dd className="text-slate-900 dark:text-slate-100">{t(`properties.class.${substance.class}`)}</dd>
+            <dd className="text-slate-900 dark:text-slate-100">
+              {t(`properties.class.${substance.class}`)}
+            </dd>
           </div>
         )}
         {substance?.stateAtSTP && (
@@ -91,7 +95,8 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
           <div className="flex justify-between gap-2">
             <dt className="text-slate-500 dark:text-slate-400">{t('properties.density')}</dt>
             <dd className="text-slate-900 dark:text-slate-100">
-              {fmt(properties.density, 2)} {t(`properties.densityUnit.${properties.densityUnit ?? 'g/cm3'}`)}
+              {fmt(properties.density, 2)}{' '}
+              {t(`properties.densityUnit.${properties.densityUnit ?? 'g/cm3'}`)}
             </dd>
           </div>
         )}
@@ -116,7 +121,8 @@ export function PropertiesPanel({ molecule }: { molecule: MoleculeView | null })
         {molecule.fractions.map((fraction) => (
           <li key={fraction.element} className="flex justify-between gap-2">
             <span className="text-slate-600 dark:text-slate-300">
-              {fraction.name} ({fraction.element}), {t('properties.atomCount', { count: fraction.count })}
+              {fraction.name} ({fraction.element}),{' '}
+              {t('properties.atomCount', { count: fraction.count })}
             </span>
             <span className="text-slate-900 dark:text-slate-100">{fmt(fraction.percent, 1)} %</span>
           </li>

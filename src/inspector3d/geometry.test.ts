@@ -3,11 +3,11 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
+import { SUBSTANCE_FACTS } from '../domain/data/substanceFacts.generated';
+import { SUBSTANCES } from '../domain/data/substances';
+import { SUBSTANCE_CANDIDATES } from '../domain/data/substancesCandidates.generated';
 import type { AtomInstance, Bond, BondOrder } from '../domain/types';
 import { computeGeometry } from './geometry';
-import { SUBSTANCES } from '../domain/data/substances';
-import { SUBSTANCE_FACTS } from '../domain/data/substanceFacts.generated';
-import { SUBSTANCE_CANDIDATES } from '../domain/data/substancesCandidates.generated';
 
 const CANDIDATE_IDS = new Set(SUBSTANCE_CANDIDATES.map((s) => s.id));
 
@@ -190,13 +190,13 @@ describe('TR-7: 3D-геометрия из конформеров PubChem (сн�
   });
 });
 
-  it('свойства из PUG View извлечены в факты; кураторские значения не подменяются', () => {
-    const waterFacts = SUBSTANCE_FACTS.h2o.properties;
-    expect(waterFacts?.mp).toBeCloseTo(0, 0);
-    expect(waterFacts?.bp).toBeCloseTo(100, 0);
-    expect(waterFacts?.density).toBeCloseTo(1, 1);
-    // Отображаются кураторские значения каталога (P1): факты — для сверки.
-    const water = SUBSTANCES.find((s) => s.id === 'h2o')!;
-    expect(water.properties?.bp).toBe(100);
-    expect(water.properties?.mp).toBe(0);
-  });
+it('свойства из PUG View извлечены в факты; кураторские значения не подменяются', () => {
+  const waterFacts = SUBSTANCE_FACTS.h2o.properties;
+  expect(waterFacts?.mp).toBeCloseTo(0, 0);
+  expect(waterFacts?.bp).toBeCloseTo(100, 0);
+  expect(waterFacts?.density).toBeCloseTo(1, 1);
+  // Отображаются кураторские значения каталога (P1): факты — для сверки.
+  const water = SUBSTANCES.find((s) => s.id === 'h2o')!;
+  expect(water.properties?.bp).toBe(100);
+  expect(water.properties?.mp).toBe(0);
+});

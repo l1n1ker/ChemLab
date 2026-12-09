@@ -2,7 +2,12 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { builderReadout, formatCharge, type BuilderState, type ParticleKind } from '../domain/atomBuilder';
+import {
+  type BuilderState,
+  builderReadout,
+  formatCharge,
+  type ParticleKind,
+} from '../domain/atomBuilder';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
 import type { LabState, LabStore } from '../domain/labStore';
 import { t } from '../i18n/ru';
@@ -30,22 +35,41 @@ interface BuilderZoneProps {
 const SHELL_COLORS = ['#38bdf8', '#34d399', '#fbbf24', '#f472b6', '#a78bfa', '#f87171', '#94a3b8'];
 
 /** Модель Бора: ядро и электроны на кольцах-слоях. */
-function BohrModel({ protons, neutrons, shells }: { protons: number; neutrons: number; shells: number[] }) {
+function BohrModel({
+  protons,
+  neutrons,
+  shells,
+}: {
+  protons: number;
+  neutrons: number;
+  shells: number[];
+}) {
   const size = 150;
   const center = size / 2;
   const ringGap = 17;
   return (
     <svg width={size} height={size} aria-hidden="true" className="shrink-0">
       <circle cx={center} cy={center} r={16} className="fill-rose-200 dark:fill-rose-900" />
-      <text x={center} y={center - 1} textAnchor="middle" className="fill-slate-700 text-[8px] font-bold dark:fill-slate-200">
+      <text
+        x={center}
+        y={center - 1}
+        textAnchor="middle"
+        className="fill-slate-700 text-[8px] font-bold dark:fill-slate-200"
+      >
         {protons}p
       </text>
-      <text x={center} y={center + 8} textAnchor="middle" className="fill-slate-500 text-[8px] dark:fill-slate-400">
+      <text
+        x={center}
+        y={center + 8}
+        textAnchor="middle"
+        className="fill-slate-500 text-[8px] dark:fill-slate-400"
+      >
         {neutrons}n
       </text>
       {shells.map((count, shellIndex) => {
         const r = 16 + ringGap * (shellIndex + 1);
         return (
+          // biome-ignore lint/suspicious/noArrayIndexKey: слои модели Бора статичны, порядок не меняется
           <g key={shellIndex}>
             <circle
               cx={center}
@@ -58,7 +82,7 @@ function BohrModel({ protons, neutrons, shells }: { protons: number; neutrons: n
               const angle = (2 * Math.PI * i) / count - Math.PI / 2;
               return (
                 <circle
-                  key={i}
+                  key={angle.toFixed(6)}
                   cx={center + r * Math.cos(angle)}
                   cy={center + r * Math.sin(angle)}
                   r={2.6}
@@ -135,7 +159,9 @@ export function BuilderZone({ store, state, builder }: BuilderZoneProps) {
         <div className="w-36 shrink-0 space-y-1">
           {PARTICLES.map(({ kind, sign }) => (
             <div key={kind} className="flex items-center gap-1.5">
-              <span className="w-6 text-center text-xs font-bold text-slate-600 dark:text-slate-300">{sign}</span>
+              <span className="w-6 text-center text-xs font-bold text-slate-600 dark:text-slate-300">
+                {sign}
+              </span>
               <button
                 type="button"
                 aria-label={`− ${t(`particle.${kind}.name`)}`}
@@ -145,7 +171,10 @@ export function BuilderZone({ store, state, builder }: BuilderZoneProps) {
               >
                 −
               </button>
-              <span data-particle-count={kind} className="w-6 text-center text-sm font-semibold text-slate-800 dark:text-slate-100">
+              <span
+                data-particle-count={kind}
+                className="w-6 text-center text-sm font-semibold text-slate-800 dark:text-slate-100"
+              >
                 {builder[kind]}
               </span>
               <button
@@ -172,7 +201,10 @@ export function BuilderZone({ store, state, builder }: BuilderZoneProps) {
             {readout.charge !== 0 && ` · ${t('builder.charge')} ${formatCharge(readout.charge)}`}
             {` · ${t('builder.config')} ${readout.shells.join(', ')}`}
             {readout.simplified && (
-              <span className="text-amber-700 dark:text-amber-300"> ({t('builder.simplified')})</span>
+              <span className="text-amber-700 dark:text-amber-300">
+                {' '}
+                ({t('builder.simplified')})
+              </span>
             )}
           </p>
         ) : (

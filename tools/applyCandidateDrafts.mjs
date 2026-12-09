@@ -23,7 +23,7 @@
  * Запуск: node tools/applyCandidateDrafts.mjs <file.json>
  */
 
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -56,7 +56,10 @@ function loadMaxValences() {
   const re = /^ {2}([A-Z][a-z]?): \{[^}]*valences: \[([^\]]*)\]/gm;
   let m;
   while ((m = re.exec(src)) !== null) {
-    const nums = m[2].split(',').map((s) => Number(s.trim())).filter((n) => n > 0);
+    const nums = m[2]
+      .split(',')
+      .map((s) => Number(s.trim()))
+      .filter((n) => n > 0);
     if (nums.length > 0) maxes.set(m[1], Math.max(...nums));
   }
   return maxes;
@@ -65,8 +68,16 @@ function loadMaxValences() {
 // --- Формулы -------------------------------------------------------------------
 
 const SUBSCRIPTS = {
-  '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
-  '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+  '₀': '0',
+  '₁': '1',
+  '₂': '2',
+  '₃': '3',
+  '₄': '4',
+  '₅': '5',
+  '₆': '6',
+  '₇': '7',
+  '₈': '8',
+  '₉': '9',
 };
 
 function parseFormulaLoose(raw) {
@@ -152,7 +163,11 @@ const VALID_STATES = new Set(['solid', 'liquid', 'gas']);
 
 function validateCard(card, symbols, maxValences) {
   const warnings = [];
-  if (typeof card.formula !== 'string' || !Array.isArray(card.atoms) || !Array.isArray(card.bonds)) {
+  if (
+    typeof card.formula !== 'string' ||
+    !Array.isArray(card.atoms) ||
+    !Array.isArray(card.bonds)
+  ) {
     return { ok: false, reason: 'неполная карточка (formula/atoms/bonds)' };
   }
   const formulaCounts = parseFormulaLoose(card.formula);
@@ -167,11 +182,19 @@ function validateCard(card, symbols, maxValences) {
   }
   for (const b of card.bonds) {
     const [x, y] = b.atoms ?? [];
-    if (!Number.isInteger(x) || !Number.isInteger(y) || x === y ||
-        x < 0 || y < 0 || x >= card.atoms.length || y >= card.atoms.length) {
+    if (
+      !Number.isInteger(x) ||
+      !Number.isInteger(y) ||
+      x === y ||
+      x < 0 ||
+      y < 0 ||
+      x >= card.atoms.length ||
+      y >= card.atoms.length
+    ) {
       return { ok: false, reason: `битая связь: ${JSON.stringify(b)}` };
     }
-    if (![1, 2, 3].includes(b.order)) return { ok: false, reason: `кратность не 1–3: ${JSON.stringify(b)}` };
+    if (![1, 2, 3].includes(b.order))
+      return { ok: false, reason: `кратность не 1–3: ${JSON.stringify(b)}` };
   }
   if (card.atoms.length > 1) {
     const adj = Array.from({ length: card.atoms.length }, () => []);
@@ -182,7 +205,11 @@ function validateCard(card, symbols, maxValences) {
     const seen = new Set([0]);
     const stack = [0];
     while (stack.length) {
-      for (const n of adj[stack.pop()]) if (!seen.has(n)) { seen.add(n); stack.push(n); }
+      for (const n of adj[stack.pop()])
+        if (!seen.has(n)) {
+          seen.add(n);
+          stack.push(n);
+        }
     }
     if (seen.size !== card.atoms.length) return { ok: false, reason: 'структура несвязна' };
   }
@@ -218,7 +245,8 @@ function main() {
   store.rejected ??= {};
 
   const byKey = new Map();
-  for (const m of match.missing) byKey.set(m.formula ?? `name:${(m.name_en || m.name_ru).toLowerCase()}`, m);
+  for (const m of match.missing)
+    byKey.set(m.formula ?? `name:${(m.name_en || m.name_ru).toLowerCase()}`, m);
 
   let accepted = 0;
   let declined = 0;
@@ -258,7 +286,8 @@ function main() {
   }
 
   for (const rej of draft.reject ?? []) {
-    const key = rej.key ?? rej.formula ?? `name:${(rej.name_en || rej.name_ru || '').toLowerCase()}`;
+    const key =
+      rej.key ?? rej.formula ?? `name:${(rej.name_en || rej.name_ru || '').toLowerCase()}`;
     if (store.rejected[key] || store.candidates[key]) continue;
     const mention = byKey.get(key);
     store.rejected[key] = {
@@ -276,7 +305,9 @@ function main() {
 
   console.log(`Принято: ${accepted}, отклонено: ${declined}`);
   for (const p of problems) console.log(p);
-  console.log(`Итого в хранилище: кандидатов ${Object.keys(store.candidates).length}, отклонённых ${Object.keys(store.rejected).length}`);
+  console.log(
+    `Итого в хранилище: кандидатов ${Object.keys(store.candidates).length}, отклонённых ${Object.keys(store.rejected).length}`,
+  );
 }
 
 main();

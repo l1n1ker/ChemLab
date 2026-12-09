@@ -12,7 +12,10 @@ interface IconProps {
   className?: string;
 }
 
+// Фабрика иконок: компоненты создаются один раз на уровне модуля,
+// хуков внутри нет — паттерн безопасен.
 function icon(paths: string[]) {
+  // biome-ignore lint/correctness/noComponentHookFactories: см. выше
   return function Icon({ size = 18, className }: IconProps) {
     return (
       <svg
@@ -82,11 +85,7 @@ export const IconMissions = icon([
 ]);
 
 /** О проекте (FR-37) — info-circle. */
-export const IconInfo = icon([
-  'M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0',
-  'M12 9h.01',
-  'M11 12h1v4h1',
-]);
+export const IconInfo = icon(['M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0', 'M12 9h.01', 'M11 12h1v4h1']);
 
 /** Тема (FR-38): moon / sun. */
 export const IconMoon = icon([

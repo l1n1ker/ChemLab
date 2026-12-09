@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
-import { LabStore, deriveMolecules } from './labStore';
+import { deriveMolecules, LabStore } from './labStore';
 import { parseWorkspace, serializeWorkspace } from './workspaceFile';
 
 describe('FR-23: файл рабочего пространства — сериализация и восстановление', () => {
@@ -219,7 +219,9 @@ describe('FR-23 (v0.80): строгая валидация файла — отк
 
   it('карточка без текста-строки — отказ', () => {
     const result = parseMutated((file) => {
-      (file as unknown as { notes: unknown[] }).notes = [{ id: 'n1', text: 42, x: 0, y: 0, width: 100, height: 60 }];
+      (file as unknown as { notes: unknown[] }).notes = [
+        { id: 'n1', text: 42, x: 0, y: 0, width: 100, height: 60 },
+      ];
     });
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.error.code).toBe('note');
@@ -245,7 +247,11 @@ describe('FR-23 (v0.80): строгая валидация файла — отк
 
   it('дескриптор задания без обязательного поля — отказ', () => {
     const result = parseMutated((file) => {
-      (file as unknown as { mission: unknown }).mission = { id: 'm1', topic: 'тема', prompt: 'текст' };
+      (file as unknown as { mission: unknown }).mission = {
+        id: 'm1',
+        topic: 'тема',
+        prompt: 'текст',
+      };
     });
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.error.code).toBe('mission');

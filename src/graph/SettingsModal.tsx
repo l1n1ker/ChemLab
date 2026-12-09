@@ -96,6 +96,7 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
   }
 
   return (
+    // biome-ignore lint/a11y/useKeyWithClickEvents: backdrop-закрытие модалки (клик мимо); с клавиатуры — кнопка закрытия
     <div
       role="dialog"
       aria-label={t('settings.open')}
@@ -104,7 +105,10 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="flex max-h-[85vh] w-full max-w-2xl flex-col rounded-xl bg-white p-5 shadow-2xl dark:bg-slate-900" style={dragStyle}>
+      <div
+        className="flex max-h-[85vh] w-full max-w-2xl flex-col rounded-xl bg-white p-5 shadow-2xl dark:bg-slate-900"
+        style={dragStyle}
+      >
         <h2
           data-modal-header
           className="cursor-move text-base font-bold text-slate-900 select-none dark:text-slate-100"
@@ -119,12 +123,55 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
               {t('settings.sizes')}
             </h3>
             <div className="space-y-2">
-              <SizeRow label={t('settings.atomSize')} value={vs.atomSize} min={32} max={80} unit="px" onChange={(v) => updateVisualSettings({ atomSize: v })} />
-              <SizeRow label={t('settings.atomFont')} value={vs.atomFontSize} min={10} max={28} unit="px" onChange={(v) => updateVisualSettings({ atomFontSize: v })} />
-              <SizeRow label={t('settings.controlSize')} value={vs.controlSize} min={12} max={28} unit="px" onChange={(v) => updateVisualSettings({ controlSize: v })} />
-              <SizeRow label={t('settings.uiFontScale')} value={vs.uiFontScale} min={80} max={130} unit="%" onChange={(v) => updateVisualSettings({ uiFontScale: v })} />
-              <SizeRow label={t('settings.atomBorderWidth')} value={vs.atomBorderWidth} min={0} max={6} unit="px" onChange={(v) => updateVisualSettings({ atomBorderWidth: v })} />
-              <SizeRow label={t('settings.bondWidth')} value={vs.bondWidth} min={1} max={6} step={0.5} unit="px" onChange={(v) => updateVisualSettings({ bondWidth: v })} />
+              <SizeRow
+                label={t('settings.atomSize')}
+                value={vs.atomSize}
+                min={32}
+                max={80}
+                unit="px"
+                onChange={(v) => updateVisualSettings({ atomSize: v })}
+              />
+              <SizeRow
+                label={t('settings.atomFont')}
+                value={vs.atomFontSize}
+                min={10}
+                max={28}
+                unit="px"
+                onChange={(v) => updateVisualSettings({ atomFontSize: v })}
+              />
+              <SizeRow
+                label={t('settings.controlSize')}
+                value={vs.controlSize}
+                min={12}
+                max={28}
+                unit="px"
+                onChange={(v) => updateVisualSettings({ controlSize: v })}
+              />
+              <SizeRow
+                label={t('settings.uiFontScale')}
+                value={vs.uiFontScale}
+                min={80}
+                max={130}
+                unit="%"
+                onChange={(v) => updateVisualSettings({ uiFontScale: v })}
+              />
+              <SizeRow
+                label={t('settings.atomBorderWidth')}
+                value={vs.atomBorderWidth}
+                min={0}
+                max={6}
+                unit="px"
+                onChange={(v) => updateVisualSettings({ atomBorderWidth: v })}
+              />
+              <SizeRow
+                label={t('settings.bondWidth')}
+                value={vs.bondWidth}
+                min={1}
+                max={6}
+                step={0.5}
+                unit="px"
+                onChange={(v) => updateVisualSettings({ bondWidth: v })}
+              />
             </div>
           </section>
 
@@ -133,10 +180,26 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
               {t('settings.colors')}
             </h3>
             <div className="space-y-2">
-              <ColorRow label={t('settings.noteColor')} value={vs.noteColor} onChange={(v) => updateVisualSettings({ noteColor: v })} />
-              <ColorRow label={t('settings.zoneColor')} value={vs.zoneColor} onChange={(v) => updateVisualSettings({ zoneColor: v })} />
-              <ColorRow label={t('settings.atomBorderColor')} value={vs.atomBorderColor} onChange={(v) => updateVisualSettings({ atomBorderColor: v })} />
-              <ColorRow label={t('settings.bondColor')} value={vs.bondColor} onChange={(v) => updateVisualSettings({ bondColor: v })} />
+              <ColorRow
+                label={t('settings.noteColor')}
+                value={vs.noteColor}
+                onChange={(v) => updateVisualSettings({ noteColor: v })}
+              />
+              <ColorRow
+                label={t('settings.zoneColor')}
+                value={vs.zoneColor}
+                onChange={(v) => updateVisualSettings({ zoneColor: v })}
+              />
+              <ColorRow
+                label={t('settings.atomBorderColor')}
+                value={vs.atomBorderColor}
+                onChange={(v) => updateVisualSettings({ atomBorderColor: v })}
+              />
+              <ColorRow
+                label={t('settings.bondColor')}
+                value={vs.bondColor}
+                onChange={(v) => updateVisualSettings({ bondColor: v })}
+              />
             </div>
           </section>
 

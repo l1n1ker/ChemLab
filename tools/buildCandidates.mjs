@@ -69,8 +69,10 @@ function slugify(key, taken) {
 const SUBS = { 0: '₀', 1: '₁', 2: '₂', 3: '₃', 4: '₄', 5: '₅', 6: '₆', 7: '₇', 8: '₈', 9: '₉' };
 
 function subscriptDigits(formula) {
-  return formula.replace(/([A-Za-z)\]])(\d+)/g, (_, prev, digits) =>
-    prev + [...digits].map((d) => SUBS[d]).join(''));
+  return formula.replace(
+    /([A-Za-z)\]])(\d+)/g,
+    (_, prev, digits) => prev + [...digits].map((d) => SUBS[d]).join(''),
+  );
 }
 
 // --- Генерация ------------------------------------------------------------------
@@ -78,15 +80,22 @@ function subscriptDigits(formula) {
 function tsEntry(entry, id) {
   const lines = [];
   lines.push(`  {`);
-  lines.push(`    id: '${id}', formula: '${entry.formula}', displayFormula: '${subscriptDigits(entry.displayFormula ?? entry.formula)}',`);
-  lines.push(`    name: '${entry.name.replace(/'/g, "\\'")}', molarMass: mm(${JSON.stringify(countAtoms(entry)).replace(/\[/g, '[').replace(/\]/g, ']')}),`);
+  lines.push(
+    `    id: '${id}', formula: '${entry.formula}', displayFormula: '${subscriptDigits(entry.displayFormula ?? entry.formula)}',`,
+  );
+  lines.push(
+    `    name: '${entry.name.replace(/'/g, "\\'")}', molarMass: mm(${JSON.stringify(countAtoms(entry)).replace(/\[/g, '[').replace(/\]/g, ']')}),`,
+  );
   if (entry.class) lines.push(`    class: '${entry.class}',`);
   if (entry.stateAtSTP) lines.push(`    stateAtSTP: '${entry.stateAtSTP}',`);
   if (entry.unverified) lines.push(`    unverified: true,`);
   lines.push(`    structure: {`);
-  lines.push(`      atoms: [${entry.structure.atoms.map((a) => `atom('${a.element}')`).join(', ')}],`);
-  const bonds = entry.structure.bonds
-    .map((b) => `bond(${b.atoms[0]}, ${b.atoms[1]}, ${b.order}${b.kind === 'ionic' ? ", 'ionic'" : ''})`);
+  lines.push(
+    `      atoms: [${entry.structure.atoms.map((a) => `atom('${a.element}')`).join(', ')}],`,
+  );
+  const bonds = entry.structure.bonds.map(
+    (b) => `bond(${b.atoms[0]}, ${b.atoms[1]}, ${b.order}${b.kind === 'ionic' ? ", 'ionic'" : ''})`,
+  );
   lines.push(`      bonds: [${bonds.join(', ')}],`);
   lines.push(`    },`);
   lines.push(`  },`);
@@ -159,7 +168,9 @@ export const SUBSTANCE_CANDIDATES: Substance[] = [
   const body = `${header}${entries.join('\n')}\n];\n`;
   writeFileSync(OUT, body, 'utf-8');
 
-  console.log(`Включено: ${include.length} (из них на сверке: ${include.filter((i) => i.unverified).length})`);
+  console.log(
+    `Включено: ${include.length} (из них на сверке: ${include.filter((i) => i.unverified).length})`,
+  );
   console.log(`Пропущено: ${skipped.length}`);
   console.log(`Файл: ${OUT}`);
 }

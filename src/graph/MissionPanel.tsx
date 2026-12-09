@@ -23,7 +23,13 @@ interface MissionPanelProps {
 
 type ViewMode = 'source' | 'grade';
 
-function TopicGroup({ topic, onStartTask }: { topic: MissionTreeTopic; onStartTask: (file: string) => void }) {
+function TopicGroup({
+  topic,
+  onStartTask,
+}: {
+  topic: MissionTreeTopic;
+  onStartTask: (file: string) => void;
+}) {
   return (
     <details className="group">
       <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
@@ -39,7 +45,9 @@ function TopicGroup({ topic, onStartTask }: { topic: MissionTreeTopic; onStartTa
               onClick={() => onStartTask(item.file)}
             >
               {item.exercise && (
-                <span className="font-semibold text-emerald-700 dark:text-emerald-400">{item.exercise}.</span>
+                <span className="font-semibold text-emerald-700 dark:text-emerald-400">
+                  {item.exercise}.
+                </span>
               )}{' '}
               {item.title}
             </button>
@@ -75,7 +83,12 @@ export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelP
         </h2>
         <div className="flex items-center gap-1">
           {/* v0.39: переключатель вида дерева */}
-          <div role="group" aria-label={t('mission.view.label')} className="flex rounded-md border border-slate-300 dark:border-slate-600">
+          {/* biome-ignore lint/a11y/useSemanticElements: группа кнопок-переключателей, семантического аналога нет */}
+          <div
+            role="group"
+            aria-label={t('mission.view.label')}
+            className="flex rounded-md border border-slate-300 dark:border-slate-600"
+          >
             {(['source', 'grade'] as const).map((mode) => (
               <button
                 key={mode}

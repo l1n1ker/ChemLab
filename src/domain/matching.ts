@@ -78,10 +78,7 @@ function findIsomorphism(mol: GraphView, ref: GraphView): number[] | null {
  * Ищет вещество каталога, структурно совпадающее с молекулой.
  * null — соединение неизвестно каталогу (FR-6: ярлык «гипотетическое соединение»).
  */
-export function findCatalogMatch(
-  atoms: AtomInstance[],
-  bonds: Bond[],
-): CatalogMatch | null {
+export function findCatalogMatch(atoms: AtomInstance[], bonds: Bond[]): CatalogMatch | null {
   const indexOf = new Map(atoms.map((atom, i) => [atom.id, i]));
   const molPairs: [number, number, number, string][] = [];
   for (const bond of bonds) {
@@ -103,7 +100,9 @@ export function findCatalogMatch(
     const perm = findIsomorphism(mol, ref);
     if (perm) {
       const mapping = new Map<string, number>();
-      atoms.forEach((atom, i) => mapping.set(atom.id, perm[i]));
+      atoms.forEach((atom, i) => {
+        mapping.set(atom.id, perm[i]);
+      });
       return { substance, mapping };
     }
   }

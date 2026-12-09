@@ -66,7 +66,9 @@ function ionShells(baseShells: number[], charge: number): number[] {
   return shells;
 }
 
-export function builderReadout(state: Pick<BuilderState, 'protons' | 'neutrons' | 'electrons'>): BuilderReadout {
+export function builderReadout(
+  state: Pick<BuilderState, 'protons' | 'neutrons' | 'electrons'>,
+): BuilderReadout {
   const symbol = symbolByZ(state.protons);
   const charge = state.protons - state.electrons;
   let shells: number[] = [];
@@ -90,7 +92,10 @@ export function builderReadout(state: Pick<BuilderState, 'protons' | 'neutrons' 
 }
 
 /** Разбор атома на частицы: n — по основному изотопу (округлённая масса − Z). */
-export function atomToParticles(symbol: string, charge: number): { protons: number; neutrons: number; electrons: number } {
+export function atomToParticles(
+  symbol: string,
+  charge: number,
+): { protons: number; neutrons: number; electrons: number } {
   const facts = ELEMENT_FACTS[symbol];
   const protons = facts.atomicNumber;
   return {

@@ -13,13 +13,13 @@ export const ru = {
   'theme.light': 'Светлая',
   'theme.dark': 'Тёмная',
 
-
   'workspace.title': 'Рабочий стол',
   'builder.placeholder': 'Формула или название: H2O, H₂SO₄…',
   'builder.submit': 'Собрать',
   'builder.isomers': 'Одна формула — несколько веществ. Выберите структуру:',
   'builder.cancel': 'Отмена',
-  'builder.notFound': 'В каталоге нет такого вещества — структуру не выдумываем. Соберите вручную из атомов.',
+  'builder.notFound':
+    'В каталоге нет такого вещества — структуру не выдумываем. Соберите вручную из атомов.',
   'workspace.bondOrder.single': 'Одинарная',
   'workspace.bondOrder.double': 'Двойная',
   'workspace.bondOrder.triple': 'Тройная',
@@ -42,7 +42,8 @@ export const ru = {
   'error.monovalent.H': 'Водород одновалентен',
   'error.inert': '{element} — благородный газ и не образует соединений',
   'error.monovalent.other': 'У атома {element} уже заняты все валентности ({used} из {max})',
-  'error.valence-exceeded': 'У атома {element} не хватает валентности: нужно {used}, доступно {max}',
+  'error.valence-exceeded':
+    'У атома {element} не хватает валентности: нужно {used}, доступно {max}',
   'error.dismiss': 'Скрыть сообщение',
 
   'properties.title': 'Свойства вещества',
@@ -51,7 +52,8 @@ export const ru = {
   'properties.molarMass': 'Молярная масса',
   'properties.molarMass.unit': 'г/моль',
   'properties.composition': 'Состав',
-  'properties.hypothetical': 'Гипотетическое соединение — валентности соблюдены, но такого вещества нет в каталоге',
+  'properties.hypothetical':
+    'Гипотетическое соединение — валентности соблюдены, но такого вещества нет в каталоге',
   'properties.source.pubchem': 'Справочные значения: PubChem (на проверке)',
   'properties.unverified': 'на сверке — запись из задач, ждёт подтверждения (TR-8)',
   'formula.hillNote': 'запись по Хиллу — соединение вне каталога',
@@ -175,11 +177,13 @@ export const ru = {
   'settings.copied': 'Скопировано',
   'settings.close': 'Закрыть',
   'particle.protons.name': 'Протон',
-  'particle.protons.desc': 'Положительно заряженная частица ядра. Число протонов определяет химический элемент.',
+  'particle.protons.desc':
+    'Положительно заряженная частица ядра. Число протонов определяет химический элемент.',
   'particle.neutrons.name': 'Нейтрон',
   'particle.neutrons.desc': 'Нейтральная частица ядра. Число нейтронов определяет изотоп элемента.',
   'particle.electrons.name': 'Электрон',
-  'particle.electrons.desc': 'Отрицательно заряженная частица. Число электронов определяет заряд иона и химические свойства.',
+  'particle.electrons.desc':
+    'Отрицательно заряженная частица. Число электронов определяет заряд иона и химические свойства.',
   'builder.add': 'Зона сборки атома',
   'builder.title': 'Сборка атома',
   'builder.delete': 'Удалить зону сборки',
@@ -222,8 +226,10 @@ export const ru = {
   'about.code': 'Код: AGPL-3.0-only — исходники открыты, github.com/l1n1ker/ChemLab',
   'about.content': 'Контент и данные: CC BY 4.0',
   'about.sources': 'Источники данных и задач:',
-  'about.attributions': '• PubChem (NCBI) — общественное достояние: структуры, 3D-геометрия, свойства веществ\n• komed3/periodic-table — MIT: данные элементов периодической таблицы\n• Цвета CPK — общепринятая палитра Jmol\n• OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.) — CC BY 4.0: задачи, переведённые и адаптированные с английского\n• База знаний (микро-карточки «Почему так») — собственные тексты ChemLab, CC BY 4.0; кураторские ссылки — PubChem и Википедия',
-  'about.machineTranslation': 'Задачи, отмеченные «машинный перевод», переведены локальной моделью и ждут вычитки — сверяйтесь с оригиналом.',
+  'about.attributions':
+    '• PubChem (NCBI) — общественное достояние: структуры, 3D-геометрия, свойства веществ\n• komed3/periodic-table — MIT: данные элементов периодической таблицы\n• Цвета CPK — общепринятая палитра Jmol\n• OpenStax Chemistry 2e (Flowers P., Theopold K., Langley R., Robinson W. R.) — CC BY 4.0: задачи, переведённые и адаптированные с английского\n• База знаний (микро-карточки «Почему так») — собственные тексты ChemLab, CC BY 4.0; кураторские ссылки — PubChem и Википедия',
+  'about.machineTranslation':
+    'Задачи, отмеченные «машинный перевод», переведены локальной моделью и ждут вычитки — сверяйтесь с оригиналом.',
   'about.donate': 'Поддержать проект',
   'about.donateLink': 'Пожертвовать (ЮMoney)',
   'about.donateQrAlt': 'QR-код для пожертвования',

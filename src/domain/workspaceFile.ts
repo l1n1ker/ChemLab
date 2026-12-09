@@ -2,11 +2,11 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import type { AtomInstance, Bond } from './types';
 import type { BuilderState } from './atomBuilder';
+import { ELEMENTS } from './data/elements';
 import type { LabState, ReactionZone } from './labStore';
 import type { TaskDescriptor } from './missions';
-import { ELEMENTS } from './data/elements';
+import type { AtomInstance, Bond } from './types';
 
 /**
  * FR-23: файл рабочего пространства — единый артефакт обмена (JSON,
@@ -83,15 +83,7 @@ export function serializeWorkspace(
  * rejectionMessage: домен отдаёт код и деталь, UI переводит.
  */
 export interface WorkspaceParseError {
-  code:
-    | 'malformed'
-    | 'atom'
-    | 'bond'
-    | 'zone'
-    | 'note'
-    | 'builder'
-    | 'settings'
-    | 'mission';
+  code: 'malformed' | 'atom' | 'bond' | 'zone' | 'note' | 'builder' | 'settings' | 'mission';
   /** Какой объект и что не так — данные (id, символ, поле), не готовый текст. */
   detail?: string;
 }
@@ -125,11 +117,19 @@ function parseAtoms(raw: unknown): Record<string, AtomInstance> | WorkspaceParse
   const atoms: Record<string, AtomInstance> = {};
   for (const [key, value] of Object.entries(raw)) {
     if (!isRecord(value)) return { code: 'atom', detail: `атом «${key}»: не объект` };
-    if (value.id !== key) return { code: 'atom', detail: `атом «${key}»: id не совпадает с ключом записи` };
+    if (value.id !== key)
+      return { code: 'atom', detail: `атом «${key}»: id не совпадает с ключом записи` };
     if (typeof value.element !== 'string' || !(value.element in ELEMENTS)) {
-      return { code: 'atom', detail: `атом «${key}»: неизвестный элемент «${String(value.element)}»` };
+      return {
+        code: 'atom',
+        detail: `атом «${key}»: неизвестный элемент «${String(value.element)}»`,
+      };
     }
-    if (!isRecord(value.position) || !isFiniteNumber(value.position.x) || !isFiniteNumber(value.position.y)) {
+    if (
+      !isRecord(value.position) ||
+      !isFiniteNumber(value.position.x) ||
+      !isFiniteNumber(value.position.y)
+    ) {
       return { code: 'atom', detail: `атом «${key}»: некорректные координаты` };
     }
     if (value.charge !== undefined && !Number.isInteger(value.charge)) {
@@ -153,12 +153,14 @@ function parseBonds(
   const bonds: Record<string, Bond> = {};
   for (const [key, value] of Object.entries(raw)) {
     if (!isRecord(value)) return { code: 'bond', detail: `связь «${key}»: не объект` };
-    if (value.id !== key) return { code: 'bond', detail: `связь «${key}»: id не совпадает с ключом записи` };
+    if (value.id !== key)
+      return { code: 'bond', detail: `связь «${key}»: id не совпадает с ключом записи` };
     const atomIds = value.atomIds;
     if (!Array.isArray(atomIds) || atomIds.length !== 2 || !isId(atomIds[0]) || !isId(atomIds[1])) {
       return { code: 'bond', detail: `связь «${key}»: atomIds — не пара идентификаторов` };
     }
-    if (atomIds[0] === atomIds[1]) return { code: 'bond', detail: `связь «${key}»: атом связан сам с собой` };
+    if (atomIds[0] === atomIds[1])
+      return { code: 'bond', detail: `связь «${key}»: атом связан сам с собой` };
     if (!atoms[atomIds[0]] || !atoms[atomIds[1]]) {
       return { code: 'bond', detail: `связь «${key}»: ссылается на несуществующий атом` };
     }
@@ -168,7 +170,12 @@ function parseBonds(
     if (value.kind !== 'covalent' && value.kind !== 'ionic') {
       return { code: 'bond', detail: `связь «${key}»: неизвестный тип «${String(value.kind)}»` };
     }
-    bonds[key] = { id: key, atomIds: [atomIds[0], atomIds[1]], order: value.order, kind: value.kind };
+    bonds[key] = {
+      id: key,
+      atomIds: [atomIds[0], atomIds[1]],
+      order: value.order,
+      kind: value.kind,
+    };
   }
   return bonds;
 }
@@ -180,7 +187,9 @@ interface GeometryFields {
   height: number;
 }
 
-function isGeometry(value: Record<string, unknown>): value is Record<string, unknown> & GeometryFields {
+function isGeometry(
+  value: Record<string, unknown>,
+): value is Record<string, unknown> & GeometryFields {
   return (
     isFiniteNumber(value.x) &&
     isFiniteNumber(value.y) &&
@@ -198,10 +207,19 @@ function parseZones(raw: unknown): ReactionZone[] | WorkspaceParseError {
   for (const value of raw) {
     if (!isRecord(value) || !isId(value.id)) return { code: 'zone', detail: 'зона: нет id' };
     if (seen.has(value.id)) return { code: 'zone', detail: `зона «${value.id}»: дубликат id` };
-    if (typeof value.title !== 'string') return { code: 'zone', detail: `зона «${value.id}»: название не строка` };
-    if (!isGeometry(value)) return { code: 'zone', detail: `зона «${value.id}»: некорректная геометрия` };
+    if (typeof value.title !== 'string')
+      return { code: 'zone', detail: `зона «${value.id}»: название не строка` };
+    if (!isGeometry(value))
+      return { code: 'zone', detail: `зона «${value.id}»: некорректная геометрия` };
     seen.add(value.id);
-    zones.push({ id: value.id, title: value.title, x: value.x, y: value.y, width: value.width, height: value.height });
+    zones.push({
+      id: value.id,
+      title: value.title,
+      x: value.x,
+      y: value.y,
+      width: value.width,
+      height: value.height,
+    });
   }
   return zones;
 }
@@ -214,8 +232,10 @@ function parseNotes(raw: unknown): TextNote[] | WorkspaceParseError {
   for (const value of raw) {
     if (!isRecord(value) || !isId(value.id)) return { code: 'note', detail: 'карточка: нет id' };
     if (seen.has(value.id)) return { code: 'note', detail: `карточка «${value.id}»: дубликат id` };
-    if (typeof value.text !== 'string') return { code: 'note', detail: `карточка «${value.id}»: текст не строка` };
-    if (!isGeometry(value)) return { code: 'note', detail: `карточка «${value.id}»: некорректная геометрия` };
+    if (typeof value.text !== 'string')
+      return { code: 'note', detail: `карточка «${value.id}»: текст не строка` };
+    if (!isGeometry(value))
+      return { code: 'note', detail: `карточка «${value.id}»: некорректная геометрия` };
     if (value.image !== undefined && typeof value.image !== 'string') {
       return { code: 'note', detail: `карточка «${value.id}»: image не строка` };
     }
@@ -239,11 +259,21 @@ function parseBuilders(raw: unknown): BuilderState[] | WorkspaceParseError {
   const builders: BuilderState[] = [];
   const seen = new Set<string>();
   for (const value of raw) {
-    if (!isRecord(value) || !isId(value.id)) return { code: 'builder', detail: 'зона сборки: нет id' };
-    if (seen.has(value.id)) return { code: 'builder', detail: `зона сборки «${value.id}»: дубликат id` };
-    if (!isGeometry(value)) return { code: 'builder', detail: `зона сборки «${value.id}»: некорректная геометрия` };
-    if (!isNonNegativeInt(value.protons) || !isNonNegativeInt(value.neutrons) || !isNonNegativeInt(value.electrons)) {
-      return { code: 'builder', detail: `зона сборки «${value.id}»: счётчики p/n/e не целые неотрицательные` };
+    if (!isRecord(value) || !isId(value.id))
+      return { code: 'builder', detail: 'зона сборки: нет id' };
+    if (seen.has(value.id))
+      return { code: 'builder', detail: `зона сборки «${value.id}»: дубликат id` };
+    if (!isGeometry(value))
+      return { code: 'builder', detail: `зона сборки «${value.id}»: некорректная геометрия` };
+    if (
+      !isNonNegativeInt(value.protons) ||
+      !isNonNegativeInt(value.neutrons) ||
+      !isNonNegativeInt(value.electrons)
+    ) {
+      return {
+        code: 'builder',
+        detail: `зона сборки «${value.id}»: счётчики p/n/e не целые неотрицательные`,
+      };
     }
     seen.add(value.id);
     builders.push({
@@ -263,7 +293,12 @@ function parseBuilders(raw: unknown): BuilderState[] | WorkspaceParseError {
 function parseSettings(raw: unknown): WorkspaceSettings | WorkspaceParseError {
   if (raw === undefined) return {};
   if (!isRecord(raw)) return { code: 'settings' };
-  if (raw.theme !== undefined && raw.theme !== 'light' && raw.theme !== 'dark' && raw.theme !== 'system') {
+  if (
+    raw.theme !== undefined &&
+    raw.theme !== 'light' &&
+    raw.theme !== 'dark' &&
+    raw.theme !== 'system'
+  ) {
     return { code: 'settings' };
   }
   // FR-30 (v0.46): раскладка в файле игнорируется при загрузке, но сохраняется как строка.
@@ -277,9 +312,15 @@ function parseMission(raw: unknown): TaskDescriptor | undefined | WorkspaceParse
   if (raw === undefined) return undefined;
   if (!isRecord(raw)) return { code: 'mission', detail: 'mission: ожидается объект' };
   for (const field of ['id', 'topic', 'prompt', 'license'] as const) {
-    if (typeof raw[field] !== 'string') return { code: 'mission', detail: `mission: поле «${field}» не строка` };
+    if (typeof raw[field] !== 'string')
+      return { code: 'mission', detail: `mission: поле «${field}» не строка` };
   }
-  if (raw.translated !== undefined && raw.translated !== true && raw.translated !== false && raw.translated !== 'machine') {
+  if (
+    raw.translated !== undefined &&
+    raw.translated !== true &&
+    raw.translated !== false &&
+    raw.translated !== 'machine'
+  ) {
     return { code: 'mission', detail: 'mission: translated не boolean|«machine»' };
   }
   if (raw.attribution !== undefined && typeof raw.attribution !== 'string') {

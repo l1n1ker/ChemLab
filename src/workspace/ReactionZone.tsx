@@ -2,17 +2,17 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
+import { getSubstance } from '../domain/data/substances';
 import {
-  moleculeIdsInRect,
-  zoneInputRect,
-  zoneResultRect,
   type LabState,
   type LabStore,
+  moleculeIdsInRect,
   type ReactionZone as ReactionZoneModel,
+  zoneInputRect,
+  zoneResultRect,
 } from '../domain/labStore';
-import type { MoleculeView } from '../domain/types';
 import type { RunResult } from '../domain/reactionEngine';
-import { getSubstance } from '../domain/data/substances';
+import type { MoleculeView } from '../domain/types';
 import { Formula } from '../graph/format';
 import { t } from '../i18n/ru';
 import { IconGripVertical } from '../icons';
@@ -34,9 +34,18 @@ interface ReactionZoneProps {
 }
 
 /** FR-16: ошибки запуска — временное уведомление; успешный отчёт — заметка на столе (FR-15, v0.70). */
-function Outcome({ outcome, onClose }: { outcome: RunResult & { ok: false }; onClose: () => void }) {
+function Outcome({
+  outcome,
+  onClose,
+}: {
+  outcome: RunResult & { ok: false };
+  onClose: () => void;
+}) {
   return (
-    <div role="alert" className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-red-300 dark:bg-slate-800 dark:ring-red-800">
+    <div
+      role="alert"
+      className="fixed bottom-4 right-4 z-50 w-96 rounded-xl bg-white p-4 text-sm shadow-xl ring-1 ring-red-300 dark:bg-slate-800 dark:ring-red-800"
+    >
       <p className="font-semibold text-red-600 dark:text-red-300">
         {outcome.missing.length > 0 ? t('reaction.notEnough') : t('reaction.noReaction')}
       </p>
@@ -44,7 +53,8 @@ function Outcome({ outcome, onClose }: { outcome: RunResult & { ok: false }; onC
         <ul className="mt-1 text-slate-600 dark:text-slate-300">
           {outcome.missing.map((m) => (
             <li key={m.substanceId}>
-              <Formula formula={getSubstance(m.substanceId).displayFormula} /> {getSubstance(m.substanceId).name}:{' '}
+              <Formula formula={getSubstance(m.substanceId).displayFormula} />{' '}
+              {getSubstance(m.substanceId).name}:{' '}
               {t('reaction.need', { need: m.need, have: m.have })}
             </li>
           ))}
@@ -59,7 +69,8 @@ function Outcome({ outcome, onClose }: { outcome: RunResult & { ok: false }; onC
                 {reaction.equation}
                 <span className="text-slate-500">
                   {' '}
-                  — {t('reaction.missing', {
+                  —{' '}
+                  {t('reaction.missing', {
                     list: missingSubstanceIds.map((id) => getSubstance(id).name).join(', '),
                   })}
                 </span>
@@ -79,7 +90,12 @@ function Outcome({ outcome, onClose }: { outcome: RunResult & { ok: false }; onC
   );
 }
 
-function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone: ReactionZoneModel }) {
+function ZoneCard({
+  zone,
+  store,
+  state,
+  molecules,
+}: ReactionZoneProps & { zone: ReactionZoneModel }) {
   const input = zoneInputRect(zone);
   const result = zoneResultRect(zone);
   const reactantIds = new Set(moleculeIdsInRect(state, input));
@@ -107,7 +123,11 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
     e.stopPropagation();
     const start = { x: e.clientX, y: e.clientY, width: zone.width, height: zone.height };
     const onMove = (ev: PointerEvent) => {
-      store.resizeZone(zone.id, start.width + ev.clientX - start.x, start.height + ev.clientY - start.y);
+      store.resizeZone(
+        zone.id,
+        start.width + ev.clientX - start.x,
+        start.height + ev.clientY - start.y,
+      );
     };
     const onUp = () => {
       window.removeEventListener('pointermove', onMove);
@@ -190,10 +210,16 @@ function ZoneCard({ zone, store, state, molecules }: ReactionZoneProps & { zone:
       </div>
 
       {/* Подписи областей: вход слева, результат справа */}
-      <span className="zone-label absolute left-2 text-[10px] font-semibold uppercase tracking-wide" style={{ top: 36 }}>
+      <span
+        className="zone-label absolute left-2 text-[10px] font-semibold uppercase tracking-wide"
+        style={{ top: 36 }}
+      >
         {t('zone.input')}
       </span>
-      <span className="zone-label absolute text-[10px] font-semibold uppercase tracking-wide" style={{ left: zone.width / 2 + 8, top: 36 }}>
+      <span
+        className="zone-label absolute text-[10px] font-semibold uppercase tracking-wide"
+        style={{ left: zone.width / 2 + 8, top: 36 }}
+      >
         {t('zone.output')}
       </span>
       <div

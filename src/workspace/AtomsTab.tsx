@@ -4,7 +4,11 @@
 
 import { useState } from 'react';
 import { ELEMENTS } from '../domain/data/elements';
-import { PERIODIC_TABLE, type ElementCategory, type PeriodicEntry } from '../domain/data/periodicTable';
+import {
+  type ElementCategory,
+  PERIODIC_TABLE,
+  type PeriodicEntry,
+} from '../domain/data/periodicTable';
 import { fmt } from '../graph/format';
 import { t } from '../i18n/ru';
 import { useVisualSettings } from '../visualSettings';
@@ -56,14 +60,13 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
     if (filters.state !== 'any' && entry.stateAtSTP !== filters.state) return false;
     if (filters.valence !== 'any') {
       const element = ELEMENTS[entry.symbol];
-      if (!element || !element.valences.includes(Number(filters.valence))) return false;
+      if (!element?.valences.includes(Number(filters.valence))) return false;
     }
     if (rowSel !== null && entry.period !== rowSel) return false;
     if (colSel !== null && layout.positions[entry.number][0] !== colSel) return false;
     const q = search.trim().toLowerCase();
     if (q !== '') {
-      const hit =
-        entry.symbol.toLowerCase().startsWith(q) || entry.name.toLowerCase().includes(q);
+      const hit = entry.symbol.toLowerCase().startsWith(q) || entry.name.toLowerCase().includes(q);
       if (!hit) return false;
     }
     return true;
@@ -92,10 +95,14 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
         <select
           aria-label={t('shop.filter.category')}
           value={filters.category}
-          onChange={(e) => setFilters({ ...filters, category: e.target.value as Filters['category'] })}
+          onChange={(e) =>
+            setFilters({ ...filters, category: e.target.value as Filters['category'] })
+          }
           className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          <option value="any">{t('shop.filter.category')}: {t('shop.filter.any')}</option>
+          <option value="any">
+            {t('shop.filter.category')}: {t('shop.filter.any')}
+          </option>
           <option value="metal">{t('atomcard.category.metal')}</option>
           <option value="nonmetal">{t('atomcard.category.nonmetal')}</option>
           <option value="metalloid">{t('atomcard.category.metalloid')}</option>
@@ -106,7 +113,9 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
           onChange={(e) => setFilters({ ...filters, state: e.target.value as Filters['state'] })}
           className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          <option value="any">{t('shop.filter.state')}: {t('shop.filter.any')}</option>
+          <option value="any">
+            {t('shop.filter.state')}: {t('shop.filter.any')}
+          </option>
           <option value="solid">{t('properties.state.solid')}</option>
           <option value="liquid">{t('properties.state.liquid')}</option>
           <option value="gas">{t('properties.state.gas')}</option>
@@ -114,15 +123,23 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
         <select
           aria-label={t('shop.filter.valence')}
           value={filters.valence}
-          onChange={(e) => setFilters({ ...filters, valence: e.target.value as Filters['valence'] })}
+          onChange={(e) =>
+            setFilters({ ...filters, valence: e.target.value as Filters['valence'] })
+          }
           className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          <option value="any">{t('shop.filter.valence')}: {t('shop.filter.any')}</option>
+          <option value="any">
+            {t('shop.filter.valence')}: {t('shop.filter.any')}
+          </option>
           {['1', '2', '3', '4'].map((v) => (
-            <option key={v} value={v}>{v}</option>
+            <option key={v} value={v}>
+              {v}
+            </option>
           ))}
         </select>
-        <span className="text-slate-500 dark:text-slate-400">{t('shop.filter.matches', { count: activeMatches })}</span>
+        <span className="text-slate-500 dark:text-slate-400">
+          {t('shop.filter.matches', { count: activeMatches })}
+        </span>
         <button
           type="button"
           className="rounded-md bg-slate-200 px-2 py-1.5 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
@@ -133,7 +150,10 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
       </div>
 
       {rejectedHint && (
-        <div role="status" className="mb-2 flex items-center gap-2 rounded-md bg-amber-100 px-3 py-1.5 text-xs text-amber-800 dark:bg-slate-800 dark:text-amber-200">
+        <div
+          role="status"
+          className="mb-2 flex items-center gap-2 rounded-md bg-amber-100 px-3 py-1.5 text-xs text-amber-800 dark:bg-slate-800 dark:text-amber-200"
+        >
           {t('shop.filter.rejected')}
           <button type="button" className="underline" onClick={resetFilters}>
             {t('shop.filter.reset')}
@@ -154,7 +174,9 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
             aria-pressed={colSel === num}
             onClick={() => setColSel(colSel === num ? null : num)}
             className={`rounded px-0.5 py-0.5 text-center text-[9px] font-semibold ${
-              colSel === num ? 'bg-sky-600 text-white' : 'text-slate-400 hover:bg-slate-200 dark:text-slate-500 dark:hover:bg-slate-800'
+              colSel === num
+                ? 'bg-sky-600 text-white'
+                : 'text-slate-400 hover:bg-slate-200 dark:text-slate-500 dark:hover:bg-slate-800'
             }`}
           >
             {num}
@@ -165,12 +187,15 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
         <span />
         {layout.columnLabels.map((label, i) => (
           <button
+            // biome-ignore lint/suspicious/noArrayIndexKey: подписи колонок статичны (1–18, I A…VIII B), порядок не меняется
             key={label + i}
             type="button"
             aria-pressed={colSel === i + 1}
             onClick={() => setColSel(colSel === i + 1 ? null : i + 1)}
             className={`rounded px-0.5 py-1 text-center text-[10px] font-semibold ${
-              colSel === i + 1 ? 'bg-sky-600 text-white' : 'text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
+              colSel === i + 1
+                ? 'bg-sky-600 text-white'
+                : 'text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
             }`}
           >
             {label}
@@ -186,7 +211,9 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
               disabled={row > 7}
               onClick={() => setRowSel(rowSel === row ? null : row)}
               className={`rounded px-1 text-[10px] font-semibold ${
-                rowSel === row ? 'bg-sky-600 text-white' : 'text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
+                rowSel === row
+                  ? 'bg-sky-600 text-white'
+                  : 'text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
               } ${row > 7 ? 'opacity-40' : ''}`}
             >
               {row > 7 ? '*' : row}
@@ -197,6 +224,7 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
               const matched = matches(entry);
               const dimmed = !matched;
               return (
+                // biome-ignore lint/a11y/useSemanticElements: ячейка таблицы Менделеева — интерактивный элемент сетки, семантического аналога нет
                 <div
                   key={entry.number}
                   role="button"
@@ -205,7 +233,10 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
                   data-element-cell={entry.symbol}
                   data-dimmed={dimmed || undefined}
                   title={entry.name}
-                  style={{ gridColumn: col + 1, backgroundColor: elementColor(entry, vs.groupColors) }}
+                  style={{
+                    gridColumn: col + 1,
+                    backgroundColor: elementColor(entry, vs.groupColors),
+                  }}
                   className={`relative flex min-h-14 cursor-pointer flex-col items-center justify-start rounded px-0.5 pt-3 text-slate-900 transition-opacity ${
                     !active || dimmed ? 'opacity-25' : ''
                   } ${!active ? 'cursor-not-allowed' : ''} ${

@@ -77,7 +77,10 @@ export function suggestReactions(substanceIds: string[], limit = 3): ReactionSug
     return { reaction, missingSubstanceIds: missing, overlap };
   })
     .filter((s) => s.overlap > 0 && s.missingSubstanceIds.length > 0)
-    .sort((a, b) => a.missingSubstanceIds.length - b.missingSubstanceIds.length || b.overlap - a.overlap)
+    .sort(
+      (a, b) =>
+        a.missingSubstanceIds.length - b.missingSubstanceIds.length || b.overlap - a.overlap,
+    )
     .slice(0, limit)
     .map(({ reaction, missingSubstanceIds }) => ({ reaction, missingSubstanceIds }));
 }
@@ -95,8 +98,8 @@ function entry(substanceId: string, moles: number): ReactionReportEntry {
 
 /** FR-15: план реакции — лимитирующий реагент, расход, продукты, избыток. */
 export function planRun(molecules: ReactionMolecule[]): RunResult {
-  const known = molecules.filter((m): m is ReactionMolecule & { substanceId: string } =>
-    m.substanceId !== null,
+  const known = molecules.filter(
+    (m): m is ReactionMolecule & { substanceId: string } => m.substanceId !== null,
   );
   const distinctIds = [...new Set(known.map((m) => m.substanceId))];
   const suggestions = suggestReactions(distinctIds);
@@ -198,7 +201,9 @@ export function formatReactionNote(report: ReactionReport): string {
   lines.push(`${report.reaction.equation} — ${TYPE_RU[report.reaction.type]}`);
   lines.push('Израсходовано:');
   for (const e of report.consumed) {
-    lines.push(`  ${entryLine(e)}${e.substanceId === report.limitingSubstanceId ? ' (лимитирующий)' : ''}`);
+    lines.push(
+      `  ${entryLine(e)}${e.substanceId === report.limitingSubstanceId ? ' (лимитирующий)' : ''}`,
+    );
   }
   lines.push('Получено:');
   for (const e of report.produced) lines.push(`  ${entryLine(e)}`);
@@ -211,7 +216,9 @@ export function formatReactionNote(report: ReactionReport): string {
     const badges: string[] = [];
     if (info.enthalpyKjPerMol !== undefined) {
       const dh = String(info.enthalpyKjPerMol).replace('-', '−');
-      badges.push(`${info.enthalpyKjPerMol < 0 ? 'Экзотермическая' : 'Эндотермическая'}, ΔH = ${dh} кДж/моль`);
+      badges.push(
+        `${info.enthalpyKjPerMol < 0 ? 'Экзотермическая' : 'Эндотермическая'}, ΔH = ${dh} кДж/моль`,
+      );
     }
     if (info.reversible) badges.push('обратимая ⇌');
     if (badges.length > 0) lines.push(badges.join(' · '));

@@ -26,6 +26,7 @@ const OFFSETS: Record<number, number[]> = {
 
 export function BondLayer({ atoms, bonds, onMenu }: BondLayerProps) {
   return (
+    // biome-ignore lint/a11y/noSvgWithoutTitle: интерактивный слой связей; у каждой линии-связи свой aria-label
     <svg className="pointer-events-none absolute inset-0 h-full w-full">
       {Object.values(bonds).map((bond) => {
         const a = atoms[bond.atomIds[0]];
@@ -49,12 +50,19 @@ export function BondLayer({ atoms, bonds, onMenu }: BondLayerProps) {
                 y2={b.position.y + ny * offset}
                 // FR-42 (v0.59): цвет/толщина связей — из настроек визуала;
                 // ионная связь остаётся фиолетовой (тип связи, DR-4).
-                className={bond.kind === 'ionic' ? 'stroke-violet-500 dark:stroke-violet-300' : undefined}
-                style={bond.kind === 'ionic' ? undefined : { stroke: 'var(--vs-bond)', strokeWidth: 'var(--vs-bond-w)' }}
+                className={
+                  bond.kind === 'ionic' ? 'stroke-violet-500 dark:stroke-violet-300' : undefined
+                }
+                style={
+                  bond.kind === 'ionic'
+                    ? undefined
+                    : { stroke: 'var(--vs-bond)', strokeWidth: 'var(--vs-bond-w)' }
+                }
                 strokeWidth={bond.kind === 'ionic' ? 2.5 : undefined}
                 strokeDasharray={bond.kind === 'ionic' ? '7 5' : undefined}
               />
             ))}
+            {/* biome-ignore lint/a11y/useSemanticElements: SVG-линия связи, семантического аналога нет */}
             <line
               data-bond-id={bond.id}
               role="button"

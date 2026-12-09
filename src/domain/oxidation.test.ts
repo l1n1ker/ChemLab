@@ -14,10 +14,14 @@ import type { BondKind } from './types';
  */
 
 function build(id: string) {
-  return buildMoleculeFromSubstance(id, { x: 0, y: 0 }, (() => {
-    let seq = 0;
-    return () => `t${++seq}`;
-  })());
+  return buildMoleculeFromSubstance(
+    id,
+    { x: 0, y: 0 },
+    (() => {
+      let seq = 0;
+      return () => `t${++seq}`;
+    })(),
+  );
 }
 
 function os(id: string): Map<string, number[]> {
@@ -67,8 +71,7 @@ describe('Степени окисления (SPEC.md 6.2, v0.6)', () => {
   it('сумма степеней окисления = 0 для нейтральной молекулы (CaCO₃)', () => {
     const states = os('caco3');
     // Ca: +2, C: +4, три O по −2 → 2 + 4 − 6 = 0
-    const total =
-      states.get('Ca')![0] + states.get('C')![0] + 3 * states.get('O')![0];
+    const total = states.get('Ca')![0] + states.get('C')![0] + 3 * states.get('O')![0];
     expect(total).toBe(0);
   });
 });

@@ -25,7 +25,7 @@
  * Запуск: node tools/verifyCandidates.mjs [--retry] [--limit N]
  */
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -55,8 +55,16 @@ function loadSymbolByNumber() {
 // --- Состав кандидата ------------------------------------------------------------
 
 const SUBSCRIPTS = {
-  '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
-  '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+  '₀': '0',
+  '₁': '1',
+  '₂': '2',
+  '₃': '3',
+  '₄': '4',
+  '₅': '5',
+  '₆': '6',
+  '₇': '7',
+  '₈': '8',
+  '₉': '9',
 };
 
 function parseFormulaLoose(raw) {
@@ -168,9 +176,7 @@ async function fetchRecord(cid) {
       `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/${cid}/JSON?record_type=3d`,
     );
   } catch {
-    record = await fetchJson(
-      `https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/${cid}/JSON`,
-    );
+    record = await fetchJson(`https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/${cid}/JSON`);
   }
   writeFileSync(file, JSON.stringify(record));
   return record;
@@ -221,7 +227,10 @@ function pubchemBondSet(compound, symbolByNumber) {
   for (let i = 0; i < aid1.length; i++) {
     const o = order[i];
     if (![1, 2, 3].includes(o)) return null; // ароматические и пр. — честный конфликт
-    const pair = [symbolByNumber.get(elements[aid1[i] - 1]), symbolByNumber.get(elements[aid2[i] - 1])]
+    const pair = [
+      symbolByNumber.get(elements[aid1[i] - 1]),
+      symbolByNumber.get(elements[aid2[i] - 1]),
+    ]
       .sort()
       .join('-');
     const key = `${pair}:${o}`;
@@ -254,7 +263,13 @@ async function main() {
   console.log(`Кандидатов: ${Object.keys(store.candidates).length}, к сверке: ${queue.length}`);
 
   let done = 0;
-  const stats = { 'verified-structure': 0, 'verified-formula': 0, conflict: 0, 'formula-mismatch': 0, 'not-found': 0 };
+  const stats = {
+    'verified-structure': 0,
+    'verified-formula': 0,
+    conflict: 0,
+    'formula-mismatch': 0,
+    'not-found': 0,
+  };
 
   for (const [key, candidate] of queue) {
     if (done >= limit) break;
@@ -271,35 +286,73 @@ async function main() {
         const ourCounts = parseFormulaLoose(candidate.formula);
         const theirCounts = compound ? pubchemCounts(compound, symbolByNumber) : null;
         if (!compound || !ourCounts || !theirCounts) {
-          verification.results[key] = { status: 'formula-mismatch', cid: found.cid, name: candidate.name, via: found.query };
+          verification.results[key] = {
+            status: 'formula-mismatch',
+            cid: found.cid,
+            name: candidate.name,
+            via: found.query,
+          };
           stats['formula-mismatch']++;
         } else if (!sameCounts(ourCounts, theirCounts)) {
           verification.results[key] = {
-            status: 'formula-mismatch', cid: found.cid, name: candidate.name, via: found.query,
-            ours: countsToHill(ourCounts), theirs: countsToHill(theirCounts),
+            status: 'formula-mismatch',
+            cid: found.cid,
+            name: candidate.name,
+            via: found.query,
+            ours: countsToHill(ourCounts),
+            theirs: countsToHill(theirCounts),
           };
           stats['formula-mismatch']++;
-          console.log(`✗ ${candidate.formula} — ${candidate.name}: состав разошёлся (${countsToHill(theirCounts)})`);
+          console.log(
+            `✗ ${candidate.formula} — ${candidate.name}: состав разошёлся (${countsToHill(theirCounts)})`,
+          );
         } else {
           const ourBonds = candidateBondSet(candidate.structure);
           const theirBonds = pubchemBondSet(compound, symbolByNumber);
           if (theirBonds === null) {
-            verification.results[key] = { status: 'conflict', cid: found.cid, name: candidate.name, via: found.query, detail: 'у PubChem ароматические/нестандартные связи' };
+            verification.results[key] = {
+              status: 'conflict',
+              cid: found.cid,
+              name: candidate.name,
+              via: found.query,
+              detail: 'у PubChem ароматические/нестандартные связи',
+            };
             stats.conflict++;
-            console.log(`⚠ ${candidate.formula} — ${candidate.name}: ароматические связи у PubChem`);
+            console.log(
+              `⚠ ${candidate.formula} — ${candidate.name}: ароматические связи у PubChem`,
+            );
           } else if (theirBonds.size === 0 && ourBonds.size === 0) {
-            verification.results[key] = { status: 'verified-formula', cid: found.cid, name: candidate.name, via: found.query };
+            verification.results[key] = {
+              status: 'verified-formula',
+              cid: found.cid,
+              name: candidate.name,
+              via: found.query,
+            };
             stats['verified-formula']++;
           } else if (theirBonds.size === 0 && ourBonds.size > 0) {
             // Ионное твёрдое: PubChem не хранит граф — сверка по конвенции.
-            verification.results[key] = { status: 'verified-formula', cid: found.cid, name: candidate.name, via: found.query, detail: 'у PubChem нет графа связей (ионное)' };
+            verification.results[key] = {
+              status: 'verified-formula',
+              cid: found.cid,
+              name: candidate.name,
+              via: found.query,
+              detail: 'у PubChem нет графа связей (ионное)',
+            };
             stats['verified-formula']++;
           } else if (sameBondSet(ourBonds, theirBonds)) {
-            verification.results[key] = { status: 'verified-structure', cid: found.cid, name: candidate.name, via: found.query };
+            verification.results[key] = {
+              status: 'verified-structure',
+              cid: found.cid,
+              name: candidate.name,
+              via: found.query,
+            };
             stats['verified-structure']++;
           } else {
             verification.results[key] = {
-              status: 'conflict', cid: found.cid, name: candidate.name, via: found.query,
+              status: 'conflict',
+              cid: found.cid,
+              name: candidate.name,
+              via: found.query,
               detail: `наши: ${[...ourBonds.entries()].map(([k, v]) => `${k}x${v}`).join(' ')}; pubchem: ${[...theirBonds.entries()].map(([k, v]) => `${k}x${v}`).join(' ')}`,
             };
             stats.conflict++;
@@ -308,7 +361,11 @@ async function main() {
         }
       }
     } catch (err) {
-      verification.results[key] = { status: 'not-found', name: candidate.name, detail: String(err.message ?? err) };
+      verification.results[key] = {
+        status: 'not-found',
+        name: candidate.name,
+        detail: String(err.message ?? err),
+      };
       stats['not-found']++;
       console.log(`? ${candidate.formula} — ${candidate.name}: ${err.message}`);
     }
@@ -323,9 +380,16 @@ async function main() {
   // Снятие unverified у сверенных (P1: только после сверки).
   let unflagged = 0;
   for (const [key, result] of Object.entries(verification.results)) {
-    if ((result.status === 'verified-structure' || result.status === 'verified-formula') && store.candidates[key]) {
+    if (
+      (result.status === 'verified-structure' || result.status === 'verified-formula') &&
+      store.candidates[key]
+    ) {
       delete store.candidates[key].unverified;
-      store.candidates[key].verification = { source: 'pubchem', cid: result.cid, status: result.status };
+      store.candidates[key].verification = {
+        source: 'pubchem',
+        cid: result.cid,
+        status: result.status,
+      };
       unflagged++;
     }
   }

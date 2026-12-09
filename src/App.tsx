@@ -5,19 +5,19 @@
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { deriveMolecules, LabStore } from './domain/labStore';
 import type { MissionTree } from './domain/missions';
+import { placeCart } from './domain/placement';
 import { parseWorkspace } from './domain/workspaceFile';
-import { ResultModal } from './graph/ResultModal';
 import { AboutModal } from './graph/AboutModal';
 import { MissionPanel } from './graph/MissionPanel';
-import { t } from './i18n/ru';
-import { fileErrorMessage } from './i18n/fileErrorMessage';
-import { readStoredTheme, setStoredTheme } from './theme';
-import { IconInfo, IconSettings } from './icons';
+import { ResultModal } from './graph/ResultModal';
 import { SettingsModal } from './graph/SettingsModal';
+import { fileErrorMessage } from './i18n/fileErrorMessage';
+import { t } from './i18n/ru';
+import { IconInfo, IconSettings } from './icons';
 import { ThemeSwitcher } from './ThemeSwitcher';
+import { readStoredTheme, setStoredTheme } from './theme';
 import { AtomCardContent } from './workspace/AtomCard';
-import { placeCart } from './domain/placement';
-import { ShopModal, type CartEntry } from './workspace/ShopModal';
+import { type CartEntry, ShopModal } from './workspace/ShopModal';
 import { WorkspaceCanvas } from './workspace/WorkspaceCanvas';
 
 /**
@@ -103,7 +103,12 @@ export function App() {
       ys.push(rect.y, rect.y + rect.height);
     }
     if (xs.length === 0) return null;
-    return { minX: Math.min(...xs), minY: Math.min(...ys), maxX: Math.max(...xs), maxY: Math.max(...ys) };
+    return {
+      minX: Math.min(...xs),
+      minY: Math.min(...ys),
+      maxX: Math.max(...xs),
+      maxY: Math.max(...ys),
+    };
   }
 
   // FR-23 (v0.52): после загрузки файла видимая область
@@ -251,11 +256,7 @@ export function App() {
         />
       </main>
 
-      <ShopModal
-        open={shopOpen}
-        onClose={() => setShopOpen(false)}
-        onDone={handleCartDone}
-      />
+      <ShopModal open={shopOpen} onClose={() => setShopOpen(false)} onDone={handleCartDone} />
 
       <ResultModal
         molecule={inspected}

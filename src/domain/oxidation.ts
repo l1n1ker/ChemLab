@@ -15,10 +15,7 @@ import type { AtomInstance, Bond } from './types';
  * Результат для каталожных веществ совпадает со справочным (H₂O: H +1, O −2;
  * CO₂: C +4; NaCl: Na +1, Cl −1; Fe₂O₃: Fe +3).
  */
-export function oxidationStates(
-  atoms: AtomInstance[],
-  bonds: Bond[],
-): Map<string, number> {
+export function oxidationStates(atoms: AtomInstance[], bonds: Bond[]): Map<string, number> {
   const byId = new Map(atoms.map((a) => [a.id, a]));
   const states = new Map<string, number>(atoms.map((a) => [a.id, 0]));
 

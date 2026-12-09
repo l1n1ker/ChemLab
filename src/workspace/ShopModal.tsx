@@ -4,13 +4,13 @@
 
 import { useEffect, useState } from 'react';
 import { getSubstance } from '../domain/data/substances';
-import { fmt, Formula } from '../graph/format';
+import { Formula, fmt } from '../graph/format';
 import { KbBlock } from '../graph/KbBlock';
 import { useDraggable } from '../graph/useDraggable';
 import { t } from '../i18n/ru';
 import { AtomCardContent } from './AtomCard';
-import { getLayout } from './layouts';
 import { AtomsTab } from './AtomsTab';
+import { getLayout } from './layouts';
 import { SubstancesTab } from './SubstancesTab';
 
 /**
@@ -83,16 +83,21 @@ function SubstanceInfo({ id }: { id: string }) {
           <div className="flex justify-between gap-2">
             <dt className="text-slate-500 dark:text-slate-400">{t('properties.density')}</dt>
             <dd className="text-slate-900 dark:text-slate-100">
-              {fmt(properties.density, 2)} {t(`properties.densityUnit.${properties.densityUnit ?? 'g/cm3'}`)}
+              {fmt(properties.density, 2)}{' '}
+              {t(`properties.densityUnit.${properties.densityUnit ?? 'g/cm3'}`)}
             </dd>
           </div>
         )}
       </dl>
       {substance.propertiesSource === 'pubchem' && (
-        <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">{t('properties.source.pubchem')}</p>
+        <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">
+          {t('properties.source.pubchem')}
+        </p>
       )}
       {substance.unverified && (
-        <p className="mt-1 text-xs font-medium text-amber-500 dark:text-amber-400">{t('properties.unverified')}</p>
+        <p className="mt-1 text-xs font-medium text-amber-500 dark:text-amber-400">
+          {t('properties.unverified')}
+        </p>
       )}
       <KbBlock entityRef={`substance:${substance.id}`} />
     </div>
@@ -147,10 +152,12 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
   }));
 
   return (
+    // biome-ignore lint/a11y/noStaticElementInteractions lint/a11y/useKeyWithClickEvents: backdrop-закрытие модалки; с клавиатуры — Esc
     <div
       className="fixed inset-0 z-40 flex items-center justify-center bg-black/60"
       onClick={close}
     >
+      {/* biome-ignore lint/a11y/useKeyWithClickEvents: stopPropagation клика внутри диалога, элемент не интерактивный */}
       <div
         role="dialog"
         aria-label={t('shop.open')}
@@ -167,11 +174,14 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
             {(['atoms', 'substances'] as const).map((tabId) => (
               <button
                 key={tabId}
+                type="button"
                 role="tab"
                 aria-selected={tab === tabId}
                 onClick={() => switchTab(tabId)}
                 className={`rounded-md px-3 py-1.5 text-sm font-semibold ${
-                  tab === tabId ? 'bg-sky-500 text-white' : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
+                  tab === tabId
+                    ? 'bg-sky-500 text-white'
+                    : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
                 }`}
               >
                 {t(`shop.tab.${tabId}`)}
@@ -209,7 +219,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
 
           {/* v0.44: правая колонка — информация об объекте под указателем + поднос */}
           <div className="flex w-64 shrink-0 flex-col border-l border-slate-200 dark:border-slate-700">
-            <div
+            <section
               className="min-h-0 flex-1 overflow-y-auto p-3"
               aria-label={t('shop.info.empty')}
             >
@@ -222,7 +232,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
               ) : (
                 <SubstanceInfo id={info.id} />
               )}
-            </div>
+            </section>
 
             {/* Поднос (бывшая корзина, v0.44) */}
             <div className="border-t border-slate-200 p-3 dark:border-slate-700">
@@ -242,7 +252,9 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
               </div>
               <div className="mb-2 flex min-h-8 flex-wrap items-center gap-1.5">
                 {chips.length === 0 && (
-                  <span className="text-xs text-slate-400 dark:text-slate-500">{t('shop.cart.empty')}</span>
+                  <span className="text-xs text-slate-400 dark:text-slate-500">
+                    {t('shop.cart.empty')}
+                  </span>
                 )}
                 {chips.map(({ key, count }) => {
                   const [kind, id] = key.split(':');
@@ -254,7 +266,11 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                       onClick={() => decrement(key)}
                       className="rounded-full bg-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-800 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-100 dark:hover:bg-slate-600"
                     >
-                      {kind === 'substance' ? <Formula formula={getSubstance(id).displayFormula} /> : id}
+                      {kind === 'substance' ? (
+                        <Formula formula={getSubstance(id).displayFormula} />
+                      ) : (
+                        id
+                      )}
                       {count > 1 ? ` ×${count}` : ''}
                     </button>
                   );

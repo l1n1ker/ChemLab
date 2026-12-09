@@ -8,15 +8,29 @@ import type { Substance } from './types';
 
 describe('parseFormulaLoose (FR-25): толерантный парсер', () => {
   it('H2O, H₂O, OH2 — одинаковый состав', () => {
-    const expected = new Map([['H', 2], ['O', 1]]);
+    const expected = new Map([
+      ['H', 2],
+      ['O', 1],
+    ]);
     expect(parseFormulaLoose('H2O')).toEqual(expected);
     expect(parseFormulaLoose('H₂O')).toEqual(expected);
-    expect(parseFormulaLoose('OH2')).toEqual(new Map([['O', 1], ['H', 2]]));
+    expect(parseFormulaLoose('OH2')).toEqual(
+      new Map([
+        ['O', 1],
+        ['H', 2],
+      ]),
+    );
     expect(canonicalFormulaKey('OH2')).toBe(canonicalFormulaKey('H2O'));
   });
 
   it('скобки с множителем: Ca(OH)2 → Ca, 2O, 2H', () => {
-    expect(parseFormulaLoose('Ca(OH)2')).toEqual(new Map([['Ca', 1], ['O', 2], ['H', 2]]));
+    expect(parseFormulaLoose('Ca(OH)2')).toEqual(
+      new Map([
+        ['Ca', 1],
+        ['O', 2],
+        ['H', 2],
+      ]),
+    );
     expect(canonicalFormulaKey('Ca(OH)₂')).toBe(canonicalFormulaKey('CaO2H2'));
   });
 

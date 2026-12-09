@@ -106,7 +106,7 @@ describe('FR-28: магазин — модалка с периодической
     const atoms = atomNodes(container);
     expect(atoms).toHaveLength(3);
     expect(atoms.map((a) => a.style.top)).toEqual(['70px', '70px', '70px']);
-    const xs = atoms.map((a) => parseInt(a.style.left)).sort((a, b) => a - b);
+    const xs = atoms.map((a) => parseInt(a.style.left, 10)).sort((a, b) => a - b);
     expect(xs).toEqual([60, 140, 220]);
   });
 
@@ -137,7 +137,9 @@ describe('FR-3 (v0.74): бейдж свободной валентности с 
     await openShop(user);
     await user.dblClick(cell('O'));
     await user.click(screen.getByRole('button', { name: 'Готово' }));
-    const badge = screen.getByTitle('Свободная валентность: 2 — сколько связей атом ещё может образовать');
+    const badge = screen.getByTitle(
+      'Свободная валентность: 2 — сколько связей атом ещё может образовать',
+    );
     expect(badge).toBeInTheDocument();
     expect(badge.textContent).toBe('2');
   });
@@ -160,7 +162,9 @@ describe('FR-29: фильтры и поиск таблицы', () => {
     await user.click(na);
     expect(screen.getByText('Элемент не соответствует фильтру')).toBeInTheDocument();
 
-    await user.click(within(screen.getByRole('status')).getByRole('button', { name: 'Сбросить фильтры' }));
+    await user.click(
+      within(screen.getByRole('status')).getByRole('button', { name: 'Сбросить фильтры' }),
+    );
     expect(screen.getByText('Совпадений: 118')).toBeInTheDocument();
   });
 
@@ -227,7 +231,9 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
     expect(labels[0].textContent).toContain('H2O');
 
     // FR-34 (v0.23): молярная масса — в меню свойств по клику на формулу.
-    await user.click(within(labels[0] as HTMLElement).getByRole('button', { name: 'Свойства вещества' }));
+    await user.click(
+      within(labels[0] as HTMLElement).getByRole('button', { name: 'Свойства вещества' }),
+    );
     const menu = screen.getByRole('menu', { name: 'Свойства вещества' });
     expect(menu.textContent).toContain('Вода');
     expect(menu.textContent).toContain('18,015');
@@ -268,7 +274,9 @@ describe('FR-31/FR-32: вкладка «Вещества»', () => {
     expect(list.querySelector('[data-substance-card="h2o"]')).not.toBeNull();
     // …а панель фильтров — снаружи и потому остаётся на месте при прокрутке.
     expect(list.contains(screen.getByLabelText('Класс'))).toBe(false);
-    expect(list.contains(screen.getByPlaceholderText('Поиск: символ, название, формула'))).toBe(false);
+    expect(list.contains(screen.getByPlaceholderText('Поиск: символ, название, формула'))).toBe(
+      false,
+    );
   });
 });
 
@@ -282,7 +290,9 @@ describe('FR-4/FR-5: связи на столе', () => {
     expect(label.textContent).toContain('H2O');
 
     // FR-34 (v0.23): свойства — по клику на формулу.
-    await user.click(within(label as HTMLElement).getByRole('button', { name: 'Свойства вещества' }));
+    await user.click(
+      within(label as HTMLElement).getByRole('button', { name: 'Свойства вещества' }),
+    );
     const menu = screen.getByRole('menu', { name: 'Свойства вещества' });
     expect(menu.textContent).toContain('Вода');
     expect(menu.textContent).toContain('18,015');
@@ -997,7 +1007,9 @@ describe('FR-13/FR-39 (v0.23): призраки, возврат, копия зо
     await user.click(within(label).getByRole('button', { name: 'Свойства вещества' }));
     await user.click(screen.getByRole('menuitem', { name: 'Разложить на реагенты' }));
 
-    const labels = [...container.querySelectorAll('[data-molecule-label]')].map((l) => l.textContent);
+    const labels = [...container.querySelectorAll('[data-molecule-label]')].map(
+      (l) => l.textContent,
+    );
     expect(labels.filter((t) => t?.includes('H2'))).toHaveLength(2);
     expect(labels.filter((t) => t?.includes('O2'))).toHaveLength(1);
     expect(atomNodes(container)).toHaveLength(6);
@@ -1072,7 +1084,9 @@ describe('FR-13 (v0.24): универсальная кнопка возврат�
     await user.click(revert);
 
     // Продукты разложены: 2 H₂ + O₂.
-    const labels = [...container.querySelectorAll('[data-molecule-label]')].map((l) => l.textContent);
+    const labels = [...container.querySelectorAll('[data-molecule-label]')].map(
+      (l) => l.textContent,
+    );
     expect(labels.filter((t) => t?.includes('H2'))).toHaveLength(2);
     expect(labels.filter((t) => t?.includes('O2'))).toHaveLength(1);
 
@@ -1341,9 +1355,7 @@ describe('FR-36 (v0.38): задания — ссылки справа, карт�
 
     // Стол пуст (вещества ученик собирает сам), условие — карточка на столе.
     // Файл задания подгружается лениво — ждём появления карточки.
-    await waitFor(() =>
-      expect(container.querySelector('[data-note-id] textarea')).not.toBeNull(),
-    );
+    await waitFor(() => expect(container.querySelector('[data-note-id] textarea')).not.toBeNull());
     expect(atomNodes(container)).toHaveLength(0);
     const note = container.querySelector('[data-note-id] textarea') as HTMLTextAreaElement;
     expect(note.value).toContain('ЗАДАНИЕ');
@@ -1534,8 +1546,12 @@ describe('FR-42 (v0.58): настройки визуала', () => {
     render(<App />);
 
     await user.click(screen.getByRole('button', { name: 'Настройки визуала' }));
-    fireEvent.change(screen.getByRole('slider', { name: 'Толщина границы атома' }), { target: { value: '5' } });
-    fireEvent.change(screen.getByRole('slider', { name: 'Толщина связей' }), { target: { value: '4.5' } });
+    fireEvent.change(screen.getByRole('slider', { name: 'Толщина границы атома' }), {
+      target: { value: '5' },
+    });
+    fireEvent.change(screen.getByRole('slider', { name: 'Толщина связей' }), {
+      target: { value: '4.5' },
+    });
     fireEvent.change(screen.getByLabelText('Граница атома'), { target: { value: '#123456' } });
     fireEvent.change(screen.getByLabelText('Линии связей'), { target: { value: '#654321' } });
 

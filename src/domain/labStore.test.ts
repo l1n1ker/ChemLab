@@ -3,11 +3,17 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
-import { LabStore, deriveMolecules, moleculeIdsInRect, zoneInputRect, zoneResultRect } from './labStore';
+import { rejectionMessage } from '../i18n/rejectionMessage';
 import { ELEMENTS } from './data/elements';
 import { ELEMENT_FACTS } from './data/elementsFacts.generated';
+import {
+  deriveMolecules,
+  LabStore,
+  moleculeIdsInRect,
+  zoneInputRect,
+  zoneResultRect,
+} from './labStore';
 import { freeValence } from './validation';
-import { rejectionMessage } from '../i18n/rejectionMessage';
 
 describe('DR-1/FR-4: создание связей и объединение в молекулу', () => {
   it('US-1: O + 2H, связи O–H и O–H → одна молекула из трёх атомов', () => {
@@ -294,7 +300,11 @@ describe('FR-13/FR-17 (v0.23): призраки реагентов и возвр
     lab.addSubstance('h2', { x: 140, y: 470 });
     lab.addSubstance('o2', { x: 220, y: 470 });
     const molecules = deriveMolecules(lab.getSnapshot());
-    lab.runReaction(molecules.map((m) => m.id), { origin: { x: 300, y: 450 }, width: 160 }, zoneId);
+    lab.runReaction(
+      molecules.map((m) => m.id),
+      { origin: { x: 300, y: 450 }, width: 160 },
+      zoneId,
+    );
     return { lab, zoneId };
   }
 
@@ -315,7 +325,9 @@ describe('FR-13/FR-17 (v0.23): призраки реагентов и возвр
     const state = lab.getSnapshot();
     expect(state.ghosts[zoneId]).toBeUndefined();
     expect(Object.keys(state.atoms)).toHaveLength(6);
-    const substances = deriveMolecules(state).map((m) => m.substance?.id).sort();
+    const substances = deriveMolecules(state)
+      .map((m) => m.substance?.id)
+      .sort();
     expect(substances).toEqual(['h2', 'h2', 'o2']);
   });
 
@@ -332,7 +344,11 @@ describe('FR-13/FR-17 (v0.23): призраки реагентов и возвр
     const { lab, zoneId } = labWithRun();
     lab.revertReaction(zoneId);
     const molecules = deriveMolecules(lab.getSnapshot());
-    lab.runReaction(molecules.map((m) => m.id), { origin: { x: 300, y: 450 }, width: 160 }, zoneId);
+    lab.runReaction(
+      molecules.map((m) => m.id),
+      { origin: { x: 300, y: 450 }, width: 160 },
+      zoneId,
+    );
     expect(Object.keys(lab.getSnapshot().ghosts[zoneId].atoms)).toHaveLength(6);
   });
 
@@ -347,7 +363,9 @@ describe('FR-13/FR-17 (v0.23): призраки реагентов и возвр
 
   it('перенос зоны сдвигает и призраков реагентов (FR-13, v0.22)', () => {
     const { lab, zoneId } = labWithRun();
-    const before = Object.values(lab.getSnapshot().ghosts[zoneId].atoms).map((a) => ({ ...a.position }));
+    const before = Object.values(lab.getSnapshot().ghosts[zoneId].atoms).map((a) => ({
+      ...a.position,
+    }));
     lab.moveZoneBy(zoneId, { x: 40, y: 25 });
     const after = Object.values(lab.getSnapshot().ghosts[zoneId].atoms).map((a) => a.position);
     expect(after).toHaveLength(before.length);
@@ -420,7 +438,11 @@ describe('FR-13 (v0.23): копия зоны и авторастягивание
     lab.addSubstance('o2', { x: 220, y: 450 });
 
     const molecules = deriveMolecules(lab.getSnapshot());
-    lab.runReaction(molecules.map((m) => m.id), { origin: { x: 240, y: 420 }, width: 120 }, zoneId);
+    lab.runReaction(
+      molecules.map((m) => m.id),
+      { origin: { x: 240, y: 420 }, width: 120 },
+      zoneId,
+    );
 
     const zone = lab.getSnapshot().zones[0];
     const xs = Object.values(lab.getSnapshot().atoms).map((a) => a.position.x);
@@ -441,7 +463,9 @@ describe('FR-13 (v0.24): универсальный возврат зоны — 
     expect(lab.revertZone(zoneId)).toBe(true);
 
     const state = lab.getSnapshot();
-    const substances = deriveMolecules(state).map((m) => m.substance?.id).sort();
+    const substances = deriveMolecules(state)
+      .map((m) => m.substance?.id)
+      .sort();
     expect(substances).toEqual(['h2', 'h2', 'o2']);
     // Реагенты размещены в области входа зоны.
     const zoneRect = state.zones.find((z) => z.id === zoneId)!;
@@ -457,7 +481,9 @@ describe('FR-13 (v0.24): универсальный возврат зоны — 
     lab.addSubstance('h2o', { x: 460, y: 450 });
 
     expect(lab.revertZone(zoneId)).toBe(true);
-    const substances = deriveMolecules(lab.getSnapshot()).map((m) => m.substance?.id).sort();
+    const substances = deriveMolecules(lab.getSnapshot())
+      .map((m) => m.substance?.id)
+      .sort();
     expect(substances).toEqual(['h2', 'h2', 'h2o', 'o2']);
   });
 
@@ -484,14 +510,20 @@ describe('FR-13 (v0.24): универсальный возврат зоны — 
     lab.addSubstance('h2', { x: 140, y: 470 });
     lab.addSubstance('o2', { x: 220, y: 470 });
     const molecules = deriveMolecules(lab.getSnapshot());
-    lab.runReaction(molecules.map((m) => m.id), { origin: { x: 300, y: 450 }, width: 160 }, zoneId);
+    lab.runReaction(
+      molecules.map((m) => m.id),
+      { origin: { x: 300, y: 450 }, width: 160 },
+      zoneId,
+    );
 
     expect(lab.canRevertZoneAction(zoneId)).toBe(true);
     expect(lab.revertZone(zoneId)).toBe(true);
 
     const state = lab.getSnapshot();
     expect(state.ghosts[zoneId]).toBeUndefined();
-    const substances = deriveMolecules(state).map((m) => m.substance?.id).sort();
+    const substances = deriveMolecules(state)
+      .map((m) => m.substance?.id)
+      .sort();
     expect(substances).toEqual(['h2', 'h2', 'o2']);
   });
 });
@@ -620,7 +652,10 @@ describe('v0.29: каталог под элементы расширения и 
     lab.addSubstance('zn', { x: 100, y: 100 });
     lab.addSubstance('cl2', { x: 300, y: 100 });
     const molecules = deriveMolecules(lab.getSnapshot());
-    const outcome = lab.runReaction(molecules.map((m) => m.id), { origin: { x: 500, y: 100 }, width: 200 });
+    const outcome = lab.runReaction(
+      molecules.map((m) => m.id),
+      { origin: { x: 500, y: 100 }, width: 200 },
+    );
     expect(outcome.ok).toBe(true);
     const substances = deriveMolecules(lab.getSnapshot()).map((m) => m.substance?.id);
     expect(substances).toEqual(['zncl2']);

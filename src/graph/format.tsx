@@ -8,6 +8,7 @@ export function Formula({ formula }: { formula: string }) {
   return (
     <>
       {parts.map((part, i) =>
+        // biome-ignore lint/suspicious/noArrayIndexKey: части формулы статичны и не переупорядочиваются
         /^\d+$/.test(part) ? <sub key={i}>{part}</sub> : <span key={i}>{part}</span>,
       )}
     </>

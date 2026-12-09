@@ -2,8 +2,8 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { findCatalogMatch } from '../domain/matching';
 import { SUBSTANCE_FACTS } from '../domain/data/substanceFacts.generated';
+import { findCatalogMatch } from '../domain/matching';
 import type { AtomInstance, Bond } from '../domain/types';
 
 /**

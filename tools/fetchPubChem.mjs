@@ -10,7 +10,7 @@
  * Запуск: node tools/fetchPubChem.mjs
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const MAP_FILE = 'tools/substances.map.json';

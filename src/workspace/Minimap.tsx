@@ -74,6 +74,7 @@ export function Minimap({ state, canvasWidth, canvasHeight, scrollEl }: MinimapP
   }
 
   return (
+    // biome-ignore lint/a11y/useFocusableInteractive lint/a11y/useSemanticElements: миникарта — pointer-навигатор (FR-41); клавиатурная навигация стола — v2+ (SPEC v0.81)
     <div
       data-minimap
       role="button"
@@ -83,6 +84,7 @@ export function Minimap({ state, canvasWidth, canvasHeight, scrollEl }: MinimapP
       style={{ width: MAP_WIDTH, height: MAP_HEIGHT, touchAction: 'none' }}
       onPointerDown={onPointerDown}
     >
+      {/* biome-ignore lint/a11y/noSvgWithoutTitle: миникарта — декоративная миниатюра, подпись на контейнере */}
       <svg width={MAP_WIDTH} height={MAP_HEIGHT} className="block">
         {state.zones.map((zone) => (
           <rect

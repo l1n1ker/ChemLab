@@ -30,7 +30,7 @@ export const ELEMENTS: Record<string, Element> = Object.fromEntries(
       atomicNumber: facts.atomicNumber,
       atomicMass: facts.atomicMass,
       valences: overlay ? overlay.valences : facts.valences,
-      cpkColor: overlay ? overlay.cpkColor : CPK_COLORS[symbol] ?? '#D9D9D9',
+      cpkColor: overlay ? overlay.cpkColor : (CPK_COLORS[symbol] ?? '#D9D9D9'),
       ...(facts.electronegativity !== undefined
         ? { electronegativity: facts.electronegativity }
         : {}),

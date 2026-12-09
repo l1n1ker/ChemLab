@@ -32,12 +32,36 @@ const AUTHORS = 'Flowers P., Theopold K., Langley R., Robinson W. R.';
 const CHAPTER_NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
 
 const ENTITIES = {
-  '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#x27;': "'",
-  '&#39;': "'", '&rsquo;': '’', '&lsquo;': '‘', '&rdquo;': '”', '&ldquo;': '“',
-  '&nbsp;': ' ', '&mdash;': '—', '&ndash;': '–', '&times;': '×', '&minus;': '−',
-  '&deg;': '°', '&mu;': 'μ', '&pi;': 'π', '&Delta;': 'Δ', '&delta;': 'δ',
-  '&alpha;': 'α', '&beta;': 'β', '&gamma;': 'γ', '&lambda;': 'λ', '&sigma;': 'σ',
-  '&rarr;': '→', '&larr;': '←', '&harr;': '↔', '&hellip;': '…', '&prime;': '′',
+  '&amp;': '&',
+  '&lt;': '<',
+  '&gt;': '>',
+  '&quot;': '"',
+  '&#x27;': "'",
+  '&#39;': "'",
+  '&rsquo;': '’',
+  '&lsquo;': '‘',
+  '&rdquo;': '”',
+  '&ldquo;': '“',
+  '&nbsp;': ' ',
+  '&mdash;': '—',
+  '&ndash;': '–',
+  '&times;': '×',
+  '&minus;': '−',
+  '&deg;': '°',
+  '&mu;': 'μ',
+  '&pi;': 'π',
+  '&Delta;': 'Δ',
+  '&delta;': 'δ',
+  '&alpha;': 'α',
+  '&beta;': 'β',
+  '&gamma;': 'γ',
+  '&lambda;': 'λ',
+  '&sigma;': 'σ',
+  '&rarr;': '→',
+  '&larr;': '←',
+  '&harr;': '↔',
+  '&hellip;': '…',
+  '&prime;': '′',
 };
 
 function decodeEntities(text) {
@@ -78,9 +102,13 @@ function parseExercisesWithImages(html) {
     const boxM = token.match(/<div class="os-problem-container">([\s\S]*?)<\/section>/);
     if (!numM || !boxM) continue;
     if (!/<img|<figure|data-type="media"/.test(boxM[1])) continue;
-    const hashes = [...new Set(
-      [...boxM[1].matchAll(/\/apps\/archive\/[^/]+\/resources\/([0-9a-f]{40})/g)].map((m) => m[1]),
-    )];
+    const hashes = [
+      ...new Set(
+        [...boxM[1].matchAll(/\/apps\/archive\/[^/]+\/resources\/([0-9a-f]{40})/g)].map(
+          (m) => m[1],
+        ),
+      ),
+    ];
     if (hashes.length === 0) continue;
     const text = htmlToText(boxM[1]);
     if (text.length < 12) continue;
@@ -102,7 +130,12 @@ async function buildImage(version, hashes) {
     const res = await fetch(`https://openstax.org/apps/archive/${version}/resources/${hash}`);
     if (!res.ok) throw new Error(`HTTP ${res.status} для ресурса ${hash}`);
     const buf = Buffer.from(await res.arrayBuffer());
-    parts.push(await sharp(buf).resize({ width: 720, withoutEnlargement: true }).flatten({ background: '#ffffff' }).toBuffer());
+    parts.push(
+      await sharp(buf)
+        .resize({ width: 720, withoutEnlargement: true })
+        .flatten({ background: '#ffffff' })
+        .toBuffer(),
+    );
   }
   const metas = await Promise.all(parts.map((p) => sharp(p).metadata()));
   const gap = 8;
@@ -207,7 +240,9 @@ for (const n of CHAPTER_NUMBERS) {
 
   if (chapterAdded > 0) {
     // Держим задачи темы в порядке номеров упражнений.
-    topic.tasks.sort((a, b) => Number(a.exercise?.split('.')[1] ?? 0) - Number(b.exercise?.split('.')[1] ?? 0));
+    topic.tasks.sort(
+      (a, b) => Number(a.exercise?.split('.')[1] ?? 0) - Number(b.exercise?.split('.')[1] ?? 0),
+    );
   }
   console.log(`Глава ${n}: +${chapterAdded} рисуночных задач`);
   added += chapterAdded;

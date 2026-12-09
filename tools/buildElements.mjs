@@ -66,7 +66,8 @@ for (const [key, entry] of Object.entries(snapshot)) {
 const body = Object.values(facts)
   .sort((a, b) => a.atomicNumber - b.atomicNumber)
   .map((f) => {
-    const en = f.electronegativity === undefined ? '' : `, electronegativity: ${f.electronegativity}`;
+    const en =
+      f.electronegativity === undefined ? '' : `, electronegativity: ${f.electronegativity}`;
     const val = `, valences: [${f.valences.join(', ')}]`;
     const sh = `, shells: [${f.shells.join(', ')}]`;
     return `  ${f.symbol}: { symbol: '${f.symbol}', atomicNumber: ${f.atomicNumber}, atomicMass: ${f.atomicMass}${en}${val}${sh} },`;

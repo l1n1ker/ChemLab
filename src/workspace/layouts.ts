@@ -39,15 +39,35 @@ const POSITIONS = buildPositions();
 
 /** Школьная длиннопериодная форма: подгруппы A/B, VIII занимает колонки 8–10. */
 const MENDELEEV_LABELS = [
-  'I A', 'II A', 'III B', 'IV B', 'V B', 'VI B', 'VII B',
-  'VIII B', 'VIII B', 'VIII B',
-  'I B', 'II B', 'III A', 'IV A', 'V A', 'VI A', 'VII A', 'VIII A',
+  'I A',
+  'II A',
+  'III B',
+  'IV B',
+  'V B',
+  'VI B',
+  'VII B',
+  'VIII B',
+  'VIII B',
+  'VIII B',
+  'I B',
+  'II B',
+  'III A',
+  'IV A',
+  'V A',
+  'VI A',
+  'VII A',
+  'VIII A',
 ];
 
 const IUPAC_LABELS = Array.from({ length: 18 }, (_, i) => String(i + 1));
 
 export const LAYOUTS: TableLayout[] = [
-  { id: 'mendeleev', nameKey: 'shop.layout.mendeleev', columnLabels: MENDELEEV_LABELS, positions: POSITIONS },
+  {
+    id: 'mendeleev',
+    nameKey: 'shop.layout.mendeleev',
+    columnLabels: MENDELEEV_LABELS,
+    positions: POSITIONS,
+  },
   { id: 'iupac', nameKey: 'shop.layout.iupac', columnLabels: IUPAC_LABELS, positions: POSITIONS },
 ];
 

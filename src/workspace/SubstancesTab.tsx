@@ -4,8 +4,8 @@
 
 import { useState } from 'react';
 import { SUBSTANCES } from '../domain/data/substances';
-import type { SubstanceClass } from '../domain/types';
 import { matchesSubstanceQuery } from '../domain/formulaSearch';
+import type { SubstanceClass } from '../domain/types';
 import { Formula } from '../graph/format';
 import { t } from '../i18n/ru';
 
@@ -78,9 +78,13 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
           onChange={(e) => setClassFilter(e.target.value as typeof classFilter)}
           className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          <option value="any">{t('shop.filter.class')}: {t('shop.filter.any')}</option>
+          <option value="any">
+            {t('shop.filter.class')}: {t('shop.filter.any')}
+          </option>
           {CLASS_KEYS.map((cls) => (
-            <option key={cls} value={cls}>{t(`properties.class.${cls}`)}</option>
+            <option key={cls} value={cls}>
+              {t(`properties.class.${cls}`)}
+            </option>
           ))}
         </select>
         <select
@@ -89,9 +93,13 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
           onChange={(e) => setElementFilter(e.target.value)}
           className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          <option value="any">{t('shop.filter.containsElement')}: {t('shop.filter.any')}</option>
+          <option value="any">
+            {t('shop.filter.containsElement')}: {t('shop.filter.any')}
+          </option>
           {CATALOG_ELEMENTS.map((symbol) => (
-            <option key={symbol} value={symbol}>{symbol}</option>
+            <option key={symbol} value={symbol}>
+              {symbol}
+            </option>
           ))}
         </select>
         <select
@@ -100,12 +108,16 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
           onChange={(e) => setStateFilter(e.target.value as typeof stateFilter)}
           className="rounded-md border border-slate-300 bg-white px-2 py-1.5 text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
         >
-          <option value="any">{t('shop.filter.state')}: {t('shop.filter.any')}</option>
+          <option value="any">
+            {t('shop.filter.state')}: {t('shop.filter.any')}
+          </option>
           <option value="solid">{t('properties.state.solid')}</option>
           <option value="liquid">{t('properties.state.liquid')}</option>
           <option value="gas">{t('properties.state.gas')}</option>
         </select>
-        <span className="text-slate-500 dark:text-slate-400">{t('shop.filter.matches', { count: visible.length })}</span>
+        <span className="text-slate-500 dark:text-slate-400">
+          {t('shop.filter.matches', { count: visible.length })}
+        </span>
         <button
           type="button"
           className="rounded-md bg-slate-200 px-2 py-1.5 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
@@ -122,75 +134,79 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
       ) : (
         <div className="min-h-0 flex-1 overflow-y-auto" data-testid="substances-list">
           <div className="grid grid-cols-3 gap-1.5">
-          {visible.map((substance) => (
-            <button
-              key={substance.id}
-              type="button"
-              data-substance-card={substance.id}
-              onClick={() => onSelect(substance.id)}
-              onDoubleClick={() => onAdd(substance.id)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter') onAdd(substance.id);
-              }}
-              onFocus={() => onSelect(substance.id)}
-              className={`flex items-center justify-between gap-2 rounded-md bg-white px-2.5 py-1.5 text-left ring-1 hover:bg-slate-50 dark:bg-slate-800 dark:hover:bg-slate-700 ${
-                // v0.63: показанная в инфо-области строка подсвечена.
-                substance.id === shownId ? 'ring-sky-600' : 'ring-slate-200 dark:ring-0'
-              }`}
-            >
-              <span className="flex min-w-0 items-center gap-2">
-                <span
-                  className="inline-block shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-sm font-semibold text-slate-900 dark:bg-slate-700 dark:text-slate-100"
-                  style={{ width: `${FORMULA_CH}ch` }}
-                >
-                  <Formula formula={substance.displayFormula} />
-                </span>
-                <span className="truncate text-xs text-slate-600 dark:text-slate-300">{substance.name}</span>
-              </span>
-              <span className="flex shrink-0 gap-1 text-[10px]">
-                {substance.class && (
+            {visible.map((substance) => (
+              <button
+                key={substance.id}
+                type="button"
+                data-substance-card={substance.id}
+                onClick={() => onSelect(substance.id)}
+                onDoubleClick={() => onAdd(substance.id)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') onAdd(substance.id);
+                }}
+                onFocus={() => onSelect(substance.id)}
+                className={`flex items-center justify-between gap-2 rounded-md bg-white px-2.5 py-1.5 text-left ring-1 hover:bg-slate-50 dark:bg-slate-800 dark:hover:bg-slate-700 ${
+                  // v0.63: показанная в инфо-области строка подсвечена.
+                  substance.id === shownId ? 'ring-sky-600' : 'ring-slate-200 dark:ring-0'
+                }`}
+              >
+                <span className="flex min-w-0 items-center gap-2">
                   <span
-                    role="button"
-                    tabIndex={0}
-                    title={t('shop.tag.filterHint')}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setClassFilter(substance.class!);
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter') {
+                    className="inline-block shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-sm font-semibold text-slate-900 dark:bg-slate-700 dark:text-slate-100"
+                    style={{ width: `${FORMULA_CH}ch` }}
+                  >
+                    <Formula formula={substance.displayFormula} />
+                  </span>
+                  <span className="truncate text-xs text-slate-600 dark:text-slate-300">
+                    {substance.name}
+                  </span>
+                </span>
+                <span className="flex shrink-0 gap-1 text-[10px]">
+                  {substance.class && (
+                    // biome-ignore lint/a11y/useSemanticElements: тег внутри <button>-строки; вложенные кнопки недопустимы (a11y-переработка — v2+, SPEC v0.81)
+                    <span
+                      role="button"
+                      tabIndex={0}
+                      title={t('shop.tag.filterHint')}
+                      onClick={(e) => {
                         e.stopPropagation();
                         setClassFilter(substance.class!);
-                      }
-                    }}
-                    className="cursor-pointer rounded bg-slate-200 px-1.5 py-0.5 text-slate-600 hover:bg-sky-200 dark:bg-slate-700 dark:text-slate-300 dark:hover:bg-sky-800"
-                  >
-                    {t(`properties.class.${substance.class}`)}
-                  </span>
-                )}
-                {substance.stateAtSTP && (
-                  <span
-                    role="button"
-                    tabIndex={0}
-                    title={t('shop.tag.filterHint')}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setStateFilter(substance.stateAtSTP!);
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter') {
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.stopPropagation();
+                          setClassFilter(substance.class!);
+                        }
+                      }}
+                      className="cursor-pointer rounded bg-slate-200 px-1.5 py-0.5 text-slate-600 hover:bg-sky-200 dark:bg-slate-700 dark:text-slate-300 dark:hover:bg-sky-800"
+                    >
+                      {t(`properties.class.${substance.class}`)}
+                    </span>
+                  )}
+                  {substance.stateAtSTP && (
+                    // biome-ignore lint/a11y/useSemanticElements: тег внутри <button>-строки; вложенные кнопки недопустимы (a11y-переработка — v2+, SPEC v0.81)
+                    <span
+                      role="button"
+                      tabIndex={0}
+                      title={t('shop.tag.filterHint')}
+                      onClick={(e) => {
                         e.stopPropagation();
                         setStateFilter(substance.stateAtSTP!);
-                      }
-                    }}
-                    className="cursor-pointer rounded bg-slate-200 px-1.5 py-0.5 text-slate-600 hover:bg-sky-200 dark:bg-slate-700 dark:text-slate-300 dark:hover:bg-sky-800"
-                  >
-                    {t(`properties.state.${substance.stateAtSTP}`)}
-                  </span>
-                )}
-              </span>
-            </button>
-          ))}
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.stopPropagation();
+                          setStateFilter(substance.stateAtSTP!);
+                        }
+                      }}
+                      className="cursor-pointer rounded bg-slate-200 px-1.5 py-0.5 text-slate-600 hover:bg-sky-200 dark:bg-slate-700 dark:text-slate-300 dark:hover:bg-sky-800"
+                    >
+                      {t(`properties.state.${substance.stateAtSTP}`)}
+                    </span>
+                  )}
+                </span>
+              </button>
+            ))}
           </div>
         </div>
       )}

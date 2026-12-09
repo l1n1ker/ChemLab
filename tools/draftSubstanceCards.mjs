@@ -25,7 +25,7 @@
  *   node tools/draftSubstanceCards.mjs --limit 5  # пилот
  */
 
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -87,7 +87,10 @@ function loadMaxValences() {
   const re = /^ {2}([A-Z][a-z]?): \{[^}]*valences: \[([^\]]*)\]/gm;
   let m;
   while ((m = re.exec(src)) !== null) {
-    const nums = m[2].split(',').map((s) => Number(s.trim())).filter((n) => n > 0);
+    const nums = m[2]
+      .split(',')
+      .map((s) => Number(s.trim()))
+      .filter((n) => n > 0);
     if (nums.length > 0) maxes.set(m[1], Math.max(...nums));
   }
   return maxes;
@@ -96,8 +99,16 @@ function loadMaxValences() {
 // --- Проверка формул -----------------------------------------------------------
 
 const SUBSCRIPTS = {
-  '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
-  '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+  '₀': '0',
+  '₁': '1',
+  '₂': '2',
+  '₃': '3',
+  '₄': '4',
+  '₅': '5',
+  '₆': '6',
+  '₇': '7',
+  '₈': '8',
+  '₉': '9',
 };
 
 function parseFormulaLoose(raw) {
@@ -253,7 +264,10 @@ async function draftCard(mention) {
   } catch {
     const raw2 = await chat([
       ...messages,
-      { role: 'user', content: 'Повтори ответ: СТРОГО один JSON-объект, без markdown и пояснений.' },
+      {
+        role: 'user',
+        content: 'Повтори ответ: СТРОГО один JSON-объект, без markdown и пояснений.',
+      },
     ]);
     parsed = parseJsonObject(raw2);
   }
@@ -264,7 +278,11 @@ async function draftCard(mention) {
 function validateDraft(draft, symbols, maxValences) {
   if (draft.unsupported) return { ok: false, reason: `unsupported: ${draft.unsupported}` };
   const warnings = [];
-  if (typeof draft.formula !== 'string' || !Array.isArray(draft.atoms) || !Array.isArray(draft.bonds)) {
+  if (
+    typeof draft.formula !== 'string' ||
+    !Array.isArray(draft.atoms) ||
+    !Array.isArray(draft.bonds)
+  ) {
     return { ok: false, reason: 'неполный черновик (formula/atoms/bonds)' };
   }
   const formulaCounts = parseFormulaLoose(draft.formula);
@@ -279,11 +297,19 @@ function validateDraft(draft, symbols, maxValences) {
   }
   for (const b of draft.bonds) {
     const [x, y] = b.atoms ?? [];
-    if (!Number.isInteger(x) || !Number.isInteger(y) || x === y ||
-        x < 0 || y < 0 || x >= draft.atoms.length || y >= draft.atoms.length) {
+    if (
+      !Number.isInteger(x) ||
+      !Number.isInteger(y) ||
+      x === y ||
+      x < 0 ||
+      y < 0 ||
+      x >= draft.atoms.length ||
+      y >= draft.atoms.length
+    ) {
       return { ok: false, reason: `битая связь: ${JSON.stringify(b)}` };
     }
-    if (![1, 2, 3].includes(b.order)) return { ok: false, reason: `кратность не 1–3: ${JSON.stringify(b)}` };
+    if (![1, 2, 3].includes(b.order))
+      return { ok: false, reason: `кратность не 1–3: ${JSON.stringify(b)}` };
   }
   // Связность графа
   if (draft.atoms.length > 1) {
@@ -295,7 +321,11 @@ function validateDraft(draft, symbols, maxValences) {
     const seen = new Set([0]);
     const stack = [0];
     while (stack.length) {
-      for (const n of adj[stack.pop()]) if (!seen.has(n)) { seen.add(n); stack.push(n); }
+      for (const n of adj[stack.pop()])
+        if (!seen.has(n)) {
+          seen.add(n);
+          stack.push(n);
+        }
     }
     if (seen.size !== draft.atoms.length) return { ok: false, reason: 'структура несвязна' };
   }
@@ -367,16 +397,23 @@ async function main() {
       const check = validateDraft(draft, symbols, maxValences);
       if (!check.ok) {
         store.rejected[key] = {
-          name_ru: mention.name_ru, name_en: mention.name_en, formula: mention.formula,
-          reason: check.reason, exercises: mention.exercises,
+          name_ru: mention.name_ru,
+          name_en: mention.name_en,
+          formula: mention.formula,
+          reason: check.reason,
+          exercises: mention.exercises,
         };
         rejected++;
         console.log(`✗ ${mention.formula ?? mention.name_ru}: ${check.reason}`);
       } else {
         store.candidates[key] = {
           formula: draft.formula,
-          displayFormula: typeof draft.displayFormula === 'string' ? draft.displayFormula : draft.formula,
-          name: typeof draft.name_ru === 'string' && draft.name_ru.trim() !== '' ? draft.name_ru.trim() : mention.name_ru,
+          displayFormula:
+            typeof draft.displayFormula === 'string' ? draft.displayFormula : draft.formula,
+          name:
+            typeof draft.name_ru === 'string' && draft.name_ru.trim() !== ''
+              ? draft.name_ru.trim()
+              : mention.name_ru,
           name_en: mention.name_en,
           ...(VALID_CLASSES.has(draft.class) ? { class: draft.class } : {}),
           ...(VALID_STATES.has(draft.stateAtSTP) ? { stateAtSTP: draft.stateAtSTP } : {}),
@@ -394,12 +431,17 @@ async function main() {
           exercises: mention.exercises,
         };
         done++;
-        console.log(`✓ ${draft.formula} — ${store.candidates[key].name}${check.warnings.length ? ` (⚠ ${check.warnings.join('; ')})` : ''}`);
+        console.log(
+          `✓ ${draft.formula} — ${store.candidates[key].name}${check.warnings.length ? ` (⚠ ${check.warnings.join('; ')})` : ''}`,
+        );
       }
     } catch (err) {
       store.rejected[key] = {
-        name_ru: mention.name_ru, name_en: mention.name_en, formula: mention.formula,
-        reason: `llm-error: ${String(err.message ?? err)}`, exercises: mention.exercises,
+        name_ru: mention.name_ru,
+        name_en: mention.name_en,
+        formula: mention.formula,
+        reason: `llm-error: ${String(err.message ?? err)}`,
+        exercises: mention.exercises,
       };
       rejected++;
       console.log(`✗ ${mention.formula ?? mention.name_ru}: ${err.message}`);

@@ -4,11 +4,11 @@
 
 import { useState } from 'react';
 import { formatFormulaInput } from '../domain/formulaFormat';
-import { lookupSubstances, type LookupResult } from '../domain/formulaSearch';
+import { type LookupResult, lookupSubstances } from '../domain/formulaSearch';
 import type { Substance } from '../domain/types';
 import { Formula } from '../graph/format';
-import { IconBuild } from '../icons';
 import { t } from '../i18n/ru';
+import { IconBuild } from '../icons';
 
 /**
  * FR-25: конструктор по формуле (обратный поток к ручной сборке).
