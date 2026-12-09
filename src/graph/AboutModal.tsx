@@ -68,7 +68,7 @@ export function AboutModal({ onClose }: { onClose: () => void }) {
               {t('about.attributions')}
             </p>
           </div>
-          <p className="text-xs text-slate-400 dark:text-slate-500">
+          <p className="text-xs text-slate-500 dark:text-slate-500">
             {t('about.machineTranslation')}
           </p>
           <div className="flex flex-col items-center gap-3 rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">

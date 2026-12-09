@@ -74,7 +74,7 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
           aria-label={t('builder.isomers')}
           className="absolute left-0 top-full z-20 mt-1 flex max-w-md flex-wrap items-center gap-2 rounded-lg bg-white p-2 shadow-xl ring-1 ring-slate-300 dark:bg-slate-800 dark:ring-slate-600"
         >
-          <span className="text-xs text-slate-500 dark:text-slate-400">{t('builder.isomers')}</span>
+          <span className="text-xs text-slate-600 dark:text-slate-400">{t('builder.isomers')}</span>
           {outcome.substances.map((substance) => (
             <button
               key={substance.id}

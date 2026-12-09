@@ -137,7 +137,7 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
             </option>
           ))}
         </select>
-        <span className="text-slate-500 dark:text-slate-400">
+        <span className="text-slate-600 dark:text-slate-400">
           {t('shop.filter.matches', { count: activeMatches })}
         </span>
         <button
@@ -176,7 +176,7 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
             className={`rounded px-0.5 py-0.5 text-center text-[9px] font-semibold ${
               colSel === num
                 ? 'bg-sky-600 text-white'
-                : 'text-slate-400 hover:bg-slate-200 dark:text-slate-500 dark:hover:bg-slate-800'
+                : 'text-slate-500 hover:bg-slate-200 dark:text-slate-500 dark:hover:bg-slate-800'
             }`}
           >
             {num}
@@ -195,7 +195,7 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
             className={`rounded px-0.5 py-1 text-center text-[10px] font-semibold ${
               colSel === i + 1
                 ? 'bg-sky-600 text-white'
-                : 'text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
+                : 'text-slate-600 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
             }`}
           >
             {label}
@@ -213,7 +213,7 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
               className={`rounded px-1 text-[10px] font-semibold ${
                 rowSel === row
                   ? 'bg-sky-600 text-white'
-                  : 'text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
+                  : 'text-slate-600 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-800'
               } ${row > 7 ? 'opacity-40' : ''}`}
             >
               {row > 7 ? '*' : row}

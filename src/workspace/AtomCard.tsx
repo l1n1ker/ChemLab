@@ -56,7 +56,7 @@ export function AtomCardContent({ symbol, freeValence, layoutId }: AtomCardConte
       <dl className="space-y-1">
         {rows.map(([dt, dd]) => (
           <div key={dt} className="flex justify-between gap-2">
-            <dt className="text-slate-500 dark:text-slate-400">{dt}</dt>
+            <dt className="text-slate-600 dark:text-slate-400">{dt}</dt>
             <dd className="text-slate-900 dark:text-slate-100">{dd}</dd>
           </div>
         ))}

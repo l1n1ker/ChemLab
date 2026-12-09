@@ -197,7 +197,7 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       </div>
       <div ref={mountRef} className="relative min-h-0 flex-1">
         {!molecule && (
-          <p className="absolute inset-0 flex items-center justify-center p-4 text-center text-sm text-slate-400 dark:text-slate-500">
+          <p className="absolute inset-0 flex items-center justify-center p-4 text-center text-sm text-slate-500 dark:text-slate-500">
             {t('inspector.none')}
           </p>
         )}

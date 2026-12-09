@@ -365,7 +365,7 @@ export function WorkspaceCanvas({
           style={{ width: CANVAS_WIDTH, height: CANVAS_HEIGHT }}
         >
           {Object.keys(state.atoms).length === 0 && (
-            <p className="sticky top-1/2 flex h-0 items-center justify-center text-slate-400 dark:text-slate-500">
+            <p className="sticky top-1/2 flex h-0 items-center justify-center text-slate-500 dark:text-slate-500">
               {t('workspace.empty')}
             </p>
           )}
@@ -400,7 +400,7 @@ export function WorkspaceCanvas({
               <div
                 key={atom.id}
                 data-ghost-atom={atom.id}
-                className="pointer-events-none absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-dashed border-slate-300 font-bold text-slate-400 select-none dark:border-slate-600 dark:text-slate-500"
+                className="pointer-events-none absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-dashed border-slate-300 font-bold text-slate-500 select-none dark:border-slate-600 dark:text-slate-500"
                 style={{
                   left: atom.position.x,
                   top: atom.position.y,
@@ -639,7 +639,7 @@ export function WorkspaceCanvas({
                   className="absolute z-10 flex -translate-x-1/2 -translate-y-1/2 items-center gap-1 rounded-lg bg-white p-1.5 shadow-xl ring-1 ring-slate-300 dark:bg-slate-800 dark:ring-slate-600"
                   style={{ left: mid.x, top: mid.y }}
                 >
-                  <span className="px-1 text-[10px] text-slate-400">{t('bond.menu.order')}:</span>
+                  <span className="px-1 text-[10px] text-slate-500">{t('bond.menu.order')}:</span>
                   {([1, 2, 3] as const).map((order) => (
                     <button
                       key={order}
@@ -779,7 +779,7 @@ export function WorkspaceCanvas({
                   type="button"
                   aria-label={t('note.delete')}
                   title={t('note.delete')}
-                  className="flex h-5 w-5 items-center justify-center rounded text-xs text-slate-500 hover:bg-red-100 hover:text-red-700 dark:hover:bg-red-900/40 dark:hover:text-red-300"
+                  className="flex h-5 w-5 items-center justify-center rounded text-xs text-slate-600 hover:bg-red-100 hover:text-red-700 dark:hover:bg-red-900/40 dark:hover:text-red-300"
                   onClick={() => store.removeNote(note.id)}
                 >
                   ✕

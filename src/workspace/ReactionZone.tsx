@@ -62,12 +62,12 @@ function Outcome({
       )}
       {outcome.suggestions.length > 0 && (
         <div className="mt-2">
-          <p className="text-slate-500 dark:text-slate-400">{t('reaction.suggestions')}</p>
+          <p className="text-slate-600 dark:text-slate-400">{t('reaction.suggestions')}</p>
           <ul className="mt-1 space-y-1 text-slate-600 dark:text-slate-300">
             {outcome.suggestions.map(({ reaction, missingSubstanceIds }) => (
               <li key={reaction.id}>
                 {reaction.equation}
-                <span className="text-slate-500">
+                <span className="text-slate-600">
                   {' '}
                   —{' '}
                   {t('reaction.missing', {
@@ -180,7 +180,7 @@ function ZoneCard({
           aria-label={t('zone.revert')}
           title={t('zone.revert')}
           disabled={!store.canRevertZoneAction(zone.id)}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-amber-100 hover:text-amber-700 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-400 dark:hover:bg-amber-900/40 dark:hover:text-amber-300"
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-amber-100 hover:text-amber-700 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-400 dark:hover:bg-amber-900/40 dark:hover:text-amber-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.revertZone(zone.id)}
         >
@@ -191,7 +191,7 @@ function ZoneCard({
           type="button"
           aria-label={t('zone.clone')}
           title={t('zone.clone')}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-sky-100 hover:text-sky-700 dark:text-slate-400 dark:hover:bg-sky-900/40 dark:hover:text-sky-300"
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-sky-100 hover:text-sky-700 dark:text-slate-400 dark:hover:bg-sky-900/40 dark:hover:text-sky-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.cloneZone(zone.id)}
         >
@@ -201,7 +201,7 @@ function ZoneCard({
           type="button"
           aria-label={t('zone.delete')}
           title={t('zone.delete')}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-500 hover:bg-red-100 hover:text-red-700 dark:text-slate-400 dark:hover:bg-red-900/40 dark:hover:text-red-300"
+          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-red-100 hover:text-red-700 dark:text-slate-400 dark:hover:bg-red-900/40 dark:hover:text-red-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.removeZone(zone.id)}
         >

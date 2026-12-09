@@ -115,7 +115,7 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
           <option value="liquid">{t('properties.state.liquid')}</option>
           <option value="gas">{t('properties.state.gas')}</option>
         </select>
-        <span className="text-slate-500 dark:text-slate-400">
+        <span className="text-slate-600 dark:text-slate-400">
           {t('shop.filter.matches', { count: visible.length })}
         </span>
         <button
@@ -128,7 +128,7 @@ export function SubstancesTab({ onAdd, onSelect, shownId }: SubstancesTabProps) 
       </div>
 
       {visible.length === 0 ? (
-        <p className="py-6 text-center text-sm text-slate-400 dark:text-slate-500">
+        <p className="py-6 text-center text-sm text-slate-500 dark:text-slate-500">
           {t('shop.substances.empty')}
         </p>
       ) : (

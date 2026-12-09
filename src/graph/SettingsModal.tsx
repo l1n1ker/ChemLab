@@ -50,7 +50,7 @@ function SizeRow({
         className="min-w-0 flex-1"
         onChange={(e) => onChange(Number(e.target.value))}
       />
-      <span className="w-14 shrink-0 text-right text-xs text-slate-500 dark:text-slate-400">
+      <span className="w-14 shrink-0 text-right text-xs text-slate-600 dark:text-slate-400">
         {value} {unit}
       </span>
     </label>
@@ -76,7 +76,7 @@ function ColorRow({
         className="h-7 w-10 cursor-pointer rounded border border-slate-300 dark:border-slate-600"
         onChange={(e) => onChange(e.target.value)}
       />
-      <span className="text-xs text-slate-500 dark:text-slate-400">{value}</span>
+      <span className="text-xs text-slate-600 dark:text-slate-400">{value}</span>
     </label>
   );
 }
@@ -119,7 +119,7 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
 
         <div className="mt-4 min-h-0 flex-1 space-y-5 overflow-y-auto pr-1">
           <section>
-            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
               {t('settings.sizes')}
             </h3>
             <div className="space-y-2">
@@ -176,7 +176,7 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
           </section>
 
           <section>
-            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
               {t('settings.colors')}
             </h3>
             <div className="space-y-2">
@@ -204,7 +204,7 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
           </section>
 
           <section>
-            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
               {t('settings.palette')}
             </h3>
             <div className="space-y-2">

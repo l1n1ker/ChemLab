@@ -71,7 +71,7 @@ export function MoleculeMenu({ store, molecule, onClose }: MoleculeMenuProps) {
       <p className="mt-0.5 text-lg font-semibold text-slate-900 dark:text-slate-100">
         <Formula formula={molecule.formula} />
         {molecule.isHillFormula && (
-          <span className="ml-2 text-[10px] font-normal text-slate-400 dark:text-slate-500">
+          <span className="ml-2 text-[10px] font-normal text-slate-500 dark:text-slate-500">
             {t('formula.hillNote')}
           </span>
         )}
@@ -80,13 +80,13 @@ export function MoleculeMenu({ store, molecule, onClose }: MoleculeMenuProps) {
       <dl className="mt-2 space-y-1">
         {rows.map(([dt, dd]) => (
           <div key={dt} className="flex justify-between gap-2">
-            <dt className="text-slate-500 dark:text-slate-400">{dt}</dt>
+            <dt className="text-slate-600 dark:text-slate-400">{dt}</dt>
             <dd className="text-slate-900 dark:text-slate-100">{dd}</dd>
           </div>
         ))}
       </dl>
 
-      <p className="mt-2 text-xs font-semibold uppercase text-slate-500 dark:text-slate-400">
+      <p className="mt-2 text-xs font-semibold uppercase text-slate-600 dark:text-slate-400">
         {t('properties.composition')}
       </p>
       <ul className="mt-1 space-y-0.5 text-xs">

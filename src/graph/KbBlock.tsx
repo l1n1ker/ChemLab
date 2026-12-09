@@ -16,7 +16,7 @@ export function KbBlock({ entityRef }: { entityRef: string }) {
 
   return (
     <section aria-label={t('kb.title')} className="mt-4">
-      <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+      <h3 className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
         {t('kb.title')}
       </h3>
       <div className="mt-2 space-y-2">
@@ -26,7 +26,7 @@ export function KbBlock({ entityRef }: { entityRef: string }) {
             className="rounded-lg bg-sky-50 p-3 text-sm ring-1 ring-sky-200 dark:bg-sky-950/40 dark:ring-sky-800"
           >
             <p className="text-slate-800 dark:text-slate-200">{card.text}</p>
-            <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
+            <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">
               {t('kb.topic')}: {card.topic}
             </p>
             {card.links.length > 0 && (

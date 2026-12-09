@@ -32,7 +32,7 @@ function TopicGroup({
 }) {
   return (
     <details className="group">
-      <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
+      <summary className="cursor-pointer truncate whitespace-nowrap rounded-md px-2 py-1.5 text-xs font-semibold uppercase tracking-wide text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800">
         {topic.title}
       </summary>
       {/* v0.57: компактные текстовые ссылки с номером упражнения источника */}

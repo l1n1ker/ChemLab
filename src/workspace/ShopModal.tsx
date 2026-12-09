@@ -62,26 +62,26 @@ function SubstanceInfo({ id }: { id: string }) {
       </p>
       <dl className="mt-2 space-y-1 text-xs">
         <div className="flex justify-between gap-2">
-          <dt className="text-slate-500 dark:text-slate-400">{t('properties.molarMass')}</dt>
+          <dt className="text-slate-600 dark:text-slate-400">{t('properties.molarMass')}</dt>
           <dd className="text-slate-900 dark:text-slate-100">
             {fmt(substance.molarMass, 3)} {t('properties.molarMass.unit')}
           </dd>
         </div>
         {properties?.mp !== undefined && (
           <div className="flex justify-between gap-2">
-            <dt className="text-slate-500 dark:text-slate-400">{t('properties.mp')}</dt>
+            <dt className="text-slate-600 dark:text-slate-400">{t('properties.mp')}</dt>
             <dd className="text-slate-900 dark:text-slate-100">{properties.mp} °C</dd>
           </div>
         )}
         {properties?.bp !== undefined && (
           <div className="flex justify-between gap-2">
-            <dt className="text-slate-500 dark:text-slate-400">{t('properties.bp')}</dt>
+            <dt className="text-slate-600 dark:text-slate-400">{t('properties.bp')}</dt>
             <dd className="text-slate-900 dark:text-slate-100">{properties.bp} °C</dd>
           </div>
         )}
         {properties?.density !== undefined && (
           <div className="flex justify-between gap-2">
-            <dt className="text-slate-500 dark:text-slate-400">{t('properties.density')}</dt>
+            <dt className="text-slate-600 dark:text-slate-400">{t('properties.density')}</dt>
             <dd className="text-slate-900 dark:text-slate-100">
               {fmt(properties.density, 2)}{' '}
               {t(`properties.densityUnit.${properties.densityUnit ?? 'g/cm3'}`)}
@@ -90,7 +90,7 @@ function SubstanceInfo({ id }: { id: string }) {
         )}
       </dl>
       {substance.propertiesSource === 'pubchem' && (
-        <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">
+        <p className="mt-1 text-xs text-slate-500 dark:text-slate-500">
           {t('properties.source.pubchem')}
         </p>
       )}
@@ -224,7 +224,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
               aria-label={t('shop.info.empty')}
             >
               {info === null ? (
-                <p className="text-xs text-slate-400 dark:text-slate-500">{t('shop.info.empty')}</p>
+                <p className="text-xs text-slate-500 dark:text-slate-500">{t('shop.info.empty')}</p>
               ) : info.kind === 'element' ? (
                 <div data-shop-info="element">
                   <AtomCardContent symbol={info.id} layoutId={layout.id} />
@@ -252,7 +252,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
               </div>
               <div className="mb-2 flex min-h-8 flex-wrap items-center gap-1.5">
                 {chips.length === 0 && (
-                  <span className="text-xs text-slate-400 dark:text-slate-500">
+                  <span className="text-xs text-slate-500 dark:text-slate-500">
                     {t('shop.cart.empty')}
                   </span>
                 )}

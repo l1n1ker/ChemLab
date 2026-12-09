@@ -81,7 +81,7 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
           <div className="min-h-0">
             <Suspense
               fallback={
-                <p className="flex h-full items-center justify-center text-sm text-slate-400 dark:text-slate-500">
+                <p className="flex h-full items-center justify-center text-sm text-slate-500 dark:text-slate-500">
                   {t('inspector.loading')}
                 </p>
               }
