@@ -81,7 +81,7 @@ describe('FR-3 (v0.74): бейдж свободной валентности с 
     await user.dblClick(cell('O'));
     await user.click(screen.getByRole('button', { name: 'Готово' }));
     const badge = screen.getByTitle(
-      'Свободная валентность: 2 — сколько связей атом ещё может образовать',
+      'Свободная валентность: 2 — сколько связей атом ещё может образовать. Потяните, чтобы создать связь',
     );
     expect(badge).toBeInTheDocument();
     expect(badge.textContent).toBe('2');

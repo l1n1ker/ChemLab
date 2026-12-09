@@ -229,7 +229,7 @@ describe('Пустой стол (v0.84): маршрут первого успе�
 
     // Given стол пуст, Then видны три шага маршрута и ссылка на пример.
     expect(screen.getByText(/Откройте «Реактивы»/)).toBeInTheDocument();
-    expect(screen.getByText(/потяните ручку связи/)).toBeInTheDocument();
+    expect(screen.getByText(/потяните за кружок валентности/)).toBeInTheDocument();
     expect(screen.getByText(/Двойной клик по молекуле/)).toBeInTheDocument();
     // Одна ссылка в тулбаре + одна в маршруте.
     const exampleButtons = screen.getAllByRole('button', { name: 'Пример' });

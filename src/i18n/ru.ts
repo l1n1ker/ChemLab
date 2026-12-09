@@ -23,9 +23,9 @@ export const ru = {
   'workspace.bondOrder.single': 'Одинарная',
   'workspace.bondOrder.double': 'Двойная',
   'workspace.bondOrder.triple': 'Тройная',
-  'workspace.bondHandle': 'Ручка связи',
   'workspace.bondLabel': 'Связь (клик — меню)',
-  'workspace.freeValence': 'Свободная валентность: {n} — сколько связей атом ещё может образовать',
+  'workspace.freeValence':
+    'Свободная валентность: {n} — сколько связей атом ещё может образовать. Потяните, чтобы создать связь',
   'bond.menu.title': 'Связь',
   'bond.menu.order': 'Кратность',
   'bond.menu.covalent': 'Ковалентная',
@@ -33,7 +33,8 @@ export const ru = {
   'bond.menu.delete': 'Удалить связь',
   // Пустой стол (v0.84): маршрут первого успеха (метрика «первая молекула за 3 минуты»).
   'workspace.empty.step1': 'Откройте «Реактивы» и возьмите атомы — например, O и два H.',
-  'workspace.empty.step2': 'Соедините атомы: потяните ручку связи от одного атома к другому.',
+  'workspace.empty.step2':
+    'Соедините атомы: потяните за кружок валентности от одного атома к другому.',
   'workspace.empty.step3': 'Двойной клик по молекуле — описание вещества и 3D-модель.',
   'workspace.empty.examplePrefix': '…или посмотрите готовый стол: ',
   'atom.clone': 'Добавить копию атома',

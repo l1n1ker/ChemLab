@@ -24,7 +24,8 @@ export function atomsByElement(container: HTMLElement, element: string): HTMLEle
 }
 
 export function bondHandle(atomNode: HTMLElement): HTMLElement {
-  return within(atomNode).getByLabelText('Ручка связи');
+  // FR-3/FR-4 (v0.86): ручка связи — бейдж свободной валентности.
+  return within(atomNode).getByLabelText(/^Свободная валентность/);
 }
 
 export function createBond(from: HTMLElement, to: HTMLElement) {

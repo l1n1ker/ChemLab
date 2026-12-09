@@ -512,33 +512,23 @@ export function WorkspaceCanvas({
                     {formatCharge(atom.charge!)}
                   </span>
                 )}
-                {/* FR-3: свободные валентности */}
-                <span
-                  aria-label={t('workspace.freeValence', { n: freeValence(atom, state.bonds) })}
-                  title={t('workspace.freeValence', { n: freeValence(atom, state.bonds) })}
-                  className="absolute -top-1 -right-1 flex items-center justify-center rounded-full bg-slate-700 font-semibold text-slate-100"
-                  style={{
-                    width: 'var(--vs-ctrl-size)',
-                    height: 'var(--vs-ctrl-size)',
-                    fontSize: 'calc(var(--vs-ctrl-size) * 0.62)',
-                  }}
-                >
-                  {freeValence(atom, state.bonds)}
-                </span>
-                {/* FR-4: ручка связи */}
+                {/* FR-3/FR-4 (v0.86): бейдж свободной валентности — он же ручка связи */}
                 <span
                   role="button"
                   tabIndex={0}
-                  aria-label={t('workspace.bondHandle')}
-                  title={t('workspace.bondHandle')}
-                  className="absolute -right-2 top-1/2 -translate-y-1/2 cursor-crosshair rounded-full border border-slate-400 bg-slate-600 hover:bg-sky-400"
+                  aria-label={t('workspace.freeValence', { n: freeValence(atom, state.bonds) })}
+                  title={t('workspace.freeValence', { n: freeValence(atom, state.bonds) })}
+                  className="absolute -top-1 -right-1 flex cursor-crosshair items-center justify-center rounded-full bg-slate-700 font-semibold text-slate-100 hover:bg-sky-500"
                   style={{
                     touchAction: 'none',
                     width: 'var(--vs-ctrl-size)',
                     height: 'var(--vs-ctrl-size)',
+                    fontSize: 'calc(var(--vs-ctrl-size) * 0.62)',
                   }}
                   onPointerDown={(e) => onHandlePointerDown(e, atom.id)}
-                />
+                >
+                  {freeValence(atom, state.bonds)}
+                </span>
                 {/* FR-1 (v0.12): копия атома без магазина */}
                 <span
                   role="button"
