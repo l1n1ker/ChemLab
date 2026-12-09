@@ -34,6 +34,8 @@ jobs:
       - run: npm ci
       # Явная проверка типов: vite build сам по себе типы не проверяет.
       - run: npx tsc -b
+      # Единый линтер/форматтер (Biome).
+      - run: npx biome check src tools
       - run: npx vitest run
       # Уязвимости продакшн-зависимостей блокируют деплой.
       - run: npm audit --omit=dev
