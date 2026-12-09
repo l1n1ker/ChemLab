@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
@@ -26,10 +26,41 @@ import { parseWorkspace, serializeWorkspace } from '../src/domain/workspaceFile'
  * призраки не сериализуются, во входе зон — статичные копии реагентов.
  * Раскладка доведена по редакторскому образцу: колонка комментариев слева,
  * зоны выровнены по левому краю, продукты — рядами без наложений.
- * Пересборка: npx vitest run tools/buildExampleWorkspace.test.ts
+ * Файл на диске НЕ перезаписывается при обычном прогоне (id случайны —
+ * диф-шум); тест сравнивает сцену с файлом после нормализации id.
+ * Пересборка: UPDATE_EXAMPLE=1 npx vitest run tools/buildExampleWorkspace.test.ts
  */
 
 const OUT = resolve(import.meta.dirname, '../content/examples/demo-workspace.json');
+
+/**
+ * Детерминированное сравнение: id атомов/связей/зон/заметок случайны (newId),
+ * поэтому перед сравнением все идентификаторы заменяются на порядковые
+ * «id-1», «id-2», … — структура и позиции при этом сравниваются полностью.
+ */
+function normalizeIds(value: unknown, map = new Map<string, string>()): unknown {
+  const normalizeId = (s: string): string => {
+    let replacement = map.get(s);
+    if (!replacement) {
+      replacement = `id-${map.size + 1}`;
+      map.set(s, replacement);
+    }
+    return replacement;
+  };
+  const looksLikeId = (s: string) => s.length > 24 && !s.includes(' ');
+  if (Array.isArray(value)) return value.map((v) => normalizeIds(v, map));
+  if (value !== null && typeof value === 'object') {
+    return Object.fromEntries(
+      Object.entries(value as Record<string, unknown>).map(([key, v]) => [
+        // Ключи словарей atoms/bonds — тоже идентификаторы.
+        looksLikeId(key) ? normalizeId(key) : key,
+        normalizeIds(v, map),
+      ]),
+    );
+  }
+  if (typeof value === 'string' && looksLikeId(value)) return normalizeId(value);
+  return value;
+}
 
 function zoneOf(state: LabState, id: string): ReactionZone {
   const zone = state.zones.find((z) => z.id === id);
@@ -174,10 +205,16 @@ function buildScene(): string {
 }
 
 describe('FR-46 (v0.73/v0.75): пример-стол генерируется из LabStore и валиден по схеме FR-23', () => {
-  it('content/examples/demo-workspace.json пересобран и парсится', () => {
+  it('content/examples/demo-workspace.json соответствует генератору и парсится', () => {
     const json = buildScene();
-    mkdirSync(dirname(OUT), { recursive: true });
-    writeFileSync(OUT, json);
+    // Запись на диск — только по явному флагу (id случайны, иначе диф-шум).
+    if (process.env.UPDATE_EXAMPLE) {
+      mkdirSync(dirname(OUT), { recursive: true });
+      writeFileSync(OUT, json);
+    }
+    // Свежесть файла: сцена и диск совпадают после нормализации id.
+    const onDisk = JSON.parse(readFileSync(OUT, 'utf8')) as unknown;
+    expect(normalizeIds(JSON.parse(json))).toEqual(normalizeIds(onDisk));
     const parsed = parseWorkspace(json);
     expect(parsed.ok).toBe(true);
     if (!parsed.ok) return;
