@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { getElement } from '../domain/data/elements';
@@ -27,23 +27,43 @@ function atomRadius(symbol: string): number {
   return symbol === 'H' ? 0.22 : 0.34;
 }
 
+function sceneBackground(mode: string): THREE.Color {
+  return new THREE.Color(mode === 'dark' ? '#0f172a' : '#f1f5f9');
+}
+
 export function Inspector3D({ molecule, state }: Inspector3DProps) {
   const mountRef = useRef<HTMLDivElement>(null);
+  const sceneRef = useRef<THREE.Scene | null>(null);
   const [webglError, setWebglError] = useState(false);
   // FR-38: фон 3D-сцены следует теме.
   const { mode } = useTheme();
 
-  const geometry = molecule
-    ? computeGeometry(
-        molecule.atomIds.map((id) => state.atoms[id]),
-        molecule.bondIds.map((id) => state.bonds[id]),
-      )
+  // Геометрия зависит только от структуры (элементы, пары атомов, кратности),
+  // а не от позиций на столе — мемоизируем по структурной сигнатуре,
+  // чтобы перетаскивание атомов не пересобирало 3D-сцену (NFR-2).
+  const signature = molecule
+    ? JSON.stringify({
+        a: molecule.atomIds.map((id) => [id, state.atoms[id]?.element]),
+        b: molecule.bondIds.map((id) => {
+          const bond = state.bonds[id];
+          return [id, bond?.atomIds, bond?.order];
+        }),
+      })
     : null;
 
-  // biome-ignore lint/correctness/useExhaustiveDependencies: пересоздание сцены намеренно привязано к molecule/geometry/state; переработка эффектов — отдельная задача (review P1, Inspector3D)
+  // biome-ignore lint/correctness/useExhaustiveDependencies: мемоизация намеренно по структурной сигнатуре, а не по ссылкам molecule/state
+  const model = useMemo(() => {
+    if (!molecule) return null;
+    const atoms = molecule.atomIds.map((id) => state.atoms[id]);
+    const bonds = molecule.bondIds.map((id) => state.bonds[id]);
+    return { atoms, bonds, geometry: computeGeometry(atoms, bonds) };
+  }, [signature]);
+
+  // Жизненный цикл сцены привязан к структуре молекулы: сцена пересоздаётся
+  // только при смене структуры, не при смене темы или перемещении атомов.
   useEffect(() => {
     const mount = mountRef.current;
-    if (!molecule || !geometry || !mount) return;
+    if (!model || !mount) return;
 
     let renderer: THREE.WebGLRenderer;
     try {
@@ -54,8 +74,10 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
     }
 
     const scene = new THREE.Scene();
-    const dark = document.documentElement.classList.contains('dark');
-    scene.background = new THREE.Color(dark ? '#0f172a' : '#f1f5f9');
+    scene.background = sceneBackground(
+      document.documentElement.classList.contains('dark') ? 'dark' : 'light',
+    );
+    sceneRef.current = scene;
 
     const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
     camera.position.set(0, 0, 6);
@@ -69,15 +91,14 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
 
     // Центрируем модель.
     const center = new THREE.Vector3();
-    for (const position of geometry.positions.values()) {
+    for (const position of model.geometry.positions.values()) {
       center.add(new THREE.Vector3(...position));
     }
-    center.divideScalar(Math.max(1, geometry.positions.size));
+    center.divideScalar(Math.max(1, model.geometry.positions.size));
 
-    for (const atomId of molecule.atomIds) {
-      const atom = state.atoms[atomId];
+    for (const atom of model.atoms) {
       const element = getElement(atom.element);
-      const position = geometry.positions.get(atomId) ?? [0, 0, 0];
+      const position = model.geometry.positions.get(atom.id) ?? [0, 0, 0];
       const sphere = new THREE.Mesh(
         new THREE.SphereGeometry(atomRadius(atom.element), 32, 24),
         new THREE.MeshStandardMaterial({ color: element.cpkColor }),
@@ -86,10 +107,9 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       group.add(sphere);
     }
 
-    for (const bondId of molecule.bondIds) {
-      const bond = state.bonds[bondId];
-      const pa = geometry.positions.get(bond.atomIds[0]);
-      const pb = geometry.positions.get(bond.atomIds[1]);
+    for (const bond of model.bonds) {
+      const pa = model.geometry.positions.get(bond.atomIds[0]);
+      const pb = model.geometry.positions.get(bond.atomIds[1]);
       if (!pa || !pb) continue;
       const start = new THREE.Vector3(pa[0] - center.x, pa[1] - center.y, pa[2] - center.z);
       const end = new THREE.Vector3(pb[0] - center.x, pb[1] - center.y, pb[2] - center.z);
@@ -148,8 +168,14 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       controls.dispose();
       renderer.dispose();
       renderer.domElement.remove();
+      sceneRef.current = null;
     };
-  }, [molecule, geometry, state, mode]);
+  }, [model]);
+
+  // Смена темы меняет только фон сцены: камера и модель не пересоздаются (FR-38).
+  useEffect(() => {
+    if (sceneRef.current) sceneRef.current.background = sceneBackground(mode);
+  }, [mode]);
 
   return (
     <section aria-label={t('inspector.title')} className="flex h-full flex-col">
@@ -157,15 +183,15 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
         <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
           {t('inspector.title')}
         </h2>
-        {geometry && (
+        {model && (
           <span
             className={`rounded px-2 py-0.5 text-xs ${
-              geometry.schematic
+              model.geometry.schematic
                 ? 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200'
                 : 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-200'
             }`}
           >
-            {geometry.schematic ? t('inspector.schematic') : t('inspector.reference')}
+            {model.geometry.schematic ? t('inspector.schematic') : t('inspector.reference')}
           </span>
         )}
       </div>
