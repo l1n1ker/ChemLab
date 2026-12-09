@@ -5,7 +5,7 @@
 // biome-ignore-start lint/a11y/noStaticElementInteractions lint/a11y/useSemanticElements lint/a11y/useKeyWithClickEvents lint/a11y/useAriaPropsSupportedByRole lint/a11y/noSvgWithoutTitle lint/a11y/useFocusableInteractive: стол — кастомные pointer-взаимодействия (атомы, связи, зоны); полноценная a11y-переработка отложена на v2+ (SPEC v0.81, NFR-6)
 
 import { useEffect, useRef, useState } from 'react';
-import { GhostButton, IconButton, PrimaryButton } from '../components/ui';
+import { ChipButton, GhostButton, IconButton, PrimaryButton, ToggleButton } from '../components/ui';
 import { formatCharge } from '../domain/atomBuilder';
 import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
@@ -669,54 +669,46 @@ export function WorkspaceCanvas({
                 >
                   <span className="px-1 text-[10px] text-slate-500">{t('bond.menu.order')}:</span>
                   {([1, 2, 3] as const).map((order) => (
-                    <button
+                    <ToggleButton
                       key={order}
-                      type="button"
                       role="menuitem"
                       aria-label={t(
                         `workspace.bondOrder.${order === 1 ? 'single' : order === 2 ? 'double' : 'triple'}`,
                       )}
-                      aria-pressed={bond.kind === 'covalent' && bond.order === order}
-                      className={`h-7 w-7 rounded text-xs font-bold ${
-                        bond.kind === 'covalent' && bond.order === order
-                          ? 'bg-sky-500 text-white'
-                          : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600'
-                      }`}
+                      active={bond.kind === 'covalent' && bond.order === order}
+                      className="w-7 font-bold"
                       onClick={() => {
                         store.changeBond(bond.id, order, 'covalent');
                         setBondMenuId(null);
                       }}
                     >
                       {order}
-                    </button>
+                    </ToggleButton>
                   ))}
-                  <button
-                    type="button"
+                  <ToggleButton
                     role="menuitem"
-                    aria-pressed={bond.kind === 'ionic'}
-                    className={`h-7 rounded px-2 text-xs font-semibold ${
-                      bond.kind === 'ionic'
-                        ? 'bg-violet-500 text-white'
-                        : 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600'
-                    }`}
+                    active={bond.kind === 'ionic'}
+                    activeTone="violet"
+                    className="px-2"
                     onClick={() => {
                       store.changeBond(bond.id, 1, 'ionic');
                       setBondMenuId(null);
                     }}
                   >
                     {t('bond.menu.ionic')}
-                  </button>
-                  <button
-                    type="button"
+                  </ToggleButton>
+                  <PrimaryButton
+                    tone="red"
+                    size="sm"
                     role="menuitem"
-                    className="h-7 rounded bg-red-800 px-2 text-xs font-semibold text-red-100 hover:bg-red-700"
+                    className="h-7"
                     onClick={() => {
                       store.breakBond(bond.id);
                       setBondMenuId(null);
                     }}
                   >
                     {t('bond.menu.delete')}
-                  </button>
+                  </PrimaryButton>
                 </div>
               );
             })()}
@@ -803,15 +795,15 @@ export function WorkspaceCanvas({
                   window.addEventListener('pointerup', onUp);
                 }}
               >
-                <button
-                  type="button"
+                <ChipButton
+                  tone="red"
                   aria-label={t('note.delete')}
                   title={t('note.delete')}
-                  className="flex h-5 w-5 items-center justify-center rounded text-xs text-slate-600 hover:bg-red-100 hover:text-red-700 dark:hover:bg-red-900/40 dark:hover:text-red-300"
+                  className="flex h-5 w-5 items-center justify-center px-0"
                   onClick={() => store.removeNote(note.id)}
                 >
                   ✕
-                </button>
+                </ChipButton>
               </div>
               {/* FR-35 (v0.55/v0.56): иллюстрация задания над текстом;
                 data-URI — встроена (офлайн), иначе — путь статики */}

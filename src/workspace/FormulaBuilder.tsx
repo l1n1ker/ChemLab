@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
+import { SecondaryButton } from '../components/ui';
 import { formatFormulaInput } from '../domain/formulaFormat';
 import { type LookupResult, lookupSubstances } from '../domain/formulaSearch';
 import type { Substance } from '../domain/types';
@@ -88,13 +89,9 @@ export function FormulaBuilder({ onBuild }: FormulaBuilderProps) {
               <span className="text-xs text-slate-600 dark:text-slate-300">{substance.name}</span>
             </button>
           ))}
-          <button
-            type="button"
-            className="rounded-md bg-slate-200 px-2 py-1 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
-            onClick={() => setOutcome(null)}
-          >
+          <SecondaryButton size="sm" onClick={() => setOutcome(null)}>
             {t('builder.cancel')}
-          </button>
+          </SecondaryButton>
         </div>
       )}
 

@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
+import { PrimaryButton } from '../components/ui';
 import type { LabStore } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import { Formula, fmt, formatOxidation } from '../graph/format';
@@ -111,14 +112,15 @@ export function MoleculeMenu({ store, molecule, onClose }: MoleculeMenuProps) {
       )}
 
       {/* FR-39: обратное разложение по библиотечной реакции */}
-      <button
-        type="button"
+      <PrimaryButton
+        tone="violet"
+        size="sm"
         role="menuitem"
-        className="mt-3 w-full rounded-md bg-violet-600 px-2 py-1.5 text-xs font-semibold text-white hover:bg-violet-500"
+        className="mt-3 w-full"
         onClick={handleDecompose}
       >
         {t('molecule.decompose')}
-      </button>
+      </PrimaryButton>
       {decomposeHint && (
         <p role="alert" className="mt-1.5 text-xs text-amber-700 dark:text-amber-300">
           {decomposeHint}

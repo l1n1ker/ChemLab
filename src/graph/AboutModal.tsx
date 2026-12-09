@@ -4,6 +4,7 @@
 
 import { useEffect } from 'react';
 import donateQrUrl from '../assets/donat_qr.png';
+import { SecondaryButton } from '../components/ui';
 import { t } from '../i18n/ru';
 import { useDraggable } from './useDraggable';
 
@@ -48,14 +49,9 @@ export function AboutModal({ onClose }: { onClose: () => void }) {
           <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
             {t('about.open')}
           </h2>
-          <button
-            type="button"
-            aria-label={t('about.close')}
-            className="rounded-md bg-slate-200 px-3 py-1 text-sm text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-            onClick={onClose}
-          >
+          <SecondaryButton aria-label={t('about.close')} onClick={onClose}>
             ✕
-          </button>
+          </SecondaryButton>
         </div>
 
         <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-4 text-sm text-slate-800 dark:text-slate-200">

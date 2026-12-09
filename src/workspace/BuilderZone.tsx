@@ -2,6 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
+import { ChipButton } from '../components/ui';
 import {
   type BuilderState,
   builderReadout,
@@ -142,16 +143,15 @@ export function BuilderZone({ store, state, builder }: BuilderZoneProps) {
         <span className="flex-1 text-xs font-semibold text-sky-800 dark:text-sky-300">
           {t('builder.title')}
         </span>
-        <button
-          type="button"
+        <ChipButton
+          tone="red"
           aria-label={t('builder.delete')}
           title={t('builder.delete')}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-red-100 hover:text-red-700 dark:text-slate-400 dark:hover:bg-red-900/40 dark:hover:text-red-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.removeBuilder(builder.id)}
         >
           ✕
-        </button>
+        </ChipButton>
       </div>
 
       <div className="pointer-events-auto flex items-start gap-2 px-2 pt-2">

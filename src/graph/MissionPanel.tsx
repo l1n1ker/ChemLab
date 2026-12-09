@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
+import { SecondaryButton } from '../components/ui';
 import type { MissionTree, MissionTreeTopic } from '../domain/missions';
 import { t } from '../i18n/ru';
 
@@ -105,14 +106,9 @@ export function MissionPanel({ open, tree, onStartTask, onClose }: MissionPanelP
               </button>
             ))}
           </div>
-          <button
-            type="button"
-            aria-label={t('mission.collapse')}
-            className="rounded-md bg-slate-200 px-2 py-1 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-            onClick={onClose}
-          >
+          <SecondaryButton size="sm" aria-label={t('mission.collapse')} onClick={onClose}>
             ✕
-          </button>
+          </SecondaryButton>
         </div>
       </div>
 

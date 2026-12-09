@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
+import { SecondaryButton } from '../components/ui';
 import { ELEMENTS } from '../domain/data/elements';
 import {
   type ElementCategory,
@@ -140,13 +141,9 @@ export function AtomsTab({ layout, onAdd, onSelect, shownSymbol }: AtomsTabProps
         <span className="text-slate-600 dark:text-slate-400">
           {t('shop.filter.matches', { count: activeMatches })}
         </span>
-        <button
-          type="button"
-          className="rounded-md bg-slate-200 px-2 py-1.5 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-          onClick={resetFilters}
-        >
+        <SecondaryButton size="sm" onClick={resetFilters}>
           {t('shop.filter.reset')}
-        </button>
+        </SecondaryButton>
       </div>
 
       {rejectedHint && (

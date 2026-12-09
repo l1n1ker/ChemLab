@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useState } from 'react';
+import { PrimaryButton, SecondaryButton } from '../components/ui';
 import { t } from '../i18n/ru';
 import {
   getVisualSettings,
@@ -221,28 +222,16 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
         </div>
 
         <div className="mt-4 flex items-center justify-between gap-2 border-t border-slate-200 pt-3 dark:border-slate-700">
-          <button
-            type="button"
-            className="rounded-md bg-slate-200 px-3 py-1.5 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
-            onClick={resetVisualSettings}
-          >
+          <SecondaryButton size="sm" onClick={resetVisualSettings}>
             {t('settings.reset')}
-          </button>
+          </SecondaryButton>
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              className="rounded-md bg-sky-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-sky-500"
-              onClick={copyJson}
-            >
+            <PrimaryButton size="sm" onClick={copyJson}>
               {copied ? t('settings.copied') : t('settings.copy')}
-            </button>
-            <button
-              type="button"
-              className="rounded-md bg-slate-200 px-3 py-1.5 text-xs text-slate-700 hover:bg-slate-300 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600"
-              onClick={onClose}
-            >
+            </PrimaryButton>
+            <SecondaryButton size="sm" onClick={onClose}>
               {t('settings.close')}
-            </button>
+            </SecondaryButton>
           </div>
         </div>
       </div>

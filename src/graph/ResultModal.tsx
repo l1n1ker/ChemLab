@@ -65,14 +65,9 @@ export function ResultModal({ molecule, state, onClose, onDismantle }: ResultMod
           <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-300">
             {t('result.title')}
           </h2>
-          <button
-            type="button"
-            aria-label={t('result.close')}
-            className="rounded-md bg-slate-200 px-3 py-1 text-sm text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-            onClick={onClose}
-          >
+          <SecondaryButton aria-label={t('result.close')} onClick={onClose}>
             ✕
-          </button>
+          </SecondaryButton>
         </div>
 
         <div className="grid min-h-0 flex-1 grid-cols-2 overflow-hidden">

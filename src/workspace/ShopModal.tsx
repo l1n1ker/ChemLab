@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { useEffect, useState } from 'react';
+import { PrimaryButton } from '../components/ui';
 import { getSubstance } from '../domain/data/substances';
 import { Formula, fmt } from '../graph/format';
 import { KbBlock } from '../graph/KbBlock';
@@ -276,10 +277,10 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                   );
                 })}
               </div>
-              <button
-                type="button"
+              <PrimaryButton
+                tone="emerald"
                 disabled={cart.length === 0}
-                className="w-full rounded-md bg-emerald-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-40"
+                className="w-full"
                 onClick={() => {
                   onDone(cart);
                   setCart([]);
@@ -287,7 +288,7 @@ export function ShopModal({ open, onClose, onDone }: ShopModalProps) {
                 }}
               >
                 {t('shop.done')}
-              </button>
+              </PrimaryButton>
             </div>
           </div>
         </div>

@@ -2,6 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
+import { ChipButton, PrimaryButton, SecondaryButton } from '../components/ui';
 import { getSubstance } from '../domain/data/substances';
 import {
   type LabState,
@@ -79,13 +80,9 @@ function Outcome({
           </ul>
         </div>
       )}
-      <button
-        type="button"
-        className="mt-3 rounded-md bg-slate-200 px-3 py-1 text-xs hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600"
-        onClick={onClose}
-      >
+      <SecondaryButton size="sm" className="mt-3" onClick={onClose}>
         {t('reaction.close')}
-      </button>
+      </SecondaryButton>
     </div>
   );
 }
@@ -159,10 +156,11 @@ function ZoneCard({
           onChange={(e) => store.renameZone(zone.id, e.target.value)}
           onPointerDown={(e) => e.stopPropagation()}
         />
-        <button
-          type="button"
+        <PrimaryButton
+          tone="emerald"
+          size="sm"
           disabled={reactants.length === 0}
-          className="shrink-0 rounded-md bg-emerald-600 px-2.5 py-1 text-xs font-semibold text-white hover:bg-emerald-500 disabled:cursor-not-allowed disabled:opacity-40"
+          className="shrink-0"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() =>
             store.runReaction(
@@ -173,40 +171,37 @@ function ZoneCard({
           }
         >
           {t('reaction.run')}
-        </button>
+        </PrimaryButton>
         {/* FR-13 (v0.24): универсальный возврат — откат либо разложение продуктов во вход */}
-        <button
-          type="button"
+        <ChipButton
+          tone="amber"
           aria-label={t('zone.revert')}
           title={t('zone.revert')}
           disabled={!store.canRevertZoneAction(zone.id)}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-amber-100 hover:text-amber-700 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-400 dark:hover:bg-amber-900/40 dark:hover:text-amber-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.revertZone(zone.id)}
         >
           ↩
-        </button>
+        </ChipButton>
         {/* FR-13 (v0.23): копия зоны целиком */}
-        <button
-          type="button"
+        <ChipButton
+          tone="sky"
           aria-label={t('zone.clone')}
           title={t('zone.clone')}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-sky-100 hover:text-sky-700 dark:text-slate-400 dark:hover:bg-sky-900/40 dark:hover:text-sky-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.cloneZone(zone.id)}
         >
           ⧉
-        </button>
-        <button
-          type="button"
+        </ChipButton>
+        <ChipButton
+          tone="red"
           aria-label={t('zone.delete')}
           title={t('zone.delete')}
-          className="shrink-0 rounded-md px-1.5 py-0.5 text-xs text-slate-600 hover:bg-red-100 hover:text-red-700 dark:text-slate-400 dark:hover:bg-red-900/40 dark:hover:text-red-300"
           onPointerDown={(e) => e.stopPropagation()}
           onClick={() => store.removeZone(zone.id)}
         >
           ✕
-        </button>
+        </ChipButton>
       </div>
 
       {/* Подписи областей: вход слева, результат справа */}
