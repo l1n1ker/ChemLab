@@ -23,6 +23,7 @@ Runtime-зависимости:
 - Biome (https://biomejs.dev) — MIT OR Apache-2.0; линтер и форматтер (biome.json)
 - @types/node (https://github.com/DefinitelyTyped/DefinitelyTyped) — MIT;
   типы для node:fs в тесте контраста (src/test/contrast.test.ts)
+- @vitest/coverage-v8 (https://vitest.dev) — MIT; покрытие тестами (npm run coverage)
 - jsdom (https://github.com/jsdom/jsdom) — MIT
 - Testing Library (@testing-library/react, jest-dom, user-event) — MIT
 - sharp (https://sharp.pixelplumbing.com) — Apache-2.0; сжатие рисунков
