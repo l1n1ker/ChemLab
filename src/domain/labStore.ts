@@ -59,6 +59,8 @@ export interface LabState {
   notes: TextNote[];
   /** Зоны сборки атома из частиц (FR-44, v0.61). */
   builders: BuilderState[];
+  /** FR-47 (v0.85): 1, если доступна отмена последнего деструктивного действия. */
+  undoDepth: number;
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
@@ -168,8 +170,15 @@ export class LabStore {
     ghosts: {},
     notes: [],
     builders: [],
+    undoDepth: 0,
   };
   private listeners = new Set<Listener>();
+
+  /**
+   * FR-47 (v0.85): снапшот состояния перед последним деструктивным действием
+   * (глубина 1). Не сериализуется: serializeWorkspace берёт поля по списку.
+   */
+  private undoSnapshot: LabState | null = null;
 
   subscribe = (listener: Listener): (() => void) => {
     this.listeners.add(listener);
@@ -181,6 +190,20 @@ export class LabStore {
   private setState(next: LabState): void {
     this.state = next;
     for (const listener of this.listeners) listener();
+  }
+
+  /** Деструктивное действие (FR-47): перед мутацией сохраняем снапшот. */
+  private setStateDestructive(next: LabState): void {
+    this.undoSnapshot = this.state;
+    this.setState({ ...next, undoDepth: 1 });
+  }
+
+  /** FR-47 (v0.85): отмена последнего деструктивного действия (глубина 1). */
+  undo(): void {
+    if (!this.undoSnapshot) return;
+    const snapshot = this.undoSnapshot;
+    this.undoSnapshot = null;
+    this.setState({ ...snapshot, undoDepth: 0 });
   }
 
   /** FR-1: атом из магазина на стол; магазин неисчерпаем. */
@@ -238,7 +261,7 @@ export class LabStore {
 
   /** FR-44: удалить зону сборки (частицы пропадают вместе с ней). */
   removeBuilder(builderId: string): void {
-    this.setState({
+    this.setStateDestructive({
       ...this.state,
       builders: this.state.builders.filter((b) => b.id !== builderId),
     });
@@ -316,7 +339,7 @@ export class LabStore {
     const bonds = { ...this.state.bonds, ...(ghost ? ghost.bonds : {}) };
     const ghosts = { ...this.state.ghosts };
     delete ghosts[zoneId];
-    this.setState({
+    this.setStateDestructive({
       ...this.state,
       atoms,
       bonds,
@@ -717,6 +740,8 @@ export class LabStore {
   importState(json: string): boolean {
     const parsed = parseWorkspace(json);
     if (!parsed.ok) return false;
+    // Загрузка файла заменяет стол — история отмены сбрасывается (FR-47).
+    this.undoSnapshot = null;
     this.setState({
       atoms: parsed.file.atoms,
       bonds: parsed.file.bonds,
@@ -727,6 +752,7 @@ export class LabStore {
       selectedMoleculeId: null,
       lastRejection: null,
       reactionOutcome: null,
+      undoDepth: 0,
     });
     return true;
   }
@@ -809,7 +835,7 @@ export class LabStore {
     for (const [bondId, bond] of Object.entries(bonds)) {
       if (bond.atomIds.includes(atomId)) delete bonds[bondId];
     }
-    this.setState({ ...this.state, atoms, bonds, lastRejection: null });
+    this.setStateDestructive({ ...this.state, atoms, bonds, lastRejection: null });
   }
 
   /** FR-34 (v0.27): удаление молекулы со стола целиком. */
@@ -822,7 +848,7 @@ export class LabStore {
     const bonds = { ...this.state.bonds };
     for (const atomId of component.atomIds) delete atoms[atomId];
     for (const bondId of component.bondIds) delete bonds[bondId];
-    this.setState({ ...this.state, atoms, bonds, lastRejection: null });
+    this.setStateDestructive({ ...this.state, atoms, bonds, lastRejection: null });
   }
 
   /** FR-34 (v0.12): копия молекулы на столе — структурный дубликат со сдвигом. */
@@ -863,7 +889,7 @@ export class LabStore {
     if (!this.state.bonds[bondId]) return;
     const bonds = { ...this.state.bonds };
     delete bonds[bondId];
-    this.setState({ ...this.state, bonds, lastRejection: null });
+    this.setStateDestructive({ ...this.state, bonds, lastRejection: null });
   }
 
   /** FR-34 (приём FR-27): разобрать молекулу на атомы — удалить все её связи. */
@@ -997,7 +1023,10 @@ export class LabStore {
 
   /** FR-35: удаление карточки. */
   removeNote(noteId: string): void {
-    this.setState({ ...this.state, notes: this.state.notes.filter((n) => n.id !== noteId) });
+    this.setStateDestructive({
+      ...this.state,
+      notes: this.state.notes.filter((n) => n.id !== noteId),
+    });
   }
 
   /** Выбор молекулы по любому её атому; null — снять выбор. */
