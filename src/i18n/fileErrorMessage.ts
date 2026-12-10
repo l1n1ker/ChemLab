@@ -24,5 +24,9 @@ export function fileErrorMessage(error: WorkspaceParseError): string {
       return t('file.error.builder', { detail: error.detail ?? '' });
     case 'mission':
       return t('file.error.mission', { detail: error.detail ?? '' });
+    case 'event':
+      return t('file.error.event', { detail: error.detail ?? '' });
+    case 'ghost':
+      return t('file.error.ghost', { detail: error.detail ?? '' });
   }
 }

@@ -4,9 +4,15 @@
 
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { IconButton } from './components/ui';
+import {
+  ATOM_BOUNDS_SIZE,
+  occupiedRects,
+  SUBSTANCE_PLACEMENT_HEIGHT,
+  SUBSTANCE_PLACEMENT_WIDTH,
+} from './domain/bounds';
 import { deriveMolecules, LabStore } from './domain/labStore';
 import type { MissionTree } from './domain/missions';
-import { placeCart } from './domain/placement';
+import { placeRects } from './domain/placement';
 import { parseWorkspace } from './domain/workspaceFile';
 import { AboutModal } from './graph/AboutModal';
 import { MissionPanel } from './graph/MissionPanel';
@@ -145,20 +151,26 @@ export function App() {
   }
 
   // FR-28/FR-31: «Готово» — корзина размещается рядком от верхнего левого угла.
+  // FR-48 (v0.87): по реальным bbox — атомы квадратами, молекулы единицей,
+  // без наложений на зоны, заметки и молекулы.
   function handleCartDone(cart: CartEntry[]) {
-    const occupied = Object.values(store.getSnapshot().atoms).map((a) => a.position);
-    const items = cart.map((entry) => ({ width: entry.kind === 'substance' ? 200 : 60 }));
+    const sizes = cart.map((entry) =>
+      entry.kind === 'substance'
+        ? { width: SUBSTANCE_PLACEMENT_WIDTH, height: SUBSTANCE_PLACEMENT_HEIGHT }
+        : { width: ATOM_BOUNDS_SIZE, height: ATOM_BOUNDS_SIZE },
+    );
     // v0.49: размещение от левого верхнего угла видимой области.
     const ws = workspaceEl.current;
-    const positions = placeCart(items, occupied, ws?.clientWidth || 800).map((pos) => ({
-      x: pos.x + (ws?.scrollLeft ?? 0),
-      y: pos.y + (ws?.scrollTop ?? 0),
-    }));
+    const positions = placeRects(sizes, occupiedRects(store.getSnapshot()), ws?.clientWidth || 800);
     cart.forEach((entry, i) => {
+      const center = {
+        x: positions[i].x + (ws?.scrollLeft ?? 0) + sizes[i].width / 2,
+        y: positions[i].y + (ws?.scrollTop ?? 0) + sizes[i].height / 2,
+      };
       if (entry.kind === 'element') {
-        store.addAtom(entry.id, positions[i]);
+        store.addAtom(entry.id, center);
       } else {
-        store.addSubstance(entry.id, positions[i]);
+        store.addSubstance(entry.id, center);
       }
     });
   }

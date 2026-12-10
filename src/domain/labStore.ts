@@ -5,6 +5,13 @@
 import type { BuilderState, ParticleKind } from './atomBuilder';
 import { buildMoleculeFromSubstance } from './builder';
 import { countElements, hillFormula, massFractions, molarMass } from './chemistry';
+import {
+  atomDiff,
+  chipsForAtoms,
+  type LabEvent,
+  type LabEventActor,
+  type LabEventKind,
+} from './events';
 import { newId } from './ids';
 import {
   buildAtomPatch,
@@ -79,6 +86,8 @@ export interface LabState {
   builders: BuilderState[];
   /** FR-47 (v0.85): 1, если доступна отмена последнего деструктивного действия. */
   undoDepth: number;
+  /** FR-49 (v0.88): журнал событий стола (контракт — SPEC.md, раздел 6.4). */
+  events: LabEvent[];
 }
 
 export type CommandResult = { ok: true } | { ok: false; rejection: BondRejection };
@@ -189,6 +198,7 @@ export class LabStore {
     notes: [],
     builders: [],
     undoDepth: 0,
+    events: [],
   };
   private listeners = new Set<Listener>();
 
@@ -219,33 +229,92 @@ export class LabStore {
     this.setState({ ...next, undoDepth: 1 });
   }
 
-  /** FR-47 (v0.85): отмена последнего деструктивного действия (глубина 1). */
+  /**
+   * FR-49 (v0.88): добавление события в журнал. Чипы входов вычисляются из
+   * состояния ДО действия (удалённые объекты остаются читаемыми), выходов —
+   * из состояния ПОСЛЕ. Событие — часть следующего состояния (иммутабельно).
+   */
+  private logEvent(
+    pre: LabState,
+    post: LabState,
+    meta: {
+      kind: LabEventKind;
+      actor: LabEventActor;
+      inputs?: string[];
+      outputs?: string[];
+      goneInputs?: boolean;
+      reactionId?: string;
+      zoneId?: string;
+    },
+  ): LabEvent[] {
+    // FR-46: входы/выходы ссылаются на атомы — порядок должен быть стабильным
+    // для нормализации файла примера; сортируем по позиции в записи atoms
+    // (порядок создания), а не по лексикографическому UUID компоненты.
+    const atomOrder = new Map(Object.keys(pre.atoms).map((id, i) => [id, i] as [string, number]));
+    const byOrder = (a: string, b: string) =>
+      (atomOrder.get(a) ?? Number.MAX_SAFE_INTEGER) - (atomOrder.get(b) ?? Number.MAX_SAFE_INTEGER);
+    const inputs = [...(meta.inputs ?? [])].sort(byOrder);
+    const outputs = [...(meta.outputs ?? [])].sort(byOrder);
+    const event: LabEvent = {
+      id: newId(),
+      seq: (post.events.at(-1)?.seq ?? 0) + 1,
+      kind: meta.kind,
+      actor: meta.actor,
+      inputs,
+      outputs,
+      chips: [...chipsForAtoms(pre, inputs, meta.goneInputs), ...chipsForAtoms(post, outputs)],
+      ...(meta.reactionId !== undefined ? { reactionId: meta.reactionId } : {}),
+      ...(meta.zoneId !== undefined ? { zoneId: meta.zoneId } : {}),
+    };
+    return [...post.events, event];
+  }
+
+  /** FR-47 (v0.85): отмена последнего деструктивного действия (глубина 1).
+   * FR-49: журнал не откатывается — undo добавляет компенсирующее событие,
+   * лента остаётся честной историей процесса. */
   undo(): void {
     if (!this.undoSnapshot) return;
     const snapshot = this.undoSnapshot;
     this.undoSnapshot = null;
-    this.setState({ ...snapshot, undoDepth: 0 });
+    const events = this.logEvent(this.state, this.state, { kind: 'undo', actor: 'user' });
+    this.setState({ ...snapshot, events, undoDepth: 0 });
   }
 
   /** FR-1: атом из магазина на стол; магазин неисчерпаем. */
   addAtom(element: string, position: Vec2): string {
     const atom: AtomInstance = { id: newId(), element, position };
-    this.setState({
-      ...this.state,
-      atoms: { ...this.state.atoms, [atom.id]: atom },
+    const pre = this.state;
+    let next: LabState = {
+      ...pre,
+      atoms: { ...pre.atoms, [atom.id]: atom },
       lastRejection: null,
-    });
+    };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, { kind: 'spawn', actor: 'tray', outputs: [atom.id] }),
+    };
+    this.setState(next);
     return atom.id;
   }
 
   /** FR-2: готовое вещество из магазина на стол как целая молекула. */
   addSubstance(substanceId: string, position: Vec2): void {
     const { atoms, bonds } = buildMoleculeFromSubstance(substanceId, position, newId);
-    const atomsRecord = { ...this.state.atoms };
+    const pre = this.state;
+    const atomsRecord = { ...pre.atoms };
     for (const atom of atoms) atomsRecord[atom.id] = atom;
-    const bondsRecord = { ...this.state.bonds };
+    const bondsRecord = { ...pre.bonds };
     for (const bond of bonds) bondsRecord[bond.id] = bond;
-    this.setState({ ...this.state, atoms: atomsRecord, bonds: bondsRecord, lastRejection: null });
+    let next: LabState = { ...pre, atoms: atomsRecord, bonds: bondsRecord, lastRejection: null };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'spawn',
+        actor: 'tray',
+        outputs: atoms.map((a) => a.id),
+      }),
+    };
+    this.setState(next);
   }
 
   /** FR-13 (v0.22): добавить зону-явление; новые зоны каскадом вниз. */
@@ -281,7 +350,17 @@ export class LabStore {
   buildAtom(builderId: string): string | null {
     const result = buildAtomPatch(this.state, builderId);
     if (!result) return null;
-    this.setState({ ...this.state, ...result.patch });
+    const pre = this.state;
+    let next: LabState = { ...pre, ...result.patch };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'assemble',
+        actor: 'builder',
+        outputs: [result.atomId],
+      }),
+    };
+    this.setState(next);
     return result.atomId;
   }
 
@@ -289,7 +368,18 @@ export class LabStore {
   dismantleAtom(atomId: string, builderId: string): boolean {
     const patch = dismantleAtomPatch(this.state, atomId, builderId);
     if (!patch) return false;
-    this.setState({ ...this.state, ...patch });
+    const pre = this.state;
+    let next: LabState = { ...pre, ...patch };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'dismantle',
+        actor: 'builder',
+        inputs: [atomId],
+        goneInputs: true,
+      }),
+    };
+    this.setState(next);
     return true;
   }
 
@@ -361,7 +451,23 @@ export class LabStore {
       const bond: Bond = { id: newId(), atomIds: [aId, bId], order, kind };
       bonds = { ...this.state.bonds, [bond.id]: bond };
     }
-    this.setState({ ...this.state, bonds, lastRejection: null });
+    const pre = this.state;
+    let next: LabState = { ...pre, bonds, lastRejection: null };
+    // FR-49: выход события связи — собранная молекула (узел графа веществ),
+    // рёбра — от атомов/фрагментов-входов к молекуле.
+    const molecule = connectedComponents(next.atoms, next.bonds).find(
+      (c) => c.atomIds.includes(aId) || c.atomIds.includes(bId),
+    );
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'bond',
+        actor: 'user',
+        inputs: [aId, bId],
+        outputs: molecule?.atomIds ?? [aId, bId],
+      }),
+    };
+    this.setState(next);
     return { ok: true };
   }
 
@@ -396,7 +502,30 @@ export class LabStore {
     zoneId?: string,
   ): RunResult {
     const { patch, result } = runReactionPatch(this.state, moleculeIds, area, zoneId);
-    this.setState({ ...this.state, ...patch });
+    const pre = this.state;
+    let next: LabState = { ...pre, ...patch };
+    if (result.ok) {
+      // FR-49: персистентная запись запуска — входы (призраки) потухшие, выходы — продукты.
+      const { added } = atomDiff(pre, next);
+      next = {
+        ...next,
+        events: this.logEvent(pre, next, {
+          kind: 'reaction',
+          actor: 'reaction',
+          inputs: moleculeIds.flatMap((moleculeId) => {
+            const component = connectedComponents(pre.atoms, pre.bonds).find(
+              (c) => c.id === moleculeId,
+            );
+            return component?.atomIds ?? [];
+          }),
+          outputs: added,
+          goneInputs: true,
+          reactionId: result.report.reaction.id,
+          ...(zoneId !== undefined ? { zoneId } : {}),
+        }),
+      };
+    }
+    this.setState(next);
     return result;
   }
 
@@ -424,7 +553,21 @@ export class LabStore {
   revertZone(zoneId: string): boolean {
     const patch = revertZonePatch(this.state, zoneId);
     if (!patch) return false;
-    this.setState({ ...this.state, ...patch });
+    const pre = this.state;
+    let next: LabState = { ...pre, ...patch };
+    const { added, removed } = atomDiff(pre, next);
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'revert',
+        actor: 'user',
+        inputs: removed,
+        outputs: added,
+        goneInputs: true,
+        zoneId,
+      }),
+    };
+    this.setState(next);
     return true;
   }
 
@@ -435,7 +578,21 @@ export class LabStore {
   revertReaction(zoneId: string): boolean {
     const patch = revertReactionPatch(this.state, zoneId);
     if (!patch) return false;
-    this.setState({ ...this.state, ...patch });
+    const pre = this.state;
+    let next: LabState = { ...pre, ...patch };
+    const { added, removed } = atomDiff(pre, next);
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'revert',
+        actor: 'user',
+        inputs: removed,
+        outputs: added,
+        goneInputs: true,
+        zoneId,
+      }),
+    };
+    this.setState(next);
     return true;
   }
 
@@ -460,9 +617,13 @@ export class LabStore {
       atoms: parsed.file.atoms,
       bonds: parsed.file.bonds,
       zones: parsed.file.zones,
-      ghosts: {},
+      // FR-13 (v0.93): призраки зон восстанавливаются — «Вернуть реагенты»
+      // работает после загрузки файла.
+      ghosts: parsed.file.ghosts ?? {},
       notes: parsed.file.notes,
       builders: parsed.file.builders ?? [],
+      // FR-49: лента восстанавливается из файла (v0.88, поле опциональное).
+      events: parsed.file.events ?? [],
       selectedMoleculeId: null,
       lastRejection: null,
       reactionOutcome: null,
@@ -490,6 +651,8 @@ export class LabStore {
         position: { x: atom.position.x + offset.x, y: atom.position.y + offset.y },
       };
     }
+    // Атомы стола (без призраков) — для fallback-события import.
+    const tableAtomIds = [...atomIdMap.values()];
     const bonds = { ...this.state.bonds };
     for (const bond of Object.values(file.bonds)) {
       const id = newId();
@@ -502,14 +665,14 @@ export class LabStore {
         ],
       };
     }
+    const zoneIdMap = new Map<string, string>();
     const zones = [
       ...this.state.zones,
-      ...file.zones.map((zone) => ({
-        ...zone,
-        id: newId(),
-        x: zone.x + offset.x,
-        y: zone.y + offset.y,
-      })),
+      ...file.zones.map((zone) => {
+        const id = newId();
+        zoneIdMap.set(zone.id, id);
+        return { ...zone, id, x: zone.x + offset.x, y: zone.y + offset.y };
+      }),
     ];
     const notes = [
       ...this.state.notes,
@@ -529,7 +692,74 @@ export class LabStore {
         y: builder.y + offset.y,
       })),
     ];
-    this.setState({ ...this.state, atoms, bonds, zones, notes, builders });
+    // FR-13 (v0.93): призраки файла переносятся на стол — атомы призраков
+    // перемапливаются вместе с атомами стола (events-чипы ссылаются на них).
+    const ghosts = { ...this.state.ghosts };
+    for (const [oldZoneId, ghost] of Object.entries(file.ghosts ?? {})) {
+      const ghostAtoms: Record<string, AtomInstance> = {};
+      for (const [oldId, atom] of Object.entries(ghost.atoms)) {
+        const id = newId();
+        atomIdMap.set(oldId, id);
+        ghostAtoms[id] = {
+          ...atom,
+          id,
+          position: { x: atom.position.x + offset.x, y: atom.position.y + offset.y },
+        };
+      }
+      const ghostBonds: Record<string, Bond> = {};
+      for (const bond of Object.values(ghost.bonds)) {
+        const id = newId();
+        ghostBonds[id] = {
+          ...bond,
+          id,
+          atomIds: [
+            atomIdMap.get(bond.atomIds[0]) ?? bond.atomIds[0],
+            atomIdMap.get(bond.atomIds[1]) ?? bond.atomIds[1],
+          ],
+        };
+      }
+      ghosts[zoneIdMap.get(oldZoneId) ?? oldZoneId] = {
+        atoms: ghostAtoms,
+        bonds: ghostBonds,
+        productAtomIds: ghost.productAtomIds.map((id) => atomIdMap.get(id) ?? id),
+      };
+    }
+    const pre = this.state;
+    let next: LabState = { ...pre, atoms, bonds, zones, notes, builders, ghosts };
+    // FR-49 (v0.91): файл с историей (пример/задание) переносит события на стол —
+    // лента показывает честный лог сборки, а не одно синтетическое «import».
+    // Id атомов/зон перемапливаются, seq продолжается от текущего журнала.
+    const fileEvents = file.events ?? [];
+    if (fileEvents.length > 0) {
+      const mapAtomIds = (ids: string[]): string[] => ids.map((id) => atomIdMap.get(id) ?? id);
+      const lastSeq = next.events.at(-1)?.seq ?? 0;
+      const merged = fileEvents.map((event, i) => ({
+        ...event,
+        id: newId(),
+        seq: lastSeq + 1 + i,
+        inputs: mapAtomIds(event.inputs),
+        outputs: mapAtomIds(event.outputs),
+        chips: event.chips.map((chip) => ({
+          ...chip,
+          id: atomIdMap.get(chip.id) ?? chip.id,
+          ...(chip.atomIds !== undefined ? { atomIds: mapAtomIds(chip.atomIds) } : {}),
+        })),
+        ...(event.zoneId !== undefined
+          ? { zoneId: zoneIdMap.get(event.zoneId) ?? event.zoneId }
+          : {}),
+      }));
+      next = { ...next, events: [...next.events, ...merged] };
+    } else {
+      next = {
+        ...next,
+        events: this.logEvent(pre, next, {
+          kind: 'import',
+          actor: 'file',
+          outputs: tableAtomIds,
+        }),
+      };
+    }
+    this.setState(next);
   }
 
   clearReactionOutcome(): void {
@@ -549,7 +779,18 @@ export class LabStore {
     for (const [bondId, bond] of Object.entries(bonds)) {
       if (bond.atomIds.includes(atomId)) delete bonds[bondId];
     }
-    this.setStateDestructive({ ...this.state, atoms, bonds, lastRejection: null });
+    const pre = this.state;
+    let next: LabState = { ...pre, atoms, bonds, lastRejection: null };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'remove',
+        actor: 'user',
+        inputs: [atomId],
+        goneInputs: true,
+      }),
+    };
+    this.setStateDestructive(next);
   }
 
   /** FR-34 (v0.27): удаление молекулы со стола целиком. */
@@ -562,7 +803,18 @@ export class LabStore {
     const bonds = { ...this.state.bonds };
     for (const atomId of component.atomIds) delete atoms[atomId];
     for (const bondId of component.bondIds) delete bonds[bondId];
-    this.setStateDestructive({ ...this.state, atoms, bonds, lastRejection: null });
+    const pre = this.state;
+    let next: LabState = { ...pre, atoms, bonds, lastRejection: null };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'remove',
+        actor: 'user',
+        inputs: component.atomIds,
+        goneInputs: true,
+      }),
+    };
+    this.setStateDestructive(next);
   }
 
   /** FR-34 (v0.12): копия молекулы на столе — структурный дубликат со сдвигом. */
@@ -595,15 +847,46 @@ export class LabStore {
         kind: source.kind,
       };
     }
-    this.setState({ ...this.state, atoms, bonds, lastRejection: null });
+    const pre = this.state;
+    let next: LabState = { ...pre, atoms, bonds, lastRejection: null };
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'copy',
+        actor: 'clone',
+        inputs: component.atomIds,
+        outputs: [...idMap.values()],
+      }),
+    };
+    this.setState(next);
   }
 
   /** FR-7: разрыв связи; молекула распадается на независимые части. */
   breakBond(bondId: string): void {
-    if (!this.state.bonds[bondId]) return;
+    const bond = this.state.bonds[bondId];
+    if (!bond) return;
     const bonds = { ...this.state.bonds };
     delete bonds[bondId];
-    this.setStateDestructive({ ...this.state, bonds, lastRejection: null });
+    const pre = this.state;
+    let next: LabState = { ...pre, bonds, lastRejection: null };
+    // FR-49: вход — молекула до разрыва (потухшая), выходы — фрагменты после.
+    const moleculeAtoms = connectedComponents(pre.atoms, pre.bonds)
+      .filter((c) => c.atomIds.includes(bond.atomIds[0]) || c.atomIds.includes(bond.atomIds[1]))
+      .flatMap((c) => c.atomIds);
+    const fragments = connectedComponents(next.atoms, next.bonds)
+      .filter((c) => c.atomIds.includes(bond.atomIds[0]) || c.atomIds.includes(bond.atomIds[1]))
+      .flatMap((c) => c.atomIds);
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'unbond',
+        actor: 'user',
+        inputs: moleculeAtoms,
+        outputs: fragments,
+        goneInputs: true,
+      }),
+    };
+    this.setStateDestructive(next);
   }
 
   /** FR-34 (приём FR-27): разобрать молекулу на атомы — удалить все её связи. */
@@ -614,7 +897,20 @@ export class LabStore {
     if (!component) return;
     const bonds = { ...this.state.bonds };
     for (const id of component.bondIds) delete bonds[id];
-    this.setState({ ...this.state, bonds, lastRejection: null });
+    const pre = this.state;
+    let next: LabState = { ...pre, bonds, lastRejection: null };
+    // FR-49: разбор молекулы — узел молекулы гаснет, выходы — свободные атомы.
+    next = {
+      ...next,
+      events: this.logEvent(pre, next, {
+        kind: 'dismantle',
+        actor: 'user',
+        inputs: component.atomIds,
+        outputs: component.atomIds,
+        goneInputs: true,
+      }),
+    };
+    this.setState(next);
   }
 
   /**
@@ -624,7 +920,23 @@ export class LabStore {
    */
   decomposeMolecule(moleculeId: string): DecomposeResult {
     const { result, patch } = decomposeMoleculePatch(this.state, moleculeId);
-    if (patch) this.setState({ ...this.state, ...patch });
+    if (patch) {
+      const pre = this.state;
+      let next: LabState = { ...pre, ...patch };
+      const { added, removed } = atomDiff(pre, next);
+      next = {
+        ...next,
+        events: this.logEvent(pre, next, {
+          kind: 'decompose',
+          actor: 'decompose',
+          inputs: removed,
+          outputs: added,
+          goneInputs: true,
+          ...(result.ok ? { reactionId: result.reactionId } : {}),
+        }),
+      };
+      this.setState(next);
+    }
     return result;
   }
 

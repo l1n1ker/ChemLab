@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
-import { deriveMolecules, LabStore } from './labStore';
+import { deriveMolecules, LabStore, zoneInputRect } from './labStore';
 import { parseWorkspace, serializeWorkspace } from './workspaceFile';
 
 describe('FR-23: файл рабочего пространства — сериализация и восстановление', () => {
@@ -43,8 +43,49 @@ describe('FR-23: файл рабочего пространства — сери
       expect(parsed.file.settings).toEqual({ layout: 'iupac', theme: 'dark' });
       expect(parsed.file.notes).toEqual([]);
     }
-    // Призраки и производные данные не сериализуются.
+    // Производные данные не сериализуются; призраков без запуска реакции нет (v0.93).
     expect('ghosts' in (JSON.parse(json) as Record<string, unknown>)).toBe(false);
+  });
+
+  it('призраки зоны сериализуются и восстанавливаются: возврат работает после загрузки (v0.93)', () => {
+    const lab = labWithContent();
+    const zoneId = lab.getSnapshot().zones[0].id;
+    // Вода уже собрана на столе; добавляем реагенты во вход зоны и запускаем.
+    const zone = lab.getSnapshot().zones[0];
+    const h1 = lab.addAtom('H', { x: zone.x + 60, y: zone.y + 80 });
+    const h2 = lab.addAtom('H', { x: zone.x + 100, y: zone.y + 80 });
+    lab.createBond(h1, h2, 1);
+    const h3 = lab.addAtom('H', { x: zone.x + 140, y: zone.y + 80 });
+    const h4 = lab.addAtom('H', { x: zone.x + 180, y: zone.y + 80 });
+    lab.createBond(h3, h4, 1);
+    const o1 = lab.addAtom('O', { x: zone.x + 220, y: zone.y + 80 });
+    const o2 = lab.addAtom('O', { x: zone.x + 260, y: zone.y + 80 });
+    lab.createBond(o1, o2, 1);
+    lab.createBond(o1, o2, 1);
+    const input = zoneInputRect(zone);
+    const ids = deriveMolecules(lab.getSnapshot())
+      .filter((m) => m.substance?.id === 'h2' || m.substance?.id === 'o2')
+      .map((m) => m.id);
+    const result = lab.runReaction(
+      ids,
+      { origin: { x: input.x + 20, y: input.y + 20 }, width: 200 },
+      zoneId,
+    );
+    expect(result.ok).toBe(true);
+    expect(Object.keys(lab.getSnapshot().ghosts[zoneId].atoms)).toHaveLength(6);
+
+    const json = lab.exportState();
+    const raw = JSON.parse(json) as Record<string, unknown>;
+    expect(raw.ghosts).toBeDefined();
+
+    const target = new LabStore();
+    expect(target.importState(json)).toBe(true);
+    // Возврат из файла: продукты убираются, реагенты возвращаются активными.
+    expect(target.revertZone(zoneId)).toBe(true);
+    expect(target.getSnapshot().ghosts[zoneId]).toBeUndefined();
+    const molecules = deriveMolecules(target.getSnapshot());
+    expect(molecules.filter((m) => m.substance?.id === 'h2')).toHaveLength(2);
+    expect(molecules.filter((m) => m.substance?.id === 'o2')).toHaveLength(1);
   });
 
   it('круговой цикл: экспорт → импорт → повторный экспорт идентичен (v0.80)', () => {

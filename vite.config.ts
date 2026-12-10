@@ -32,7 +32,7 @@ export default defineConfig({
         extends: true,
         test: {
           name: 'ui',
-          include: ['src/App.*.test.tsx'],
+          include: ['src/App.*.test.tsx', 'src/workspace/**/*.test.tsx'],
           environment: 'jsdom',
           // Тяжёлые UI-тесты (userEvent + drag) на нагруженных машинах выходят
           // за 5 с; под инструментацией coverage — до ~2× дольше.

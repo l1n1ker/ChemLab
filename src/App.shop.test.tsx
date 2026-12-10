@@ -48,9 +48,10 @@ describe('FR-28: магазин — модалка с периодической
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     const atoms = atomNodes(container);
     expect(atoms).toHaveLength(3);
-    expect(atoms.map((a) => a.style.top)).toEqual(['70px', '70px', '70px']);
+    // FR-48 (v0.87): рядом по bbox атома (96 px + зазор 16), центры в середине bbox.
+    expect(atoms.map((a) => a.style.top)).toEqual(['118px', '118px', '118px']);
     const xs = atoms.map((a) => parseInt(a.style.left, 10)).sort((a, b) => a - b);
-    expect(xs).toEqual([60, 140, 220]);
+    expect(xs).toEqual([108, 220, 332]);
   });
 
   it('Esc — отмена: корзина очищается, на столе ничего не появляется', async () => {

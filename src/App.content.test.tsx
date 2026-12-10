@@ -211,9 +211,11 @@ describe('FR-46 (v0.73): пример-стол по текстовой ссыл�
 
     const labels = () =>
       [...container.querySelectorAll('[data-molecule-label]')].map((n) => n.textContent ?? '');
+    // Продукты — видимые молекулы; реагенты запусков — призраки зон (v0.93),
+    // в файле примера они сериализованы (6 атомов воды + 9 атомов метана).
     expect(labels().filter((l) => l.includes('H2O')).length).toBeGreaterThanOrEqual(4);
     expect(labels().some((l) => l.includes('CO2'))).toBe(true);
-    expect(labels().some((l) => l.includes('CH4'))).toBe(true);
+    expect(container.querySelectorAll('[data-ghost-atom]')).toHaveLength(6 + 9);
 
     await user.click(screen.getAllByRole('button', { name: 'Пример' })[0]);
     await waitFor(() => expect(screen.getAllByTestId('builder-zone')).toHaveLength(2));

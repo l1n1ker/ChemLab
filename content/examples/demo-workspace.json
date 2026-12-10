@@ -2,463 +2,262 @@
   "format": "chemlab-workspace",
   "version": 1,
   "atoms": {
-    "7683e14e-c424-40e3-8631-d1a66de31733": {
-      "id": "7683e14e-c424-40e3-8631-d1a66de31733",
+    "43a6af0b-a6f8-4daf-b611-87b9a364cb13": {
+      "id": "43a6af0b-a6f8-4daf-b611-87b9a364cb13",
       "element": "O",
       "position": {
-        "x": 860,
+        "x": 930,
         "y": 150
       }
     },
-    "3a47a4e8-8a51-4bc9-94d2-0f99dd6a11d1": {
-      "id": "3a47a4e8-8a51-4bc9-94d2-0f99dd6a11d1",
+    "3a132e86-ceba-4873-924b-ddc173f8c27e": {
+      "id": "3a132e86-ceba-4873-924b-ddc173f8c27e",
       "element": "H",
       "position": {
         "x": 490,
         "y": 470
       }
     },
-    "c690e940-3bf0-43e4-8739-cb13c9bc28d5": {
-      "id": "c690e940-3bf0-43e4-8739-cb13c9bc28d5",
+    "96638cc7-afe0-4575-913e-6a46fd8e6b24": {
+      "id": "96638cc7-afe0-4575-913e-6a46fd8e6b24",
       "element": "H",
       "position": {
         "x": 560,
         "y": 470
       }
     },
-    "9bc21e58-5bd7-49c4-9ff4-54a7f773a40d": {
-      "id": "9bc21e58-5bd7-49c4-9ff4-54a7f773a40d",
+    "bbe329f7-9b08-450b-a02a-ad9e59fe0eb5": {
+      "id": "bbe329f7-9b08-450b-a02a-ad9e59fe0eb5",
       "element": "O",
       "position": {
         "x": 630,
         "y": 470
       }
     },
-    "f0473648-a3fc-4969-b6cd-f9053bf1fd84": {
-      "id": "f0473648-a3fc-4969-b6cd-f9053bf1fd84",
+    "bab08b35-d49c-4935-a947-45e67fa72d9b": {
+      "id": "bab08b35-d49c-4935-a947-45e67fa72d9b",
       "element": "C",
       "position": {
         "x": 700,
         "y": 470
       }
     },
-    "2a2d9c13-8a4c-4a23-a87d-02dd818ed323": {
-      "id": "2a2d9c13-8a4c-4a23-a87d-02dd818ed323",
+    "f2481c81-3ae7-406a-8806-31b424ffb314": {
+      "id": "f2481c81-3ae7-406a-8806-31b424ffb314",
       "element": "O",
       "position": {
         "x": 997.33,
         "y": 677.33
       }
     },
-    "7f0bd4b3-d53d-473c-b184-95fb63c6850a": {
-      "id": "7f0bd4b3-d53d-473c-b184-95fb63c6850a",
+    "ea5dac73-f9c6-4eb8-ae2c-0e42b2d581c3": {
+      "id": "ea5dac73-f9c6-4eb8-ae2c-0e42b2d581c3",
       "element": "H",
       "position": {
         "x": 997.33,
         "y": 752.33
       }
     },
-    "1dc446a1-ba79-4518-89f2-6c86e5b8634f": {
-      "id": "1dc446a1-ba79-4518-89f2-6c86e5b8634f",
+    "3091c792-0094-4491-8919-4f9cf978ad20": {
+      "id": "3091c792-0094-4491-8919-4f9cf978ad20",
       "element": "H",
       "position": {
         "x": 997.33,
         "y": 602.33
       }
     },
-    "a63614c0-44b5-4f5a-98ec-7b16ebfbf474": {
-      "id": "a63614c0-44b5-4f5a-98ec-7b16ebfbf474",
+    "36737a89-d782-4ae5-8257-e7e882fd46cf": {
+      "id": "36737a89-d782-4ae5-8257-e7e882fd46cf",
       "element": "O",
       "position": {
         "x": 1106.67,
         "y": 684
       }
     },
-    "b6cb7d01-256c-4834-9060-fe9624cf685a": {
-      "id": "b6cb7d01-256c-4834-9060-fe9624cf685a",
+    "90d1fd71-1371-41a9-9ad0-db0034d42643": {
+      "id": "90d1fd71-1371-41a9-9ad0-db0034d42643",
       "element": "H",
       "position": {
         "x": 1106.67,
         "y": 759
       }
     },
-    "dab436bb-c0bf-41cb-a2e7-4189463dd40d": {
-      "id": "dab436bb-c0bf-41cb-a2e7-4189463dd40d",
+    "2c10eecc-6cd3-4e7f-a60a-8bea75b94ada": {
+      "id": "2c10eecc-6cd3-4e7f-a60a-8bea75b94ada",
       "element": "H",
       "position": {
         "x": 1106.67,
         "y": 609
       }
     },
-    "9f2b1d49-0655-4a36-a4c3-1bdd4b7930d2": {
-      "id": "9f2b1d49-0655-4a36-a4c3-1bdd4b7930d2",
-      "element": "H",
-      "position": {
-        "x": 750,
-        "y": 625
-      }
-    },
-    "04174fd3-7de6-4db4-a25c-f136cef9a7e3": {
-      "id": "04174fd3-7de6-4db4-a25c-f136cef9a7e3",
-      "element": "H",
-      "position": {
-        "x": 675,
-        "y": 625
-      }
-    },
-    "217ee6fe-7cad-4a5d-ab58-4858cd288752": {
-      "id": "217ee6fe-7cad-4a5d-ab58-4858cd288752",
-      "element": "H",
-      "position": {
-        "x": 608,
-        "y": 753
-      }
-    },
-    "af9e033c-b906-4e74-b296-d65eea1e1ce8": {
-      "id": "af9e033c-b906-4e74-b296-d65eea1e1ce8",
-      "element": "H",
-      "position": {
-        "x": 533,
-        "y": 753
-      }
-    },
-    "78006011-fe29-43f6-aaa6-7c6d4caceeb4": {
-      "id": "78006011-fe29-43f6-aaa6-7c6d4caceeb4",
-      "element": "O",
-      "position": {
-        "x": 711,
-        "y": 846
-      }
-    },
-    "471edd01-f24b-4020-8947-1759480852c7": {
-      "id": "471edd01-f24b-4020-8947-1759480852c7",
-      "element": "O",
-      "position": {
-        "x": 636,
-        "y": 846
-      }
-    },
-    "82736ed7-00dd-402c-a95c-2de6a0432e3d": {
-      "id": "82736ed7-00dd-402c-a95c-2de6a0432e3d",
+    "c7ddad73-bb68-45e3-814d-cd46714d1a32": {
+      "id": "c7ddad73-bb68-45e3-814d-cd46714d1a32",
       "element": "C",
       "position": {
         "x": 1082.67,
         "y": 1226.67
       }
     },
-    "c93ea79f-d95a-4b0b-9885-2ce5f5a3f4a8": {
-      "id": "c93ea79f-d95a-4b0b-9885-2ce5f5a3f4a8",
+    "f5fe9d81-ed45-4523-8ca4-4db77f3f662b": {
+      "id": "f5fe9d81-ed45-4523-8ca4-4db77f3f662b",
       "element": "O",
       "position": {
         "x": 1082.67,
         "y": 1301.67
       }
     },
-    "41451f27-5d64-4f0b-8d89-2e0cc9a29658": {
-      "id": "41451f27-5d64-4f0b-8d89-2e0cc9a29658",
+    "319174be-d008-4a0f-95c1-cd7687c256da": {
+      "id": "319174be-d008-4a0f-95c1-cd7687c256da",
       "element": "O",
       "position": {
         "x": 1082.67,
         "y": 1151.67
       }
     },
-    "bc6064cd-ba4a-4021-ab05-62daa8c947a5": {
-      "id": "bc6064cd-ba4a-4021-ab05-62daa8c947a5",
+    "d205710a-d063-4462-a94c-796c3ab226f9": {
+      "id": "d205710a-d063-4462-a94c-796c3ab226f9",
       "element": "O",
       "position": {
         "x": 988,
         "y": 1231.67
       }
     },
-    "a1212874-723f-43e8-8031-2cbe10f55ecf": {
-      "id": "a1212874-723f-43e8-8031-2cbe10f55ecf",
+    "cd0094e8-64c5-4714-b8d5-901743193633": {
+      "id": "cd0094e8-64c5-4714-b8d5-901743193633",
       "element": "H",
       "position": {
         "x": 988,
         "y": 1306.67
       }
     },
-    "4f08340c-760b-493a-8adb-e0ae72afcc42": {
-      "id": "4f08340c-760b-493a-8adb-e0ae72afcc42",
+    "115dab86-97d3-4834-8a80-888ab895c3a9": {
+      "id": "115dab86-97d3-4834-8a80-888ab895c3a9",
       "element": "H",
       "position": {
         "x": 988,
         "y": 1156.67
       }
     },
-    "8de71842-a765-4aa1-8f12-f71f248122d0": {
-      "id": "8de71842-a765-4aa1-8f12-f71f248122d0",
+    "51910053-cec6-453a-9fb3-9e3eb2540376": {
+      "id": "51910053-cec6-453a-9fb3-9e3eb2540376",
       "element": "O",
       "position": {
         "x": 1209.33,
         "y": 1229.67
       }
     },
-    "631641d2-a5ab-4d77-bb96-5840f0f8d432": {
-      "id": "631641d2-a5ab-4d77-bb96-5840f0f8d432",
+    "480040a6-c1c1-41d1-be83-7bc72330946b": {
+      "id": "480040a6-c1c1-41d1-be83-7bc72330946b",
       "element": "H",
       "position": {
         "x": 1209.33,
         "y": 1304.67
       }
     },
-    "67fdbfa9-1e83-4680-8c8b-65846e00f312": {
-      "id": "67fdbfa9-1e83-4680-8c8b-65846e00f312",
+    "d8dff2e3-309d-4308-b8b5-66fff893d77f": {
+      "id": "d8dff2e3-309d-4308-b8b5-66fff893d77f",
       "element": "H",
       "position": {
         "x": 1209.33,
         "y": 1154.67
       }
-    },
-    "9cbb7770-e68b-449c-8d63-4fd74e3b45c9": {
-      "id": "9cbb7770-e68b-449c-8d63-4fd74e3b45c9",
-      "element": "C",
-      "position": {
-        "x": 669.33,
-        "y": 1202.33
-      }
-    },
-    "05b6d0a3-2040-4faa-af73-69d019b76f4a": {
-      "id": "05b6d0a3-2040-4faa-af73-69d019b76f4a",
-      "element": "H",
-      "position": {
-        "x": 722.3630085889911,
-        "y": 1255.363008588991
-      }
-    },
-    "f459d1b2-da29-4156-a349-9c11d515b450": {
-      "id": "f459d1b2-da29-4156-a349-9c11d515b450",
-      "element": "H",
-      "position": {
-        "x": 616.296991411009,
-        "y": 1255.363008588991
-      }
-    },
-    "85680530-0af1-4ba4-b5af-091da16b0453": {
-      "id": "85680530-0af1-4ba4-b5af-091da16b0453",
-      "element": "H",
-      "position": {
-        "x": 616.296991411009,
-        "y": 1149.2969914110088
-      }
-    },
-    "f836d28a-7d34-4ab2-8eb4-88f37d6b742e": {
-      "id": "f836d28a-7d34-4ab2-8eb4-88f37d6b742e",
-      "element": "H",
-      "position": {
-        "x": 722.3630085889911,
-        "y": 1149.2969914110088
-      }
-    },
-    "598f9599-b15f-4ba0-95d4-6c9c4634ca3e": {
-      "id": "598f9599-b15f-4ba0-95d4-6c9c4634ca3e",
-      "element": "O",
-      "position": {
-        "x": 696.33,
-        "y": 1373
-      }
-    },
-    "2859e2ca-55dd-4aa8-8614-ec7f0e516d08": {
-      "id": "2859e2ca-55dd-4aa8-8614-ec7f0e516d08",
-      "element": "O",
-      "position": {
-        "x": 621.33,
-        "y": 1373
-      }
-    },
-    "6d999a5e-4796-40c9-a36d-2c275645553f": {
-      "id": "6d999a5e-4796-40c9-a36d-2c275645553f",
-      "element": "O",
-      "position": {
-        "x": 692,
-        "y": 1491.67
-      }
-    },
-    "283476cf-e670-47b6-b292-2242eb872fd2": {
-      "id": "283476cf-e670-47b6-b292-2242eb872fd2",
-      "element": "O",
-      "position": {
-        "x": 617,
-        "y": 1491.67
-      }
     }
   },
   "bonds": {
-    "158d45b8-8b10-4adf-8b88-de8c3dc59e50": {
-      "id": "158d45b8-8b10-4adf-8b88-de8c3dc59e50",
+    "752c9cd6-bebc-48cb-a8c6-a4aa7afe68c7": {
+      "id": "752c9cd6-bebc-48cb-a8c6-a4aa7afe68c7",
       "atomIds": [
-        "2a2d9c13-8a4c-4a23-a87d-02dd818ed323",
-        "7f0bd4b3-d53d-473c-b184-95fb63c6850a"
+        "f2481c81-3ae7-406a-8806-31b424ffb314",
+        "ea5dac73-f9c6-4eb8-ae2c-0e42b2d581c3"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "2be9fe76-27a6-44bc-be96-fe8322971360": {
-      "id": "2be9fe76-27a6-44bc-be96-fe8322971360",
+    "bd6a4c29-a838-4a6c-b43c-794c8ed2f8f1": {
+      "id": "bd6a4c29-a838-4a6c-b43c-794c8ed2f8f1",
       "atomIds": [
-        "2a2d9c13-8a4c-4a23-a87d-02dd818ed323",
-        "1dc446a1-ba79-4518-89f2-6c86e5b8634f"
+        "f2481c81-3ae7-406a-8806-31b424ffb314",
+        "3091c792-0094-4491-8919-4f9cf978ad20"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "0fdeed5f-642b-4f78-b81a-2865213f99b9": {
-      "id": "0fdeed5f-642b-4f78-b81a-2865213f99b9",
+    "7ffe3e49-254a-40bb-9722-6f31bd8eef53": {
+      "id": "7ffe3e49-254a-40bb-9722-6f31bd8eef53",
       "atomIds": [
-        "a63614c0-44b5-4f5a-98ec-7b16ebfbf474",
-        "b6cb7d01-256c-4834-9060-fe9624cf685a"
+        "36737a89-d782-4ae5-8257-e7e882fd46cf",
+        "90d1fd71-1371-41a9-9ad0-db0034d42643"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "182958fe-5a7c-4795-9414-804aa631e8f6": {
-      "id": "182958fe-5a7c-4795-9414-804aa631e8f6",
+    "a73653b7-73c1-4b42-b2b7-2a402d0084d4": {
+      "id": "a73653b7-73c1-4b42-b2b7-2a402d0084d4",
       "atomIds": [
-        "a63614c0-44b5-4f5a-98ec-7b16ebfbf474",
-        "dab436bb-c0bf-41cb-a2e7-4189463dd40d"
+        "36737a89-d782-4ae5-8257-e7e882fd46cf",
+        "2c10eecc-6cd3-4e7f-a60a-8bea75b94ada"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "0d46e3ab-ebaf-49cc-8467-7828a9715ffa": {
-      "id": "0d46e3ab-ebaf-49cc-8467-7828a9715ffa",
+    "27342dfc-c554-4163-ab56-7ce64a91a592": {
+      "id": "27342dfc-c554-4163-ab56-7ce64a91a592",
       "atomIds": [
-        "9f2b1d49-0655-4a36-a4c3-1bdd4b7930d2",
-        "04174fd3-7de6-4db4-a25c-f136cef9a7e3"
-      ],
-      "order": 1,
-      "kind": "covalent"
-    },
-    "921935f8-4b9e-47b4-8af0-ce00aa4584e3": {
-      "id": "921935f8-4b9e-47b4-8af0-ce00aa4584e3",
-      "atomIds": [
-        "217ee6fe-7cad-4a5d-ab58-4858cd288752",
-        "af9e033c-b906-4e74-b296-d65eea1e1ce8"
-      ],
-      "order": 1,
-      "kind": "covalent"
-    },
-    "bef6bb81-d18c-423c-83ff-19193c85890a": {
-      "id": "bef6bb81-d18c-423c-83ff-19193c85890a",
-      "atomIds": [
-        "78006011-fe29-43f6-aaa6-7c6d4caceeb4",
-        "471edd01-f24b-4020-8947-1759480852c7"
+        "c7ddad73-bb68-45e3-814d-cd46714d1a32",
+        "f5fe9d81-ed45-4523-8ca4-4db77f3f662b"
       ],
       "order": 2,
       "kind": "covalent"
     },
-    "571817e4-3d53-4e85-838d-4b1f6f692c46": {
-      "id": "571817e4-3d53-4e85-838d-4b1f6f692c46",
+    "8baeb0f4-3faa-4e7a-b8bc-cd3db87edcd0": {
+      "id": "8baeb0f4-3faa-4e7a-b8bc-cd3db87edcd0",
       "atomIds": [
-        "82736ed7-00dd-402c-a95c-2de6a0432e3d",
-        "c93ea79f-d95a-4b0b-9885-2ce5f5a3f4a8"
+        "c7ddad73-bb68-45e3-814d-cd46714d1a32",
+        "319174be-d008-4a0f-95c1-cd7687c256da"
       ],
       "order": 2,
       "kind": "covalent"
     },
-    "7bd5a119-4b90-41fb-9727-d3b73f089f90": {
-      "id": "7bd5a119-4b90-41fb-9727-d3b73f089f90",
+    "b88c466c-4ad1-4045-b59e-6541c7e703d5": {
+      "id": "b88c466c-4ad1-4045-b59e-6541c7e703d5",
       "atomIds": [
-        "82736ed7-00dd-402c-a95c-2de6a0432e3d",
-        "41451f27-5d64-4f0b-8d89-2e0cc9a29658"
-      ],
-      "order": 2,
-      "kind": "covalent"
-    },
-    "04b1dfea-a6c6-4d88-bc5d-a2355cd560dd": {
-      "id": "04b1dfea-a6c6-4d88-bc5d-a2355cd560dd",
-      "atomIds": [
-        "bc6064cd-ba4a-4021-ab05-62daa8c947a5",
-        "a1212874-723f-43e8-8031-2cbe10f55ecf"
+        "d205710a-d063-4462-a94c-796c3ab226f9",
+        "cd0094e8-64c5-4714-b8d5-901743193633"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "346d8320-ff6e-40af-bfe8-513f402a0a9b": {
-      "id": "346d8320-ff6e-40af-bfe8-513f402a0a9b",
+    "ec9a9175-638f-46ef-ac0b-5ae780067870": {
+      "id": "ec9a9175-638f-46ef-ac0b-5ae780067870",
       "atomIds": [
-        "bc6064cd-ba4a-4021-ab05-62daa8c947a5",
-        "4f08340c-760b-493a-8adb-e0ae72afcc42"
+        "d205710a-d063-4462-a94c-796c3ab226f9",
+        "115dab86-97d3-4834-8a80-888ab895c3a9"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "dd75411f-b2e3-498b-90d9-b890e47880a3": {
-      "id": "dd75411f-b2e3-498b-90d9-b890e47880a3",
+    "412a0e50-b86f-4ed2-85fc-ab0d118270fb": {
+      "id": "412a0e50-b86f-4ed2-85fc-ab0d118270fb",
       "atomIds": [
-        "8de71842-a765-4aa1-8f12-f71f248122d0",
-        "631641d2-a5ab-4d77-bb96-5840f0f8d432"
+        "51910053-cec6-453a-9fb3-9e3eb2540376",
+        "480040a6-c1c1-41d1-be83-7bc72330946b"
       ],
       "order": 1,
       "kind": "covalent"
     },
-    "32530795-280d-48e5-93a5-125b9d46c36f": {
-      "id": "32530795-280d-48e5-93a5-125b9d46c36f",
+    "21ac321b-efb9-4e9e-8f60-92a8fc828d17": {
+      "id": "21ac321b-efb9-4e9e-8f60-92a8fc828d17",
       "atomIds": [
-        "8de71842-a765-4aa1-8f12-f71f248122d0",
-        "67fdbfa9-1e83-4680-8c8b-65846e00f312"
+        "51910053-cec6-453a-9fb3-9e3eb2540376",
+        "d8dff2e3-309d-4308-b8b5-66fff893d77f"
       ],
       "order": 1,
-      "kind": "covalent"
-    },
-    "d06660b0-619e-4488-a5c2-ff6945af7df8": {
-      "id": "d06660b0-619e-4488-a5c2-ff6945af7df8",
-      "atomIds": [
-        "9cbb7770-e68b-449c-8d63-4fd74e3b45c9",
-        "05b6d0a3-2040-4faa-af73-69d019b76f4a"
-      ],
-      "order": 1,
-      "kind": "covalent"
-    },
-    "1faf56a6-bdd1-48a5-b1f4-35cbffb80a54": {
-      "id": "1faf56a6-bdd1-48a5-b1f4-35cbffb80a54",
-      "atomIds": [
-        "9cbb7770-e68b-449c-8d63-4fd74e3b45c9",
-        "f459d1b2-da29-4156-a349-9c11d515b450"
-      ],
-      "order": 1,
-      "kind": "covalent"
-    },
-    "0b2bbaf4-749a-4ace-a06b-e7336d06cea7": {
-      "id": "0b2bbaf4-749a-4ace-a06b-e7336d06cea7",
-      "atomIds": [
-        "9cbb7770-e68b-449c-8d63-4fd74e3b45c9",
-        "85680530-0af1-4ba4-b5af-091da16b0453"
-      ],
-      "order": 1,
-      "kind": "covalent"
-    },
-    "d058ef8c-e049-45f4-979e-434990adb33b": {
-      "id": "d058ef8c-e049-45f4-979e-434990adb33b",
-      "atomIds": [
-        "9cbb7770-e68b-449c-8d63-4fd74e3b45c9",
-        "f836d28a-7d34-4ab2-8eb4-88f37d6b742e"
-      ],
-      "order": 1,
-      "kind": "covalent"
-    },
-    "90dd36f2-4dec-4e48-affc-a908b985b659": {
-      "id": "90dd36f2-4dec-4e48-affc-a908b985b659",
-      "atomIds": [
-        "598f9599-b15f-4ba0-95d4-6c9c4634ca3e",
-        "2859e2ca-55dd-4aa8-8614-ec7f0e516d08"
-      ],
-      "order": 2,
-      "kind": "covalent"
-    },
-    "f6870dfe-16f7-4f16-8c91-70be7118ba3b": {
-      "id": "f6870dfe-16f7-4f16-8c91-70be7118ba3b",
-      "atomIds": [
-        "6d999a5e-4796-40c9-a36d-2c275645553f",
-        "283476cf-e670-47b6-b292-2242eb872fd2"
-      ],
-      "order": 2,
       "kind": "covalent"
     }
   },
   "zones": [
     {
-      "id": "172c31f5-87a0-45b6-a5e5-a8c36db01347",
+      "id": "0c1481d5-97c7-4216-800f-a6b5a6a64cb3",
       "title": "Синтез воды",
       "x": 460,
       "y": 524,
@@ -466,7 +265,7 @@
       "height": 512
     },
     {
-      "id": "2eac2b1b-4c39-4fcc-b862-1f86c6be0c06",
+      "id": "3d2f5970-bd16-4472-9c74-a97f2a03bef8",
       "title": "Горение метана",
       "x": 460,
       "y": 1049,
@@ -476,7 +275,7 @@
   ],
   "notes": [
     {
-      "id": "896b2748-4e18-4975-b0c3-bd0667c20ae7",
+      "id": "22b6786e-f218-4123-a632-6eabb6d82d55",
       "text": "Сборка атома: из частиц собран один атом кислорода — 8 p⁺, 8 n⁰, 8 e⁻ (заряд 0). Меняйте счётчики +/− и нажимайте «Собрать» — получите другой элемент или ион. Атом рядом с зоной можно разобрать обратно кнопкой «Разобрать».",
       "x": 60,
       "y": 67,
@@ -484,7 +283,7 @@
       "height": 160
     },
     {
-      "id": "51e7e7a5-d959-49ee-b3d4-7de4974cf6a0",
+      "id": "9750458a-a499-43ab-a280-1c257fabf2a7",
       "text": "Свободные атомы можно взять из «Реактивов» (кнопка в тулбаре: таблица элементов или вкладка «Вещества») либо добавить копию кнопкой «+» на соседнем атоме.",
       "x": 60,
       "y": 425,
@@ -492,7 +291,7 @@
       "height": 120
     },
     {
-      "id": "34e6f817-a90b-410c-a3a6-18b40c63bf9d",
+      "id": "2c4d4615-5b37-41f0-b90e-60d71cc14e73",
       "text": "2H2 + O2 → 2H2O — соединение\nИзрасходовано:\n  H2 Водород — 2 моль · 4,03 г (лимитирующий)\n  O2 Кислород — 1 моль · 32,0 г\nПолучено:\n  H2O Вода — 2 моль · 36,0 г\nИсточник: БЗ · реакция h2-o2",
       "x": 882,
       "y": 832.67,
@@ -500,15 +299,15 @@
       "height": 149
     },
     {
-      "id": "b7c104de-2a45-4429-9b4e-36884bf5e721",
-      "text": "Зона реакции: реагенты во входе (левая половина) → «Запустить реакцию» → продукты в области результата справа. Здесь реакция уже запущена: вода из 2 H₂ и O₂, а отчёт записан карточкой из базы знаний — она сохраняется в файле стола. В живой сессии израсходованные реагенты остаются призраками с кнопкой ↩ (в файл призраки не сохраняются, поэтому во входе — новые копии, их можно запустить снова).",
+      "id": "75bfbdb3-01d7-43b7-8189-1c3fa938382c",
+      "text": "Зона реакции: реагенты во входе (левая половина) → «Запустить реакцию» → продукты в области результата справа. Здесь реакция уже запущена: вода из 2 H₂ и O₂, а отчёт записан карточкой из базы знаний — она сохраняется в файле стола. Израсходованные реагенты остаются призраками во входе зоны — кнопка ↩ в заголовке зоны возвращает их (призраки сохраняются в файле, возврат работает и после открытия примера).",
       "x": 60,
       "y": 608,
       "width": 340,
       "height": 190
     },
     {
-      "id": "693762d4-f408-4bc9-8b83-ba371872308e",
+      "id": "4fb1563d-77d4-4b73-8e52-4aa012a74095",
       "text": "CH4 + 2O2 → CO2 + 2H2O — горение\nИзрасходовано:\n  CH4 Метан — 1 моль · 16,0 г (лимитирующий)\n  O2 Кислород — 2 моль · 64,0 г\nПолучено:\n  CO2 Диоксид углерода — 1 моль · 44,0 г\n  H2O Вода — 2 моль · 36,0 г\nЭкзотермическая, ΔH = −890 кДж/моль\nУсловия: T > 600 °C или искра; катализатор не требуется\nМеханизм: радикально-цепной: инициирование (CH₄ + O₂ → CH₃• + HO₂•), развитие и обрыв цепи\nПобочные продукты: при недостатке O₂ — CO и сажа; при высокой температуре — NOx\nИсточник: БЗ · реакция ch4-o2",
       "x": 921.33,
       "y": 1510.33,
@@ -516,7 +315,7 @@
       "height": 224
     },
     {
-      "id": "eebe2299-cfaf-40b3-a9b3-c216194dc558",
+      "id": "940f4f9f-fb30-4a51-b69e-0c5eaa3ba5b6",
       "text": "Более сложная реакция — горение метана CH₄ + 2 O₂ → CO₂ + 2 H₂O — тоже запущена. У неё есть справочный блок: карточка-отчёт показывает ΔH = −890 кДж/моль, механизм и побочные продукты из базы знаний. Клик по подписи молекулы открывает меню свойств, ⓘ — 3D-инспектор.",
       "x": 60,
       "y": 1061.67,
@@ -526,7 +325,7 @@
   ],
   "builders": [
     {
-      "id": "b7ec1aa9-6a29-48db-83f8-e46504e6ee1d",
+      "id": "b186308c-ddb9-4079-9b7b-4ddbaaadacab",
       "x": 460,
       "y": 60,
       "width": 340,
@@ -536,5 +335,1345 @@
       "electrons": 8
     }
   ],
-  "settings": {}
+  "settings": {},
+  "events": [
+    {
+      "id": "530d5d47-6d60-45e6-8935-cbd78215651a",
+      "seq": 1,
+      "kind": "assemble",
+      "actor": "builder",
+      "inputs": [],
+      "outputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+      ],
+      "chips": [
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8711b37e-bddf-4dac-9fbf-2fcbb56b19da",
+      "seq": 2,
+      "kind": "copy",
+      "actor": "clone",
+      "inputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+      ],
+      "outputs": [
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+      ],
+      "chips": [
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+          ]
+        },
+        {
+          "id": "3d22aae6-dc11-4056-b95e-a4b3fd09d216",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0c53255a-350d-4b9b-9431-089880ba852a",
+      "seq": 3,
+      "kind": "copy",
+      "actor": "clone",
+      "inputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+      ],
+      "outputs": [
+        "43a6af0b-a6f8-4daf-b611-87b9a364cb13"
+      ],
+      "chips": [
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+          ]
+        },
+        {
+          "id": "43a6af0b-a6f8-4daf-b611-87b9a364cb13",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "43a6af0b-a6f8-4daf-b611-87b9a364cb13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4c9e917-c614-4f22-805b-f26f4f5eae71",
+      "seq": 4,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "3a132e86-ceba-4873-924b-ddc173f8c27e"
+      ],
+      "chips": [
+        {
+          "id": "3a132e86-ceba-4873-924b-ddc173f8c27e",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "3a132e86-ceba-4873-924b-ddc173f8c27e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09e87228-44d9-40ef-a372-a3ec8b7df4d3",
+      "seq": 5,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "96638cc7-afe0-4575-913e-6a46fd8e6b24"
+      ],
+      "chips": [
+        {
+          "id": "96638cc7-afe0-4575-913e-6a46fd8e6b24",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "96638cc7-afe0-4575-913e-6a46fd8e6b24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7ac18eb-afc9-4241-b31d-39ed912cc9ff",
+      "seq": 6,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "bbe329f7-9b08-450b-a02a-ad9e59fe0eb5"
+      ],
+      "chips": [
+        {
+          "id": "bbe329f7-9b08-450b-a02a-ad9e59fe0eb5",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "bbe329f7-9b08-450b-a02a-ad9e59fe0eb5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef841897-3cb6-48e0-9940-4bd5dab45ef3",
+      "seq": 7,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "bab08b35-d49c-4935-a947-45e67fa72d9b"
+      ],
+      "chips": [
+        {
+          "id": "bab08b35-d49c-4935-a947-45e67fa72d9b",
+          "label": "C",
+          "kind": "atom",
+          "atomIds": [
+            "bab08b35-d49c-4935-a947-45e67fa72d9b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b94f586b-1c98-463e-81d0-333c10f0944c",
+      "seq": 8,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "248b82ad-2ab5-4d19-a85c-a34dd08fb04a"
+      ],
+      "chips": [
+        {
+          "id": "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "248b82ad-2ab5-4d19-a85c-a34dd08fb04a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6281564a-bedb-438f-a80e-de798bb9ba4d",
+      "seq": 9,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+      ],
+      "chips": [
+        {
+          "id": "ec9c83c5-dc94-4db7-a95f-68fba99a5890",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0df842ba-bac0-452a-b982-50caeac34275",
+      "seq": 10,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+        "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+      ],
+      "outputs": [
+        "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+        "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+      ],
+      "chips": [
+        {
+          "id": "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "248b82ad-2ab5-4d19-a85c-a34dd08fb04a"
+          ]
+        },
+        {
+          "id": "ec9c83c5-dc94-4db7-a95f-68fba99a5890",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+          ]
+        },
+        {
+          "id": "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+          "label": "H2",
+          "kind": "molecule",
+          "atomIds": [
+            "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+            "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e120599-9c6a-4bcc-bcfd-c1c06783aa2b",
+      "seq": 11,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "4df70121-28a9-49ee-9aab-f3da4a698bc8"
+      ],
+      "chips": [
+        {
+          "id": "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "4df70121-28a9-49ee-9aab-f3da4a698bc8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37edaaa3-4482-4e88-94ad-31f52a238541",
+      "seq": 12,
+      "kind": "copy",
+      "actor": "clone",
+      "inputs": [
+        "4df70121-28a9-49ee-9aab-f3da4a698bc8"
+      ],
+      "outputs": [
+        "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+      ],
+      "chips": [
+        {
+          "id": "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "4df70121-28a9-49ee-9aab-f3da4a698bc8"
+          ]
+        },
+        {
+          "id": "26a44e60-0353-4c5f-aaa3-beec3ad04348",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c518912-d959-413f-be64-60adf3cdf68f",
+      "seq": 13,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+        "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+      ],
+      "outputs": [
+        "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+        "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+      ],
+      "chips": [
+        {
+          "id": "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "4df70121-28a9-49ee-9aab-f3da4a698bc8"
+          ]
+        },
+        {
+          "id": "26a44e60-0353-4c5f-aaa3-beec3ad04348",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+          ]
+        },
+        {
+          "id": "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+          "label": "H2",
+          "kind": "molecule",
+          "atomIds": [
+            "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+            "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c392bd7-091a-49f8-8cf8-4f01a7739f24",
+      "seq": 14,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+      ],
+      "outputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+      ],
+      "chips": [
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766"
+          ]
+        },
+        {
+          "id": "3d22aae6-dc11-4056-b95e-a4b3fd09d216",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ]
+        },
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4be6feaf-f51d-4f5e-bee2-13ac6e61efa4",
+      "seq": 15,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+      ],
+      "outputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+      ],
+      "chips": [
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ]
+        },
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7e57434-42f0-4974-9f5a-ff9faacfa3d4",
+      "seq": 16,
+      "kind": "reaction",
+      "actor": "reaction",
+      "inputs": [
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216",
+        "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+        "ec9c83c5-dc94-4db7-a95f-68fba99a5890",
+        "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+        "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+      ],
+      "outputs": [
+        "f2481c81-3ae7-406a-8806-31b424ffb314",
+        "ea5dac73-f9c6-4eb8-ae2c-0e42b2d581c3",
+        "3091c792-0094-4491-8919-4f9cf978ad20",
+        "36737a89-d782-4ae5-8257-e7e882fd46cf",
+        "90d1fd71-1371-41a9-9ad0-db0034d42643",
+        "2c10eecc-6cd3-4e7f-a60a-8bea75b94ada"
+      ],
+      "chips": [
+        {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ],
+          "gone": true
+        },
+        {
+          "id": "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+          "label": "H2",
+          "kind": "molecule",
+          "atomIds": [
+            "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+            "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+          ],
+          "gone": true
+        },
+        {
+          "id": "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+          "label": "H2",
+          "kind": "molecule",
+          "atomIds": [
+            "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+            "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+          ],
+          "gone": true
+        },
+        {
+          "id": "f2481c81-3ae7-406a-8806-31b424ffb314",
+          "label": "H2O",
+          "kind": "molecule",
+          "atomIds": [
+            "f2481c81-3ae7-406a-8806-31b424ffb314",
+            "ea5dac73-f9c6-4eb8-ae2c-0e42b2d581c3",
+            "3091c792-0094-4491-8919-4f9cf978ad20"
+          ]
+        },
+        {
+          "id": "36737a89-d782-4ae5-8257-e7e882fd46cf",
+          "label": "H2O",
+          "kind": "molecule",
+          "atomIds": [
+            "36737a89-d782-4ae5-8257-e7e882fd46cf",
+            "90d1fd71-1371-41a9-9ad0-db0034d42643",
+            "2c10eecc-6cd3-4e7f-a60a-8bea75b94ada"
+          ]
+        }
+      ],
+      "reactionId": "h2-o2",
+      "zoneId": "0c1481d5-97c7-4216-800f-a6b5a6a64cb3"
+    },
+    {
+      "id": "3e872f49-ffc7-4e43-ba3f-7f51ecb082dd",
+      "seq": 17,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f"
+      ],
+      "chips": [
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "C",
+          "kind": "atom",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b22d6d6-d0e4-4faa-8bca-4215b8a63ce3",
+      "seq": 18,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "8006acf5-2f59-4ded-b552-5abf7a12928e"
+      ],
+      "chips": [
+        {
+          "id": "8006acf5-2f59-4ded-b552-5abf7a12928e",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "8006acf5-2f59-4ded-b552-5abf7a12928e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "747dbce8-acc8-4d9e-addf-03b7818fafa0",
+      "seq": 19,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+      ],
+      "chips": [
+        {
+          "id": "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc27b18d-cddf-4c99-8e56-19489f0efaeb",
+      "seq": 20,
+      "kind": "copy",
+      "actor": "clone",
+      "inputs": [
+        "8006acf5-2f59-4ded-b552-5abf7a12928e"
+      ],
+      "outputs": [
+        "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+      ],
+      "chips": [
+        {
+          "id": "8006acf5-2f59-4ded-b552-5abf7a12928e",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "8006acf5-2f59-4ded-b552-5abf7a12928e"
+          ]
+        },
+        {
+          "id": "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8143b256-b7d6-4636-94e1-87b3d93dbc0e",
+      "seq": 21,
+      "kind": "copy",
+      "actor": "clone",
+      "inputs": [
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+      ],
+      "outputs": [
+        "81dbae0f-5275-487d-bdd9-738c2a528769"
+      ],
+      "chips": [
+        {
+          "id": "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+          ]
+        },
+        {
+          "id": "81dbae0f-5275-487d-bdd9-738c2a528769",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "81dbae0f-5275-487d-bdd9-738c2a528769"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ad6b3b0-21aa-46c9-8c83-f36f81fb1c7b",
+      "seq": 22,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "8006acf5-2f59-4ded-b552-5abf7a12928e"
+      ],
+      "outputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "8006acf5-2f59-4ded-b552-5abf7a12928e"
+      ],
+      "chips": [
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "C",
+          "kind": "atom",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f"
+          ]
+        },
+        {
+          "id": "8006acf5-2f59-4ded-b552-5abf7a12928e",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "8006acf5-2f59-4ded-b552-5abf7a12928e"
+          ]
+        },
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "8006acf5-2f59-4ded-b552-5abf7a12928e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0aeb252c-cf58-4fff-b1e3-7459f24ceacc",
+      "seq": 23,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+      ],
+      "outputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "8006acf5-2f59-4ded-b552-5abf7a12928e",
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+      ],
+      "chips": [
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f"
+          ]
+        },
+        {
+          "id": "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+          ]
+        },
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH2",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "8006acf5-2f59-4ded-b552-5abf7a12928e",
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ac73341e-018e-41dd-ba6e-87e954a20e78",
+      "seq": 24,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+      ],
+      "outputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "8006acf5-2f59-4ded-b552-5abf7a12928e",
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+        "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+      ],
+      "chips": [
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH2",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f"
+          ]
+        },
+        {
+          "id": "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+          ]
+        },
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH3",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "8006acf5-2f59-4ded-b552-5abf7a12928e",
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+            "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e8fcb0d-f71d-47d8-a2f1-ce87f6644cd0",
+      "seq": 25,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "81dbae0f-5275-487d-bdd9-738c2a528769"
+      ],
+      "outputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "8006acf5-2f59-4ded-b552-5abf7a12928e",
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+        "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+        "81dbae0f-5275-487d-bdd9-738c2a528769"
+      ],
+      "chips": [
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH3",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f"
+          ]
+        },
+        {
+          "id": "81dbae0f-5275-487d-bdd9-738c2a528769",
+          "label": "H",
+          "kind": "atom",
+          "atomIds": [
+            "81dbae0f-5275-487d-bdd9-738c2a528769"
+          ]
+        },
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH4",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "8006acf5-2f59-4ded-b552-5abf7a12928e",
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+            "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+            "81dbae0f-5275-487d-bdd9-738c2a528769"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28015bf2-43f6-4277-9dd4-c745776e4343",
+      "seq": 26,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10"
+      ],
+      "chips": [
+        {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f600f37-4f0f-4c62-a20c-1f5a20fdbc78",
+      "seq": 27,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "ed908c71-fb79-4834-80a8-e33871657e48"
+      ],
+      "chips": [
+        {
+          "id": "ed908c71-fb79-4834-80a8-e33871657e48",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "240e5714-8fc3-4b65-9d3f-972077f002be",
+      "seq": 28,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+        "ed908c71-fb79-4834-80a8-e33871657e48"
+      ],
+      "outputs": [
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+        "ed908c71-fb79-4834-80a8-e33871657e48"
+      ],
+      "chips": [
+        {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10"
+          ]
+        },
+        {
+          "id": "ed908c71-fb79-4834-80a8-e33871657e48",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ]
+        },
+        {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ae05b81-5bcf-42fe-85b7-1e0289d6e74c",
+      "seq": 29,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+        "ed908c71-fb79-4834-80a8-e33871657e48"
+      ],
+      "outputs": [
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+        "ed908c71-fb79-4834-80a8-e33871657e48"
+      ],
+      "chips": [
+        {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ]
+        },
+        {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b63d494-4fc1-4124-b11a-53adc4ef0635",
+      "seq": 30,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "6841916d-1955-4fcd-af30-61b627d7753e"
+      ],
+      "chips": [
+        {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c63a07c2-a452-4afc-959c-06b622de7ac6",
+      "seq": 31,
+      "kind": "spawn",
+      "actor": "tray",
+      "inputs": [],
+      "outputs": [
+        "93e5512e-0827-4af9-8484-27555b525b1c"
+      ],
+      "chips": [
+        {
+          "id": "93e5512e-0827-4af9-8484-27555b525b1c",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a13c735-a690-4a01-b0cc-ff236db720bc",
+      "seq": 32,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "6841916d-1955-4fcd-af30-61b627d7753e",
+        "93e5512e-0827-4af9-8484-27555b525b1c"
+      ],
+      "outputs": [
+        "6841916d-1955-4fcd-af30-61b627d7753e",
+        "93e5512e-0827-4af9-8484-27555b525b1c"
+      ],
+      "chips": [
+        {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e"
+          ]
+        },
+        {
+          "id": "93e5512e-0827-4af9-8484-27555b525b1c",
+          "label": "O",
+          "kind": "atom",
+          "atomIds": [
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ]
+        },
+        {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e",
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0b88984-6e76-4c2c-953a-f4b51cc97a29",
+      "seq": 33,
+      "kind": "bond",
+      "actor": "user",
+      "inputs": [
+        "6841916d-1955-4fcd-af30-61b627d7753e",
+        "93e5512e-0827-4af9-8484-27555b525b1c"
+      ],
+      "outputs": [
+        "6841916d-1955-4fcd-af30-61b627d7753e",
+        "93e5512e-0827-4af9-8484-27555b525b1c"
+      ],
+      "chips": [
+        {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e",
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ]
+        },
+        {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e",
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5756b6a-5f98-4679-9cc9-2d1c2bddcb40",
+      "seq": 34,
+      "kind": "reaction",
+      "actor": "reaction",
+      "inputs": [
+        "993f8c8f-e455-4355-aa58-1b5736f5197f",
+        "8006acf5-2f59-4ded-b552-5abf7a12928e",
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+        "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+        "81dbae0f-5275-487d-bdd9-738c2a528769",
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+        "ed908c71-fb79-4834-80a8-e33871657e48",
+        "6841916d-1955-4fcd-af30-61b627d7753e",
+        "93e5512e-0827-4af9-8484-27555b525b1c"
+      ],
+      "outputs": [
+        "c7ddad73-bb68-45e3-814d-cd46714d1a32",
+        "f5fe9d81-ed45-4523-8ca4-4db77f3f662b",
+        "319174be-d008-4a0f-95c1-cd7687c256da",
+        "d205710a-d063-4462-a94c-796c3ab226f9",
+        "cd0094e8-64c5-4714-b8d5-901743193633",
+        "115dab86-97d3-4834-8a80-888ab895c3a9",
+        "51910053-cec6-453a-9fb3-9e3eb2540376",
+        "480040a6-c1c1-41d1-be83-7bc72330946b",
+        "d8dff2e3-309d-4308-b8b5-66fff893d77f"
+      ],
+      "chips": [
+        {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "label": "CH4",
+          "kind": "molecule",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "8006acf5-2f59-4ded-b552-5abf7a12928e",
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+            "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+            "81dbae0f-5275-487d-bdd9-738c2a528769"
+          ],
+          "gone": true
+        },
+        {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ],
+          "gone": true
+        },
+        {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "label": "O2",
+          "kind": "molecule",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e",
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ],
+          "gone": true
+        },
+        {
+          "id": "c7ddad73-bb68-45e3-814d-cd46714d1a32",
+          "label": "CO2",
+          "kind": "molecule",
+          "atomIds": [
+            "c7ddad73-bb68-45e3-814d-cd46714d1a32",
+            "f5fe9d81-ed45-4523-8ca4-4db77f3f662b",
+            "319174be-d008-4a0f-95c1-cd7687c256da"
+          ]
+        },
+        {
+          "id": "d205710a-d063-4462-a94c-796c3ab226f9",
+          "label": "H2O",
+          "kind": "molecule",
+          "atomIds": [
+            "d205710a-d063-4462-a94c-796c3ab226f9",
+            "cd0094e8-64c5-4714-b8d5-901743193633",
+            "115dab86-97d3-4834-8a80-888ab895c3a9"
+          ]
+        },
+        {
+          "id": "51910053-cec6-453a-9fb3-9e3eb2540376",
+          "label": "H2O",
+          "kind": "molecule",
+          "atomIds": [
+            "51910053-cec6-453a-9fb3-9e3eb2540376",
+            "480040a6-c1c1-41d1-be83-7bc72330946b",
+            "d8dff2e3-309d-4308-b8b5-66fff893d77f"
+          ]
+        }
+      ],
+      "reactionId": "ch4-o2",
+      "zoneId": "3d2f5970-bd16-4472-9c74-a97f2a03bef8"
+    }
+  ],
+  "ghosts": {
+    "0c1481d5-97c7-4216-800f-a6b5a6a64cb3": {
+      "atoms": {
+        "3d22aae6-dc11-4056-b95e-a4b3fd09d216": {
+          "id": "3d22aae6-dc11-4056-b95e-a4b3fd09d216",
+          "element": "O",
+          "position": {
+            "x": 746,
+            "y": 871
+          }
+        },
+        "4b6b68ed-fc31-4c46-a402-70d6a16bc766": {
+          "id": "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+          "element": "O",
+          "position": {
+            "x": 676,
+            "y": 821
+          }
+        },
+        "248b82ad-2ab5-4d19-a85c-a34dd08fb04a": {
+          "id": "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+          "element": "H",
+          "position": {
+            "x": 733,
+            "y": 625
+          }
+        },
+        "ec9c83c5-dc94-4db7-a95f-68fba99a5890": {
+          "id": "ec9c83c5-dc94-4db7-a95f-68fba99a5890",
+          "element": "H",
+          "position": {
+            "x": 767,
+            "y": 625
+          }
+        },
+        "26a44e60-0353-4c5f-aaa3-beec3ad04348": {
+          "id": "26a44e60-0353-4c5f-aaa3-beec3ad04348",
+          "element": "H",
+          "position": {
+            "x": 661,
+            "y": 803
+          }
+        },
+        "4df70121-28a9-49ee-9aab-f3da4a698bc8": {
+          "id": "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+          "element": "H",
+          "position": {
+            "x": 591,
+            "y": 753
+          }
+        }
+      },
+      "bonds": {
+        "d5e12ba7-e4fb-4e53-9ab2-7294b2355ae3": {
+          "id": "d5e12ba7-e4fb-4e53-9ab2-7294b2355ae3",
+          "atomIds": [
+            "4b6b68ed-fc31-4c46-a402-70d6a16bc766",
+            "3d22aae6-dc11-4056-b95e-a4b3fd09d216"
+          ],
+          "order": 2,
+          "kind": "covalent"
+        },
+        "0e7bd997-895e-471d-86d0-2656d1518610": {
+          "id": "0e7bd997-895e-471d-86d0-2656d1518610",
+          "atomIds": [
+            "248b82ad-2ab5-4d19-a85c-a34dd08fb04a",
+            "ec9c83c5-dc94-4db7-a95f-68fba99a5890"
+          ],
+          "order": 1,
+          "kind": "covalent"
+        },
+        "15149134-0d33-4b06-87fb-04f2496b4b88": {
+          "id": "15149134-0d33-4b06-87fb-04f2496b4b88",
+          "atomIds": [
+            "4df70121-28a9-49ee-9aab-f3da4a698bc8",
+            "26a44e60-0353-4c5f-aaa3-beec3ad04348"
+          ],
+          "order": 1,
+          "kind": "covalent"
+        }
+      },
+      "productAtomIds": [
+        "f2481c81-3ae7-406a-8806-31b424ffb314",
+        "ea5dac73-f9c6-4eb8-ae2c-0e42b2d581c3",
+        "3091c792-0094-4491-8919-4f9cf978ad20",
+        "36737a89-d782-4ae5-8257-e7e882fd46cf",
+        "90d1fd71-1371-41a9-9ad0-db0034d42643",
+        "2c10eecc-6cd3-4e7f-a60a-8bea75b94ada"
+      ]
+    },
+    "3d2f5970-bd16-4472-9c74-a97f2a03bef8": {
+      "atoms": {
+        "8006acf5-2f59-4ded-b552-5abf7a12928e": {
+          "id": "8006acf5-2f59-4ded-b552-5abf7a12928e",
+          "element": "H",
+          "position": {
+            "x": 722.363,
+            "y": 1149.297
+          }
+        },
+        "81dbae0f-5275-487d-bdd9-738c2a528769": {
+          "id": "81dbae0f-5275-487d-bdd9-738c2a528769",
+          "element": "H",
+          "position": {
+            "x": 722.363,
+            "y": 1255.363
+          }
+        },
+        "993f8c8f-e455-4355-aa58-1b5736f5197f": {
+          "id": "993f8c8f-e455-4355-aa58-1b5736f5197f",
+          "element": "C",
+          "position": {
+            "x": 669.33,
+            "y": 1202.33
+          }
+        },
+        "dd5025fb-bfe3-4b84-b5ce-808f52554135": {
+          "id": "dd5025fb-bfe3-4b84-b5ce-808f52554135",
+          "element": "H",
+          "position": {
+            "x": 616.297,
+            "y": 1149.297
+          }
+        },
+        "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15": {
+          "id": "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15",
+          "element": "H",
+          "position": {
+            "x": 616.297,
+            "y": 1255.363
+          }
+        },
+        "a6c224d9-63ad-4906-a2af-7a49bcd77e10": {
+          "id": "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+          "element": "O",
+          "position": {
+            "x": 671,
+            "y": 1373
+          }
+        },
+        "ed908c71-fb79-4834-80a8-e33871657e48": {
+          "id": "ed908c71-fb79-4834-80a8-e33871657e48",
+          "element": "O",
+          "position": {
+            "x": 721,
+            "y": 1373
+          }
+        },
+        "6841916d-1955-4fcd-af30-61b627d7753e": {
+          "id": "6841916d-1955-4fcd-af30-61b627d7753e",
+          "element": "O",
+          "position": {
+            "x": 617,
+            "y": 1491.67
+          }
+        },
+        "93e5512e-0827-4af9-8484-27555b525b1c": {
+          "id": "93e5512e-0827-4af9-8484-27555b525b1c",
+          "element": "O",
+          "position": {
+            "x": 667,
+            "y": 1491.67
+          }
+        }
+      },
+      "bonds": {
+        "5b679473-63b9-48db-a932-00c78011efca": {
+          "id": "5b679473-63b9-48db-a932-00c78011efca",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "8006acf5-2f59-4ded-b552-5abf7a12928e"
+          ],
+          "order": 1,
+          "kind": "covalent"
+        },
+        "c26ee263-d4ab-412f-ac47-19ddd06732dd": {
+          "id": "c26ee263-d4ab-412f-ac47-19ddd06732dd",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "dd5025fb-bfe3-4b84-b5ce-808f52554135"
+          ],
+          "order": 1,
+          "kind": "covalent"
+        },
+        "12e317cd-9529-4fe2-8d6c-9e79fcd190a8": {
+          "id": "12e317cd-9529-4fe2-8d6c-9e79fcd190a8",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "f79da40b-dbfa-4728-8d3f-cb4e1a2dac15"
+          ],
+          "order": 1,
+          "kind": "covalent"
+        },
+        "867b2456-248b-40d0-bbf5-b09aa7a38cb6": {
+          "id": "867b2456-248b-40d0-bbf5-b09aa7a38cb6",
+          "atomIds": [
+            "993f8c8f-e455-4355-aa58-1b5736f5197f",
+            "81dbae0f-5275-487d-bdd9-738c2a528769"
+          ],
+          "order": 1,
+          "kind": "covalent"
+        },
+        "7cd9271f-531d-40f9-a840-91b0c8b36b81": {
+          "id": "7cd9271f-531d-40f9-a840-91b0c8b36b81",
+          "atomIds": [
+            "a6c224d9-63ad-4906-a2af-7a49bcd77e10",
+            "ed908c71-fb79-4834-80a8-e33871657e48"
+          ],
+          "order": 2,
+          "kind": "covalent"
+        },
+        "7074dc4f-f12b-475d-aac9-42450f4e5d40": {
+          "id": "7074dc4f-f12b-475d-aac9-42450f4e5d40",
+          "atomIds": [
+            "6841916d-1955-4fcd-af30-61b627d7753e",
+            "93e5512e-0827-4af9-8484-27555b525b1c"
+          ],
+          "order": 2,
+          "kind": "covalent"
+        }
+      },
+      "productAtomIds": [
+        "c7ddad73-bb68-45e3-814d-cd46714d1a32",
+        "f5fe9d81-ed45-4523-8ca4-4db77f3f662b",
+        "319174be-d008-4a0f-95c1-cd7687c256da",
+        "d205710a-d063-4462-a94c-796c3ab226f9",
+        "cd0094e8-64c5-4714-b8d5-901743193633",
+        "115dab86-97d3-4834-8a80-888ab895c3a9",
+        "51910053-cec6-453a-9fb3-9e3eb2540376",
+        "480040a6-c1c1-41d1-be83-7bc72330946b",
+        "d8dff2e3-309d-4308-b8b5-66fff893d77f"
+      ]
+    }
+  }
 }

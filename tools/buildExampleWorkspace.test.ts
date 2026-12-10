@@ -5,6 +5,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { zoneRunCounts } from '../src/domain/events';
 import {
   deriveMolecules,
   type LabState,
@@ -22,8 +23,12 @@ import { parseWorkspace, serializeWorkspace } from '../src/domain/workspaceFile'
  * FR-46 (v0.73/v0.75): генератор встроенного примера-стола.
  * Файл собирается через LabStore — схема FR-23 гарантированно валидна;
  * ручная правка JSON запрещена (NFR-4). Зоны показаны после реального
- * запуска: карточки-отчёты — настоящие, из базы знаний (FR-15 v0.70);
- * призраки не сериализуются, во входе зон — статичные копии реагентов.
+ * запуска: карточки-отчёты — настоящие, из базы знаний (FR-15 v0.70),
+ * призраки израсходованных реагентов сериализуются (FR-13, v0.93) —
+ * пример открывается с честным результатом, кнопка ↩ возвращает реагенты.
+ * Сцена построена с учётом переиспользования (FR-49): реагенты собраны
+ * руками из атомов (зона сборки → копия «+» / «Реактивы» → связь → молекула
+ * → реакция), поэтому лента событий показывает ветки процесса с рёбрами.
  * Раскладка доведена по редакторскому образцу: колонка комментариев слева,
  * зоны выровнены по левому краю, продукты — рядами без наложений.
  * Файл на диске НЕ перезаписывается при обычном прогоне (id случайны —
@@ -68,6 +73,13 @@ function zoneOf(state: LabState, id: string): ReactionZone {
   return zone;
 }
 
+/** Молекула (компонент), которой принадлежит атом. */
+function moleculeOf(lab: LabStore, atomId: string): MoleculeView {
+  const molecule = deriveMolecules(lab.getSnapshot()).find((m) => m.atomIds.includes(atomId));
+  if (!molecule) throw new Error(`Атом ${atomId} не найден`);
+  return molecule;
+}
+
 /** Реальный запуск реакции в зоне — как будто школьник нажал «Запустить» (v0.75). */
 function runZoneReaction(lab: LabStore, zoneId: string): void {
   const state = lab.getSnapshot();
@@ -106,12 +118,23 @@ function moveNoteTo(lab: LabStore, noteId: string, target: Vec2): void {
 function buildScene(): string {
   const lab = new LabStore();
 
-  // Ряд 1: колонка комментария слева (x=60), зона сборки справа + собранный атом.
+  // Ряд 1: колонка комментария слева (x=60), зона сборки справа.
+  // FR-49: собранный атом — первая ветка ленты «частицы → атом» (assemble),
+  // две кнопки «+» — события copy; первая копия уйдёт в O₂ зоны «Синтез воды»
+  // (ребро переиспользования), вторая остаётся на столе для демонстрации.
   const builderId = lab.addBuilder({ x: 460, y: 60 });
   lab.builderAdd(builderId, 'protons', 8);
   lab.builderAdd(builderId, 'neutrons', 8);
   lab.builderAdd(builderId, 'electrons', 8);
-  lab.buildAtom(builderId);
+  const builtOId = lab.buildAtom(builderId)!;
+  lab.cloneMolecule(builtOId);
+  lab.cloneMolecule(builtOId);
+  // Копии определяются по порядку создания: [собранный, копия-в-реакцию, копия-на-столе].
+  const oAtoms = Object.keys(lab.getSnapshot().atoms);
+  const copyForReaction = oAtoms[oAtoms.length - 2];
+  const copyOnTable = oAtoms[oAtoms.length - 1];
+  moveMoleculeTo(lab, moleculeOf(lab, builtOId), { x: 860, y: 150 });
+  moveMoleculeTo(lab, moleculeOf(lab, copyOnTable), { x: 930, y: 150 });
   const note1 = lab.addNote({ x: 60, y: 67 });
   lab.resizeNote(note1, 360, 160);
   lab.updateNoteText(
@@ -135,14 +158,24 @@ function buildScene(): string {
   );
 
   // Зона «Синтез воды» (редакторский образец: 872×512, выровнена по левому краю контента).
-  // Реагенты во входе (H₂/O₂ растут влево от якоря на 75 px), реальный запуск,
-  // продукты доведены до ряда, статичные копии реагентов — для повторного запуска.
+  // Реагенты собираются руками из атомов — лента (FR-49) показывает ветку
+  // «Реактивы/копия → связь → молекула → реакция»:
+  //   H₂₁ — два H из «Реактивов» + связь;
+  //   H₂₂ — H из «Реактивов» + его копия «+» + связь;
+  //   O₂  — атом из зоны сборки + его копия «+» + двойная связь (DR-3).
   const waterZoneId = lab.addZone({ x: 460, y: 524 });
   lab.resizeZone(waterZoneId, 872, 512);
   lab.renameZone(waterZoneId, 'Синтез воды');
-  lab.addSubstance('h2', { x: 750, y: 625 });
-  lab.addSubstance('h2', { x: 608, y: 753 });
-  lab.addSubstance('o2', { x: 711, y: 846 });
+  const h1a = lab.addAtom('H', { x: 733, y: 625 });
+  const h1b = lab.addAtom('H', { x: 767, y: 625 });
+  lab.createBond(h1a, h1b, 1);
+  const h2a = lab.addAtom('H', { x: 591, y: 753 });
+  lab.cloneMolecule(h2a);
+  const h2b = Object.keys(lab.getSnapshot().atoms).at(-1)!;
+  lab.createBond(h2a, h2b, 1);
+  lab.createBond(builtOId, copyForReaction, 1);
+  lab.createBond(builtOId, copyForReaction, 1);
+  moveMoleculeTo(lab, moleculeOf(lab, builtOId), { x: 711, y: 846 });
   const beforeWater = new Set(deriveMolecules(lab.getSnapshot()).map((m) => m.id));
   runZoneReaction(lab, waterZoneId);
   // Продукты — только новые молекулы запуска (предыдущие на столе не трогаем).
@@ -152,11 +185,8 @@ function buildScene(): string {
   moveMoleculeTo(lab, waterProducts[0], { x: 997.33, y: 677.33 });
   moveMoleculeTo(lab, waterProducts[1], { x: 1106.67, y: 684 });
   moveNoteTo(lab, lastReportNote(lab.getSnapshot()), { x: 882, y: 832.67 });
-  // Статичные копии реагентов — показываем вход и даём запустить повторно;
-  // израсходованные стали призраками и в файл не попадают (FR-23).
-  lab.addSubstance('h2', { x: 750, y: 625 });
-  lab.addSubstance('h2', { x: 608, y: 753 });
-  lab.addSubstance('o2', { x: 711, y: 846 });
+  // Реагенты запуска — призраки зоны (FR-13): сериализуются в файл (v0.93),
+  // пример открывается с честным результатом, кнопка ↩ возвращает реагенты.
 
   const note3 = lab.addNote({ x: 60, y: 608 });
   lab.resizeNote(note3, 340, 190);
@@ -164,19 +194,38 @@ function buildScene(): string {
     note3,
     'Зона реакции: реагенты во входе (левая половина) → «Запустить реакцию» → продукты в области результата справа. ' +
       'Здесь реакция уже запущена: вода из 2 H₂ и O₂, а отчёт записан карточкой из базы знаний — ' +
-      'она сохраняется в файле стола. В живой сессии израсходованные реагенты остаются призраками с кнопкой ↩ ' +
-      '(в файл призраки не сохраняются, поэтому во входе — новые копии, их можно запустить снова).',
+      'она сохраняется в файле стола. Израсходованные реагенты остаются призраками во входе зоны — ' +
+      'кнопка ↩ в заголовке зоны возвращает их (призраки сохраняются в файле, возврат работает и после открытия примера).',
   );
 
   // Ряд 3: зона «Горение метана» (863×704) — более сложная реакция со справочным блоком (FR-45).
   // addZone смещает вторую зону на +40 — компенсируем, зоны выровнены по x=460.
+  // CH₄ собран из C и четырёх H (два из «Реактивов», два — их копии «+») + 4 связи;
+  // обе O₂ — из пар атомов O с двойной связью.
   const methaneZoneId = lab.addZone({ x: 420, y: 1009 });
   lab.resizeZone(methaneZoneId, 863, 704);
   lab.renameZone(methaneZoneId, 'Горение метана');
-  // CH₄: bbox = якорь ±53 px; O₂ — влево на 75 px. Все bbox целиком во входе.
-  lab.addSubstance('ch4', { x: 669.33, y: 1202.33 });
-  lab.addSubstance('o2', { x: 696.33, y: 1373 });
-  lab.addSubstance('o2', { x: 692, y: 1491.67 });
+  const cAtom = lab.addAtom('C', { x: 669.33, y: 1202.33 });
+  const ch1 = lab.addAtom('H', { x: 722.363, y: 1149.297 });
+  const ch2 = lab.addAtom('H', { x: 616.297, y: 1149.297 });
+  lab.cloneMolecule(ch1);
+  const ch3 = Object.keys(lab.getSnapshot().atoms).at(-1)!;
+  moveMoleculeTo(lab, moleculeOf(lab, ch3), { x: 616.297, y: 1255.363 });
+  lab.cloneMolecule(ch2);
+  const ch4 = Object.keys(lab.getSnapshot().atoms).at(-1)!;
+  moveMoleculeTo(lab, moleculeOf(lab, ch4), { x: 722.363, y: 1255.363 });
+  lab.createBond(cAtom, ch1, 1);
+  lab.createBond(cAtom, ch2, 1);
+  lab.createBond(cAtom, ch3, 1);
+  lab.createBond(cAtom, ch4, 1);
+  const o1a = lab.addAtom('O', { x: 671, y: 1373 });
+  const o1b = lab.addAtom('O', { x: 721, y: 1373 });
+  lab.createBond(o1a, o1b, 1);
+  lab.createBond(o1a, o1b, 1);
+  const o2a = lab.addAtom('O', { x: 617, y: 1491.67 });
+  const o2b = lab.addAtom('O', { x: 667, y: 1491.67 });
+  lab.createBond(o2a, o2b, 1);
+  lab.createBond(o2a, o2b, 1);
   const beforeMethane = new Set(deriveMolecules(lab.getSnapshot()).map((m) => m.id));
   runZoneReaction(lab, methaneZoneId);
   const methaneProducts = deriveMolecules(lab.getSnapshot()).filter(
@@ -188,9 +237,6 @@ function buildScene(): string {
   moveMoleculeTo(lab, co2, { x: 1082.67, y: 1226.67 });
   moveMoleculeTo(lab, waters[1], { x: 1209.33, y: 1229.67 });
   moveNoteTo(lab, lastReportNote(lab.getSnapshot()), { x: 921.33, y: 1510.33 });
-  lab.addSubstance('ch4', { x: 669.33, y: 1202.33 });
-  lab.addSubstance('o2', { x: 696.33, y: 1373 });
-  lab.addSubstance('o2', { x: 692, y: 1491.67 });
 
   const note4 = lab.addNote({ x: 60, y: 1061.67 });
   lab.resizeNote(note4, 340, 170);
@@ -200,6 +246,13 @@ function buildScene(): string {
       'У неё есть справочный блок: карточка-отчёт показывает ΔH = −890 кДж/моль, механизм и побочные продукты ' +
       'из базы знаний. Клик по подписи молекулы открывает меню свойств, ⓘ — 3D-инспектор.',
   );
+
+  // Зоны не умеют уменьшаться (growZoneToFit только растит), а временные
+  // позиции сборки (стопка продуктов до ручного ряда, карточка-отчёт до переноса)
+  // уже раздули их сверх образца. Финальный контент влезает в дизайн-размеры —
+  // возвращаем зонам редакторские габариты, иначе соседние зоны перекрываются.
+  lab.resizeZone(waterZoneId, 872, 512);
+  lab.resizeZone(methaneZoneId, 863, 704);
 
   return JSON.stringify(serializeWorkspace(lab.getSnapshot()), null, 2);
 }
@@ -225,6 +278,12 @@ describe('FR-46 (v0.73/v0.75): пример-стол генерируется и
     // Зоны выровнены по левому краю контента и растянуты по редакторскому образцу.
     expect(parsed.file.zones[0].width).toBeCloseTo(872, 0);
     expect(parsed.file.zones[1].width).toBeCloseTo(863, 0);
+    expect(parsed.file.zones[0].height).toBeCloseTo(512, 0);
+    expect(parsed.file.zones[1].height).toBeCloseTo(704, 0);
+    // Зоны не перекрываются: нижний край первой выше верхнего края второй.
+    expect(parsed.file.zones[0].y + parsed.file.zones[0].height).toBeLessThanOrEqual(
+      parsed.file.zones[1].y,
+    );
     expect(parsed.file.zones[0].x).toBeCloseTo(parsed.file.zones[1].x, 0);
     // 4 рукописные заметки + 2 автогенерированные карточки-отчёта (v0.75).
     expect(parsed.file.notes).toHaveLength(6);
@@ -233,8 +292,25 @@ describe('FR-46 (v0.73/v0.75): пример-стол генерируется и
     expect(reports[0].text).toContain('2H2 + O2 → 2H2O');
     expect(reports[1].text).toContain('CH4 + 2O2 → CO2 + 2H2O');
     expect(reports[1].text).toContain('ΔH = −890 кДж/моль');
-    // Атом O из сборки (1) + свободные (4) + вода: реагенты 2×H2 + O2 (6), продукты 2×H2O (6)
-    // + метан: реагенты CH4 + 2×O2 (9), продукты CO2 + 2×H2O (9).
-    expect(Object.keys(parsed.file.atoms)).toHaveLength(1 + 4 + 6 + 6 + 9 + 9);
+    // Копия собранного атома на столе (1) + свободные (4) + вода: продукты
+    // 2×H2O (6) + метан: продукты CO2 + 2×H2O (9). Реагенты запусков — призраки
+    // зон (FR-13, v0.93): вода 2×H2 + O2 (6), метан CH4 + 2×O2 (9).
+    expect(Object.keys(parsed.file.atoms)).toHaveLength(1 + 4 + 6 + 9);
+    const ghosts = parsed.file.ghosts ?? {};
+    expect(Object.keys(ghosts)).toHaveLength(2);
+    const ghostAtomCounts = parsed.file.zones.map((zone) => Object.keys(ghosts[zone.id].atoms));
+    expect(ghostAtomCounts[0]).toHaveLength(6);
+    expect(ghostAtomCounts[1]).toHaveLength(9);
+    // Возврат из файла: продукты на столе — призраки восстановимы (v0.93).
+    // FR-49: сцена построена с переиспользованием — журнал показывает ветки процесса.
+    const events = parsed.file.events ?? [];
+    const kinds = events.map((e) => e.kind);
+    for (const kind of ['assemble', 'copy', 'spawn', 'bond', 'reaction'] as const) {
+      expect(kinds).toContain(kind);
+    }
+    expect(kinds.filter((k) => k === 'reaction')).toHaveLength(2);
+    expect(kinds.filter((k) => k === 'copy').length).toBeGreaterThanOrEqual(4);
+    // Обе зоны отмечены запусками — отметка «зона запускалась» (P4).
+    expect(Object.values(zoneRunCounts(events))).toEqual([1, 1]);
   });
 });

@@ -7,10 +7,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChipButton, GhostButton, IconButton, PrimaryButton, ToggleButton } from '../components/ui';
 import { formatCharge } from '../domain/atomBuilder';
+import {
+  occupiedRects,
+  SUBSTANCE_PLACEMENT_HEIGHT,
+  SUBSTANCE_PLACEMENT_WIDTH,
+} from '../domain/bounds';
 import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
 import { deriveMolecules, type LabState, type LabStore } from '../domain/labStore';
-import { placeCart } from '../domain/placement';
+import { placeRect } from '../domain/placement';
 import { freeValence } from '../domain/validation';
 import { Formula } from '../graph/format';
 import { rejectionMessage } from '../i18n/rejectionMessage';
@@ -20,6 +25,7 @@ import { useVisualSettings } from '../visualSettings';
 import { AtomCardContent } from './AtomCard';
 import { BondLayer } from './BondLayer';
 import { BuilderZone } from './BuilderZone';
+import { EventRibbon } from './EventRibbon';
 import { elementColor } from './elementColors';
 import { FormulaBuilder } from './FormulaBuilder';
 import { Minimap } from './Minimap';
@@ -105,6 +111,8 @@ export function WorkspaceCanvas({
   }, [store]);
   const [bondMenuId, setBondMenuId] = useState<string | null>(null);
   const [menuMoleculeId, setMenuMoleculeId] = useState<string | null>(null);
+  // FR-49 (v0.88): лента событий — выдвижная нижняя панель (не сохраняется между сессиями).
+  const [ribbonOpen, setRibbonOpen] = useState(false);
   const bondDragRef = useRef(bondDrag);
   bondDragRef.current = bondDrag;
 
@@ -188,10 +196,18 @@ export function WorkspaceCanvas({
   }
 
   function handleBuild(substanceId: string) {
-    const occupied = Object.values(state.atoms).map((a) => a.position);
-    const [position] = placeCart([{ width: 200 }], occupied, localRef.current?.clientWidth || 800);
+    // FR-48 (v0.87): размещение по bbox — молекула не накладывается на объекты.
+    const rect = placeRect(
+      SUBSTANCE_PLACEMENT_WIDTH,
+      SUBSTANCE_PLACEMENT_HEIGHT,
+      occupiedRects(state),
+      localRef.current?.clientWidth || 800,
+    );
     const origin = scrollOrigin();
-    store.addSubstance(substanceId, { x: position.x + origin.left, y: position.y + origin.top });
+    store.addSubstance(substanceId, {
+      x: rect.x + origin.left + SUBSTANCE_PLACEMENT_WIDTH / 2,
+      y: rect.y + origin.top + SUBSTANCE_PLACEMENT_HEIGHT / 2,
+    });
   }
 
   return (
@@ -297,6 +313,16 @@ export function WorkspaceCanvas({
         >
           {t('toolbar.undo')}
         </GhostButton>
+        <span aria-hidden="true" className="mx-1 h-5 w-px bg-slate-300 dark:bg-slate-600" />
+        {/* FR-49 (v0.88): лента событий — выдвижная нижняя панель */}
+        <ToggleButton
+          aria-label={t('ribbon.open')}
+          title={t('ribbon.open')}
+          active={ribbonOpen}
+          onClick={() => setRibbonOpen((v) => !v)}
+        >
+          {t('ribbon.open')}
+        </ToggleButton>
       </div>
 
       <div
@@ -860,6 +886,21 @@ export function WorkspaceCanvas({
         canvasHeight={CANVAS_HEIGHT}
         scrollEl={() => localRef.current}
       />
+
+      {/* FR-49 (v0.88): лента событий — перетаскиваемая модалка, миникарту не перекрывает */}
+      {ribbonOpen && (
+        <EventRibbon
+          store={store}
+          state={state}
+          onClose={() => setRibbonOpen(false)}
+          onLocate={(point) => {
+            const ws = localRef.current;
+            if (!ws) return;
+            ws.scrollLeft = point.x - ws.clientWidth / 2;
+            ws.scrollTop = point.y - ws.clientHeight / 2;
+          }}
+        />
+      )}
     </section>
   );
 }

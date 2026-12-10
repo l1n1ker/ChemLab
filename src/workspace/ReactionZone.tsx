@@ -4,6 +4,7 @@
 
 import { ChipButton, PrimaryButton, SecondaryButton } from '../components/ui';
 import { getSubstance } from '../domain/data/substances';
+import { zoneRunCounts } from '../domain/events';
 import {
   type LabState,
   type LabStore,
@@ -97,6 +98,8 @@ function ZoneCard({
   const result = zoneResultRect(zone);
   const reactantIds = new Set(moleculeIdsInRect(state, input));
   const reactants = molecules.filter((m) => reactantIds.has(m.id));
+  // FR-49 (v0.88): отметка «зона запускалась» — производная от журнала (P4).
+  const runCount = zoneRunCounts(state.events)[zone.id] ?? 0;
 
   // Перетаскивание зоны за заголовок (вместе с содержимым, v0.22).
   function onHeaderPointerDown(e: React.PointerEvent) {
@@ -156,6 +159,17 @@ function ZoneCard({
           onChange={(e) => store.renameZone(zone.id, e.target.value)}
           onPointerDown={(e) => e.stopPropagation()}
         />
+        {runCount > 0 && (
+          <span
+            data-testid="zone-run-count"
+            role="img"
+            title={t('zone.runs', { n: runCount })}
+            aria-label={t('zone.runs', { n: runCount })}
+            className="zone-label shrink-0 rounded-full bg-emerald-600 px-1.5 text-[10px] font-bold text-white"
+          >
+            ⚡{runCount}
+          </span>
+        )}
         <PrimaryButton
           tone="emerald"
           size="sm"

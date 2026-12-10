@@ -4,7 +4,8 @@
 
 import type { BuilderState } from './atomBuilder';
 import { ELEMENTS } from './data/elements';
-import type { LabState, ReactionZone } from './labStore';
+import { LAB_EVENT_ACTORS, LAB_EVENT_KINDS, type LabEvent } from './events';
+import type { GhostRecord, LabState, ReactionZone } from './labStore';
 import type { TaskDescriptor } from './missions';
 import type { AtomInstance, Bond } from './types';
 
@@ -19,6 +20,9 @@ import type { AtomInstance, Bond } from './types';
  * файл задания из content/missions/ — это готовое рабочее пространство.
  * v0.80: строгая валидация всего файла до изменения состояния; при любой
  * ошибке — отказ с причиной, стол не меняется (P1: не чиним молча).
+ * v0.93: опциональное поле `ghosts` — призраки израсходованных реагентов
+ * по зонам (FR-13): результат реакции честно открывается из файла,
+ * «Вернуть реагенты» работает после загрузки.
  */
 
 /** Текстовая карточка на столе (FR-35, [M3]) — схема зарезервирована в v1. */
@@ -55,14 +59,21 @@ export interface WorkspaceFile {
   builders?: BuilderState[];
   /** FR-36 (v0.35): встроенный дескриптор задания (в файлах из content/missions/). */
   mission?: TaskDescriptor;
+  /** FR-49 (v0.88): журнал событий ленты; опциональный — файлы без него валидны. */
+  events?: LabEvent[];
+  /**
+   * FR-13 (v0.93): призраки израсходованных реагентов по зонам;
+   * опциональные — файлы без них валидны (возврат запуска тогда недоступен).
+   */
+  ghosts?: Record<string, GhostRecord>;
 }
 
 export const WORKSPACE_FORMAT = 'chemlab-workspace';
 export const WORKSPACE_VERSION = 1;
 
-/** Сериализация состояния стола в файл (без призраков и производных данных). */
+/** Сериализация состояния стола в файл (производные данные не пишутся). */
 export function serializeWorkspace(
-  state: Pick<LabState, 'atoms' | 'bonds' | 'zones' | 'notes' | 'builders'>,
+  state: Pick<LabState, 'atoms' | 'bonds' | 'zones' | 'notes' | 'builders' | 'events' | 'ghosts'>,
   settings: WorkspaceSettings = {},
 ): WorkspaceFile {
   return {
@@ -74,6 +85,10 @@ export function serializeWorkspace(
     notes: state.notes,
     builders: state.builders,
     settings,
+    // FR-49 (v0.88): пустой журнал не пишется — поле опциональное.
+    ...(state.events.length > 0 ? { events: state.events } : {}),
+    // FR-13 (v0.93): призраки пишутся, когда есть запущенные зоны.
+    ...(Object.keys(state.ghosts).length > 0 ? { ghosts: state.ghosts } : {}),
   };
 }
 
@@ -83,7 +98,17 @@ export function serializeWorkspace(
  * rejectionMessage: домен отдаёт код и деталь, UI переводит.
  */
 export interface WorkspaceParseError {
-  code: 'malformed' | 'atom' | 'bond' | 'zone' | 'note' | 'builder' | 'settings' | 'mission';
+  code:
+    | 'malformed'
+    | 'atom'
+    | 'bond'
+    | 'zone'
+    | 'note'
+    | 'builder'
+    | 'settings'
+    | 'mission'
+    | 'event'
+    | 'ghost';
   /** Какой объект и что не так — данные (id, символ, поле), не готовый текст. */
   detail?: string;
 }
@@ -308,6 +333,106 @@ function parseSettings(raw: unknown): WorkspaceSettings | WorkspaceParseError {
   };
 }
 
+/** FR-49 (v0.88): строгая валидация журнала событий — enum-поля по спискам (v0.80). */
+function parseEvents(raw: unknown): LabEvent[] | WorkspaceParseError {
+  if (raw === undefined) return [];
+  if (!Array.isArray(raw)) return { code: 'event', detail: 'events: ожидается массив' };
+  const events: LabEvent[] = [];
+  const seen = new Set<string>();
+  for (const value of raw) {
+    if (!isRecord(value) || !isId(value.id)) return { code: 'event', detail: 'событие: нет id' };
+    if (seen.has(value.id)) return { code: 'event', detail: `событие «${value.id}»: дубликат id` };
+    if (!isNonNegativeInt(value.seq))
+      return { code: 'event', detail: `событие «${value.id}»: seq не целый неотрицательный` };
+    if (!LAB_EVENT_KINDS.includes(value.kind as LabEvent['kind']))
+      return { code: 'event', detail: `событие «${value.id}»: неизвестный kind` };
+    if (!LAB_EVENT_ACTORS.includes(value.actor as LabEvent['actor']))
+      return { code: 'event', detail: `событие «${value.id}»: неизвестный actor` };
+    const listOfIds = (list: unknown): list is string[] =>
+      Array.isArray(list) && list.every((item) => typeof item === 'string');
+    if (!listOfIds(value.inputs) || !listOfIds(value.outputs))
+      return { code: 'event', detail: `событие «${value.id}»: inputs/outputs не массивы строк` };
+    if (!Array.isArray(value.chips))
+      return { code: 'event', detail: `событие «${value.id}»: chips не массив` };
+    const chips: LabEvent['chips'] = [];
+    for (const chip of value.chips) {
+      if (
+        !isRecord(chip) ||
+        !isId(chip.id) ||
+        typeof chip.label !== 'string' ||
+        (chip.kind !== 'atom' && chip.kind !== 'molecule') ||
+        (chip.gone !== undefined && chip.gone !== true) ||
+        (chip.atomIds !== undefined &&
+          (!Array.isArray(chip.atomIds) ||
+            !chip.atomIds.every((id: unknown) => typeof id === 'string')))
+      ) {
+        return { code: 'event', detail: `событие «${value.id}»: некорректный чип` };
+      }
+      chips.push({
+        id: chip.id,
+        label: chip.label,
+        kind: chip.kind,
+        ...(chip.gone === true ? { gone: true } : {}),
+        ...(chip.atomIds !== undefined ? { atomIds: chip.atomIds as string[] } : {}),
+      });
+    }
+    if (value.reactionId !== undefined && typeof value.reactionId !== 'string')
+      return { code: 'event', detail: `событие «${value.id}»: reactionId не строка` };
+    if (value.zoneId !== undefined && typeof value.zoneId !== 'string')
+      return { code: 'event', detail: `событие «${value.id}»: zoneId не строка` };
+    seen.add(value.id);
+    events.push({
+      id: value.id,
+      seq: value.seq,
+      kind: value.kind as LabEvent['kind'],
+      actor: value.actor as LabEvent['actor'],
+      inputs: value.inputs,
+      outputs: value.outputs,
+      chips,
+      ...(value.reactionId !== undefined ? { reactionId: value.reactionId as string } : {}),
+      ...(value.zoneId !== undefined ? { zoneId: value.zoneId as string } : {}),
+    });
+  }
+  return events;
+}
+
+/**
+ * FR-13 (v0.93): строгая валидация призраков (v0.80): ключ — id существующей
+ * зоны; атомы/связи — по общей схеме (связи ссылаются на атомы призрака);
+ * productAtomIds — на атомы стола.
+ */
+function parseGhosts(
+  raw: unknown,
+  zones: ReactionZone[],
+  atoms: Record<string, AtomInstance>,
+): Record<string, GhostRecord> | WorkspaceParseError {
+  if (raw === undefined) return {};
+  if (!isRecord(raw)) return { code: 'ghost', detail: 'ghosts: ожидается объект' };
+  const ghosts: Record<string, GhostRecord> = {};
+  for (const [zoneId, value] of Object.entries(raw)) {
+    if (!zones.some((z) => z.id === zoneId))
+      return { code: 'ghost', detail: `призрак зоны «${zoneId}»: зона не найдена` };
+    if (!isRecord(value)) return { code: 'ghost', detail: `призрак зоны «${zoneId}»: не объект` };
+    const ghostAtoms = parseAtoms(value.atoms);
+    if (isError(ghostAtoms)) return { code: 'ghost', detail: ghostAtoms.detail };
+    const ghostBonds = parseBonds(value.bonds, ghostAtoms);
+    if (isError(ghostBonds)) return { code: 'ghost', detail: ghostBonds.detail };
+    const productAtomIds = value.productAtomIds;
+    if (
+      !Array.isArray(productAtomIds) ||
+      productAtomIds.length === 0 ||
+      !productAtomIds.every((id) => typeof id === 'string' && id in atoms)
+    ) {
+      return {
+        code: 'ghost',
+        detail: `призрак зоны «${zoneId}»: productAtomIds не ссылаются на атомы стола`,
+      };
+    }
+    ghosts[zoneId] = { atoms: ghostAtoms, bonds: ghostBonds, productAtomIds };
+  }
+  return ghosts;
+}
+
 function parseMission(raw: unknown): TaskDescriptor | undefined | WorkspaceParseError {
   if (raw === undefined) return undefined;
   if (!isRecord(raw)) return { code: 'mission', detail: 'mission: ожидается объект' };
@@ -367,6 +492,10 @@ export function parseWorkspace(json: string): ParseWorkspaceResult {
   if (isError(settings)) return { ok: false, error: settings };
   const mission = parseMission(raw.mission);
   if (isError(mission)) return { ok: false, error: mission };
+  const events = parseEvents(raw.events);
+  if (isError(events)) return { ok: false, error: events };
+  const ghosts = parseGhosts(raw.ghosts, zones, atoms);
+  if (isError(ghosts)) return { ok: false, error: ghosts };
 
   return {
     ok: true,
@@ -380,6 +509,8 @@ export function parseWorkspace(json: string): ParseWorkspaceResult {
       builders,
       settings,
       ...(mission !== undefined ? { mission } : {}),
+      ...(events.length > 0 ? { events } : {}),
+      ...(Object.keys(ghosts).length > 0 ? { ghosts } : {}),
     },
   };
 }

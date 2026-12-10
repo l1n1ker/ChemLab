@@ -3,9 +3,11 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 
 import { describe, expect, it } from 'vitest';
+import { moleculeBounds } from './bounds';
 import { REACTIONS } from './data/reactions';
 import { getSubstance } from './data/substances';
 import { deriveMolecules, LabStore } from './labStore';
+import { rectsOverlap } from './placement';
 import { findReaction, formatReactionNote, planRun, suggestReactions } from './reactionEngine';
 
 function molecules(entries: [string, number][]): { id: string; substanceId: string }[] {
@@ -127,7 +129,7 @@ describe('FR-13/FR-17: запуск на столе — продукты ста�
     expect(after.filter((m) => m.substance?.id === 'h2')).toHaveLength(1); // избыток
   });
 
-  it('FR-17 (v0.17): продукты разнесены — центроиды молекул не ближе 140 px', () => {
+  it('FR-17/FR-48 (v0.93): продукты разнесены — bbox молекул не пересекаются', () => {
     const lab = new LabStore();
     lab.addSubstance('h2', { x: 60, y: 470 });
     lab.addSubstance('h2', { x: 140, y: 470 });
@@ -140,17 +142,11 @@ describe('FR-13/FR-17: запуск на столе — продукты ста�
     );
 
     const state = lab.getSnapshot();
-    const centroids = deriveMolecules(state).map((m) => {
-      const points = m.atomIds.map((id) => state.atoms[id].position);
-      return {
-        x: points.reduce((s, p) => s + p.x, 0) / points.length,
-        y: points.reduce((s, p) => s + p.y, 0) / points.length,
-      };
-    });
-    expect(centroids).toHaveLength(2);
-    const dx = Math.abs(centroids[0].x - centroids[1].x);
-    const dy = Math.abs(centroids[0].y - centroids[1].y);
-    expect(Math.max(dx, dy)).toBeGreaterThanOrEqual(140);
+    const bounds = deriveMolecules(state).map((m) => moleculeBounds(state, m.atomIds));
+    expect(bounds).toHaveLength(2);
+    // Компактная раскладка 120×100 (v0.93): центроиды ближе прежних 140 px,
+    // критерий — отсутствие наложений, а не расстояние.
+    expect(rectsOverlap(bounds[0], bounds[1])).toBe(false);
   });
 });
 

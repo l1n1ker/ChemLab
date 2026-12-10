@@ -2,6 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
+import { occupiedRects, SUBSTANCE_PLACEMENT_HEIGHT, SUBSTANCE_PLACEMENT_WIDTH } from '../bounds';
 import { buildMoleculeFromSubstance } from '../builder';
 import type { Reaction } from '../data/reactions';
 import { newId } from '../ids';
@@ -16,7 +17,7 @@ import {
   zoneResultRect,
 } from '../labStore';
 import { connectedComponents } from '../moleculeGraph';
-import { placeCart } from '../placement';
+import { placeRects, type Rect, rectsOverlap } from '../placement';
 import {
   findProductionReaction,
   formatReactionNote,
@@ -71,18 +72,44 @@ export function runReactionPatch(
       }
     }
     // FR-17: продукты появляются на столе как реальные молекулы.
-    const occupied = Object.values(atoms).map((a) => a.position);
-    const positions = placeCart(
-      result.productSubstanceIds.map(() => ({ width: 200 })),
-      occupied,
-      area.width,
-      area.origin,
+    // FR-48 (v0.87): раскладка по bbox — без наложений на уже стоящие объекты области.
+    // v0.93: компактные rect 120×100 (как у реагентов в «Вернуть реагенты») —
+    // в область результата (~396 px) помещаются 2–3 продукта в ряд; прежняя
+    // сетка 240×200 давала один продукт на ряд, стопка уезжала вниз, а зона
+    // разрасталась на соседнюю (перекрытие зон при повторном запуске).
+    // Собственный rect зоны из занятых исключается: продукты размещаются ВНУТРИ
+    // неё, иначе раскладка выталкивает их вниз, а growZoneToFit раздувает зону.
+    const productSizes = result.productSubstanceIds.map(() => ({
+      width: SUBSTANCE_PLACEMENT_WIDTH / 2,
+      height: SUBSTANCE_PLACEMENT_HEIGHT / 2,
+    }));
+    const areaRect = { x: area.origin.x, y: area.origin.y, width: area.width, height: 2000 };
+    const containsArea = (rect: Rect): boolean =>
+      rect.x <= areaRect.x &&
+      rect.y <= areaRect.y &&
+      rect.x + rect.width >= areaRect.x + areaRect.width &&
+      rect.y + rect.height >= areaRect.y + SUBSTANCE_PLACEMENT_HEIGHT;
+    const occupied = occupiedRects({ ...state, atoms, bonds }).filter(
+      (rect) => rectsOverlap(rect, areaRect) && !containsArea(rect),
     );
+    const rects = placeRects(productSizes, occupied, area.width, area.origin);
     const productAtomIds: string[] = [];
     result.productSubstanceIds.forEach((substanceId, i) => {
-      const built = buildMoleculeFromSubstance(substanceId, positions[i], newId);
+      const anchor = {
+        x: rects[i].x + productSizes[i].width / 2,
+        y: rects[i].y + productSizes[i].height / 2,
+      };
+      const built = buildMoleculeFromSubstance(substanceId, anchor, newId);
+      // Центроид молекулы — в центр rect: принадлежность области считается по центроиду.
+      const cx = built.atoms.reduce((s, a) => s + a.position.x, 0) / built.atoms.length;
+      const cy = built.atoms.reduce((s, a) => s + a.position.y, 0) / built.atoms.length;
+      const dx = anchor.x - cx;
+      const dy = anchor.y - cy;
       for (const atom of built.atoms) {
-        atoms[atom.id] = atom;
+        atoms[atom.id] = {
+          ...atom,
+          position: { x: atom.position.x + dx, y: atom.position.y + dy },
+        };
         productAtomIds.push(atom.id);
       }
       for (const bond of built.bonds) bonds[bond.id] = bond;
@@ -91,7 +118,8 @@ export function runReactionPatch(
     // FR-15 (v0.70): отчёт — текстовая карточка-журнал под строкой продуктов.
     const noteText = formatReactionNote(result.report);
     const noteLineCount = noteText.split('\n').length;
-    const noteBottom = Math.max(...positions.map((p) => p.y), area.origin.y) + 140;
+    const noteBottom =
+      Math.max(...rects.map((p) => p.y), area.origin.y) + SUBSTANCE_PLACEMENT_HEIGHT / 2;
     const note: TextNote = {
       id: newId(),
       text: noteText,
@@ -220,23 +248,40 @@ export function revertZonePatch(state: LabState, zoneId: string): Patch | null {
   }
 
   // Реагенты размещаются в области входа зоны.
+  // FR-48 (v0.87): по bbox, без наложений на стоящие в области объекты;
+  // собственный rect зоны исключается — реагенты размещаются ВНУТРИ неё.
   const input = zoneInputRect(zone);
-  const occupied = Object.values(atoms).map((a) => a.position);
-  const positions = placeCart(
-    reactantSpawns.map(() => ({ width: 120 })),
+  const inputRect = { x: input.x, y: input.y, width: input.width, height: input.height };
+  const containsInput = (rect: Rect): boolean =>
+    rect.x <= inputRect.x &&
+    rect.y <= inputRect.y &&
+    rect.x + rect.width >= inputRect.x + inputRect.width &&
+    rect.y + rect.height >= inputRect.y + inputRect.height;
+  const occupied = occupiedRects({ ...state, atoms, bonds }).filter(
+    (rect) => rectsOverlap(rect, inputRect) && !containsInput(rect),
+  );
+  const rects = placeRects(
+    reactantSpawns.map(() => ({
+      width: SUBSTANCE_PLACEMENT_WIDTH / 2,
+      height: SUBSTANCE_PLACEMENT_HEIGHT / 2,
+    })),
     occupied,
     Math.max(80, input.width - 40),
     { x: input.x + 20, y: input.y + 20 },
   );
   const reactantAtomIds: string[] = [];
   reactantSpawns.forEach((substanceId, i) => {
-    const built = buildMoleculeFromSubstance(substanceId, positions[i], newId);
+    const anchor = {
+      x: rects[i].x + SUBSTANCE_PLACEMENT_WIDTH / 4,
+      y: rects[i].y + SUBSTANCE_PLACEMENT_HEIGHT / 4,
+    };
+    const built = buildMoleculeFromSubstance(substanceId, anchor, newId);
     // Центроид молекулы — точно в якорь раскладки: строитель раскладывает
     // дерево со смещением, а принадлежность области определяется по центроиду.
     const cx = built.atoms.reduce((s, a) => s + a.position.x, 0) / built.atoms.length;
     const cy = built.atoms.reduce((s, a) => s + a.position.y, 0) / built.atoms.length;
-    const dx = positions[i].x - cx;
-    const dy = positions[i].y - cy;
+    const dx = anchor.x - cx;
+    const dy = anchor.y - cy;
     for (const atom of built.atoms) {
       atoms[atom.id] = {
         ...atom,
@@ -310,9 +355,13 @@ export function decomposeMoleculePatch(
   const reactantIds = Object.entries(reaction.reactants).flatMap(([id, coeff]) =>
     Array.from({ length: coeff }, () => id),
   );
-  const occupied = Object.values(atoms).map((a) => a.position);
-  const positions = placeCart(
-    reactantIds.map(() => ({ width: 200 })),
+  // FR-48 (v0.87): реагенты — по bbox вокруг якоря, без наложений.
+  const occupied = occupiedRects({ ...state, atoms, bonds });
+  const rects = placeRects(
+    reactantIds.map(() => ({
+      width: SUBSTANCE_PLACEMENT_WIDTH,
+      height: SUBSTANCE_PLACEMENT_HEIGHT,
+    })),
     occupied,
     480,
     {
@@ -321,7 +370,14 @@ export function decomposeMoleculePatch(
     },
   );
   reactantIds.forEach((substanceId, i) => {
-    const built = buildMoleculeFromSubstance(substanceId, positions[i], newId);
+    const built = buildMoleculeFromSubstance(
+      substanceId,
+      {
+        x: rects[i].x + SUBSTANCE_PLACEMENT_WIDTH / 2,
+        y: rects[i].y + SUBSTANCE_PLACEMENT_HEIGHT / 2,
+      },
+      newId,
+    );
     for (const atom of built.atoms) atoms[atom.id] = atom;
     for (const bond of built.bonds) bonds[bond.id] = bond;
   });
