@@ -404,8 +404,9 @@ export function WorkspaceCanvas({
           {Object.keys(state.atoms).length === 0 && (
             // Пустой стол (v0.84): маршрут первого успеха вместо строки-заглушки.
             <div className="sticky top-1/3 flex h-0 justify-center">
-              <div className="h-fit max-w-md rounded-xl border border-dashed border-slate-300 bg-white/80 px-6 py-5 text-sm text-slate-600 dark:border-slate-600 dark:bg-slate-900/80 dark:text-slate-400">
-                <ol className="list-decimal space-y-1.5 pl-5">
+              <div className="h-fit max-w-xl rounded-xl border border-dashed border-slate-300 bg-white/80 px-6 py-5 text-sm text-slate-600 dark:border-slate-600 dark:bg-slate-900/80 dark:text-slate-400">
+                {/* v0.94: блок чуть шире — шаги помещаются без переносов строк. */}
+                <ol className="list-decimal space-y-1.5 pl-5 whitespace-nowrap">
                   <li>{t('workspace.empty.step1')}</li>
                   <li>{t('workspace.empty.step2')}</li>
                   <li>{t('workspace.empty.step3')}</li>
