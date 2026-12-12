@@ -11,6 +11,7 @@ import type { LabState } from '../domain/labStore';
 import type { MoleculeView } from '../domain/types';
 import { t } from '../i18n/ru';
 import { useTheme } from '../theme';
+import { angleKeys, bondSign, computeBondAngles, dedupeAngles } from './angles';
 import { computeGeometry } from './geometry';
 
 /**
@@ -31,6 +32,9 @@ type ViewMode = 'ball-stick' | 'spacefill';
 /** Масштаб сцены: шаростержневый радиус 0.34 ≈ ковалентный ~76 пм. */
 const PM_TO_SCENE = 0.34 / 76;
 
+/** Цвета дуг углов (v0.97) — общие для дуги на модели и строки панели. */
+const ANGLE_COLORS = ['#38bdf8', '#34d399', '#fbbf24', '#f472b6', '#a78bfa', '#f87171'];
+
 /** Условные радиусы шаров шаростержневой модели (масштаб условный — FR-9). */
 function atomRadius(symbol: string, mode: ViewMode): number {
   return mode === 'spacefill' ? vdwRadiusPm(symbol) * PM_TO_SCENE : symbol === 'H' ? 0.22 : 0.34;
@@ -46,6 +50,8 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
   const [webglError, setWebglError] = useState(false);
   // FR-10 (v0.96): представление — шаростержневая или масштабная модель.
   const [viewMode, setViewMode] = useState<ViewMode>('ball-stick');
+  // FR-11 (v0.97): дуги углов связей и панель значений (тумблер по умолчанию включён).
+  const [showAngles, setShowAngles] = useState(true);
   // FR-38: фон 3D-сцены следует теме.
   const { mode } = useTheme();
 
@@ -69,6 +75,17 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
     const bonds = molecule.bondIds.map((id) => state.bonds[id]);
     return { atoms, bonds, geometry: computeGeometry(atoms, bonds) };
   }, [signature]);
+
+  // v0.97: углы связей вычисляются из геометрии (независимо от WebGL —
+  // панель значений доступна и в fallback).
+  const angles = useMemo(
+    () => (model ? computeBondAngles(model.atoms, model.bonds, model.geometry.positions) : []),
+    [model],
+  );
+  const anglePalette = useMemo(() => {
+    const keys = angleKeys(angles);
+    return new Map(keys.map((key, i) => [key, ANGLE_COLORS[i % ANGLE_COLORS.length]]));
+  }, [angles]);
 
   // Жизненный цикл сцены привязан к структуре молекулы: сцена пересоздаётся
   // только при смене структуры, не при смене темы или перемещении атомов.
@@ -148,6 +165,36 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       }
     }
 
+    // v0.97: дуги углов связей (тумблер «Геометрия связей»).
+    if (showAngles) {
+      for (const angle of angles) {
+        const vertex = model.geometry.positions.get(angle.centerId);
+        const pa = model.geometry.positions.get(angle.aId);
+        const pb = model.geometry.positions.get(angle.bId);
+        if (!vertex || !pa || !pb) continue;
+        // Центровка — как у шаров и стержней (group не транслируется).
+        const origin = new THREE.Vector3(...vertex).sub(center);
+        const u = new THREE.Vector3(...pa).sub(origin).normalize();
+        const v = new THREE.Vector3(...pb).sub(origin).normalize();
+        // Дуга — интерполяция направлений (нормализованный lerp ≈ slerp).
+        const points: THREE.Vector3[] = [];
+        for (let i = 0; i <= 20; i++) {
+          const w = u
+            .clone()
+            .multiplyScalar(1 - i / 20)
+            .add(v.clone().multiplyScalar(i / 20));
+          points.push(origin.clone().add(w.normalize().multiplyScalar(0.42)));
+        }
+        const arc = new THREE.Line(
+          new THREE.BufferGeometry().setFromPoints(points),
+          new THREE.LineBasicMaterial({
+            color: anglePalette.get(angle.key) ?? '#94a3b8',
+          }),
+        );
+        group.add(arc);
+      }
+    }
+
     scene.add(group);
 
     const controls = new OrbitControls(camera, renderer.domElement);
@@ -182,7 +229,7 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
       renderer.domElement.remove();
       sceneRef.current = null;
     };
-  }, [model, viewMode]);
+  }, [model, viewMode, showAngles, angles, anglePalette]);
 
   // Смена темы меняет только фон сцены: камера и модель не пересоздаются (FR-38).
   useEffect(() => {
@@ -264,6 +311,54 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
           </p>
         )}
       </div>
+      {model && angles.length > 0 && (
+        <div className="border-t border-slate-200 px-4 py-2 dark:border-slate-700">
+          {/* v0.97: тумблер дуг и панель значений углов (дедуплицированы). */}
+          <div className="flex items-center justify-between">
+            <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+              {t('inspector.angles.title')}
+            </span>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={showAngles}
+              aria-label={t('inspector.angles.toggle')}
+              onClick={() => setShowAngles((v) => !v)}
+              className={`relative h-5 w-9 rounded-full transition-colors ${
+                showAngles ? 'bg-sky-600' : 'bg-slate-300 dark:bg-slate-600'
+              }`}
+            >
+              <span
+                className={`absolute top-0.5 h-4 w-4 rounded-full bg-white transition-all ${
+                  showAngles ? 'right-0.5' : 'left-0.5'
+                }`}
+              />
+            </button>
+          </div>
+          {showAngles && (
+            <ul
+              data-testid="inspector-angles"
+              className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600 dark:text-slate-300"
+            >
+              {dedupeAngles(angles).map((angle) => (
+                <li key={angle.key} className="flex items-center gap-1.5">
+                  <span
+                    aria-hidden="true"
+                    className="h-2.5 w-2.5 rounded-full"
+                    style={{ background: anglePalette.get(angle.key) }}
+                  />
+                  <span>
+                    {`${angle.aSymbol}${bondSign(angle.aOrder)}${angle.centerSymbol}${bondSign(angle.bOrder)}${angle.bSymbol}`}
+                  </span>
+                  <span className="font-semibold">
+                    {angle.degrees.toFixed(1).replace('.', ',')}°
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
     </section>
   );
 }

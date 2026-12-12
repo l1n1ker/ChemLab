@@ -193,6 +193,14 @@ describe('FR-34: модалка «Просмотр результата»', () =
     expect(spacefill).toHaveAttribute('aria-pressed', 'false');
     await user.click(spacefill);
     expect(spacefill).toHaveAttribute('aria-pressed', 'true');
+    // v0.97: тумблер «Геометрия связей» и панель углов (вода — H–O–H ≈ 104,5°).
+    const anglesSwitch = within(modal).getByRole('switch', { name: 'Геометрия связей' });
+    expect(anglesSwitch).toHaveAttribute('aria-checked', 'true');
+    const anglesPanel = within(modal).getByTestId('inspector-angles');
+    expect(anglesPanel.textContent).toContain('H–O–H');
+    expect(anglesPanel.textContent).toMatch(/104,\d°/);
+    await user.click(anglesSwitch);
+    expect(within(modal).queryByTestId('inspector-angles')).not.toBeInTheDocument();
     // Стол под модалкой не изменился.
     expect(atomNodes(container)).toHaveLength(3);
   });

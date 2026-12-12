@@ -183,6 +183,17 @@ describe('FR-44 (v0.61): зона сборки атома — UI', () => {
     expect(readout.textContent).toContain('заряд 2−');
     expect(readout.textContent).toContain('конфигурация 2, 8');
 
+    // v0.97: легенда слоёв модели Бора и чипы фактов из справочника.
+    const shells = within(zone).getByTestId('bohr-shells');
+    expect(shells.textContent).toContain('K: 2');
+    expect(shells.textContent).toContain('L: 8');
+    const facts = within(zone).getByTestId('builder-facts');
+    expect(facts.textContent).toContain('масса 15,999');
+    expect(facts.textContent).toContain('ЭО 3,44');
+    expect(facts.textContent).toContain('валентные e⁻ 8');
+    expect(facts.textContent).toContain('Группа 16');
+    expect(facts.textContent).toContain('Период 2');
+
     await user.click(within(zone).getByRole('button', { name: 'Собрать атом' }));
     expect(atomNodes(container)).toHaveLength(1);
     expect(atomNodes(container)[0].textContent).toContain('2−');

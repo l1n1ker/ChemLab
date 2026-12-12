@@ -9,6 +9,7 @@ import {
   formatCharge,
   type ParticleKind,
 } from '../domain/atomBuilder';
+import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
 import type { LabState, LabStore } from '../domain/labStore';
 import { t } from '../i18n/ru';
@@ -35,7 +36,47 @@ interface BuilderZoneProps {
 
 const SHELL_COLORS = ['#38bdf8', '#34d399', '#fbbf24', '#f472b6', '#a78bfa', '#f87171', '#94a3b8'];
 
-/** Модель Бора: ядро и электроны на кольцах-слоях. */
+/** Буквы слоёв модели Бора (K, L, M…). */
+const SHELL_LETTERS = ['K', 'L', 'M', 'N', 'O', 'P', 'Q'];
+
+/** Шары ядра рисуем до предела, дальше — подпись «+N» (тяжёлые ядра). */
+const NUCLEUS_BALLS_LIMIT = 28;
+
+/**
+ * Детерминированная упаковка шариков ядра спиралью Филлотаксиса —
+ * p⁺ (оранжевые) и n⁰ (серые) перемешаны по чередованию, как в открытых
+ * интерактивных моделях атома.
+ */
+function nucleusBalls(protons: number, neutrons: number) {
+  // Чередование p⁺/n⁰: два круга сливаются в один список круговым обходом.
+  const kinds: boolean[] = [];
+  let p = 0;
+  let n = 0;
+  while (p < protons || n < neutrons) {
+    if (p < protons) {
+      kinds.push(true);
+      p += 1;
+    }
+    if (n < neutrons) {
+      kinds.push(false);
+      n += 1;
+    }
+  }
+  const shown = Math.min(kinds.length, NUCLEUS_BALLS_LIMIT);
+  const balls: { x: number; y: number; proton: boolean }[] = [];
+  for (let i = 0; i < shown; i++) {
+    const angle = i * 2.399963; // золотой угол
+    const radius = 2.6 * Math.sqrt(i);
+    balls.push({
+      x: radius * Math.cos(angle),
+      y: radius * Math.sin(angle),
+      proton: kinds[i],
+    });
+  }
+  return { balls, hidden: kinds.length - shown };
+}
+
+/** Модель Бора (v0.97): живое ядро из p⁺/n⁰ и электроны на вращающихся кольцах. */
 function BohrModel({
   protons,
   neutrons,
@@ -48,53 +89,83 @@ function BohrModel({
   const size = 150;
   const center = size / 2;
   const ringGap = 17;
+  const nucleus = nucleusBalls(protons, neutrons);
   return (
-    <svg width={size} height={size} aria-hidden="true" className="shrink-0">
-      <circle cx={center} cy={center} r={16} className="fill-rose-200 dark:fill-rose-900" />
-      <text
-        x={center}
-        y={center - 1}
-        textAnchor="middle"
-        className="fill-slate-700 text-[8px] font-bold dark:fill-slate-200"
-      >
-        {protons}p
-      </text>
-      <text
-        x={center}
-        y={center + 8}
-        textAnchor="middle"
-        className="fill-slate-500 text-[8px] dark:fill-slate-400"
-      >
-        {neutrons}n
-      </text>
-      {shells.map((count, shellIndex) => {
-        const r = 16 + ringGap * (shellIndex + 1);
-        return (
-          // biome-ignore lint/suspicious/noArrayIndexKey: слои модели Бора статичны, порядок не меняется
-          <g key={shellIndex}>
-            <circle
-              cx={center}
-              cy={center}
-              r={r}
-              className="fill-none stroke-slate-300 dark:stroke-slate-600"
-              strokeWidth={1}
+    <div className="shrink-0">
+      <svg width={size} height={size} aria-hidden="true" className="shrink-0">
+        <circle cx={center} cy={center} r={15} className="fill-rose-100 dark:fill-rose-950" />
+        {nucleus.balls.map((ball, i) => (
+          <circle
+            // biome-ignore lint/suspicious/noArrayIndexKey: упаковка детерминирована, порядок стабилен
+            key={i}
+            cx={center + ball.x}
+            cy={center + ball.y}
+            r={2.6}
+            fill={ball.proton ? '#f97316' : '#94a3b8'}
+          />
+        ))}
+        {nucleus.hidden > 0 && (
+          <text
+            x={center}
+            y={center + 3}
+            textAnchor="middle"
+            className="fill-slate-600 text-[8px] font-bold dark:fill-slate-300"
+          >
+            +{nucleus.hidden}
+          </text>
+        )}
+        {shells.map((count, shellIndex) => {
+          const r = 16 + ringGap * (shellIndex + 1);
+          return (
+            // biome-ignore lint/suspicious/noArrayIndexKey: слои модели Бора статичны, порядок не меняется
+            <g key={shellIndex}>
+              <circle
+                cx={center}
+                cy={center}
+                r={r}
+                className="fill-none stroke-slate-300 dark:stroke-slate-600"
+                strokeWidth={1}
+              />
+              <g
+                className="bohr-orbit"
+                style={{
+                  transformOrigin: `${center}px ${center}px`,
+                  animationDuration: `${8 + shellIndex * 5}s`,
+                  animationDirection: shellIndex % 2 === 0 ? 'normal' : 'reverse',
+                }}
+              >
+                {Array.from({ length: count }, (_, i) => {
+                  const angle = (2 * Math.PI * i) / count - Math.PI / 2;
+                  return (
+                    <circle
+                      key={angle.toFixed(6)}
+                      cx={center + r * Math.cos(angle)}
+                      cy={center + r * Math.sin(angle)}
+                      r={2.6}
+                      fill={SHELL_COLORS[shellIndex % SHELL_COLORS.length]}
+                    />
+                  );
+                })}
+              </g>
+            </g>
+          );
+        })}
+      </svg>
+      {/* Легенда слоёв: «K: 2» в цвете кольца (n — номер слоя по позиции). */}
+      <div data-testid="bohr-shells" className="flex flex-wrap gap-x-2 text-[9px] leading-tight">
+        {shells.map((count, i) => (
+          // biome-ignore lint/suspicious/noArrayIndexKey: слои статичны
+          <span key={i} className="flex items-center gap-0.5 text-slate-600 dark:text-slate-400">
+            <span
+              aria-hidden="true"
+              className="h-1.5 w-1.5 rounded-full"
+              style={{ background: SHELL_COLORS[i % SHELL_COLORS.length] }}
             />
-            {Array.from({ length: count }, (_, i) => {
-              const angle = (2 * Math.PI * i) / count - Math.PI / 2;
-              return (
-                <circle
-                  key={angle.toFixed(6)}
-                  cx={center + r * Math.cos(angle)}
-                  cy={center + r * Math.sin(angle)}
-                  r={2.6}
-                  fill={SHELL_COLORS[shellIndex % SHELL_COLORS.length]}
-                />
-              );
-            })}
-          </g>
-        );
-      })}
-    </svg>
+            {SHELL_LETTERS[i]}: {count}
+          </span>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -209,6 +280,38 @@ export function BuilderZone({ store, state, builder }: BuilderZoneProps) {
           </p>
         ) : (
           <p className="text-xs text-slate-500 dark:text-slate-500">{t('builder.empty')}</p>
+        )}
+        {/* v0.97: чипы фактов из справочника (масса, ЭО, валентные e⁻,
+            категория, группа/период) — как в открытых моделях атома. */}
+        {readout.symbol && entry && (
+          <div
+            data-testid="builder-facts"
+            className="mt-1 flex flex-wrap gap-1 text-[10px] text-slate-600 dark:text-slate-300"
+          >
+            {(() => {
+              const element = getElement(readout.symbol);
+              const facts = [
+                `${t('builder.facts.mass')} ${String(element.atomicMass).replace('.', ',')} u`,
+                ...(element.electronegativity !== undefined
+                  ? [
+                      `${t('builder.facts.en')} ${String(element.electronegativity).replace('.', ',')}`,
+                    ]
+                  : []),
+                `${t('builder.facts.valence')} ${readout.shells.at(-1) ?? 0}`,
+                ...(entry.category ? [t(`atomcard.category.${entry.category}`)] : []),
+                ...(entry.iupacGroup !== null ? [t('builder.group', { n: entry.iupacGroup })] : []),
+                t('builder.period', { n: entry.period }),
+              ];
+              return facts.map((fact) => (
+                <span
+                  key={fact}
+                  className="rounded-full bg-slate-100 px-2 py-0.5 dark:bg-slate-800"
+                >
+                  {fact}
+                </span>
+              ));
+            })()}
+          </div>
         )}
         <div className="mt-1.5 flex gap-2">
           <button
