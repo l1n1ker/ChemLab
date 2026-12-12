@@ -181,6 +181,18 @@ describe('FR-34: модалка «Просмотр результата»', () =
     expect(modal.textContent).toContain('88,8');
     // 3D-инспектор внутри модалки (в jsdom — fallback WebGL).
     expect(within(modal).getByLabelText('3D-инспектор')).toBeInTheDocument();
+    // v0.96: легенда элементов в цветах CPK и переключатель представления.
+    const legend = within(modal).getByTestId('inspector-legend');
+    expect(legend.textContent).toContain('Водород (H)');
+    expect(legend.textContent).toContain('Кислород (O)');
+    const spacefill = within(modal).getByRole('button', { name: 'Масштабная' });
+    expect(within(modal).getByRole('button', { name: 'Шаростержневая' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    expect(spacefill).toHaveAttribute('aria-pressed', 'false');
+    await user.click(spacefill);
+    expect(spacefill).toHaveAttribute('aria-pressed', 'true');
     // Стол под модалкой не изменился.
     expect(atomNodes(container)).toHaveLength(3);
   });

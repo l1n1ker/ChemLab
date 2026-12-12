@@ -49,6 +49,46 @@ export const ELEMENT_OVERLAY: Record<string, { valences: number[]; cpkColor: str
 };
 
 /**
+ * Ван-дер-Ваальсовы радиусы (пм) для масштабной (space-filling) модели
+ * 3D-инспектора (FR-10, v0.96). Справочные значения A. Bondi,
+ * J. Phys. Chem. 68 (1964) — как в палитре Jmol; элементы без справочного
+ * значения используют DEFAULT_VDW_RADIUS_PM (условный, отмечен ярлыком
+ * «схематичная геометрия» инспектора, P1 — точность не выдумываем).
+ */
+export const VDW_RADII_PM: Record<string, number> = {
+  H: 120,
+  He: 140,
+  Li: 182,
+  Be: 153,
+  B: 192,
+  C: 170,
+  N: 155,
+  O: 152,
+  F: 147,
+  Ne: 154,
+  Na: 227,
+  Mg: 173,
+  Al: 184,
+  Si: 210,
+  P: 180,
+  S: 180,
+  Cl: 175,
+  Ar: 188,
+  K: 275,
+  Br: 185,
+  Kr: 202,
+  I: 198,
+  Xe: 216,
+};
+
+/** Условный радиус для элементов без справочного значения Bondi (см. выше). */
+export const DEFAULT_VDW_RADIUS_PM = 200;
+
+export function vdwRadiusPm(symbol: string): number {
+  return VDW_RADII_PM[symbol] ?? DEFAULT_VDW_RADIUS_PM;
+}
+
+/**
  * Полная палитра CPK (Jmol) для всех 118 элементов (v0.40): справочные
  * данные, не охраняются копирайтом. Для 31 школьного элемента цвет берётся
  * из ELEMENT_OVERLAY (приоритет рукописной надстройки).
