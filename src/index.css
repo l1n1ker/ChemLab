@@ -129,3 +129,15 @@ textarea {
     animation: none;
   }
 }
+
+/* FR-44 (v0.98): у счётчиков частиц убраны нативные стрелки-спиннеры —
+   изменение только нашими кнопками −/+ и вводом числа с клавиатуры. */
+input[data-particle-count]::-webkit-outer-spin-button,
+input[data-particle-count]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[data-particle-count] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
