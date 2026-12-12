@@ -162,12 +162,18 @@ export function moleculeIdsInRect(state: LabState, rect: ReactionZoneRect): stri
 }
 
 /** FR-13 (v0.23): зона растёт вниз/вправо, чтобы вместить содержимое (сама не уменьшается). */
-export function growZoneToFit(zone: ReactionZone, state: LabState): ReactionZone {
+export function growZoneToFit(
+  zone: ReactionZone,
+  state: LabState,
+  components = connectedComponents(state.atoms, state.bonds),
+): ReactionZone {
   const padding = 40;
   let right = zone.x + zone.width;
   let bottom = zone.y + zone.height;
   let changed = false;
-  for (const component of connectedComponents(state.atoms, state.bonds)) {
+  // NFR-2 (v0.95): компоненты передаются извне — на кадре драга они считаются
+  // один раз, а не на каждую зону.
+  for (const component of components) {
     const points = component.atomIds.map((id) => state.atoms[id].position);
     if (!centroidInRect(points, zone)) continue;
     for (const p of points) {
@@ -406,9 +412,10 @@ export class LabStore {
 
   /** Перемещение атома вместе со всей его молекулой (связная группа — единый объект, 4.2). */
   moveMoleculeOf(atomId: string, delta: Vec2): void {
-    const component = connectedComponents(this.state.atoms, this.state.bonds).find((c) =>
-      c.atomIds.includes(atomId),
-    );
+    // NFR-2 (v0.95): компоненты считаются один раз на кадр — и для поиска
+    // молекулы, и для авторастягивания всех зон.
+    const components = connectedComponents(this.state.atoms, this.state.bonds);
+    const component = components.find((c) => c.atomIds.includes(atomId));
     if (!component) return;
     const atoms = { ...this.state.atoms };
     for (const id of component.atomIds) {
@@ -419,8 +426,9 @@ export class LabStore {
       };
     }
     // FR-13 (v0.23): зоны подрастают под сдвинутое содержимое.
-    const zones = this.state.zones.map((z) => growZoneToFit(z, { ...this.state, atoms }));
-    this.setState({ ...this.state, atoms, zones });
+    const moved = { ...this.state, atoms };
+    const zones = this.state.zones.map((z) => growZoneToFit(z, moved, components));
+    this.setState({ ...moved, zones });
   }
 
   /**
@@ -1027,4 +1035,33 @@ export function deriveMolecules(state: LabState): MoleculeView[] {
       oxidationStates: oxidationStatesByElement(atoms, bonds),
     };
   });
+}
+
+/**
+ * NFR-2 (v0.95): мемоизированный deriveMolecules. Тяжёлая часть вывода —
+ * connectedComponents и каталожное сопоставление (findCatalogMatch) —
+ * зависит только от структуры (элементы + связи), а не от координат.
+ * Перетаскивание меняет лишь позиции атомов: рендер идёт на каждом
+ * pointermove, и без кэша изоморфизм гонялся по всему каталогу на каждом
+ * кадре (тормоза драга при летающем нативном скролле). Одноэлементный кэш
+ * по структурной сигнатуре покрывает оба места вызова (App, WorkspaceCanvas).
+ */
+let moleculesCache: { signature: string; result: MoleculeView[] } | null = null;
+
+function structuralSignature(state: LabState): string {
+  const atomPart = Object.values(state.atoms)
+    .map((a) => `${a.id}:${a.element}:${a.charge ?? 0}`)
+    .join('|');
+  const bondPart = Object.values(state.bonds)
+    .map((b) => `${b.id}:${b.atomIds[0]}-${b.atomIds[1]}:${b.order}${b.kind}`)
+    .join('|');
+  return `${atomPart}#${bondPart}`;
+}
+
+export function deriveMoleculesMemo(state: LabState): MoleculeView[] {
+  const signature = structuralSignature(state);
+  if (moleculesCache?.signature === signature) return moleculesCache.result;
+  const result = deriveMolecules(state);
+  moleculesCache = { signature, result };
+  return result;
 }

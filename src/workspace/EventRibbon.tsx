@@ -2,7 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import { SecondaryButton } from '../components/ui';
 import { PERIODIC_TABLE } from '../domain/data/periodicTable';
 import type { LabState, LabStore } from '../domain/labStore';
@@ -50,7 +50,8 @@ function nodeY(node: ProcessNode): number {
 
 export function EventRibbon({ store, state, onLocate, onClose }: EventRibbonProps) {
   const { dragStyle, onHeaderPointerDown } = useDraggable();
-  const graph = deriveProcessGraph(state.events);
+  // NFR-2 (v0.95): граф пересчитывается только при смене журнала, не на каждый рендер.
+  const graph = useMemo(() => deriveProcessGraph(state.events), [state.events]);
   const posByKey = new Map(graph.nodes.map((n) => [n.key, { x: nodeX(n), y: nodeY(n) }]));
   const maxLayer = Math.max(0, ...graph.nodes.map((n) => n.layer));
   const maxRow = Math.max(0, ...graph.nodes.map((n) => n.row));

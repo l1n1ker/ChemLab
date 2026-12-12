@@ -14,7 +14,7 @@ import {
 } from '../domain/bounds';
 import { getElement } from '../domain/data/elements';
 import { getPeriodicEntry } from '../domain/data/periodicTable';
-import { deriveMolecules, type LabState, type LabStore } from '../domain/labStore';
+import { deriveMoleculesMemo, type LabState, type LabStore } from '../domain/labStore';
 import { placeRect } from '../domain/placement';
 import { freeValence } from '../domain/validation';
 import { Formula } from '../graph/format';
@@ -117,7 +117,7 @@ export function WorkspaceCanvas({
   bondDragRef.current = bondDrag;
 
   const localRef = useRef<HTMLDivElement | null>(null);
-  const molecules = deriveMolecules(state);
+  const molecules = deriveMoleculesMemo(state);
   // FR-42 (v0.58): переопределения палитры элементов из настроек визуала.
   const vs = useVisualSettings();
 

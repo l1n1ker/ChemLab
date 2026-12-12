@@ -10,7 +10,7 @@ import {
   SUBSTANCE_PLACEMENT_HEIGHT,
   SUBSTANCE_PLACEMENT_WIDTH,
 } from './domain/bounds';
-import { deriveMolecules, LabStore } from './domain/labStore';
+import { deriveMoleculesMemo, LabStore } from './domain/labStore';
 import type { MissionTree } from './domain/missions';
 import { placeRects } from './domain/placement';
 import { parseWorkspace } from './domain/workspaceFile';
@@ -64,7 +64,7 @@ const missionImages = import.meta.glob('../content/missions/assets/**/*.{jpg,jpe
 export function App() {
   const [store] = useState(() => new LabStore());
   const state = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
-  const molecules = useMemo(() => deriveMolecules(state), [state]);
+  const molecules = useMemo(() => deriveMoleculesMemo(state), [state]);
 
   const [shopOpen, setShopOpen] = useState(false);
   const [missionOpen, setMissionOpen] = useState(false);
