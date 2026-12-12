@@ -2,6 +2,7 @@
 // Copyright (C) 2026 ChemLab contributors
 // SPDX-License-Identifier: AGPL-3.0-only
 
+import { useState } from 'react';
 import { ChipButton } from '../components/ui';
 import {
   type BuilderState,
@@ -21,6 +22,48 @@ const PARTICLES: { kind: ParticleKind; sign: string }[] = [
   { kind: 'neutrons', sign: 'n⁰' },
   { kind: 'electrons', sign: 'e⁻' },
 ];
+
+/**
+ * FR-44 (v0.98): счётчик — поле ввода (много кликов +/- не требуется).
+ * Коммит по Enter/blur, откат по Escape; пустое и нечисловое — откат.
+ */
+function CountInput({
+  kind,
+  value,
+  onCommit,
+}: {
+  kind: ParticleKind;
+  value: number;
+  onCommit: (count: number) => void;
+}) {
+  const [text, setText] = useState<string | null>(null);
+  const commit = () => {
+    if (text !== null) {
+      const parsed = Number.parseInt(text, 10);
+      if (!Number.isNaN(parsed)) onCommit(parsed);
+    }
+    setText(null);
+  };
+  return (
+    <input
+      data-particle-count={kind}
+      type="number"
+      min={0}
+      step={1}
+      inputMode="numeric"
+      aria-label={t(`particle.${kind}.name`)}
+      title={t('builder.countHint')}
+      value={text ?? String(value)}
+      onChange={(e) => setText(e.target.value)}
+      onBlur={commit}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter') commit();
+        if (e.key === 'Escape') setText(null);
+      }}
+      className="w-10 rounded border border-slate-300 bg-white text-center text-sm font-semibold text-slate-800 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100"
+    />
+  );
+}
 
 /**
  * FR-44 (v0.61): зона сборки атома — счётчики p/n/e, живая модель Бора
@@ -242,12 +285,11 @@ export function BuilderZone({ store, state, builder }: BuilderZoneProps) {
               >
                 −
               </button>
-              <span
-                data-particle-count={kind}
-                className="w-6 text-center text-sm font-semibold text-slate-800 dark:text-slate-100"
-              >
-                {builder[kind]}
-              </span>
+              <CountInput
+                kind={kind}
+                value={builder[kind]}
+                onCommit={(count) => store.builderSet(builder.id, kind as ParticleKind, count)}
+              />
               <button
                 type="button"
                 aria-label={`+ ${t(`particle.${kind}.name`)}`}

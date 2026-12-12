@@ -276,11 +276,8 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
             })}
           </div>
           {/* v0.96: переключатель представления. */}
-          <div
-            role="group"
-            aria-label={t('inspector.view')}
-            className="flex overflow-hidden rounded-full border border-slate-300 text-xs dark:border-slate-600"
-          >
+          <fieldset className="m-0 flex overflow-hidden rounded-full border border-slate-300 p-0 text-xs dark:border-slate-600">
+            <legend className="sr-only">{t('inspector.view')}</legend>
             {(['ball-stick', 'spacefill'] as const).map((mode) => (
               <button
                 key={mode}
@@ -296,7 +293,7 @@ export function Inspector3D({ molecule, state }: Inspector3DProps) {
                 {t(`inspector.view.${mode}`)}
               </button>
             ))}
-          </div>
+          </fieldset>
         </div>
       )}
       <div ref={mountRef} className="relative min-h-0 flex-1">

@@ -59,6 +59,19 @@ export function builderAddPatch(
   };
 }
 
+/** FR-44 (v0.98): счётчик частиц вводится от руки — устанавливаем значение. */
+export function builderSetPatch(
+  state: LabState,
+  builderId: string,
+  kind: ParticleKind,
+  value: number,
+): Patch {
+  const count = Math.max(0, Math.floor(value));
+  return {
+    builders: state.builders.map((b) => (b.id === builderId ? { ...b, [kind]: count } : b)),
+  };
+}
+
 /** «Собрать»: атом с зарядом появляется рядом с зоной; null — частиц не хватает. */
 export function buildAtomPatch(
   state: LabState,

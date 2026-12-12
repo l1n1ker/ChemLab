@@ -198,6 +198,26 @@ describe('FR-44 (v0.61): зона сборки атома — UI', () => {
     expect(atomNodes(container)).toHaveLength(1);
     expect(atomNodes(container)[0].textContent).toContain('2−');
   });
+
+  it('ввод счётчиков от руки (v0.98): «26» в поле протонов → Железо; Escape откатывает', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+
+    await user.click(screen.getByRole('button', { name: 'Зона сборки атома' }));
+    const zone = screen.getByTestId('builder-zone');
+
+    // Given поле ввода счётчика, When введено значение и нажат Enter,
+    // Then итог пересчитан без серии кликов «+».
+    const protons = within(zone).getByLabelText('Протон');
+    await user.clear(protons);
+    await user.type(protons, '26{Enter}');
+    expect(within(zone).getByTestId('builder-readout').textContent).toContain('Железо');
+
+    // Escape откатывает несохранённый ввод.
+    await user.type(protons, '99{Escape}');
+    expect(protons).toHaveValue(26);
+    expect(within(zone).getByTestId('builder-readout').textContent).toContain('Железо');
+  });
 });
 
 describe('FR-46 (v0.73): пример-стол по текстовой ссылке «Пример»', () => {

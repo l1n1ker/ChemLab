@@ -16,6 +16,7 @@ import { newId } from './ids';
 import {
   buildAtomPatch,
   builderAddPatch,
+  builderSetPatch,
   createBuilder,
   dismantleAtomPatch,
   moveBuilderPatch,
@@ -350,6 +351,11 @@ export class LabStore {
   /** FR-44: изменить счётчик частиц (клик +/- в зоне или вынос из «Реактивов»). */
   builderAdd(builderId: string, kind: ParticleKind, delta: number): void {
     this.setState({ ...this.state, ...builderAddPatch(this.state, builderId, kind, delta) });
+  }
+
+  /** FR-44 (v0.98): ввод счётчика от руки — устанавливает точное значение. */
+  builderSet(builderId: string, kind: ParticleKind, value: number): void {
+    this.setState({ ...this.state, ...builderSetPatch(this.state, builderId, kind, value) });
   }
 
   /** FR-44: «Собрать» — атом с зарядом появляется рядом с зоной. */

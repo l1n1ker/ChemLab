@@ -29,6 +29,20 @@ describe('FR-44 (v0.61): зона сборки атома', () => {
     expect(lab.buildAtom(builderId)).toBeNull();
   });
 
+  it('ввод от руки (v0.98): builderSet устанавливает значение, минус и дробь нормализуются', () => {
+    const lab = new LabStore();
+    const builderId = lab.addBuilder();
+    lab.builderSet(builderId, 'protons', 26);
+    lab.builderSet(builderId, 'neutrons', 30);
+    lab.builderSet(builderId, 'electrons', 26);
+    expect(lab.buildAtom(builderId)).not.toBeNull();
+    expect(lab.getSnapshot().atoms[Object.keys(lab.getSnapshot().atoms)[0]].element).toBe('Fe');
+    lab.builderSet(builderId, 'protons', -3);
+    expect(lab.getSnapshot().builders[0].protons).toBe(0);
+    lab.builderSet(builderId, 'electrons', 5.9);
+    expect(lab.getSnapshot().builders[0].electrons).toBe(5);
+  });
+
   it('«Разобрать»: атом внутри зоны возвращается частицами (по основному изотопу)', () => {
     const lab = new LabStore();
     const builderId = lab.addBuilder(); // (40, 380, 340, 280)

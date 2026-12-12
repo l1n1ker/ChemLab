@@ -220,6 +220,7 @@ export const ru = {
   'builder.simplified': 'упрощённо, модель Бора',
   'builder.mainIsotope': 'состав по основному изотопу',
   'builder.empty': 'Добавьте протоны, нейтроны и электроны',
+  'builder.countHint': 'Введите число частиц',
   'builder.facts.mass': 'масса',
   'builder.facts.en': 'ЭО',
   'builder.facts.valence': 'валентные e⁻',
